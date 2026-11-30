@@ -1,0 +1,576 @@
+{
+  "id": "sv-kottproduktion-efter-djurslag-1944-2007",
+  "name": "Köttproduktion i Sverige efter djurslag 1944/45–2007",
+  "title": "Köttproduktion i Sverige efter djurslag 1944/45–2007",
+  "description": "Historisk statistik över produktionen av kött i Sverige i 1 000 ton per år efter djurslag: storboskap, kalv, häst, får och svin, 1944/45–2007 (SCB/Jordbruksverket).",
+  "category": "agriculture",
+  "source": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__JO__JO1901__JO1901G/Kap6T02/",
+  "source_url": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__JO__JO1901__JO1901G/Kap6T02/",
+  "updated": "2026-11",
+  "record_count": 65,
+  "columns": [
+    {
+      "key": "ar",
+      "label": "Ar",
+      "type": "string"
+    },
+    {
+      "key": "storboskap_1000_ton",
+      "label": "Storboskap 1000 Ton",
+      "type": "number"
+    },
+    {
+      "key": "kalv_1000_ton",
+      "label": "Kalv 1000 Ton",
+      "type": "number"
+    },
+    {
+      "key": "hast_inkl_fol_1000_ton",
+      "label": "Hast Inkl Fol 1000 Ton",
+      "type": "number"
+    },
+    {
+      "key": "far_inkl_lamm_1000_ton",
+      "label": "Far Inkl Lamm 1000 Ton",
+      "type": "number"
+    },
+    {
+      "key": "svin_1000_ton",
+      "label": "Svin 1000 Ton",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "ar": "1944/45",
+      "storboskap_1000_ton": 68.44,
+      "kalv_1000_ton": 25.72,
+      "hast_inkl_fol_1000_ton": 9.57,
+      "far_inkl_lamm_1000_ton": 3.28,
+      "svin_1000_ton": 86.11
+    },
+    {
+      "ar": "1945/46",
+      "storboskap_1000_ton": 74.6,
+      "kalv_1000_ton": 30.29,
+      "hast_inkl_fol_1000_ton": 11.33,
+      "far_inkl_lamm_1000_ton": 3.4,
+      "svin_1000_ton": 89.61
+    },
+    {
+      "ar": "1946/47",
+      "storboskap_1000_ton": 87.1,
+      "kalv_1000_ton": 31.96,
+      "hast_inkl_fol_1000_ton": 15.9,
+      "far_inkl_lamm_1000_ton": 3.34,
+      "svin_1000_ton": 88.45
+    },
+    {
+      "ar": "1947/48",
+      "storboskap_1000_ton": 87.83,
+      "kalv_1000_ton": 29.61,
+      "hast_inkl_fol_1000_ton": 13.22,
+      "far_inkl_lamm_1000_ton": 3.19,
+      "svin_1000_ton": 102.16
+    },
+    {
+      "ar": "1948/49",
+      "storboskap_1000_ton": 71.53,
+      "kalv_1000_ton": 29.82,
+      "hast_inkl_fol_1000_ton": 12.75,
+      "far_inkl_lamm_1000_ton": 2.41,
+      "svin_1000_ton": 115.54
+    },
+    {
+      "ar": "1949/50",
+      "storboskap_1000_ton": 78.54,
+      "kalv_1000_ton": 33.22,
+      "hast_inkl_fol_1000_ton": 13.43,
+      "far_inkl_lamm_1000_ton": 2.3,
+      "svin_1000_ton": 142.53
+    },
+    {
+      "ar": "1950/51",
+      "storboskap_1000_ton": 88.66,
+      "kalv_1000_ton": 36.85,
+      "hast_inkl_fol_1000_ton": 11.81,
+      "far_inkl_lamm_1000_ton": 2.3,
+      "svin_1000_ton": 165.63
+    },
+    {
+      "ar": "1951/52",
+      "storboskap_1000_ton": 102.81,
+      "kalv_1000_ton": 35.96,
+      "hast_inkl_fol_1000_ton": 14.14,
+      "far_inkl_lamm_1000_ton": 2.26,
+      "svin_1000_ton": 168.78
+    },
+    {
+      "ar": "1952/53",
+      "storboskap_1000_ton": 91.23,
+      "kalv_1000_ton": 33.54,
+      "hast_inkl_fol_1000_ton": 12.36,
+      "far_inkl_lamm_1000_ton": 2.19,
+      "svin_1000_ton": 179.75
+    },
+    {
+      "ar": "1953/54",
+      "storboskap_1000_ton": 88.55,
+      "kalv_1000_ton": 33.37,
+      "hast_inkl_fol_1000_ton": 11.47,
+      "far_inkl_lamm_1000_ton": 1.92,
+      "svin_1000_ton": 177.56
+    },
+    {
+      "ar": "1954/55",
+      "storboskap_1000_ton": 95.67,
+      "kalv_1000_ton": 34.48,
+      "hast_inkl_fol_1000_ton": 11.3,
+      "far_inkl_lamm_1000_ton": 1.84,
+      "svin_1000_ton": 185.06
+    },
+    {
+      "ar": "1955/56",
+      "storboskap_1000_ton": 106.72,
+      "kalv_1000_ton": 31.05,
+      "hast_inkl_fol_1000_ton": 13.42,
+      "far_inkl_lamm_1000_ton": 1.69,
+      "svin_1000_ton": 174.92
+    },
+    {
+      "ar": "1956/57",
+      "storboskap_1000_ton": 85.98,
+      "kalv_1000_ton": 29.43,
+      "hast_inkl_fol_1000_ton": 9.76,
+      "far_inkl_lamm_1000_ton": 1.36,
+      "svin_1000_ton": 194.11
+    },
+    {
+      "ar": "1957/58",
+      "storboskap_1000_ton": 95.59,
+      "kalv_1000_ton": 29.16,
+      "hast_inkl_fol_1000_ton": 8.13,
+      "far_inkl_lamm_1000_ton": 1.21,
+      "svin_1000_ton": 215.65
+    },
+    {
+      "ar": "1958/59",
+      "storboskap_1000_ton": 106.43,
+      "kalv_1000_ton": 28.84,
+      "hast_inkl_fol_1000_ton": 8.43,
+      "far_inkl_lamm_1000_ton": 1.19,
+      "svin_1000_ton": 225
+    },
+    {
+      "ar": "1959/60",
+      "storboskap_1000_ton": 110.1,
+      "kalv_1000_ton": 26.81,
+      "hast_inkl_fol_1000_ton": 8.75,
+      "far_inkl_lamm_1000_ton": 1.31,
+      "svin_1000_ton": 228.57
+    },
+    {
+      "ar": "1960/60",
+      "storboskap_1000_ton": 102.57,
+      "kalv_1000_ton": 25.56,
+      "hast_inkl_fol_1000_ton": 7.93,
+      "far_inkl_lamm_1000_ton": 1.26,
+      "svin_1000_ton": 213.55
+    },
+    {
+      "ar": "1960/61",
+      "storboskap_1000_ton": 103.63,
+      "kalv_1000_ton": 24.65,
+      "hast_inkl_fol_1000_ton": 7.44,
+      "far_inkl_lamm_1000_ton": 1.23,
+      "svin_1000_ton": 213.71
+    },
+    {
+      "ar": "1961/61",
+      "storboskap_1000_ton": 105.42,
+      "kalv_1000_ton": 24.02,
+      "hast_inkl_fol_1000_ton": 7.22,
+      "far_inkl_lamm_1000_ton": 1.25,
+      "svin_1000_ton": 211.66
+    },
+    {
+      "ar": "1962/62",
+      "storboskap_1000_ton": 131.05,
+      "kalv_1000_ton": 23.91,
+      "hast_inkl_fol_1000_ton": 7.62,
+      "far_inkl_lamm_1000_ton": 1.4,
+      "svin_1000_ton": 220.69
+    },
+    {
+      "ar": "1963/63",
+      "storboskap_1000_ton": 140.64,
+      "kalv_1000_ton": 24.21,
+      "hast_inkl_fol_1000_ton": 7.96,
+      "far_inkl_lamm_1000_ton": 1.55,
+      "svin_1000_ton": 204.69
+    },
+    {
+      "ar": "1964/64",
+      "storboskap_1000_ton": 136.09,
+      "kalv_1000_ton": 22.9,
+      "hast_inkl_fol_1000_ton": 9.66,
+      "far_inkl_lamm_1000_ton": 1.87,
+      "svin_1000_ton": 218.66
+    },
+    {
+      "ar": "1965/65",
+      "storboskap_1000_ton": 132,
+      "kalv_1000_ton": 19.78,
+      "hast_inkl_fol_1000_ton": 8.73,
+      "far_inkl_lamm_1000_ton": 2.09,
+      "svin_1000_ton": 223.76
+    },
+    {
+      "ar": "1966/66",
+      "storboskap_1000_ton": 151,
+      "kalv_1000_ton": 20.75,
+      "hast_inkl_fol_1000_ton": 7.76,
+      "far_inkl_lamm_1000_ton": 2.54,
+      "svin_1000_ton": 227.69
+    },
+    {
+      "ar": "1967/67",
+      "storboskap_1000_ton": 144.55,
+      "kalv_1000_ton": 19.92,
+      "hast_inkl_fol_1000_ton": 6.08,
+      "far_inkl_lamm_1000_ton": 2.59,
+      "svin_1000_ton": 234.39
+    },
+    {
+      "ar": "1968/68",
+      "storboskap_1000_ton": 137.01,
+      "kalv_1000_ton": 16.61,
+      "hast_inkl_fol_1000_ton": 5.11,
+      "far_inkl_lamm_1000_ton": 3.07,
+      "svin_1000_ton": 244.02
+    },
+    {
+      "ar": "1969/69",
+      "storboskap_1000_ton": 146.46,
+      "kalv_1000_ton": 16.75,
+      "hast_inkl_fol_1000_ton": 4.26,
+      "far_inkl_lamm_1000_ton": 3.51,
+      "svin_1000_ton": 239.13
+    },
+    {
+      "ar": "1970/70",
+      "storboskap_1000_ton": 144.21,
+      "kalv_1000_ton": 16.83,
+      "hast_inkl_fol_1000_ton": 3.72,
+      "far_inkl_lamm_1000_ton": 3.44,
+      "svin_1000_ton": 236.08
+    },
+    {
+      "ar": "1971/71",
+      "storboskap_1000_ton": 127.31,
+      "kalv_1000_ton": 15.49,
+      "hast_inkl_fol_1000_ton": 2.93,
+      "far_inkl_lamm_1000_ton": 3.22,
+      "svin_1000_ton": 256.31
+    },
+    {
+      "ar": "1972/72",
+      "storboskap_1000_ton": 112.25,
+      "kalv_1000_ton": 13.12,
+      "hast_inkl_fol_1000_ton": 2.76,
+      "far_inkl_lamm_1000_ton": 3.09,
+      "svin_1000_ton": 276.02
+    },
+    {
+      "ar": "1973/73",
+      "storboskap_1000_ton": 113.47,
+      "kalv_1000_ton": 13.27,
+      "hast_inkl_fol_1000_ton": 1.98,
+      "far_inkl_lamm_1000_ton": 3.4,
+      "svin_1000_ton": 263.75
+    },
+    {
+      "ar": "1974/74",
+      "storboskap_1000_ton": 128.79,
+      "kalv_1000_ton": 15.06,
+      "hast_inkl_fol_1000_ton": 1.81,
+      "far_inkl_lamm_1000_ton": 4.23,
+      "svin_1000_ton": 276.97
+    },
+    {
+      "ar": "1975/75",
+      "storboskap_1000_ton": 128.44,
+      "kalv_1000_ton": 15.11,
+      "hast_inkl_fol_1000_ton": 2.05,
+      "far_inkl_lamm_1000_ton": 4.28,
+      "svin_1000_ton": 282.72
+    },
+    {
+      "ar": "1976/76",
+      "storboskap_1000_ton": 134.31,
+      "kalv_1000_ton": 14.7,
+      "hast_inkl_fol_1000_ton": 2.52,
+      "far_inkl_lamm_1000_ton": 4.72,
+      "svin_1000_ton": 293.69
+    },
+    {
+      "ar": "1977/77",
+      "storboskap_1000_ton": 135.54,
+      "kalv_1000_ton": 12.61,
+      "hast_inkl_fol_1000_ton": 2.79,
+      "far_inkl_lamm_1000_ton": 4.96,
+      "svin_1000_ton": 303.57
+    },
+    {
+      "ar": "1978/78",
+      "storboskap_1000_ton": 135.34,
+      "kalv_1000_ton": 11.81,
+      "hast_inkl_fol_1000_ton": 2.81,
+      "far_inkl_lamm_1000_ton": 4.83,
+      "svin_1000_ton": 306.76
+    },
+    {
+      "ar": "1979/79",
+      "storboskap_1000_ton": 140.22,
+      "kalv_1000_ton": 11.4,
+      "hast_inkl_fol_1000_ton": 2.72,
+      "far_inkl_lamm_1000_ton": 4.79,
+      "svin_1000_ton": 313.65
+    },
+    {
+      "ar": "1980/80",
+      "storboskap_1000_ton": 145.65,
+      "kalv_1000_ton": 11.69,
+      "hast_inkl_fol_1000_ton": 2.59,
+      "far_inkl_lamm_1000_ton": 4.8,
+      "svin_1000_ton": 317.37
+    },
+    {
+      "ar": "1981/81",
+      "storboskap_1000_ton": 146.52,
+      "kalv_1000_ton": 11.76,
+      "hast_inkl_fol_1000_ton": 2.6,
+      "far_inkl_lamm_1000_ton": 4.91,
+      "svin_1000_ton": 320.54
+    },
+    {
+      "ar": "1982/82",
+      "storboskap_1000_ton": 150.54,
+      "kalv_1000_ton": 10.31,
+      "hast_inkl_fol_1000_ton": 2.65,
+      "far_inkl_lamm_1000_ton": 5.27,
+      "svin_1000_ton": 325.02
+    },
+    {
+      "ar": "1983/83",
+      "storboskap_1000_ton": 150.52,
+      "kalv_1000_ton": 10.22,
+      "hast_inkl_fol_1000_ton": 2.67,
+      "far_inkl_lamm_1000_ton": 5.33,
+      "svin_1000_ton": 318.32
+    },
+    {
+      "ar": "1984/84",
+      "storboskap_1000_ton": 143.62,
+      "kalv_1000_ton": 11.28,
+      "hast_inkl_fol_1000_ton": 2.44,
+      "far_inkl_lamm_1000_ton": 5.31,
+      "svin_1000_ton": 322.82
+    },
+    {
+      "ar": "1985/85",
+      "storboskap_1000_ton": 144.92,
+      "kalv_1000_ton": 12.79,
+      "hast_inkl_fol_1000_ton": 2.69,
+      "far_inkl_lamm_1000_ton": 5.29,
+      "svin_1000_ton": 331.68
+    },
+    {
+      "ar": "1986/86",
+      "storboskap_1000_ton": 135.87,
+      "kalv_1000_ton": 11.54,
+      "hast_inkl_fol_1000_ton": 2.32,
+      "far_inkl_lamm_1000_ton": 5.02,
+      "svin_1000_ton": 309.45
+    },
+    {
+      "ar": "1987/87",
+      "storboskap_1000_ton": 126.69,
+      "kalv_1000_ton": 8.27,
+      "hast_inkl_fol_1000_ton": 2.28,
+      "far_inkl_lamm_1000_ton": 4.81,
+      "svin_1000_ton": 287.83
+    },
+    {
+      "ar": "1988/88",
+      "storboskap_1000_ton": 121.04,
+      "kalv_1000_ton": 6.45,
+      "hast_inkl_fol_1000_ton": 2.04,
+      "far_inkl_lamm_1000_ton": 4.78,
+      "svin_1000_ton": 299.39
+    },
+    {
+      "ar": "1989/89",
+      "storboskap_1000_ton": 131.44,
+      "kalv_1000_ton": 7.28,
+      "hast_inkl_fol_1000_ton": 1.96,
+      "far_inkl_lamm_1000_ton": 5.31,
+      "svin_1000_ton": 306.6
+    },
+    {
+      "ar": "1990/90",
+      "storboskap_1000_ton": 138.4,
+      "kalv_1000_ton": 5.4,
+      "hast_inkl_fol_1000_ton": 1.93,
+      "far_inkl_lamm_1000_ton": 4.88,
+      "svin_1000_ton": 289.15
+    },
+    {
+      "ar": "1991/91",
+      "storboskap_1000_ton": 132,
+      "kalv_1000_ton": 3.68,
+      "hast_inkl_fol_1000_ton": 2.02,
+      "far_inkl_lamm_1000_ton": 4.08,
+      "svin_1000_ton": 266.23
+    },
+    {
+      "ar": "1992/92",
+      "storboskap_1000_ton": 125.45,
+      "kalv_1000_ton": 3.16,
+      "hast_inkl_fol_1000_ton": 2.29,
+      "far_inkl_lamm_1000_ton": 4.25,
+      "svin_1000_ton": 276.18
+    },
+    {
+      "ar": "1993/93",
+      "storboskap_1000_ton": 136.66,
+      "kalv_1000_ton": 3.51,
+      "hast_inkl_fol_1000_ton": 2.28,
+      "far_inkl_lamm_1000_ton": 4.14,
+      "svin_1000_ton": 289.49
+    },
+    {
+      "ar": "1994/94",
+      "storboskap_1000_ton": 136.72,
+      "kalv_1000_ton": 3.74,
+      "hast_inkl_fol_1000_ton": 2.4,
+      "far_inkl_lamm_1000_ton": 4.09,
+      "svin_1000_ton": 305.92
+    },
+    {
+      "ar": "1995/95",
+      "storboskap_1000_ton": 140.09,
+      "kalv_1000_ton": 3.15,
+      "hast_inkl_fol_1000_ton": 2.11,
+      "far_inkl_lamm_1000_ton": 3.49,
+      "svin_1000_ton": 308.81
+    },
+    {
+      "ar": "1996/96",
+      "storboskap_1000_ton": 133.78,
+      "kalv_1000_ton": 3.66,
+      "hast_inkl_fol_1000_ton": 1.89,
+      "far_inkl_lamm_1000_ton": 3.66,
+      "svin_1000_ton": 318.92
+    },
+    {
+      "ar": "1997/97",
+      "storboskap_1000_ton": 144.71,
+      "kalv_1000_ton": 4.18,
+      "hast_inkl_fol_1000_ton": 1.85,
+      "far_inkl_lamm_1000_ton": 3.51,
+      "svin_1000_ton": 329.35
+    },
+    {
+      "ar": "1998/98",
+      "storboskap_1000_ton": 139.24,
+      "kalv_1000_ton": 3.97,
+      "hast_inkl_fol_1000_ton": 1.73,
+      "far_inkl_lamm_1000_ton": 3.49,
+      "svin_1000_ton": 330.41
+    },
+    {
+      "ar": "1999/99",
+      "storboskap_1000_ton": 139.75,
+      "kalv_1000_ton": 4.29,
+      "hast_inkl_fol_1000_ton": 1.66,
+      "far_inkl_lamm_1000_ton": 3.66,
+      "svin_1000_ton": 325.43
+    },
+    {
+      "ar": "2000/00",
+      "storboskap_1000_ton": 145.43,
+      "kalv_1000_ton": 4.38,
+      "hast_inkl_fol_1000_ton": 1.48,
+      "far_inkl_lamm_1000_ton": 3.91,
+      "svin_1000_ton": 276.98
+    },
+    {
+      "ar": "2001/01",
+      "storboskap_1000_ton": 139.12,
+      "kalv_1000_ton": 4.07,
+      "hast_inkl_fol_1000_ton": 1.4,
+      "far_inkl_lamm_1000_ton": 3.85,
+      "svin_1000_ton": 275.87
+    },
+    {
+      "ar": "2002/02",
+      "storboskap_1000_ton": 142.3,
+      "kalv_1000_ton": 4.16,
+      "hast_inkl_fol_1000_ton": 1.48,
+      "far_inkl_lamm_1000_ton": 3.86,
+      "svin_1000_ton": 283.81
+    },
+    {
+      "ar": "2003/03",
+      "storboskap_1000_ton": 136.36,
+      "kalv_1000_ton": 4.04,
+      "hast_inkl_fol_1000_ton": 1.46,
+      "far_inkl_lamm_1000_ton": 3.75,
+      "svin_1000_ton": 287.53
+    },
+    {
+      "ar": "2004/04",
+      "storboskap_1000_ton": 137.84,
+      "kalv_1000_ton": 4.58,
+      "hast_inkl_fol_1000_ton": 1.39,
+      "far_inkl_lamm_1000_ton": 3.8,
+      "svin_1000_ton": 294.5
+    },
+    {
+      "ar": "2005/05",
+      "storboskap_1000_ton": 131.4,
+      "kalv_1000_ton": 4.5,
+      "hast_inkl_fol_1000_ton": 1,
+      "far_inkl_lamm_1000_ton": 4.1,
+      "svin_1000_ton": 275.1
+    },
+    {
+      "ar": "2006/06",
+      "storboskap_1000_ton": 132.9,
+      "kalv_1000_ton": 4.5,
+      "hast_inkl_fol_1000_ton": 0.9,
+      "far_inkl_lamm_1000_ton": 4.2,
+      "svin_1000_ton": 264.4
+    },
+    {
+      "ar": "2007/07",
+      "storboskap_1000_ton": 129.2,
+      "kalv_1000_ton": 4.3,
+      "hast_inkl_fol_1000_ton": 0.8,
+      "far_inkl_lamm_1000_ton": 4.6,
+      "svin_1000_ton": 264.9
+    }
+  ],
+  "meta": {
+    "title": "Köttproduktion i Sverige efter djurslag 1944/45–2007 - Free Download",
+    "description": "Historisk statistik över produktionen av kött i Sverige i 1 000 ton per år efter djurslag: storboskap, kalv, häst, får och svin, 1944/45–2007 (SCB/Jordbruksverket). Contains 65 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Köttproduktion i Sverige efter djurslag 1944/45–2007 | ListBase",
+    "seo_description": "Download Köttproduktion i Sverige efter djurslag 1944/45–2007 — 65 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 65 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__JO__JO1901__JO1901G/Kap6T02/"
+    ]
+  }
+}

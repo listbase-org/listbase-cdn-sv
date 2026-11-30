@@ -1,12 +1,12 @@
 {
   "lang": "sv",
-  "generated": "2026-11-30T02:23:17.330Z",
-  "total_datasets": 589,
-  "total_records": 2282552,
+  "generated": "2026-11-30T02:24:06.137Z",
+  "total_datasets": 590,
+  "total_records": 2282617,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "culture",
@@ -237,6 +237,33 @@
         "xlsx": {
           "name": "sv-jordbruks-och-landsbygdsministrar_SV.xlsx",
           "size": 10527
+        }
+      }
+    },
+    {
+      "id": "sv-kottproduktion-efter-djurslag-1944-2007",
+      "name": "Köttproduktion i Sverige efter djurslag 1944/45–2007",
+      "category": "agriculture",
+      "record_count": 65,
+      "columns": [
+        "ar",
+        "storboskap_1000_ton",
+        "kalv_1000_ton",
+        "hast_inkl_fol_1000_ton",
+        "far_inkl_lamm_1000_ton",
+        "svin_1000_ton"
+      ],
+      "source": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__JO__JO1901__JO1901G/Kap6T02/",
+      "updated": "2026-11",
+      "size": 15667,
+      "files": {
+        "csv": {
+          "name": "sv-kottproduktion-efter-djurslag-1944-2007_SV.csv",
+          "size": 3284
+        },
+        "xlsx": {
+          "name": "sv-kottproduktion-efter-djurslag-1944-2007_SV.xlsx",
+          "size": 9600
         }
       }
     },
