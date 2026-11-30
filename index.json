@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-11-30T02:23:08.161Z",
-  "total_datasets": 588,
-  "total_records": 2282531,
+  "generated": "2026-11-30T02:23:17.330Z",
+  "total_datasets": 589,
+  "total_records": 2282552,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "entertainment",
@@ -1047,6 +1047,47 @@
         "xlsx": {
           "name": "sv-forskolor_SV.xlsx",
           "size": 140035
+        }
+      }
+    },
+    {
+      "id": "sv-kostnader-utbildningsvasendet",
+      "name": "Kostnader för utbildningsväsendet efter skolform 2007–2025",
+      "category": "education",
+      "record_count": 21,
+      "columns": [
+        "skolform",
+        "ar_2007",
+        "ar_2008",
+        "ar_2009",
+        "ar_2010",
+        "ar_2011",
+        "ar_2012",
+        "ar_2013",
+        "ar_2014",
+        "ar_2015",
+        "ar_2016",
+        "ar_2017",
+        "ar_2018",
+        "ar_2019",
+        "ar_2020",
+        "ar_2021",
+        "ar_2022",
+        "ar_2023",
+        "ar_2024",
+        "ar_2025"
+      ],
+      "source": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__UF__UF0514/UtbKostSkolformer/",
+      "updated": "2026-11",
+      "size": 13790,
+      "files": {
+        "csv": {
+          "name": "sv-kostnader-utbildningsvasendet_SV.csv",
+          "size": 3550
+        },
+        "xlsx": {
+          "name": "sv-kostnader-utbildningsvasendet_SV.xlsx",
+          "size": 9389
         }
       }
     },
