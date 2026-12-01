@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-11-30T02:24:06.137Z",
-  "total_datasets": 590,
-  "total_records": 2282617,
+  "generated": "2026-12-01T02:19:03.071Z",
+  "total_datasets": 591,
+  "total_records": 2282699,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "geography",
@@ -2770,6 +2770,32 @@
         "xlsx": {
           "name": "sv-livsmedelsforsaljning-efter-varugrupp_SV.xlsx",
           "size": 9972
+        }
+      }
+    },
+    {
+      "id": "sv-matsvampar",
+      "name": "Matsvampar – ätliga svampar i Sverige",
+      "category": "food",
+      "record_count": 82,
+      "columns": [
+        "svenskt_namn",
+        "vetenskapligt_namn",
+        "lamplig_matsvamp_i_sverige",
+        "nordiska_listan",
+        "handelssvamp_i_finland_2007"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Lista_över_matsvampar",
+      "updated": "2026-12",
+      "size": 20990,
+      "files": {
+        "csv": {
+          "name": "sv-matsvampar_SV.csv",
+          "size": 5567
+        },
+        "xlsx": {
+          "name": "sv-matsvampar_SV.xlsx",
+          "size": 10354
         }
       }
     },

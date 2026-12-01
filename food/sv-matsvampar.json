@@ -1,0 +1,625 @@
+{
+  "id": "sv-matsvampar",
+  "name": "Matsvampar – ätliga svampar i Sverige",
+  "title": "Matsvampar – ätliga svampar i Sverige",
+  "description": "Lista över matsvampar med svenskt och vetenskapligt namn, om svampen räknas som lämplig matsvamp i Sverige, status på den nordiska listan över matsvampar (rekommenderad, expert m.m.) och om den var handelssvamp i Finland 2007.",
+  "category": "food",
+  "source": "https://sv.wikipedia.org/wiki/Lista_över_matsvampar",
+  "source_url": "https://sv.wikipedia.org/wiki/Lista_över_matsvampar",
+  "updated": "2026-12",
+  "record_count": 82,
+  "columns": [
+    {
+      "key": "svenskt_namn",
+      "label": "Svenskt Namn",
+      "type": "string"
+    },
+    {
+      "key": "vetenskapligt_namn",
+      "label": "Vetenskapligt Namn",
+      "type": "string"
+    },
+    {
+      "key": "lamplig_matsvamp_i_sverige",
+      "label": "Lamplig Matsvamp I Sverige",
+      "type": "string"
+    },
+    {
+      "key": "nordiska_listan",
+      "label": "Nordiska Listan",
+      "type": "string"
+    },
+    {
+      "key": "handelssvamp_i_finland_2007",
+      "label": "Handelssvamp I Finland 2007",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "svenskt_namn": "Albatryffel, \"Piemonte-tryffel\"",
+      "vetenskapligt_namn": "Tuber magnatum",
+      "lamplig_matsvamp_i_sverige": "nej",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Aspsopp",
+      "vetenskapligt_namn": "Leccinum rufum",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "ja, se strävsoppar"
+    },
+    {
+      "svenskt_namn": "Björksopp",
+      "vetenskapligt_namn": "Leccinum scabrum",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Blek kantarell",
+      "vetenskapligt_namn": "Cantharellus pallens",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Blek taggsvamp",
+      "vetenskapligt_namn": "Hydnum repandum",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "rödgul taggsvamp får finnas med"
+    },
+    {
+      "svenskt_namn": "Blodchampinjon",
+      "vetenskapligt_namn": "Agaricus langei",
+      "lamplig_matsvamp_i_sverige": "nej",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Blodriska",
+      "vetenskapligt_namn": "Lactarius deterrimus",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "även Lactarius deliciosus"
+    },
+    {
+      "svenskt_namn": "Blomkålssvamp",
+      "vetenskapligt_namn": "Parassis crispa",
+      "lamplig_matsvamp_i_sverige": "nej",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Blåmusseron",
+      "vetenskapligt_namn": "Lepista nuda",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Brunsopp",
+      "vetenskapligt_namn": "Boletus badius",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Citronmussling",
+      "vetenskapligt_namn": "Pleurotus citrinopileatus",
+      "lamplig_matsvamp_i_sverige": "nej",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Citronslemskivling",
+      "vetenskapligt_namn": "Gomphidius glutinosus",
+      "lamplig_matsvamp_i_sverige": "nej",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Ekmussling, Ekskivling, Shiitake",
+      "vetenskapligt_namn": "Lentinus edodes",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Finluden stensopp",
+      "vetenskapligt_namn": "Boletus reticulatus",
+      "lamplig_matsvamp_i_sverige": "",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "ja, under namnet stensoppar"
+    },
+    {
+      "svenskt_namn": "Fjällig bläcksvamp",
+      "vetenskapligt_namn": "Coprinus comatus",
+      "lamplig_matsvamp_i_sverige": "nej",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Frostvaxing",
+      "vetenskapligt_namn": "Hygrophorus hypothejus",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Fårticka",
+      "vetenskapligt_namn": "Albatrellus ovinus",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "ja"
+    },
+    {
+      "svenskt_namn": "Föränderlig tofsskivling",
+      "vetenskapligt_namn": "Kuehneromyces mutabilis",
+      "lamplig_matsvamp_i_sverige": "odlad",
+      "nordiska_listan": "nej",
+      "handelssvamp_i_finland_2007": "odlad"
+    },
+    {
+      "svenskt_namn": "Goliatmusseron",
+      "vetenskapligt_namn": "Tricholoma matsutake (Tricholoma nauseosum)",
+      "lamplig_matsvamp_i_sverige": "nej",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "ja (Tricholoma matsutake)"
+    },
+    {
+      "svenskt_namn": "Grynsopp",
+      "vetenskapligt_namn": "Suillus granulatus",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Gulkremla",
+      "vetenskapligt_namn": "Russula claroflava",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "ja"
+    },
+    {
+      "svenskt_namn": "Halmslidskivling",
+      "vetenskapligt_namn": "Volvariella volvacea (Volvaria volvacea)",
+      "lamplig_matsvamp_i_sverige": "nej",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Honungsskivlingar",
+      "vetenskapligt_namn": "gruppen Armillaria mellea",
+      "lamplig_matsvamp_i_sverige": "nej",
+      "nordiska_listan": "nej",
+      "handelssvamp_i_finland_2007": "ja"
+    },
+    {
+      "svenskt_namn": "Höstmusseron",
+      "vetenskapligt_namn": "Lepista personata",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Igelkottaggsvamp, \"Pom-Pom\"",
+      "vetenskapligt_namn": "Hericium erinaceus",
+      "lamplig_matsvamp_i_sverige": "nej",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Judasöra",
+      "vetenskapligt_namn": "Auricularia auricula-judae",
+      "lamplig_matsvamp_i_sverige": "nej",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Kantarell",
+      "vetenskapligt_namn": "Cantharellus cibarius",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "ja"
+    },
+    {
+      "svenskt_namn": "Kantkremla",
+      "vetenskapligt_namn": "Russula vesca",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Karljohan, stensopp",
+      "vetenskapligt_namn": "Boletus edulis",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "ja, under namnet stensoppar, även rödbrun stensopp och finluden stensopp"
+    },
+    {
+      "svenskt_namn": "Kejsarflugsvamp",
+      "vetenskapligt_namn": "Amanita caesarea",
+      "lamplig_matsvamp_i_sverige": "nej",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Kinesisk tryffel",
+      "vetenskapligt_namn": "Tuber indicum (T.r sinense)",
+      "lamplig_matsvamp_i_sverige": "nej",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Knölchampinjon",
+      "vetenskapligt_namn": "Agaricus sylvicola",
+      "lamplig_matsvamp_i_sverige": "nej",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Korallticka",
+      "vetenskapligt_namn": "Grifola frondosa",
+      "lamplig_matsvamp_i_sverige": "nej",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Koralltaggsvamp",
+      "vetenskapligt_namn": "Hericium coralloides",
+      "lamplig_matsvamp_i_sverige": "nej",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Kungschampinjon",
+      "vetenskapligt_namn": "Agaricus augustus",
+      "lamplig_matsvamp_i_sverige": "nej",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "\"Kungsmussling\"",
+      "vetenskapligt_namn": "Pleurotus eryngii",
+      "lamplig_matsvamp_i_sverige": "nej",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Läckerriska",
+      "vetenskapligt_namn": "Lactarius deliciosus",
+      "lamplig_matsvamp_i_sverige": "?",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "se blodriska"
+    },
+    {
+      "svenskt_namn": "Lärksopp",
+      "vetenskapligt_namn": "Suillus grevillei",
+      "lamplig_matsvamp_i_sverige": "nej",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Mandelkremla",
+      "vetenskapligt_namn": "Russula integra",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Mandelriska",
+      "vetenskapligt_namn": "Lactarius volemus",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Namekotofsskivling",
+      "vetenskapligt_namn": "Pholiota nameko",
+      "lamplig_matsvamp_i_sverige": "nej",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Ostronmussling, \"ostronskivling\"",
+      "vetenskapligt_namn": "Pleurotus ostreatus",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Pepparriska",
+      "vetenskapligt_namn": "Lactarius rufus",
+      "lamplig_matsvamp_i_sverige": "nej",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "ja"
+    },
+    {
+      "svenskt_namn": "Perigordtryffel",
+      "vetenskapligt_namn": "Tuber melanosporum",
+      "lamplig_matsvamp_i_sverige": "nej",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Rimskivling, Rynkad tofsskivling",
+      "vetenskapligt_namn": "Rozites caperatus",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "ja"
+    },
+    {
+      "svenskt_namn": "Rosa ostronmussling",
+      "vetenskapligt_namn": "Pleurotus djamor",
+      "lamplig_matsvamp_i_sverige": "nej",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Rund toppmurkla",
+      "vetenskapligt_namn": "Morchella esculenta",
+      "lamplig_matsvamp_i_sverige": "nej",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "ja, se toppmurkla"
+    },
+    {
+      "svenskt_namn": "Rödbrun stensopp",
+      "vetenskapligt_namn": "Boletus pinophilus",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "ja, se stensopp"
+    },
+    {
+      "svenskt_namn": "Rödgul taggsvamp",
+      "vetenskapligt_namn": "Hydnum rufescens",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "ja, se blek taggsvamp"
+    },
+    {
+      "svenskt_namn": "Rödgul trumpetsvamp",
+      "vetenskapligt_namn": "Craterellus lutescens",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "ja, se trattkantarell"
+    },
+    {
+      "svenskt_namn": "Sammetssopp",
+      "vetenskapligt_namn": "Boletus subtomentosus",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Sandsopp",
+      "vetenskapligt_namn": "Suillus variegatus",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Scharlakansvaxskivling",
+      "vetenskapligt_namn": "Hygrocybe punicea",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Sillkremla",
+      "vetenskapligt_namn": "Russula xerampelina",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Skogschampinjon",
+      "vetenskapligt_namn": "Agaricus sylvaticus",
+      "lamplig_matsvamp_i_sverige": "nej",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Skogsriska",
+      "vetenskapligt_namn": "Lactarius trivialis, Lactarius utilis",
+      "lamplig_matsvamp_i_sverige": "nej",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "Lactarius trivialis och L. utilis"
+    },
+    {
+      "svenskt_namn": "Skogsöra, geléöron",
+      "vetenskapligt_namn": "Auricularia polytricha, Auricularia sp.",
+      "lamplig_matsvamp_i_sverige": "nej",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Skäggriska",
+      "vetenskapligt_namn": "Lactarius torminosus",
+      "lamplig_matsvamp_i_sverige": "nej",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "ja"
+    },
+    {
+      "svenskt_namn": "Smörsopp",
+      "vetenskapligt_namn": "Suillus luteus",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "ja"
+    },
+    {
+      "svenskt_namn": "Snöbollschampinjon",
+      "vetenskapligt_namn": "Agaricus arvensis",
+      "lamplig_matsvamp_i_sverige": "nej",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Sommartryffel, Bourgognetryffel",
+      "vetenskapligt_namn": "Tuber aestivum",
+      "lamplig_matsvamp_i_sverige": "nej",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Sotvaxskivling, Sotvaxing",
+      "vetenskapligt_namn": "Hygrophorus camarophyllus",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "ja"
+    },
+    {
+      "svenskt_namn": "(Stenmurkla)",
+      "vetenskapligt_namn": "Gyromitra esculenta",
+      "lamplig_matsvamp_i_sverige": "nej!",
+      "nordiska_listan": "nej",
+      "handelssvamp_i_finland_2007": "ja, med tillbörliga varningar och tillredningsdirektiv"
+    },
+    {
+      "svenskt_namn": "Stensopp",
+      "vetenskapligt_namn": "Boletus edulis",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "ja, under namnet stensoppar, även rödbrun stensopp och finluden stensopp"
+    },
+    {
+      "svenskt_namn": "Stolt fjällskivling",
+      "vetenskapligt_namn": "Macrolepiota procera",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Storkremla",
+      "vetenskapligt_namn": "Russula paludosa",
+      "lamplig_matsvamp_i_sverige": "nej",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "ja"
+    },
+    {
+      "svenskt_namn": "Streckmusseron",
+      "vetenskapligt_namn": "Tricholoma portentosum",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Strävsoppar",
+      "vetenskapligt_namn": "Leccinum",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "Tegelröd björksopp, aspsopp och tallsopp"
+    },
+    {
+      "svenskt_namn": "Svart trumpetsvamp",
+      "vetenskapligt_namn": "Craterellus cornucopioides",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "ja"
+    },
+    {
+      "svenskt_namn": "Tallsopp",
+      "vetenskapligt_namn": "Leccinum vulpinum",
+      "lamplig_matsvamp_i_sverige": "expert",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "ja, under namnet strävsoppar"
+    },
+    {
+      "svenskt_namn": "Tegelkremla",
+      "vetenskapligt_namn": "Russula decolorans",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "ja"
+    },
+    {
+      "svenskt_namn": "Tegelröd björksopp, Tegelsopp",
+      "vetenskapligt_namn": "Leccinum versipelle",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "ja, se strävsoppar"
+    },
+    {
+      "svenskt_namn": "Toppmurkla",
+      "vetenskapligt_namn": "Morchella elata, Morchella conica",
+      "lamplig_matsvamp_i_sverige": "?",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "ja, Morchella spp."
+    },
+    {
+      "svenskt_namn": "Trattkantarell",
+      "vetenskapligt_namn": "Craterellus tubaeformis",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "ja, rödgul trumpetsvamp får finnas med"
+    },
+    {
+      "svenskt_namn": "Trädgårdschampinjon, inkl. \"Portobello\"",
+      "vetenskapligt_namn": "Agaricus bisporus, syn. brunnescens",
+      "lamplig_matsvamp_i_sverige": "odlad",
+      "nordiska_listan": "ja",
+      "handelssvamp_i_finland_2007": "odlad"
+    },
+    {
+      "svenskt_namn": "Vinkremla",
+      "vetenskapligt_namn": "Russula vinosa (Russula obscura)",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "ja (Russula vinosa)"
+    },
+    {
+      "svenskt_namn": "Vinterskivling, \"Vinternagel-skivling\"",
+      "vetenskapligt_namn": "Flammulina velutipes",
+      "lamplig_matsvamp_i_sverige": "nej",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Violgubbe",
+      "vetenskapligt_namn": "Gomphus clavatus",
+      "lamplig_matsvamp_i_sverige": "nej",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Vårmusseron",
+      "vetenskapligt_namn": "Calocybe gambosa",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Vägchampinjon",
+      "vetenskapligt_namn": "Agaricus bitorquis",
+      "lamplig_matsvamp_i_sverige": "nej",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Ängschampinjon",
+      "vetenskapligt_namn": "Agaricus campestris",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "",
+      "handelssvamp_i_finland_2007": "nej"
+    },
+    {
+      "svenskt_namn": "Ängsvaxskivling",
+      "vetenskapligt_namn": "Hygrocybe pratensis",
+      "lamplig_matsvamp_i_sverige": "ja",
+      "nordiska_listan": "expert",
+      "handelssvamp_i_finland_2007": "nej"
+    }
+  ],
+  "meta": {
+    "title": "Matsvampar – ätliga svampar i Sverige - Free Download",
+    "description": "Lista över matsvampar med svenskt och vetenskapligt namn, om svampen räknas som lämplig matsvamp i Sverige, status på den nordiska listan över matsvampar (rekommenderad, expert m.m.) och om den var handelssvamp i Finland 2007. Contains 82 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Matsvampar – ätliga svampar i Sverige | ListBase",
+    "seo_description": "Download Matsvampar – ätliga svampar i Sverige — 82 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 82 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sv.wikipedia.org/wiki/Lista_över_matsvampar"
+    ]
+  }
+}
