@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-01T02:19:12.221Z",
-  "total_datasets": 592,
-  "total_records": 2283024,
+  "generated": "2026-12-01T02:19:21.461Z",
+  "total_datasets": 593,
+  "total_records": 2283503,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "law",
@@ -5876,6 +5876,29 @@
         "xlsx": {
           "name": "sv-sprak_SV.xlsx",
           "size": 23087
+        }
+      }
+    },
+    {
+      "id": "sv-sprakradets-nyord",
+      "name": "Nyord ur Språkrådets nyordslistor (1986–2025)",
+      "category": "language",
+      "record_count": 479,
+      "columns": [
+        "ar",
+        "nyord"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Språkrådets_nyordslista",
+      "updated": "2026-12",
+      "size": 30504,
+      "files": {
+        "csv": {
+          "name": "sv-sprakradets-nyord_SV.csv",
+          "size": 10223
+        },
+        "xlsx": {
+          "name": "sv-sprakradets-nyord_SV.xlsx",
+          "size": 15847
         }
       }
     },
