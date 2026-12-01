@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-01T02:19:03.071Z",
-  "total_datasets": 591,
-  "total_records": 2282699,
+  "generated": "2026-12-01T02:19:12.221Z",
+  "total_datasets": 592,
+  "total_records": 2283024,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "politics",
@@ -6428,6 +6428,32 @@
         "xlsx": {
           "name": "sv-polarpriset_SV.xlsx",
           "size": 7995
+        }
+      }
+    },
+    {
+      "id": "sv-psalmer-1-325-ekumeniska-delen",
+      "name": "Psalm 1–325 – den ekumeniska delen av Den svenska psalmboken",
+      "category": "music",
+      "record_count": 325,
+      "columns": [
+        "nummer",
+        "psalm",
+        "avdelning",
+        "underavdelning",
+        "i_den_gamla_psalmboken"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Psalm_1–325_i_den_ekumeniska_psalmboken",
+      "updated": "2026-12",
+      "size": 67880,
+      "files": {
+        "csv": {
+          "name": "sv-psalmer-1-325-ekumeniska-delen_SV.csv",
+          "size": 26412
+        },
+        "xlsx": {
+          "name": "sv-psalmer-1-325-ekumeniska-delen_SV.xlsx",
+          "size": 19751
         }
       }
     },
