@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-02T02:27:10.047Z",
-  "total_datasets": 594,
-  "total_records": 2283723,
+  "generated": "2026-12-02T02:27:18.711Z",
+  "total_datasets": 595,
+  "total_records": 2283799,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "tech",
@@ -13761,6 +13761,33 @@
         "xlsx": {
           "name": "sv-svenska-bandyfinaler_SV.xlsx",
           "size": 14776
+        }
+      }
+    },
+    {
+      "id": "sv-svenska-mastare-handboll-damer",
+      "name": "Svenska mästare i handboll för damer",
+      "category": "sports",
+      "record_count": 76,
+      "columns": [
+        "ar",
+        "svensk_mastare",
+        "titel_nr",
+        "tvaa",
+        "finalresultat",
+        "noter"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Lista_över_svenska_mästare_i_handboll_för_damer",
+      "updated": "2026-12",
+      "size": 20096,
+      "files": {
+        "csv": {
+          "name": "sv-svenska-mastare-handboll-damer_SV.csv",
+          "size": 9010
+        },
+        "xlsx": {
+          "name": "sv-svenska-mastare-handboll-damer_SV.xlsx",
+          "size": 10524
         }
       }
     },
