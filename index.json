@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-01T02:19:21.461Z",
-  "total_datasets": 593,
-  "total_records": 2283503,
+  "generated": "2026-12-02T02:27:10.047Z",
+  "total_datasets": 594,
+  "total_records": 2283723,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "history",
@@ -5288,6 +5288,33 @@
         "xlsx": {
           "name": "sv-coronalexikon_SV.xlsx",
           "size": 17083
+        }
+      }
+    },
+    {
+      "id": "sv-dodsorsaker-per-icd10-kapitel",
+      "name": "Dödsorsaker i Sverige efter ICD-10-kapitel (2015–2025)",
+      "category": "health",
+      "record_count": 220,
+      "columns": [
+        "icd10_kapitel",
+        "dodsorsak",
+        "ar",
+        "doda_man",
+        "doda_kvinnor",
+        "doda_totalt"
+      ],
+      "source": "https://sdb.socialstyrelsen.se/if_dor/val.aspx",
+      "updated": "2026-12",
+      "size": 47714,
+      "files": {
+        "csv": {
+          "name": "sv-dodsorsaker-per-icd10-kapitel_SV.csv",
+          "size": 18157
+        },
+        "xlsx": {
+          "name": "sv-dodsorsaker-per-icd10-kapitel_SV.xlsx",
+          "size": 13752
         }
       }
     },

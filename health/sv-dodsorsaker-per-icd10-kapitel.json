@@ -1,0 +1,1816 @@
+{
+  "id": "sv-dodsorsaker-per-icd10-kapitel",
+  "name": "Dödsorsaker i Sverige efter ICD-10-kapitel (2015–2025)",
+  "title": "Dödsorsaker i Sverige efter ICD-10-kapitel (2015–2025)",
+  "description": "Antal döda i Sverige per år 2015–2025 efter underliggande dödsorsak grupperad i ICD-10-kapitel (t.ex. tumörer, cirkulationsorganens sjukdomar, yttre orsaker), uppdelat på män och kvinnor, från Socialstyrelsens statistikdatabas för dödsorsaker.",
+  "category": "health",
+  "source": "https://sdb.socialstyrelsen.se/if_dor/val.aspx",
+  "source_url": "https://sdb.socialstyrelsen.se/if_dor/val.aspx",
+  "updated": "2026-12",
+  "record_count": 220,
+  "columns": [
+    {
+      "key": "icd10_kapitel",
+      "label": "Icd10 Kapitel",
+      "type": "string"
+    },
+    {
+      "key": "dodsorsak",
+      "label": "Dodsorsak",
+      "type": "string"
+    },
+    {
+      "key": "ar",
+      "label": "Ar",
+      "type": "number"
+    },
+    {
+      "key": "doda_man",
+      "label": "Doda Man",
+      "type": "number"
+    },
+    {
+      "key": "doda_kvinnor",
+      "label": "Doda Kvinnor",
+      "type": "number"
+    },
+    {
+      "key": "doda_totalt",
+      "label": "Doda Totalt",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "icd10_kapitel": "A00-B99",
+      "dodsorsak": "Vissa infektionssjukdomar och parasitsjukdomar",
+      "ar": 2015,
+      "doda_man": 1155,
+      "doda_kvinnor": 1157,
+      "doda_totalt": 2312
+    },
+    {
+      "icd10_kapitel": "A00-B99",
+      "dodsorsak": "Vissa infektionssjukdomar och parasitsjukdomar",
+      "ar": 2016,
+      "doda_man": 961,
+      "doda_kvinnor": 1071,
+      "doda_totalt": 2032
+    },
+    {
+      "icd10_kapitel": "A00-B99",
+      "dodsorsak": "Vissa infektionssjukdomar och parasitsjukdomar",
+      "ar": 2017,
+      "doda_man": 1016,
+      "doda_kvinnor": 1099,
+      "doda_totalt": 2115
+    },
+    {
+      "icd10_kapitel": "A00-B99",
+      "dodsorsak": "Vissa infektionssjukdomar och parasitsjukdomar",
+      "ar": 2018,
+      "doda_man": 1079,
+      "doda_kvinnor": 1188,
+      "doda_totalt": 2267
+    },
+    {
+      "icd10_kapitel": "A00-B99",
+      "dodsorsak": "Vissa infektionssjukdomar och parasitsjukdomar",
+      "ar": 2019,
+      "doda_man": 1051,
+      "doda_kvinnor": 1061,
+      "doda_totalt": 2112
+    },
+    {
+      "icd10_kapitel": "A00-B99",
+      "dodsorsak": "Vissa infektionssjukdomar och parasitsjukdomar",
+      "ar": 2020,
+      "doda_man": 1129,
+      "doda_kvinnor": 1141,
+      "doda_totalt": 2270
+    },
+    {
+      "icd10_kapitel": "A00-B99",
+      "dodsorsak": "Vissa infektionssjukdomar och parasitsjukdomar",
+      "ar": 2021,
+      "doda_man": 1215,
+      "doda_kvinnor": 1174,
+      "doda_totalt": 2389
+    },
+    {
+      "icd10_kapitel": "A00-B99",
+      "dodsorsak": "Vissa infektionssjukdomar och parasitsjukdomar",
+      "ar": 2022,
+      "doda_man": 1288,
+      "doda_kvinnor": 1309,
+      "doda_totalt": 2597
+    },
+    {
+      "icd10_kapitel": "A00-B99",
+      "dodsorsak": "Vissa infektionssjukdomar och parasitsjukdomar",
+      "ar": 2023,
+      "doda_man": 1299,
+      "doda_kvinnor": 1354,
+      "doda_totalt": 2653
+    },
+    {
+      "icd10_kapitel": "A00-B99",
+      "dodsorsak": "Vissa infektionssjukdomar och parasitsjukdomar",
+      "ar": 2024,
+      "doda_man": 1290,
+      "doda_kvinnor": 1320,
+      "doda_totalt": 2610
+    },
+    {
+      "icd10_kapitel": "A00-B99",
+      "dodsorsak": "Vissa infektionssjukdomar och parasitsjukdomar",
+      "ar": 2025,
+      "doda_man": 1331,
+      "doda_kvinnor": 1393,
+      "doda_totalt": 2724
+    },
+    {
+      "icd10_kapitel": "C00-D48",
+      "dodsorsak": "Tumörer",
+      "ar": 2015,
+      "doda_man": 12254,
+      "doda_kvinnor": 11240,
+      "doda_totalt": 23494
+    },
+    {
+      "icd10_kapitel": "C00-D48",
+      "dodsorsak": "Tumörer",
+      "ar": 2016,
+      "doda_man": 12364,
+      "doda_kvinnor": 11208,
+      "doda_totalt": 23572
+    },
+    {
+      "icd10_kapitel": "C00-D48",
+      "dodsorsak": "Tumörer",
+      "ar": 2017,
+      "doda_man": 12373,
+      "doda_kvinnor": 11516,
+      "doda_totalt": 23889
+    },
+    {
+      "icd10_kapitel": "C00-D48",
+      "dodsorsak": "Tumörer",
+      "ar": 2018,
+      "doda_man": 12331,
+      "doda_kvinnor": 11193,
+      "doda_totalt": 23524
+    },
+    {
+      "icd10_kapitel": "C00-D48",
+      "dodsorsak": "Tumörer",
+      "ar": 2019,
+      "doda_man": 12203,
+      "doda_kvinnor": 11295,
+      "doda_totalt": 23498
+    },
+    {
+      "icd10_kapitel": "C00-D48",
+      "dodsorsak": "Tumörer",
+      "ar": 2020,
+      "doda_man": 12356,
+      "doda_kvinnor": 11176,
+      "doda_totalt": 23532
+    },
+    {
+      "icd10_kapitel": "C00-D48",
+      "dodsorsak": "Tumörer",
+      "ar": 2021,
+      "doda_man": 11886,
+      "doda_kvinnor": 11230,
+      "doda_totalt": 23116
+    },
+    {
+      "icd10_kapitel": "C00-D48",
+      "dodsorsak": "Tumörer",
+      "ar": 2022,
+      "doda_man": 12110,
+      "doda_kvinnor": 11366,
+      "doda_totalt": 23476
+    },
+    {
+      "icd10_kapitel": "C00-D48",
+      "dodsorsak": "Tumörer",
+      "ar": 2023,
+      "doda_man": 12274,
+      "doda_kvinnor": 11436,
+      "doda_totalt": 23710
+    },
+    {
+      "icd10_kapitel": "C00-D48",
+      "dodsorsak": "Tumörer",
+      "ar": 2024,
+      "doda_man": 12142,
+      "doda_kvinnor": 11372,
+      "doda_totalt": 23514
+    },
+    {
+      "icd10_kapitel": "C00-D48",
+      "dodsorsak": "Tumörer",
+      "ar": 2025,
+      "doda_man": 12379,
+      "doda_kvinnor": 11517,
+      "doda_totalt": 23896
+    },
+    {
+      "icd10_kapitel": "D50-D89",
+      "dodsorsak": "Sjukdomar i blod och blodbildande organ samt vissa rubbningar i immunsystemet",
+      "ar": 2015,
+      "doda_man": 141,
+      "doda_kvinnor": 173,
+      "doda_totalt": 314
+    },
+    {
+      "icd10_kapitel": "D50-D89",
+      "dodsorsak": "Sjukdomar i blod och blodbildande organ samt vissa rubbningar i immunsystemet",
+      "ar": 2016,
+      "doda_man": 138,
+      "doda_kvinnor": 182,
+      "doda_totalt": 320
+    },
+    {
+      "icd10_kapitel": "D50-D89",
+      "dodsorsak": "Sjukdomar i blod och blodbildande organ samt vissa rubbningar i immunsystemet",
+      "ar": 2017,
+      "doda_man": 158,
+      "doda_kvinnor": 190,
+      "doda_totalt": 348
+    },
+    {
+      "icd10_kapitel": "D50-D89",
+      "dodsorsak": "Sjukdomar i blod och blodbildande organ samt vissa rubbningar i immunsystemet",
+      "ar": 2018,
+      "doda_man": 127,
+      "doda_kvinnor": 160,
+      "doda_totalt": 287
+    },
+    {
+      "icd10_kapitel": "D50-D89",
+      "dodsorsak": "Sjukdomar i blod och blodbildande organ samt vissa rubbningar i immunsystemet",
+      "ar": 2019,
+      "doda_man": 139,
+      "doda_kvinnor": 164,
+      "doda_totalt": 303
+    },
+    {
+      "icd10_kapitel": "D50-D89",
+      "dodsorsak": "Sjukdomar i blod och blodbildande organ samt vissa rubbningar i immunsystemet",
+      "ar": 2020,
+      "doda_man": 128,
+      "doda_kvinnor": 196,
+      "doda_totalt": 324
+    },
+    {
+      "icd10_kapitel": "D50-D89",
+      "dodsorsak": "Sjukdomar i blod och blodbildande organ samt vissa rubbningar i immunsystemet",
+      "ar": 2021,
+      "doda_man": 138,
+      "doda_kvinnor": 164,
+      "doda_totalt": 302
+    },
+    {
+      "icd10_kapitel": "D50-D89",
+      "dodsorsak": "Sjukdomar i blod och blodbildande organ samt vissa rubbningar i immunsystemet",
+      "ar": 2022,
+      "doda_man": 146,
+      "doda_kvinnor": 199,
+      "doda_totalt": 345
+    },
+    {
+      "icd10_kapitel": "D50-D89",
+      "dodsorsak": "Sjukdomar i blod och blodbildande organ samt vissa rubbningar i immunsystemet",
+      "ar": 2023,
+      "doda_man": 161,
+      "doda_kvinnor": 172,
+      "doda_totalt": 333
+    },
+    {
+      "icd10_kapitel": "D50-D89",
+      "dodsorsak": "Sjukdomar i blod och blodbildande organ samt vissa rubbningar i immunsystemet",
+      "ar": 2024,
+      "doda_man": 170,
+      "doda_kvinnor": 177,
+      "doda_totalt": 347
+    },
+    {
+      "icd10_kapitel": "D50-D89",
+      "dodsorsak": "Sjukdomar i blod och blodbildande organ samt vissa rubbningar i immunsystemet",
+      "ar": 2025,
+      "doda_man": 174,
+      "doda_kvinnor": 180,
+      "doda_totalt": 354
+    },
+    {
+      "icd10_kapitel": "E00-E90",
+      "dodsorsak": "Endokrina sjukdomar, nutritionsrubbningar och ämnesomsättningssjukdomar",
+      "ar": 2015,
+      "doda_man": 1289,
+      "doda_kvinnor": 1254,
+      "doda_totalt": 2543
+    },
+    {
+      "icd10_kapitel": "E00-E90",
+      "dodsorsak": "Endokrina sjukdomar, nutritionsrubbningar och ämnesomsättningssjukdomar",
+      "ar": 2016,
+      "doda_man": 1363,
+      "doda_kvinnor": 1262,
+      "doda_totalt": 2625
+    },
+    {
+      "icd10_kapitel": "E00-E90",
+      "dodsorsak": "Endokrina sjukdomar, nutritionsrubbningar och ämnesomsättningssjukdomar",
+      "ar": 2017,
+      "doda_man": 1453,
+      "doda_kvinnor": 1395,
+      "doda_totalt": 2848
+    },
+    {
+      "icd10_kapitel": "E00-E90",
+      "dodsorsak": "Endokrina sjukdomar, nutritionsrubbningar och ämnesomsättningssjukdomar",
+      "ar": 2018,
+      "doda_man": 1488,
+      "doda_kvinnor": 1366,
+      "doda_totalt": 2854
+    },
+    {
+      "icd10_kapitel": "E00-E90",
+      "dodsorsak": "Endokrina sjukdomar, nutritionsrubbningar och ämnesomsättningssjukdomar",
+      "ar": 2019,
+      "doda_man": 1421,
+      "doda_kvinnor": 1326,
+      "doda_totalt": 2747
+    },
+    {
+      "icd10_kapitel": "E00-E90",
+      "dodsorsak": "Endokrina sjukdomar, nutritionsrubbningar och ämnesomsättningssjukdomar",
+      "ar": 2020,
+      "doda_man": 1554,
+      "doda_kvinnor": 1485,
+      "doda_totalt": 3039
+    },
+    {
+      "icd10_kapitel": "E00-E90",
+      "dodsorsak": "Endokrina sjukdomar, nutritionsrubbningar och ämnesomsättningssjukdomar",
+      "ar": 2021,
+      "doda_man": 1584,
+      "doda_kvinnor": 1451,
+      "doda_totalt": 3035
+    },
+    {
+      "icd10_kapitel": "E00-E90",
+      "dodsorsak": "Endokrina sjukdomar, nutritionsrubbningar och ämnesomsättningssjukdomar",
+      "ar": 2022,
+      "doda_man": 1708,
+      "doda_kvinnor": 1538,
+      "doda_totalt": 3246
+    },
+    {
+      "icd10_kapitel": "E00-E90",
+      "dodsorsak": "Endokrina sjukdomar, nutritionsrubbningar och ämnesomsättningssjukdomar",
+      "ar": 2023,
+      "doda_man": 1694,
+      "doda_kvinnor": 1539,
+      "doda_totalt": 3233
+    },
+    {
+      "icd10_kapitel": "E00-E90",
+      "dodsorsak": "Endokrina sjukdomar, nutritionsrubbningar och ämnesomsättningssjukdomar",
+      "ar": 2024,
+      "doda_man": 1765,
+      "doda_kvinnor": 1481,
+      "doda_totalt": 3246
+    },
+    {
+      "icd10_kapitel": "E00-E90",
+      "dodsorsak": "Endokrina sjukdomar, nutritionsrubbningar och ämnesomsättningssjukdomar",
+      "ar": 2025,
+      "doda_man": 1658,
+      "doda_kvinnor": 1532,
+      "doda_totalt": 3190
+    },
+    {
+      "icd10_kapitel": "F00-F99",
+      "dodsorsak": "Psykiska sjukdomar och syndrom samt beteendestörningar",
+      "ar": 2015,
+      "doda_man": 2186,
+      "doda_kvinnor": 4069,
+      "doda_totalt": 6255
+    },
+    {
+      "icd10_kapitel": "F00-F99",
+      "dodsorsak": "Psykiska sjukdomar och syndrom samt beteendestörningar",
+      "ar": 2016,
+      "doda_man": 2329,
+      "doda_kvinnor": 4178,
+      "doda_totalt": 6507
+    },
+    {
+      "icd10_kapitel": "F00-F99",
+      "dodsorsak": "Psykiska sjukdomar och syndrom samt beteendestörningar",
+      "ar": 2017,
+      "doda_man": 2324,
+      "doda_kvinnor": 4237,
+      "doda_totalt": 6561
+    },
+    {
+      "icd10_kapitel": "F00-F99",
+      "dodsorsak": "Psykiska sjukdomar och syndrom samt beteendestörningar",
+      "ar": 2018,
+      "doda_man": 2514,
+      "doda_kvinnor": 4317,
+      "doda_totalt": 6831
+    },
+    {
+      "icd10_kapitel": "F00-F99",
+      "dodsorsak": "Psykiska sjukdomar och syndrom samt beteendestörningar",
+      "ar": 2019,
+      "doda_man": 2395,
+      "doda_kvinnor": 4126,
+      "doda_totalt": 6521
+    },
+    {
+      "icd10_kapitel": "F00-F99",
+      "dodsorsak": "Psykiska sjukdomar och syndrom samt beteendestörningar",
+      "ar": 2020,
+      "doda_man": 2444,
+      "doda_kvinnor": 4134,
+      "doda_totalt": 6578
+    },
+    {
+      "icd10_kapitel": "F00-F99",
+      "dodsorsak": "Psykiska sjukdomar och syndrom samt beteendestörningar",
+      "ar": 2021,
+      "doda_man": 2169,
+      "doda_kvinnor": 3616,
+      "doda_totalt": 5785
+    },
+    {
+      "icd10_kapitel": "F00-F99",
+      "dodsorsak": "Psykiska sjukdomar och syndrom samt beteendestörningar",
+      "ar": 2022,
+      "doda_man": 2287,
+      "doda_kvinnor": 3870,
+      "doda_totalt": 6157
+    },
+    {
+      "icd10_kapitel": "F00-F99",
+      "dodsorsak": "Psykiska sjukdomar och syndrom samt beteendestörningar",
+      "ar": 2023,
+      "doda_man": 2483,
+      "doda_kvinnor": 3996,
+      "doda_totalt": 6479
+    },
+    {
+      "icd10_kapitel": "F00-F99",
+      "dodsorsak": "Psykiska sjukdomar och syndrom samt beteendestörningar",
+      "ar": 2024,
+      "doda_man": 2381,
+      "doda_kvinnor": 4032,
+      "doda_totalt": 6413
+    },
+    {
+      "icd10_kapitel": "F00-F99",
+      "dodsorsak": "Psykiska sjukdomar och syndrom samt beteendestörningar",
+      "ar": 2025,
+      "doda_man": 2469,
+      "doda_kvinnor": 3988,
+      "doda_totalt": 6457
+    },
+    {
+      "icd10_kapitel": "G00-G99",
+      "dodsorsak": "Sjukdomar i nervsystemet",
+      "ar": 2015,
+      "doda_man": 1935,
+      "doda_kvinnor": 2615,
+      "doda_totalt": 4550
+    },
+    {
+      "icd10_kapitel": "G00-G99",
+      "dodsorsak": "Sjukdomar i nervsystemet",
+      "ar": 2016,
+      "doda_man": 2206,
+      "doda_kvinnor": 2817,
+      "doda_totalt": 5023
+    },
+    {
+      "icd10_kapitel": "G00-G99",
+      "dodsorsak": "Sjukdomar i nervsystemet",
+      "ar": 2017,
+      "doda_man": 2245,
+      "doda_kvinnor": 3168,
+      "doda_totalt": 5413
+    },
+    {
+      "icd10_kapitel": "G00-G99",
+      "dodsorsak": "Sjukdomar i nervsystemet",
+      "ar": 2018,
+      "doda_man": 2459,
+      "doda_kvinnor": 3250,
+      "doda_totalt": 5709
+    },
+    {
+      "icd10_kapitel": "G00-G99",
+      "dodsorsak": "Sjukdomar i nervsystemet",
+      "ar": 2019,
+      "doda_man": 2459,
+      "doda_kvinnor": 3239,
+      "doda_totalt": 5698
+    },
+    {
+      "icd10_kapitel": "G00-G99",
+      "dodsorsak": "Sjukdomar i nervsystemet",
+      "ar": 2020,
+      "doda_man": 2578,
+      "doda_kvinnor": 3399,
+      "doda_totalt": 5977
+    },
+    {
+      "icd10_kapitel": "G00-G99",
+      "dodsorsak": "Sjukdomar i nervsystemet",
+      "ar": 2021,
+      "doda_man": 2519,
+      "doda_kvinnor": 3246,
+      "doda_totalt": 5765
+    },
+    {
+      "icd10_kapitel": "G00-G99",
+      "dodsorsak": "Sjukdomar i nervsystemet",
+      "ar": 2022,
+      "doda_man": 2710,
+      "doda_kvinnor": 3460,
+      "doda_totalt": 6170
+    },
+    {
+      "icd10_kapitel": "G00-G99",
+      "dodsorsak": "Sjukdomar i nervsystemet",
+      "ar": 2023,
+      "doda_man": 2913,
+      "doda_kvinnor": 3608,
+      "doda_totalt": 6521
+    },
+    {
+      "icd10_kapitel": "G00-G99",
+      "dodsorsak": "Sjukdomar i nervsystemet",
+      "ar": 2024,
+      "doda_man": 2825,
+      "doda_kvinnor": 3792,
+      "doda_totalt": 6617
+    },
+    {
+      "icd10_kapitel": "G00-G99",
+      "dodsorsak": "Sjukdomar i nervsystemet",
+      "ar": 2025,
+      "doda_man": 3150,
+      "doda_kvinnor": 4007,
+      "doda_totalt": 7157
+    },
+    {
+      "icd10_kapitel": "H00-H59",
+      "dodsorsak": "Sjukdomar i ögat och närliggande organ",
+      "ar": 2015,
+      "doda_man": 0,
+      "doda_kvinnor": 1,
+      "doda_totalt": 1
+    },
+    {
+      "icd10_kapitel": "H00-H59",
+      "dodsorsak": "Sjukdomar i ögat och närliggande organ",
+      "ar": 2016,
+      "doda_man": 0,
+      "doda_kvinnor": 1,
+      "doda_totalt": 1
+    },
+    {
+      "icd10_kapitel": "H00-H59",
+      "dodsorsak": "Sjukdomar i ögat och närliggande organ",
+      "ar": 2017,
+      "doda_man": 0,
+      "doda_kvinnor": 0,
+      "doda_totalt": 0
+    },
+    {
+      "icd10_kapitel": "H00-H59",
+      "dodsorsak": "Sjukdomar i ögat och närliggande organ",
+      "ar": 2018,
+      "doda_man": 0,
+      "doda_kvinnor": 0,
+      "doda_totalt": 0
+    },
+    {
+      "icd10_kapitel": "H00-H59",
+      "dodsorsak": "Sjukdomar i ögat och närliggande organ",
+      "ar": 2019,
+      "doda_man": 2,
+      "doda_kvinnor": 0,
+      "doda_totalt": 2
+    },
+    {
+      "icd10_kapitel": "H00-H59",
+      "dodsorsak": "Sjukdomar i ögat och närliggande organ",
+      "ar": 2020,
+      "doda_man": 1,
+      "doda_kvinnor": 1,
+      "doda_totalt": 2
+    },
+    {
+      "icd10_kapitel": "H00-H59",
+      "dodsorsak": "Sjukdomar i ögat och närliggande organ",
+      "ar": 2021,
+      "doda_man": 0,
+      "doda_kvinnor": 1,
+      "doda_totalt": 1
+    },
+    {
+      "icd10_kapitel": "H00-H59",
+      "dodsorsak": "Sjukdomar i ögat och närliggande organ",
+      "ar": 2022,
+      "doda_man": 0,
+      "doda_kvinnor": 1,
+      "doda_totalt": 1
+    },
+    {
+      "icd10_kapitel": "H00-H59",
+      "dodsorsak": "Sjukdomar i ögat och närliggande organ",
+      "ar": 2023,
+      "doda_man": 1,
+      "doda_kvinnor": 2,
+      "doda_totalt": 3
+    },
+    {
+      "icd10_kapitel": "H00-H59",
+      "dodsorsak": "Sjukdomar i ögat och närliggande organ",
+      "ar": 2024,
+      "doda_man": 1,
+      "doda_kvinnor": 1,
+      "doda_totalt": 2
+    },
+    {
+      "icd10_kapitel": "H00-H59",
+      "dodsorsak": "Sjukdomar i ögat och närliggande organ",
+      "ar": 2025,
+      "doda_man": 1,
+      "doda_kvinnor": 3,
+      "doda_totalt": 4
+    },
+    {
+      "icd10_kapitel": "H60-H95",
+      "dodsorsak": "Sjukdomar i örat och mastoidutskottet",
+      "ar": 2015,
+      "doda_man": 2,
+      "doda_kvinnor": 1,
+      "doda_totalt": 3
+    },
+    {
+      "icd10_kapitel": "H60-H95",
+      "dodsorsak": "Sjukdomar i örat och mastoidutskottet",
+      "ar": 2016,
+      "doda_man": 1,
+      "doda_kvinnor": 1,
+      "doda_totalt": 2
+    },
+    {
+      "icd10_kapitel": "H60-H95",
+      "dodsorsak": "Sjukdomar i örat och mastoidutskottet",
+      "ar": 2017,
+      "doda_man": 2,
+      "doda_kvinnor": 1,
+      "doda_totalt": 3
+    },
+    {
+      "icd10_kapitel": "H60-H95",
+      "dodsorsak": "Sjukdomar i örat och mastoidutskottet",
+      "ar": 2018,
+      "doda_man": 1,
+      "doda_kvinnor": 0,
+      "doda_totalt": 1
+    },
+    {
+      "icd10_kapitel": "H60-H95",
+      "dodsorsak": "Sjukdomar i örat och mastoidutskottet",
+      "ar": 2019,
+      "doda_man": 4,
+      "doda_kvinnor": 2,
+      "doda_totalt": 6
+    },
+    {
+      "icd10_kapitel": "H60-H95",
+      "dodsorsak": "Sjukdomar i örat och mastoidutskottet",
+      "ar": 2020,
+      "doda_man": 0,
+      "doda_kvinnor": 2,
+      "doda_totalt": 2
+    },
+    {
+      "icd10_kapitel": "H60-H95",
+      "dodsorsak": "Sjukdomar i örat och mastoidutskottet",
+      "ar": 2021,
+      "doda_man": 1,
+      "doda_kvinnor": 1,
+      "doda_totalt": 2
+    },
+    {
+      "icd10_kapitel": "H60-H95",
+      "dodsorsak": "Sjukdomar i örat och mastoidutskottet",
+      "ar": 2022,
+      "doda_man": 1,
+      "doda_kvinnor": 4,
+      "doda_totalt": 5
+    },
+    {
+      "icd10_kapitel": "H60-H95",
+      "dodsorsak": "Sjukdomar i örat och mastoidutskottet",
+      "ar": 2023,
+      "doda_man": 1,
+      "doda_kvinnor": 0,
+      "doda_totalt": 1
+    },
+    {
+      "icd10_kapitel": "H60-H95",
+      "dodsorsak": "Sjukdomar i örat och mastoidutskottet",
+      "ar": 2024,
+      "doda_man": 2,
+      "doda_kvinnor": 1,
+      "doda_totalt": 3
+    },
+    {
+      "icd10_kapitel": "H60-H95",
+      "dodsorsak": "Sjukdomar i örat och mastoidutskottet",
+      "ar": 2025,
+      "doda_man": 1,
+      "doda_kvinnor": 2,
+      "doda_totalt": 3
+    },
+    {
+      "icd10_kapitel": "I00-I99",
+      "dodsorsak": "Cirkulationsorganens sjukdomar",
+      "ar": 2015,
+      "doda_man": 15628,
+      "doda_kvinnor": 16476,
+      "doda_totalt": 32104
+    },
+    {
+      "icd10_kapitel": "I00-I99",
+      "dodsorsak": "Cirkulationsorganens sjukdomar",
+      "ar": 2016,
+      "doda_man": 15294,
+      "doda_kvinnor": 16431,
+      "doda_totalt": 31725
+    },
+    {
+      "icd10_kapitel": "I00-I99",
+      "dodsorsak": "Cirkulationsorganens sjukdomar",
+      "ar": 2017,
+      "doda_man": 15170,
+      "doda_kvinnor": 15877,
+      "doda_totalt": 31047
+    },
+    {
+      "icd10_kapitel": "I00-I99",
+      "dodsorsak": "Cirkulationsorganens sjukdomar",
+      "ar": 2018,
+      "doda_man": 14954,
+      "doda_kvinnor": 15401,
+      "doda_totalt": 30355
+    },
+    {
+      "icd10_kapitel": "I00-I99",
+      "dodsorsak": "Cirkulationsorganens sjukdomar",
+      "ar": 2019,
+      "doda_man": 14082,
+      "doda_kvinnor": 14211,
+      "doda_totalt": 28293
+    },
+    {
+      "icd10_kapitel": "I00-I99",
+      "dodsorsak": "Cirkulationsorganens sjukdomar",
+      "ar": 2020,
+      "doda_man": 14089,
+      "doda_kvinnor": 14022,
+      "doda_totalt": 28111
+    },
+    {
+      "icd10_kapitel": "I00-I99",
+      "dodsorsak": "Cirkulationsorganens sjukdomar",
+      "ar": 2021,
+      "doda_man": 13961,
+      "doda_kvinnor": 13638,
+      "doda_totalt": 27599
+    },
+    {
+      "icd10_kapitel": "I00-I99",
+      "dodsorsak": "Cirkulationsorganens sjukdomar",
+      "ar": 2022,
+      "doda_man": 14262,
+      "doda_kvinnor": 14117,
+      "doda_totalt": 28379
+    },
+    {
+      "icd10_kapitel": "I00-I99",
+      "dodsorsak": "Cirkulationsorganens sjukdomar",
+      "ar": 2023,
+      "doda_man": 14020,
+      "doda_kvinnor": 13612,
+      "doda_totalt": 27632
+    },
+    {
+      "icd10_kapitel": "I00-I99",
+      "dodsorsak": "Cirkulationsorganens sjukdomar",
+      "ar": 2024,
+      "doda_man": 13347,
+      "doda_kvinnor": 13292,
+      "doda_totalt": 26639
+    },
+    {
+      "icd10_kapitel": "I00-I99",
+      "dodsorsak": "Cirkulationsorganens sjukdomar",
+      "ar": 2025,
+      "doda_man": 13074,
+      "doda_kvinnor": 12610,
+      "doda_totalt": 25684
+    },
+    {
+      "icd10_kapitel": "J00-J99",
+      "dodsorsak": "Andningsorganens sjukdomar",
+      "ar": 2015,
+      "doda_man": 3072,
+      "doda_kvinnor": 3350,
+      "doda_totalt": 6422
+    },
+    {
+      "icd10_kapitel": "J00-J99",
+      "dodsorsak": "Andningsorganens sjukdomar",
+      "ar": 2016,
+      "doda_man": 3002,
+      "doda_kvinnor": 3268,
+      "doda_totalt": 6270
+    },
+    {
+      "icd10_kapitel": "J00-J99",
+      "dodsorsak": "Andningsorganens sjukdomar",
+      "ar": 2017,
+      "doda_man": 3169,
+      "doda_kvinnor": 3555,
+      "doda_totalt": 6724
+    },
+    {
+      "icd10_kapitel": "J00-J99",
+      "dodsorsak": "Andningsorganens sjukdomar",
+      "ar": 2018,
+      "doda_man": 3315,
+      "doda_kvinnor": 3690,
+      "doda_totalt": 7005
+    },
+    {
+      "icd10_kapitel": "J00-J99",
+      "dodsorsak": "Andningsorganens sjukdomar",
+      "ar": 2019,
+      "doda_man": 3013,
+      "doda_kvinnor": 3164,
+      "doda_totalt": 6177
+    },
+    {
+      "icd10_kapitel": "J00-J99",
+      "dodsorsak": "Andningsorganens sjukdomar",
+      "ar": 2020,
+      "doda_man": 2756,
+      "doda_kvinnor": 2794,
+      "doda_totalt": 5550
+    },
+    {
+      "icd10_kapitel": "J00-J99",
+      "dodsorsak": "Andningsorganens sjukdomar",
+      "ar": 2021,
+      "doda_man": 2549,
+      "doda_kvinnor": 2526,
+      "doda_totalt": 5075
+    },
+    {
+      "icd10_kapitel": "J00-J99",
+      "dodsorsak": "Andningsorganens sjukdomar",
+      "ar": 2022,
+      "doda_man": 3045,
+      "doda_kvinnor": 3151,
+      "doda_totalt": 6196
+    },
+    {
+      "icd10_kapitel": "J00-J99",
+      "dodsorsak": "Andningsorganens sjukdomar",
+      "ar": 2023,
+      "doda_man": 3221,
+      "doda_kvinnor": 3380,
+      "doda_totalt": 6601
+    },
+    {
+      "icd10_kapitel": "J00-J99",
+      "dodsorsak": "Andningsorganens sjukdomar",
+      "ar": 2024,
+      "doda_man": 3103,
+      "doda_kvinnor": 3249,
+      "doda_totalt": 6352
+    },
+    {
+      "icd10_kapitel": "J00-J99",
+      "dodsorsak": "Andningsorganens sjukdomar",
+      "ar": 2025,
+      "doda_man": 3398,
+      "doda_kvinnor": 3741,
+      "doda_totalt": 7139
+    },
+    {
+      "icd10_kapitel": "K00-K93",
+      "dodsorsak": "Matsmältningsorganens sjukdomar",
+      "ar": 2015,
+      "doda_man": 1454,
+      "doda_kvinnor": 1415,
+      "doda_totalt": 2869
+    },
+    {
+      "icd10_kapitel": "K00-K93",
+      "dodsorsak": "Matsmältningsorganens sjukdomar",
+      "ar": 2016,
+      "doda_man": 1501,
+      "doda_kvinnor": 1437,
+      "doda_totalt": 2938
+    },
+    {
+      "icd10_kapitel": "K00-K93",
+      "dodsorsak": "Matsmältningsorganens sjukdomar",
+      "ar": 2017,
+      "doda_man": 1476,
+      "doda_kvinnor": 1352,
+      "doda_totalt": 2828
+    },
+    {
+      "icd10_kapitel": "K00-K93",
+      "dodsorsak": "Matsmältningsorganens sjukdomar",
+      "ar": 2018,
+      "doda_man": 1478,
+      "doda_kvinnor": 1395,
+      "doda_totalt": 2873
+    },
+    {
+      "icd10_kapitel": "K00-K93",
+      "dodsorsak": "Matsmältningsorganens sjukdomar",
+      "ar": 2019,
+      "doda_man": 1525,
+      "doda_kvinnor": 1413,
+      "doda_totalt": 2938
+    },
+    {
+      "icd10_kapitel": "K00-K93",
+      "dodsorsak": "Matsmältningsorganens sjukdomar",
+      "ar": 2020,
+      "doda_man": 1505,
+      "doda_kvinnor": 1406,
+      "doda_totalt": 2911
+    },
+    {
+      "icd10_kapitel": "K00-K93",
+      "dodsorsak": "Matsmältningsorganens sjukdomar",
+      "ar": 2021,
+      "doda_man": 1589,
+      "doda_kvinnor": 1488,
+      "doda_totalt": 3077
+    },
+    {
+      "icd10_kapitel": "K00-K93",
+      "dodsorsak": "Matsmältningsorganens sjukdomar",
+      "ar": 2022,
+      "doda_man": 1651,
+      "doda_kvinnor": 1584,
+      "doda_totalt": 3235
+    },
+    {
+      "icd10_kapitel": "K00-K93",
+      "dodsorsak": "Matsmältningsorganens sjukdomar",
+      "ar": 2023,
+      "doda_man": 1711,
+      "doda_kvinnor": 1640,
+      "doda_totalt": 3351
+    },
+    {
+      "icd10_kapitel": "K00-K93",
+      "dodsorsak": "Matsmältningsorganens sjukdomar",
+      "ar": 2024,
+      "doda_man": 1689,
+      "doda_kvinnor": 1576,
+      "doda_totalt": 3265
+    },
+    {
+      "icd10_kapitel": "K00-K93",
+      "dodsorsak": "Matsmältningsorganens sjukdomar",
+      "ar": 2025,
+      "doda_man": 1758,
+      "doda_kvinnor": 1563,
+      "doda_totalt": 3321
+    },
+    {
+      "icd10_kapitel": "L00-L99",
+      "dodsorsak": "Hudens och underhudens sjukdomar",
+      "ar": 2015,
+      "doda_man": 71,
+      "doda_kvinnor": 114,
+      "doda_totalt": 185
+    },
+    {
+      "icd10_kapitel": "L00-L99",
+      "dodsorsak": "Hudens och underhudens sjukdomar",
+      "ar": 2016,
+      "doda_man": 74,
+      "doda_kvinnor": 115,
+      "doda_totalt": 189
+    },
+    {
+      "icd10_kapitel": "L00-L99",
+      "dodsorsak": "Hudens och underhudens sjukdomar",
+      "ar": 2017,
+      "doda_man": 87,
+      "doda_kvinnor": 130,
+      "doda_totalt": 217
+    },
+    {
+      "icd10_kapitel": "L00-L99",
+      "dodsorsak": "Hudens och underhudens sjukdomar",
+      "ar": 2018,
+      "doda_man": 87,
+      "doda_kvinnor": 122,
+      "doda_totalt": 209
+    },
+    {
+      "icd10_kapitel": "L00-L99",
+      "dodsorsak": "Hudens och underhudens sjukdomar",
+      "ar": 2019,
+      "doda_man": 93,
+      "doda_kvinnor": 109,
+      "doda_totalt": 202
+    },
+    {
+      "icd10_kapitel": "L00-L99",
+      "dodsorsak": "Hudens och underhudens sjukdomar",
+      "ar": 2020,
+      "doda_man": 100,
+      "doda_kvinnor": 116,
+      "doda_totalt": 216
+    },
+    {
+      "icd10_kapitel": "L00-L99",
+      "dodsorsak": "Hudens och underhudens sjukdomar",
+      "ar": 2021,
+      "doda_man": 94,
+      "doda_kvinnor": 148,
+      "doda_totalt": 242
+    },
+    {
+      "icd10_kapitel": "L00-L99",
+      "dodsorsak": "Hudens och underhudens sjukdomar",
+      "ar": 2022,
+      "doda_man": 87,
+      "doda_kvinnor": 164,
+      "doda_totalt": 251
+    },
+    {
+      "icd10_kapitel": "L00-L99",
+      "dodsorsak": "Hudens och underhudens sjukdomar",
+      "ar": 2023,
+      "doda_man": 117,
+      "doda_kvinnor": 138,
+      "doda_totalt": 255
+    },
+    {
+      "icd10_kapitel": "L00-L99",
+      "dodsorsak": "Hudens och underhudens sjukdomar",
+      "ar": 2024,
+      "doda_man": 100,
+      "doda_kvinnor": 148,
+      "doda_totalt": 248
+    },
+    {
+      "icd10_kapitel": "L00-L99",
+      "dodsorsak": "Hudens och underhudens sjukdomar",
+      "ar": 2025,
+      "doda_man": 122,
+      "doda_kvinnor": 146,
+      "doda_totalt": 268
+    },
+    {
+      "icd10_kapitel": "M00-M99",
+      "dodsorsak": "Sjukdomar i muskuloskeletala systemet och bindväven",
+      "ar": 2015,
+      "doda_man": 146,
+      "doda_kvinnor": 311,
+      "doda_totalt": 457
+    },
+    {
+      "icd10_kapitel": "M00-M99",
+      "dodsorsak": "Sjukdomar i muskuloskeletala systemet och bindväven",
+      "ar": 2016,
+      "doda_man": 161,
+      "doda_kvinnor": 342,
+      "doda_totalt": 503
+    },
+    {
+      "icd10_kapitel": "M00-M99",
+      "dodsorsak": "Sjukdomar i muskuloskeletala systemet och bindväven",
+      "ar": 2017,
+      "doda_man": 171,
+      "doda_kvinnor": 317,
+      "doda_totalt": 488
+    },
+    {
+      "icd10_kapitel": "M00-M99",
+      "dodsorsak": "Sjukdomar i muskuloskeletala systemet och bindväven",
+      "ar": 2018,
+      "doda_man": 170,
+      "doda_kvinnor": 293,
+      "doda_totalt": 463
+    },
+    {
+      "icd10_kapitel": "M00-M99",
+      "dodsorsak": "Sjukdomar i muskuloskeletala systemet och bindväven",
+      "ar": 2019,
+      "doda_man": 183,
+      "doda_kvinnor": 274,
+      "doda_totalt": 457
+    },
+    {
+      "icd10_kapitel": "M00-M99",
+      "dodsorsak": "Sjukdomar i muskuloskeletala systemet och bindväven",
+      "ar": 2020,
+      "doda_man": 183,
+      "doda_kvinnor": 297,
+      "doda_totalt": 480
+    },
+    {
+      "icd10_kapitel": "M00-M99",
+      "dodsorsak": "Sjukdomar i muskuloskeletala systemet och bindväven",
+      "ar": 2021,
+      "doda_man": 169,
+      "doda_kvinnor": 285,
+      "doda_totalt": 454
+    },
+    {
+      "icd10_kapitel": "M00-M99",
+      "dodsorsak": "Sjukdomar i muskuloskeletala systemet och bindväven",
+      "ar": 2022,
+      "doda_man": 199,
+      "doda_kvinnor": 317,
+      "doda_totalt": 516
+    },
+    {
+      "icd10_kapitel": "M00-M99",
+      "dodsorsak": "Sjukdomar i muskuloskeletala systemet och bindväven",
+      "ar": 2023,
+      "doda_man": 205,
+      "doda_kvinnor": 349,
+      "doda_totalt": 554
+    },
+    {
+      "icd10_kapitel": "M00-M99",
+      "dodsorsak": "Sjukdomar i muskuloskeletala systemet och bindväven",
+      "ar": 2024,
+      "doda_man": 212,
+      "doda_kvinnor": 326,
+      "doda_totalt": 538
+    },
+    {
+      "icd10_kapitel": "M00-M99",
+      "dodsorsak": "Sjukdomar i muskuloskeletala systemet och bindväven",
+      "ar": 2025,
+      "doda_man": 203,
+      "doda_kvinnor": 293,
+      "doda_totalt": 496
+    },
+    {
+      "icd10_kapitel": "N00-N99",
+      "dodsorsak": "Sjukdomar i urin- och könsorganen",
+      "ar": 2015,
+      "doda_man": 650,
+      "doda_kvinnor": 599,
+      "doda_totalt": 1249
+    },
+    {
+      "icd10_kapitel": "N00-N99",
+      "dodsorsak": "Sjukdomar i urin- och könsorganen",
+      "ar": 2016,
+      "doda_man": 631,
+      "doda_kvinnor": 605,
+      "doda_totalt": 1236
+    },
+    {
+      "icd10_kapitel": "N00-N99",
+      "dodsorsak": "Sjukdomar i urin- och könsorganen",
+      "ar": 2017,
+      "doda_man": 722,
+      "doda_kvinnor": 681,
+      "doda_totalt": 1403
+    },
+    {
+      "icd10_kapitel": "N00-N99",
+      "dodsorsak": "Sjukdomar i urin- och könsorganen",
+      "ar": 2018,
+      "doda_man": 781,
+      "doda_kvinnor": 722,
+      "doda_totalt": 1503
+    },
+    {
+      "icd10_kapitel": "N00-N99",
+      "dodsorsak": "Sjukdomar i urin- och könsorganen",
+      "ar": 2019,
+      "doda_man": 733,
+      "doda_kvinnor": 633,
+      "doda_totalt": 1366
+    },
+    {
+      "icd10_kapitel": "N00-N99",
+      "dodsorsak": "Sjukdomar i urin- och könsorganen",
+      "ar": 2020,
+      "doda_man": 811,
+      "doda_kvinnor": 686,
+      "doda_totalt": 1497
+    },
+    {
+      "icd10_kapitel": "N00-N99",
+      "dodsorsak": "Sjukdomar i urin- och könsorganen",
+      "ar": 2021,
+      "doda_man": 814,
+      "doda_kvinnor": 665,
+      "doda_totalt": 1479
+    },
+    {
+      "icd10_kapitel": "N00-N99",
+      "dodsorsak": "Sjukdomar i urin- och könsorganen",
+      "ar": 2022,
+      "doda_man": 961,
+      "doda_kvinnor": 809,
+      "doda_totalt": 1770
+    },
+    {
+      "icd10_kapitel": "N00-N99",
+      "dodsorsak": "Sjukdomar i urin- och könsorganen",
+      "ar": 2023,
+      "doda_man": 1010,
+      "doda_kvinnor": 896,
+      "doda_totalt": 1906
+    },
+    {
+      "icd10_kapitel": "N00-N99",
+      "dodsorsak": "Sjukdomar i urin- och könsorganen",
+      "ar": 2024,
+      "doda_man": 1053,
+      "doda_kvinnor": 906,
+      "doda_totalt": 1959
+    },
+    {
+      "icd10_kapitel": "N00-N99",
+      "dodsorsak": "Sjukdomar i urin- och könsorganen",
+      "ar": 2025,
+      "doda_man": 1098,
+      "doda_kvinnor": 921,
+      "doda_totalt": 2019
+    },
+    {
+      "icd10_kapitel": "O00-O99",
+      "dodsorsak": "Graviditet, förlossning och barnsängstid",
+      "ar": 2015,
+      "doda_man": 0,
+      "doda_kvinnor": 1,
+      "doda_totalt": 1
+    },
+    {
+      "icd10_kapitel": "O00-O99",
+      "dodsorsak": "Graviditet, förlossning och barnsängstid",
+      "ar": 2016,
+      "doda_man": 0,
+      "doda_kvinnor": 3,
+      "doda_totalt": 3
+    },
+    {
+      "icd10_kapitel": "O00-O99",
+      "dodsorsak": "Graviditet, förlossning och barnsängstid",
+      "ar": 2017,
+      "doda_man": 0,
+      "doda_kvinnor": 4,
+      "doda_totalt": 4
+    },
+    {
+      "icd10_kapitel": "O00-O99",
+      "dodsorsak": "Graviditet, förlossning och barnsängstid",
+      "ar": 2018,
+      "doda_man": 0,
+      "doda_kvinnor": 5,
+      "doda_totalt": 5
+    },
+    {
+      "icd10_kapitel": "O00-O99",
+      "dodsorsak": "Graviditet, förlossning och barnsängstid",
+      "ar": 2019,
+      "doda_man": 0,
+      "doda_kvinnor": 4,
+      "doda_totalt": 4
+    },
+    {
+      "icd10_kapitel": "O00-O99",
+      "dodsorsak": "Graviditet, förlossning och barnsängstid",
+      "ar": 2020,
+      "doda_man": 0,
+      "doda_kvinnor": 8,
+      "doda_totalt": 8
+    },
+    {
+      "icd10_kapitel": "O00-O99",
+      "dodsorsak": "Graviditet, förlossning och barnsängstid",
+      "ar": 2021,
+      "doda_man": 0,
+      "doda_kvinnor": 3,
+      "doda_totalt": 3
+    },
+    {
+      "icd10_kapitel": "O00-O99",
+      "dodsorsak": "Graviditet, förlossning och barnsängstid",
+      "ar": 2022,
+      "doda_man": 0,
+      "doda_kvinnor": 5,
+      "doda_totalt": 5
+    },
+    {
+      "icd10_kapitel": "O00-O99",
+      "dodsorsak": "Graviditet, förlossning och barnsängstid",
+      "ar": 2023,
+      "doda_man": 0,
+      "doda_kvinnor": 3,
+      "doda_totalt": 3
+    },
+    {
+      "icd10_kapitel": "O00-O99",
+      "dodsorsak": "Graviditet, förlossning och barnsängstid",
+      "ar": 2024,
+      "doda_man": 0,
+      "doda_kvinnor": 5,
+      "doda_totalt": 5
+    },
+    {
+      "icd10_kapitel": "O00-O99",
+      "dodsorsak": "Graviditet, förlossning och barnsängstid",
+      "ar": 2025,
+      "doda_man": 0,
+      "doda_kvinnor": 3,
+      "doda_totalt": 3
+    },
+    {
+      "icd10_kapitel": "P00-P96",
+      "dodsorsak": "Vissa perinatala tillstånd",
+      "ar": 2015,
+      "doda_man": 93,
+      "doda_kvinnor": 57,
+      "doda_totalt": 150
+    },
+    {
+      "icd10_kapitel": "P00-P96",
+      "dodsorsak": "Vissa perinatala tillstånd",
+      "ar": 2016,
+      "doda_man": 84,
+      "doda_kvinnor": 65,
+      "doda_totalt": 149
+    },
+    {
+      "icd10_kapitel": "P00-P96",
+      "dodsorsak": "Vissa perinatala tillstånd",
+      "ar": 2017,
+      "doda_man": 85,
+      "doda_kvinnor": 75,
+      "doda_totalt": 160
+    },
+    {
+      "icd10_kapitel": "P00-P96",
+      "dodsorsak": "Vissa perinatala tillstånd",
+      "ar": 2018,
+      "doda_man": 70,
+      "doda_kvinnor": 58,
+      "doda_totalt": 128
+    },
+    {
+      "icd10_kapitel": "P00-P96",
+      "dodsorsak": "Vissa perinatala tillstånd",
+      "ar": 2019,
+      "doda_man": 71,
+      "doda_kvinnor": 54,
+      "doda_totalt": 125
+    },
+    {
+      "icd10_kapitel": "P00-P96",
+      "dodsorsak": "Vissa perinatala tillstånd",
+      "ar": 2020,
+      "doda_man": 91,
+      "doda_kvinnor": 57,
+      "doda_totalt": 148
+    },
+    {
+      "icd10_kapitel": "P00-P96",
+      "dodsorsak": "Vissa perinatala tillstånd",
+      "ar": 2021,
+      "doda_man": 63,
+      "doda_kvinnor": 62,
+      "doda_totalt": 125
+    },
+    {
+      "icd10_kapitel": "P00-P96",
+      "dodsorsak": "Vissa perinatala tillstånd",
+      "ar": 2022,
+      "doda_man": 66,
+      "doda_kvinnor": 62,
+      "doda_totalt": 128
+    },
+    {
+      "icd10_kapitel": "P00-P96",
+      "dodsorsak": "Vissa perinatala tillstånd",
+      "ar": 2023,
+      "doda_man": 69,
+      "doda_kvinnor": 57,
+      "doda_totalt": 126
+    },
+    {
+      "icd10_kapitel": "P00-P96",
+      "dodsorsak": "Vissa perinatala tillstånd",
+      "ar": 2024,
+      "doda_man": 73,
+      "doda_kvinnor": 52,
+      "doda_totalt": 125
+    },
+    {
+      "icd10_kapitel": "P00-P96",
+      "dodsorsak": "Vissa perinatala tillstånd",
+      "ar": 2025,
+      "doda_man": 60,
+      "doda_kvinnor": 50,
+      "doda_totalt": 110
+    },
+    {
+      "icd10_kapitel": "Q00-Q99",
+      "dodsorsak": "Medfödda missbildningar, deformiteter och kromosomavvikelser",
+      "ar": 2015,
+      "doda_man": 108,
+      "doda_kvinnor": 100,
+      "doda_totalt": 208
+    },
+    {
+      "icd10_kapitel": "Q00-Q99",
+      "dodsorsak": "Medfödda missbildningar, deformiteter och kromosomavvikelser",
+      "ar": 2016,
+      "doda_man": 140,
+      "doda_kvinnor": 142,
+      "doda_totalt": 282
+    },
+    {
+      "icd10_kapitel": "Q00-Q99",
+      "dodsorsak": "Medfödda missbildningar, deformiteter och kromosomavvikelser",
+      "ar": 2017,
+      "doda_man": 162,
+      "doda_kvinnor": 132,
+      "doda_totalt": 294
+    },
+    {
+      "icd10_kapitel": "Q00-Q99",
+      "dodsorsak": "Medfödda missbildningar, deformiteter och kromosomavvikelser",
+      "ar": 2018,
+      "doda_man": 138,
+      "doda_kvinnor": 158,
+      "doda_totalt": 296
+    },
+    {
+      "icd10_kapitel": "Q00-Q99",
+      "dodsorsak": "Medfödda missbildningar, deformiteter och kromosomavvikelser",
+      "ar": 2019,
+      "doda_man": 131,
+      "doda_kvinnor": 130,
+      "doda_totalt": 261
+    },
+    {
+      "icd10_kapitel": "Q00-Q99",
+      "dodsorsak": "Medfödda missbildningar, deformiteter och kromosomavvikelser",
+      "ar": 2020,
+      "doda_man": 144,
+      "doda_kvinnor": 127,
+      "doda_totalt": 271
+    },
+    {
+      "icd10_kapitel": "Q00-Q99",
+      "dodsorsak": "Medfödda missbildningar, deformiteter och kromosomavvikelser",
+      "ar": 2021,
+      "doda_man": 136,
+      "doda_kvinnor": 118,
+      "doda_totalt": 254
+    },
+    {
+      "icd10_kapitel": "Q00-Q99",
+      "dodsorsak": "Medfödda missbildningar, deformiteter och kromosomavvikelser",
+      "ar": 2022,
+      "doda_man": 133,
+      "doda_kvinnor": 139,
+      "doda_totalt": 272
+    },
+    {
+      "icd10_kapitel": "Q00-Q99",
+      "dodsorsak": "Medfödda missbildningar, deformiteter och kromosomavvikelser",
+      "ar": 2023,
+      "doda_man": 130,
+      "doda_kvinnor": 130,
+      "doda_totalt": 260
+    },
+    {
+      "icd10_kapitel": "Q00-Q99",
+      "dodsorsak": "Medfödda missbildningar, deformiteter och kromosomavvikelser",
+      "ar": 2024,
+      "doda_man": 138,
+      "doda_kvinnor": 107,
+      "doda_totalt": 245
+    },
+    {
+      "icd10_kapitel": "Q00-Q99",
+      "dodsorsak": "Medfödda missbildningar, deformiteter och kromosomavvikelser",
+      "ar": 2025,
+      "doda_man": 152,
+      "doda_kvinnor": 121,
+      "doda_totalt": 273
+    },
+    {
+      "icd10_kapitel": "R00-R99",
+      "dodsorsak": "Symtom, sjukdomstecken och onormala kliniska fynd och laboratoriefynd som ej klassificeras på annan plats",
+      "ar": 2015,
+      "doda_man": 1109,
+      "doda_kvinnor": 1658,
+      "doda_totalt": 2767
+    },
+    {
+      "icd10_kapitel": "R00-R99",
+      "dodsorsak": "Symtom, sjukdomstecken och onormala kliniska fynd och laboratoriefynd som ej klassificeras på annan plats",
+      "ar": 2016,
+      "doda_man": 1186,
+      "doda_kvinnor": 1638,
+      "doda_totalt": 2824
+    },
+    {
+      "icd10_kapitel": "R00-R99",
+      "dodsorsak": "Symtom, sjukdomstecken och onormala kliniska fynd och laboratoriefynd som ej klassificeras på annan plats",
+      "ar": 2017,
+      "doda_man": 1184,
+      "doda_kvinnor": 1579,
+      "doda_totalt": 2763
+    },
+    {
+      "icd10_kapitel": "R00-R99",
+      "dodsorsak": "Symtom, sjukdomstecken och onormala kliniska fynd och laboratoriefynd som ej klassificeras på annan plats",
+      "ar": 2018,
+      "doda_man": 1198,
+      "doda_kvinnor": 1580,
+      "doda_totalt": 2778
+    },
+    {
+      "icd10_kapitel": "R00-R99",
+      "dodsorsak": "Symtom, sjukdomstecken och onormala kliniska fynd och laboratoriefynd som ej klassificeras på annan plats",
+      "ar": 2019,
+      "doda_man": 1508,
+      "doda_kvinnor": 1745,
+      "doda_totalt": 3253
+    },
+    {
+      "icd10_kapitel": "R00-R99",
+      "dodsorsak": "Symtom, sjukdomstecken och onormala kliniska fynd och laboratoriefynd som ej klassificeras på annan plats",
+      "ar": 2020,
+      "doda_man": 1481,
+      "doda_kvinnor": 1545,
+      "doda_totalt": 3026
+    },
+    {
+      "icd10_kapitel": "R00-R99",
+      "dodsorsak": "Symtom, sjukdomstecken och onormala kliniska fynd och laboratoriefynd som ej klassificeras på annan plats",
+      "ar": 2021,
+      "doda_man": 1513,
+      "doda_kvinnor": 1605,
+      "doda_totalt": 3118
+    },
+    {
+      "icd10_kapitel": "R00-R99",
+      "dodsorsak": "Symtom, sjukdomstecken och onormala kliniska fynd och laboratoriefynd som ej klassificeras på annan plats",
+      "ar": 2022,
+      "doda_man": 1539,
+      "doda_kvinnor": 1803,
+      "doda_totalt": 3342
+    },
+    {
+      "icd10_kapitel": "R00-R99",
+      "dodsorsak": "Symtom, sjukdomstecken och onormala kliniska fynd och laboratoriefynd som ej klassificeras på annan plats",
+      "ar": 2023,
+      "doda_man": 1703,
+      "doda_kvinnor": 1808,
+      "doda_totalt": 3511
+    },
+    {
+      "icd10_kapitel": "R00-R99",
+      "dodsorsak": "Symtom, sjukdomstecken och onormala kliniska fynd och laboratoriefynd som ej klassificeras på annan plats",
+      "ar": 2024,
+      "doda_man": 1719,
+      "doda_kvinnor": 1905,
+      "doda_totalt": 3624
+    },
+    {
+      "icd10_kapitel": "R00-R99",
+      "dodsorsak": "Symtom, sjukdomstecken och onormala kliniska fynd och laboratoriefynd som ej klassificeras på annan plats",
+      "ar": 2025,
+      "doda_man": 1899,
+      "doda_kvinnor": 2198,
+      "doda_totalt": 4097
+    },
+    {
+      "icd10_kapitel": "V01-Y98",
+      "dodsorsak": "Yttre orsaker till sjukdom och död",
+      "ar": 2015,
+      "doda_man": 3268,
+      "doda_kvinnor": 1873,
+      "doda_totalt": 5141
+    },
+    {
+      "icd10_kapitel": "V01-Y98",
+      "dodsorsak": "Yttre orsaker till sjukdom och död",
+      "ar": 2016,
+      "doda_man": 3064,
+      "doda_kvinnor": 1837,
+      "doda_totalt": 4901
+    },
+    {
+      "icd10_kapitel": "V01-Y98",
+      "dodsorsak": "Yttre orsaker till sjukdom och död",
+      "ar": 2017,
+      "doda_man": 3151,
+      "doda_kvinnor": 1847,
+      "doda_totalt": 4998
+    },
+    {
+      "icd10_kapitel": "V01-Y98",
+      "dodsorsak": "Yttre orsaker till sjukdom och död",
+      "ar": 2018,
+      "doda_man": 3301,
+      "doda_kvinnor": 1913,
+      "doda_totalt": 5214
+    },
+    {
+      "icd10_kapitel": "V01-Y98",
+      "dodsorsak": "Yttre orsaker till sjukdom och död",
+      "ar": 2019,
+      "doda_man": 3089,
+      "doda_kvinnor": 1834,
+      "doda_totalt": 4923
+    },
+    {
+      "icd10_kapitel": "V01-Y98",
+      "dodsorsak": "Yttre orsaker till sjukdom och död",
+      "ar": 2020,
+      "doda_man": 3052,
+      "doda_kvinnor": 1819,
+      "doda_totalt": 4871
+    },
+    {
+      "icd10_kapitel": "V01-Y98",
+      "dodsorsak": "Yttre orsaker till sjukdom och död",
+      "ar": 2021,
+      "doda_man": 3104,
+      "doda_kvinnor": 1896,
+      "doda_totalt": 5000
+    },
+    {
+      "icd10_kapitel": "V01-Y98",
+      "dodsorsak": "Yttre orsaker till sjukdom och död",
+      "ar": 2022,
+      "doda_man": 3349,
+      "doda_kvinnor": 1903,
+      "doda_totalt": 5252
+    },
+    {
+      "icd10_kapitel": "V01-Y98",
+      "dodsorsak": "Yttre orsaker till sjukdom och död",
+      "ar": 2023,
+      "doda_man": 3341,
+      "doda_kvinnor": 1947,
+      "doda_totalt": 5288
+    },
+    {
+      "icd10_kapitel": "V01-Y98",
+      "dodsorsak": "Yttre orsaker till sjukdom och död",
+      "ar": 2024,
+      "doda_man": 3039,
+      "doda_kvinnor": 1833,
+      "doda_totalt": 4872
+    },
+    {
+      "icd10_kapitel": "V01-Y98",
+      "dodsorsak": "Yttre orsaker till sjukdom och död",
+      "ar": 2025,
+      "doda_man": 3022,
+      "doda_kvinnor": 1819,
+      "doda_totalt": 4841
+    },
+    {
+      "icd10_kapitel": "U00-U99",
+      "dodsorsak": "Koder för särskilda ändamål",
+      "ar": 2015,
+      "doda_man": 0,
+      "doda_kvinnor": 0,
+      "doda_totalt": 0
+    },
+    {
+      "icd10_kapitel": "U00-U99",
+      "dodsorsak": "Koder för särskilda ändamål",
+      "ar": 2016,
+      "doda_man": 0,
+      "doda_kvinnor": 0,
+      "doda_totalt": 0
+    },
+    {
+      "icd10_kapitel": "U00-U99",
+      "dodsorsak": "Koder för särskilda ändamål",
+      "ar": 2017,
+      "doda_man": 0,
+      "doda_kvinnor": 0,
+      "doda_totalt": 0
+    },
+    {
+      "icd10_kapitel": "U00-U99",
+      "dodsorsak": "Koder för särskilda ändamål",
+      "ar": 2018,
+      "doda_man": 0,
+      "doda_kvinnor": 0,
+      "doda_totalt": 0
+    },
+    {
+      "icd10_kapitel": "U00-U99",
+      "dodsorsak": "Koder för särskilda ändamål",
+      "ar": 2019,
+      "doda_man": 0,
+      "doda_kvinnor": 0,
+      "doda_totalt": 0
+    },
+    {
+      "icd10_kapitel": "U00-U99",
+      "dodsorsak": "Koder för särskilda ändamål",
+      "ar": 2020,
+      "doda_man": 5103,
+      "doda_kvinnor": 4392,
+      "doda_totalt": 9495
+    },
+    {
+      "icd10_kapitel": "U00-U99",
+      "dodsorsak": "Koder för särskilda ändamål",
+      "ar": 2021,
+      "doda_man": 3116,
+      "doda_kvinnor": 2225,
+      "doda_totalt": 5341
+    },
+    {
+      "icd10_kapitel": "U00-U99",
+      "dodsorsak": "Koder för särskilda ändamål",
+      "ar": 2022,
+      "doda_man": 2064,
+      "doda_kvinnor": 1486,
+      "doda_totalt": 3550
+    },
+    {
+      "icd10_kapitel": "U00-U99",
+      "dodsorsak": "Koder för särskilda ändamål",
+      "ar": 2023,
+      "doda_man": 1248,
+      "doda_kvinnor": 898,
+      "doda_totalt": 2146
+    },
+    {
+      "icd10_kapitel": "U00-U99",
+      "dodsorsak": "Koder för särskilda ändamål",
+      "ar": 2024,
+      "doda_man": 434,
+      "doda_kvinnor": 304,
+      "doda_totalt": 738
+    },
+    {
+      "icd10_kapitel": "U00-U99",
+      "dodsorsak": "Koder för särskilda ändamål",
+      "ar": 2025,
+      "doda_man": 161,
+      "doda_kvinnor": 136,
+      "doda_totalt": 297
+    }
+  ],
+  "meta": {
+    "title": "Dödsorsaker i Sverige efter ICD-10-kapitel (2015–2025) - Free Download",
+    "description": "Antal döda i Sverige per år 2015–2025 efter underliggande dödsorsak grupperad i ICD-10-kapitel (t.ex. tumörer, cirkulationsorganens sjukdomar, yttre orsaker), uppdelat på män och kvinnor, från Socialstyrelsens statistikdatabas för dödsorsaker. Contains 220 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Dödsorsaker i Sverige efter ICD-10-kapitel (2015–2025) | ListBase",
+    "seo_description": "Download Dödsorsaker i Sverige efter ICD-10-kapitel (2015–2025) — 220 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 220 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sdb.socialstyrelsen.se/if_dor/val.aspx"
+    ]
+  }
+}
