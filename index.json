@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-03T02:24:00.319Z",
-  "total_datasets": 596,
-  "total_records": 2283818,
+  "generated": "2026-12-03T02:24:09.072Z",
+  "total_datasets": 597,
+  "total_records": 2283876,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "sports",
@@ -13343,6 +13343,34 @@
         "xlsx": {
           "name": "sv-svenska-uppfinnare_SV.xlsx",
           "size": 13492
+        }
+      }
+    },
+    {
+      "id": "sv-befolkningens-medelalder-och-medianalder",
+      "name": "Befolkningens medelålder och medianålder i Sverige 1968–2025",
+      "category": "society",
+      "record_count": 58,
+      "columns": [
+        "ar",
+        "medelalder_totalt",
+        "medelalder_man",
+        "medelalder_kvinnor",
+        "medianalder_totalt",
+        "medianalder_man",
+        "medianalder_kvinnor"
+      ],
+      "source": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__BE__BE0101__BE0101B/BefolkMedianAlder/",
+      "updated": "2026-12",
+      "size": 15752,
+      "files": {
+        "csv": {
+          "name": "sv-befolkningens-medelalder-och-medianalder_SV.csv",
+          "size": 3275
+        },
+        "xlsx": {
+          "name": "sv-befolkningens-medelalder-och-medianalder_SV.xlsx",
+          "size": 9096
         }
       }
     },

@@ -1,0 +1,583 @@
+{
+  "id": "sv-befolkningens-medelalder-och-medianalder",
+  "name": "Befolkningens medelålder och medianålder i Sverige 1968–2025",
+  "title": "Befolkningens medelålder och medianålder i Sverige 1968–2025",
+  "description": "Sveriges befolknings medelålder och medianålder per år 1968–2025, totalt och uppdelat på män och kvinnor, enligt SCB:s befolkningsstatistik.",
+  "category": "society",
+  "source": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__BE__BE0101__BE0101B/BefolkMedianAlder/",
+  "source_url": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__BE__BE0101__BE0101B/BefolkMedianAlder/",
+  "updated": "2026-12",
+  "record_count": 58,
+  "columns": [
+    {
+      "key": "ar",
+      "label": "Ar",
+      "type": "number"
+    },
+    {
+      "key": "medelalder_totalt",
+      "label": "Medelalder Totalt",
+      "type": "number"
+    },
+    {
+      "key": "medelalder_man",
+      "label": "Medelalder Man",
+      "type": "number"
+    },
+    {
+      "key": "medelalder_kvinnor",
+      "label": "Medelalder Kvinnor",
+      "type": "number"
+    },
+    {
+      "key": "medianalder_totalt",
+      "label": "Medianalder Totalt",
+      "type": "number"
+    },
+    {
+      "key": "medianalder_man",
+      "label": "Medianalder Man",
+      "type": "number"
+    },
+    {
+      "key": "medianalder_kvinnor",
+      "label": "Medianalder Kvinnor",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "ar": 1968,
+      "medelalder_totalt": 37.05,
+      "medelalder_man": 36.2,
+      "medelalder_kvinnor": 37.9,
+      "medianalder_totalt": 35.77,
+      "medianalder_man": 34.51,
+      "medianalder_kvinnor": 37.04
+    },
+    {
+      "ar": 1969,
+      "medelalder_totalt": 37.11,
+      "medelalder_man": 36.23,
+      "medelalder_kvinnor": 37.98,
+      "medianalder_totalt": 35.52,
+      "medianalder_man": 34.24,
+      "medianalder_kvinnor": 36.87
+    },
+    {
+      "ar": 1970,
+      "medelalder_totalt": 37.18,
+      "medelalder_man": 36.28,
+      "medelalder_kvinnor": 38.07,
+      "medianalder_totalt": 35.3,
+      "medianalder_man": 34.01,
+      "medianalder_kvinnor": 36.67
+    },
+    {
+      "ar": 1971,
+      "medelalder_totalt": 37.31,
+      "medelalder_man": 36.38,
+      "medelalder_kvinnor": 38.22,
+      "medianalder_totalt": 35.26,
+      "medianalder_man": 33.98,
+      "medianalder_kvinnor": 36.63
+    },
+    {
+      "ar": 1972,
+      "medelalder_totalt": 37.44,
+      "medelalder_man": 36.49,
+      "medelalder_kvinnor": 38.38,
+      "medianalder_totalt": 35.27,
+      "medianalder_man": 34.01,
+      "medianalder_kvinnor": 36.62
+    },
+    {
+      "ar": 1973,
+      "medelalder_totalt": 37.58,
+      "medelalder_man": 36.61,
+      "medelalder_kvinnor": 38.55,
+      "medianalder_totalt": 35.31,
+      "medianalder_man": 34.09,
+      "medianalder_kvinnor": 36.65
+    },
+    {
+      "ar": 1974,
+      "medelalder_totalt": 37.7,
+      "medelalder_man": 36.69,
+      "medelalder_kvinnor": 38.69,
+      "medianalder_totalt": 35.33,
+      "medianalder_man": 34.08,
+      "medianalder_kvinnor": 36.65
+    },
+    {
+      "ar": 1975,
+      "medelalder_totalt": 37.81,
+      "medelalder_man": 36.78,
+      "medelalder_kvinnor": 38.83,
+      "medianalder_totalt": 35.36,
+      "medianalder_man": 34.11,
+      "medianalder_kvinnor": 36.67
+    },
+    {
+      "ar": 1976,
+      "medelalder_totalt": 37.93,
+      "medelalder_man": 36.87,
+      "medelalder_kvinnor": 38.98,
+      "medianalder_totalt": 35.36,
+      "medianalder_man": 34.25,
+      "medianalder_kvinnor": 36.72
+    },
+    {
+      "ar": 1977,
+      "medelalder_totalt": 38.07,
+      "medelalder_man": 36.98,
+      "medelalder_kvinnor": 39.15,
+      "medianalder_totalt": 35.49,
+      "medianalder_man": 34.45,
+      "medianalder_kvinnor": 36.72
+    },
+    {
+      "ar": 1978,
+      "medelalder_totalt": 38.24,
+      "medelalder_man": 37.12,
+      "medelalder_kvinnor": 39.33,
+      "medianalder_totalt": 35.71,
+      "medianalder_man": 34.71,
+      "medianalder_kvinnor": 36.87
+    },
+    {
+      "ar": 1979,
+      "medelalder_totalt": 38.38,
+      "medelalder_man": 37.24,
+      "medelalder_kvinnor": 39.51,
+      "medianalder_totalt": 35.95,
+      "medianalder_man": 34.98,
+      "medianalder_kvinnor": 37.08
+    },
+    {
+      "ar": 1980,
+      "medelalder_totalt": 38.53,
+      "medelalder_man": 37.36,
+      "medelalder_kvinnor": 39.67,
+      "medianalder_totalt": 36.26,
+      "medianalder_man": 35.28,
+      "medianalder_kvinnor": 37.34
+    },
+    {
+      "ar": 1981,
+      "medelalder_totalt": 38.69,
+      "medelalder_man": 37.5,
+      "medelalder_kvinnor": 39.85,
+      "medianalder_totalt": 36.59,
+      "medianalder_man": 35.61,
+      "medianalder_kvinnor": 37.65
+    },
+    {
+      "ar": 1982,
+      "medelalder_totalt": 38.87,
+      "medelalder_man": 37.65,
+      "medelalder_kvinnor": 40.05,
+      "medianalder_totalt": 36.91,
+      "medianalder_man": 35.91,
+      "medianalder_kvinnor": 37.98
+    },
+    {
+      "ar": 1983,
+      "medelalder_totalt": 39.04,
+      "medelalder_man": 37.8,
+      "medelalder_kvinnor": 40.26,
+      "medianalder_totalt": 37.29,
+      "medianalder_man": 36.25,
+      "medianalder_kvinnor": 38.35
+    },
+    {
+      "ar": 1984,
+      "medelalder_totalt": 39.2,
+      "medelalder_man": 37.93,
+      "medelalder_kvinnor": 40.44,
+      "medianalder_totalt": 37.61,
+      "medianalder_man": 36.53,
+      "medianalder_kvinnor": 38.69
+    },
+    {
+      "ar": 1985,
+      "medelalder_totalt": 39.31,
+      "medelalder_man": 38.01,
+      "medelalder_kvinnor": 40.57,
+      "medianalder_totalt": 37.85,
+      "medianalder_man": 36.74,
+      "medianalder_kvinnor": 38.98
+    },
+    {
+      "ar": 1986,
+      "medelalder_totalt": 39.39,
+      "medelalder_man": 38.08,
+      "medelalder_kvinnor": 40.68,
+      "medianalder_totalt": 38.08,
+      "medianalder_man": 36.9,
+      "medianalder_kvinnor": 39.27
+    },
+    {
+      "ar": 1987,
+      "medelalder_totalt": 39.46,
+      "medelalder_man": 38.13,
+      "medelalder_kvinnor": 40.76,
+      "medianalder_totalt": 38.28,
+      "medianalder_man": 37.03,
+      "medianalder_kvinnor": 39.5
+    },
+    {
+      "ar": 1988,
+      "medelalder_totalt": 39.47,
+      "medelalder_man": 38.13,
+      "medelalder_kvinnor": 40.79,
+      "medianalder_totalt": 38.39,
+      "medianalder_man": 37.06,
+      "medianalder_kvinnor": 39.66
+    },
+    {
+      "ar": 1989,
+      "medelalder_totalt": 39.46,
+      "medelalder_man": 38.1,
+      "medelalder_kvinnor": 40.79,
+      "medianalder_totalt": 38.4,
+      "medianalder_man": 37.03,
+      "medianalder_kvinnor": 39.74
+    },
+    {
+      "ar": 1990,
+      "medelalder_totalt": 39.42,
+      "medelalder_man": 38.06,
+      "medelalder_kvinnor": 40.75,
+      "medianalder_totalt": 38.36,
+      "medianalder_man": 37.01,
+      "medianalder_kvinnor": 39.75
+    },
+    {
+      "ar": 1991,
+      "medelalder_totalt": 39.4,
+      "medelalder_man": 38.03,
+      "medelalder_kvinnor": 40.74,
+      "medianalder_totalt": 38.38,
+      "medianalder_man": 36.99,
+      "medianalder_kvinnor": 39.76
+    },
+    {
+      "ar": 1992,
+      "medelalder_totalt": 39.41,
+      "medelalder_man": 38.03,
+      "medelalder_kvinnor": 40.75,
+      "medianalder_totalt": 38.4,
+      "medianalder_man": 37.01,
+      "medianalder_kvinnor": 39.79
+    },
+    {
+      "ar": 1993,
+      "medelalder_totalt": 39.4,
+      "medelalder_man": 38.03,
+      "medelalder_kvinnor": 40.74,
+      "medianalder_totalt": 38.4,
+      "medianalder_man": 37.05,
+      "medianalder_kvinnor": 39.79
+    },
+    {
+      "ar": 1994,
+      "medelalder_totalt": 39.42,
+      "medelalder_man": 38.06,
+      "medelalder_kvinnor": 40.76,
+      "medianalder_totalt": 38.42,
+      "medianalder_man": 37.07,
+      "medianalder_kvinnor": 39.79
+    },
+    {
+      "ar": 1995,
+      "medelalder_totalt": 39.55,
+      "medelalder_man": 38.18,
+      "medelalder_kvinnor": 40.88,
+      "medianalder_totalt": 38.58,
+      "medianalder_man": 37.23,
+      "medianalder_kvinnor": 39.94
+    },
+    {
+      "ar": 1996,
+      "medelalder_totalt": 39.71,
+      "medelalder_man": 38.35,
+      "medelalder_kvinnor": 41.04,
+      "medianalder_totalt": 38.76,
+      "medianalder_man": 37.44,
+      "medianalder_kvinnor": 40.15
+    },
+    {
+      "ar": 1997,
+      "medelalder_totalt": 39.88,
+      "medelalder_man": 38.52,
+      "medelalder_kvinnor": 41.2,
+      "medianalder_totalt": 38.94,
+      "medianalder_man": 37.62,
+      "medianalder_kvinnor": 40.36
+    },
+    {
+      "ar": 1998,
+      "medelalder_totalt": 40.04,
+      "medelalder_man": 38.7,
+      "medelalder_kvinnor": 41.36,
+      "medianalder_totalt": 39.13,
+      "medianalder_man": 37.79,
+      "medianalder_kvinnor": 40.54
+    },
+    {
+      "ar": 1999,
+      "medelalder_totalt": 40.2,
+      "medelalder_man": 38.87,
+      "medelalder_kvinnor": 41.5,
+      "medianalder_totalt": 39.3,
+      "medianalder_man": 37.97,
+      "medianalder_kvinnor": 40.67
+    },
+    {
+      "ar": 2000,
+      "medelalder_totalt": 40.34,
+      "medelalder_man": 39.04,
+      "medelalder_kvinnor": 41.62,
+      "medianalder_totalt": 39.46,
+      "medianalder_man": 38.19,
+      "medianalder_kvinnor": 40.78
+    },
+    {
+      "ar": 2001,
+      "medelalder_totalt": 40.47,
+      "medelalder_man": 39.19,
+      "medelalder_kvinnor": 41.73,
+      "medianalder_totalt": 39.6,
+      "medianalder_man": 38.41,
+      "medianalder_kvinnor": 40.87
+    },
+    {
+      "ar": 2002,
+      "medelalder_totalt": 40.57,
+      "medelalder_man": 39.32,
+      "medelalder_kvinnor": 41.8,
+      "medianalder_totalt": 39.73,
+      "medianalder_man": 38.63,
+      "medianalder_kvinnor": 40.95
+    },
+    {
+      "ar": 2003,
+      "medelalder_totalt": 40.67,
+      "medelalder_man": 39.44,
+      "medelalder_kvinnor": 41.88,
+      "medianalder_totalt": 39.88,
+      "medianalder_man": 38.85,
+      "medianalder_kvinnor": 41.05
+    },
+    {
+      "ar": 2004,
+      "medelalder_totalt": 40.78,
+      "medelalder_man": 39.57,
+      "medelalder_kvinnor": 41.97,
+      "medianalder_totalt": 40.12,
+      "medianalder_man": 39.11,
+      "medianalder_kvinnor": 41.21
+    },
+    {
+      "ar": 2005,
+      "medelalder_totalt": 40.88,
+      "medelalder_man": 39.69,
+      "medelalder_kvinnor": 42.05,
+      "medianalder_totalt": 40.36,
+      "medianalder_man": 39.35,
+      "medianalder_kvinnor": 41.39
+    },
+    {
+      "ar": 2006,
+      "medelalder_totalt": 40.92,
+      "medelalder_man": 39.76,
+      "medelalder_kvinnor": 42.07,
+      "medianalder_totalt": 40.5,
+      "medianalder_man": 39.52,
+      "medianalder_kvinnor": 41.55
+    },
+    {
+      "ar": 2007,
+      "medelalder_totalt": 40.96,
+      "medelalder_man": 39.82,
+      "medelalder_kvinnor": 42.09,
+      "medianalder_totalt": 40.63,
+      "medianalder_man": 39.63,
+      "medianalder_kvinnor": 41.65
+    },
+    {
+      "ar": 2008,
+      "medelalder_totalt": 41,
+      "medelalder_man": 39.88,
+      "medelalder_kvinnor": 42.1,
+      "medianalder_totalt": 40.71,
+      "medianalder_man": 39.69,
+      "medianalder_kvinnor": 41.74
+    },
+    {
+      "ar": 2009,
+      "medelalder_totalt": 41.03,
+      "medelalder_man": 39.94,
+      "medelalder_kvinnor": 42.11,
+      "medianalder_totalt": 40.75,
+      "medianalder_man": 39.7,
+      "medianalder_kvinnor": 41.8
+    },
+    {
+      "ar": 2010,
+      "medelalder_totalt": 41.06,
+      "medelalder_man": 39.99,
+      "medelalder_kvinnor": 42.12,
+      "medianalder_totalt": 40.76,
+      "medianalder_man": 39.73,
+      "medianalder_kvinnor": 41.84
+    },
+    {
+      "ar": 2011,
+      "medelalder_totalt": 41.13,
+      "medelalder_man": 40.09,
+      "medelalder_kvinnor": 42.16,
+      "medianalder_totalt": 40.84,
+      "medianalder_man": 39.83,
+      "medianalder_kvinnor": 41.88
+    },
+    {
+      "ar": 2012,
+      "medelalder_totalt": 41.18,
+      "medelalder_man": 40.16,
+      "medelalder_kvinnor": 42.18,
+      "medianalder_totalt": 40.91,
+      "medianalder_man": 39.92,
+      "medianalder_kvinnor": 41.91
+    },
+    {
+      "ar": 2013,
+      "medelalder_totalt": 41.2,
+      "medelalder_man": 40.22,
+      "medelalder_kvinnor": 42.19,
+      "medianalder_totalt": 40.94,
+      "medianalder_man": 39.96,
+      "medianalder_kvinnor": 41.94
+    },
+    {
+      "ar": 2014,
+      "medelalder_totalt": 41.23,
+      "medelalder_man": 40.26,
+      "medelalder_kvinnor": 42.2,
+      "medianalder_totalt": 40.94,
+      "medianalder_man": 39.98,
+      "medianalder_kvinnor": 41.95
+    },
+    {
+      "ar": 2015,
+      "medelalder_totalt": 41.24,
+      "medelalder_man": 40.29,
+      "medelalder_kvinnor": 42.2,
+      "medianalder_totalt": 40.95,
+      "medianalder_man": 39.93,
+      "medianalder_kvinnor": 41.95
+    },
+    {
+      "ar": 2016,
+      "medelalder_totalt": 41.2,
+      "medelalder_man": 40.26,
+      "medelalder_kvinnor": 42.16,
+      "medianalder_totalt": 40.8,
+      "medianalder_man": 39.74,
+      "medianalder_kvinnor": 41.88
+    },
+    {
+      "ar": 2017,
+      "medelalder_totalt": 41.2,
+      "medelalder_man": 40.27,
+      "medelalder_kvinnor": 42.14,
+      "medianalder_totalt": 40.67,
+      "medianalder_man": 39.6,
+      "medianalder_kvinnor": 41.77
+    },
+    {
+      "ar": 2018,
+      "medelalder_totalt": 41.23,
+      "medelalder_man": 40.32,
+      "medelalder_kvinnor": 42.15,
+      "medianalder_totalt": 40.57,
+      "medianalder_man": 39.52,
+      "medianalder_kvinnor": 41.68
+    },
+    {
+      "ar": 2019,
+      "medelalder_totalt": 41.31,
+      "medelalder_man": 40.41,
+      "medelalder_kvinnor": 42.22,
+      "medianalder_totalt": 40.55,
+      "medianalder_man": 39.53,
+      "medianalder_kvinnor": 41.65
+    },
+    {
+      "ar": 2020,
+      "medelalder_totalt": 41.43,
+      "medelalder_man": 40.55,
+      "medelalder_kvinnor": 42.33,
+      "medianalder_totalt": 40.64,
+      "medianalder_man": 39.62,
+      "medianalder_kvinnor": 41.69
+    },
+    {
+      "ar": 2021,
+      "medelalder_totalt": 41.56,
+      "medelalder_man": 40.69,
+      "medelalder_kvinnor": 42.44,
+      "medianalder_totalt": 40.71,
+      "medianalder_man": 39.7,
+      "medianalder_kvinnor": 41.75
+    },
+    {
+      "ar": 2022,
+      "medelalder_totalt": 41.72,
+      "medelalder_man": 40.87,
+      "medelalder_kvinnor": 42.58,
+      "medianalder_totalt": 40.79,
+      "medianalder_man": 39.81,
+      "medianalder_kvinnor": 41.82
+    },
+    {
+      "ar": 2023,
+      "medelalder_totalt": 41.94,
+      "medelalder_man": 41.11,
+      "medelalder_kvinnor": 42.78,
+      "medianalder_totalt": 40.99,
+      "medianalder_man": 40.04,
+      "medianalder_kvinnor": 41.99
+    },
+    {
+      "ar": 2024,
+      "medelalder_totalt": 42.18,
+      "medelalder_man": 41.36,
+      "medelalder_kvinnor": 43,
+      "medianalder_totalt": 41.23,
+      "medianalder_man": 40.31,
+      "medianalder_kvinnor": 42.2
+    },
+    {
+      "ar": 2025,
+      "medelalder_totalt": 42.42,
+      "medelalder_man": 41.63,
+      "medelalder_kvinnor": 43.23,
+      "medianalder_totalt": 41.48,
+      "medianalder_man": 40.61,
+      "medianalder_kvinnor": 42.41
+    }
+  ],
+  "meta": {
+    "title": "Befolkningens medelålder och medianålder i Sverige 1968–2025 - Free Download",
+    "description": "Sveriges befolknings medelålder och medianålder per år 1968–2025, totalt och uppdelat på män och kvinnor, enligt SCB:s befolkningsstatistik. Contains 58 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Befolkningens medelålder och medianålder i Sverige 1968–2025 | ListBase",
+    "seo_description": "Download Befolkningens medelålder och medianålder i Sverige 1968–2025 — 58 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 58 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__BE__BE0101__BE0101B/BefolkMedianAlder/"
+    ]
+  }
+}
