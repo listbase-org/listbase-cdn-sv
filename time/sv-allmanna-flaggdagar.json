@@ -1,0 +1,160 @@
+{
+  "id": "sv-allmanna-flaggdagar",
+  "name": "Allmänna flaggdagar i Sverige",
+  "title": "Allmänna flaggdagar i Sverige",
+  "description": "De allmänna flaggdagarna i Sverige enligt förordningen om allmänna flaggdagar: datum eller regel för datum, tillfälle och förklaring, inklusive kungliga namns- och födelsedagar och valdagar.",
+  "category": "time",
+  "source": "https://sv.wikipedia.org/wiki/Flaggdagar_i_Sverige",
+  "source_url": "https://sv.wikipedia.org/wiki/Flaggdagar_i_Sverige",
+  "updated": "2026-12",
+  "record_count": 19,
+  "columns": [
+    {
+      "key": "datum",
+      "label": "Datum",
+      "type": "string"
+    },
+    {
+      "key": "tillfalle",
+      "label": "Tillfalle",
+      "type": "string"
+    },
+    {
+      "key": "datumtyp",
+      "label": "Datumtyp",
+      "type": "string"
+    },
+    {
+      "key": "forklaring",
+      "label": "Forklaring",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "datum": "1 januari",
+      "tillfalle": "Nyårsdagen",
+      "datumtyp": "fast datum",
+      "forklaring": ""
+    },
+    {
+      "datum": "28 januari",
+      "tillfalle": "Konung Carl XVI Gustafs namnsdag",
+      "datumtyp": "fast datum",
+      "forklaring": ""
+    },
+    {
+      "datum": "12 mars",
+      "tillfalle": "Kronprinsessan Victorias namnsdag",
+      "datumtyp": "fast datum",
+      "forklaring": ""
+    },
+    {
+      "datum": "söndagen 22 mars – 25 april",
+      "tillfalle": "Påskdagen",
+      "datumtyp": "rörligt datum",
+      "forklaring": "Jesu uppståndelse."
+    },
+    {
+      "datum": "30 april",
+      "tillfalle": "Konung Carl XVI Gustafs födelsedag",
+      "datumtyp": "fast datum",
+      "forklaring": ""
+    },
+    {
+      "datum": "1 maj",
+      "tillfalle": "Första maj",
+      "datumtyp": "fast datum",
+      "forklaring": "Arbetarrörelsens internationella högtidsdag."
+    },
+    {
+      "datum": "femtionde dagen och samtidigt sjunde söndagen från påsk 10 maj – 13 juni",
+      "tillfalle": "Pingstdagen",
+      "datumtyp": "rörligt datum",
+      "forklaring": "Den Helige Andes utgjutande."
+    },
+    {
+      "datum": "29 maj",
+      "tillfalle": "Veterandagen",
+      "datumtyp": "fast datum",
+      "forklaring": "Minne av grundandet av Förenta nationernas organisation för övervakning av vapenvila."
+    },
+    {
+      "datum": "6 juni",
+      "tillfalle": "Nationaldagen och svenska flaggans dag",
+      "datumtyp": "fast datum",
+      "forklaring": ""
+    },
+    {
+      "datum": "normalt söndagen i första hela juniveckan vart femte år",
+      "tillfalle": "Val till Europaparlamentet",
+      "datumtyp": "rörligt datum",
+      "forklaring": "EU:s medlemsstater får välja någon av dagarna torsdag till söndag i veckan, Sverige röstar traditionellt på söndagar. Minst ett år innan valperiodens utgång kan tidpunkten ändras, men inte tidigareläggas mer än två månader eller senareläggas mer än en månad."
+    },
+    {
+      "datum": "lördagen 20 – 26 juni",
+      "tillfalle": "Midsommardagen",
+      "datumtyp": "rörligt datum",
+      "forklaring": ""
+    },
+    {
+      "datum": "14 juli",
+      "tillfalle": "Kronprinsessan Victorias födelsedag",
+      "datumtyp": "fast datum",
+      "forklaring": ""
+    },
+    {
+      "datum": "8 augusti",
+      "tillfalle": "Drottning Silvias namnsdag",
+      "datumtyp": "fast datum",
+      "forklaring": ""
+    },
+    {
+      "datum": "normalt andra söndagen i september vart fjärde år, samt vid extraval",
+      "tillfalle": "Kommunal-, region- och riksdagsval",
+      "datumtyp": "rörligt datum",
+      "forklaring": ""
+    },
+    {
+      "datum": "24 oktober",
+      "tillfalle": "FN-dagen",
+      "datumtyp": "fast datum",
+      "forklaring": "Minne av Förenta nationernas stadgas ikraftträdande."
+    },
+    {
+      "datum": "6 november",
+      "tillfalle": "Gustav Adolfsdagen",
+      "datumtyp": "fast datum",
+      "forklaring": "Minne av konungen Gustav II Adolf."
+    },
+    {
+      "datum": "10 december",
+      "tillfalle": "Nobeldagen",
+      "datumtyp": "fast datum",
+      "forklaring": "Minne av Alfred Nobel."
+    },
+    {
+      "datum": "23 december",
+      "tillfalle": "Drottning Silvias födelsedag",
+      "datumtyp": "fast datum",
+      "forklaring": ""
+    },
+    {
+      "datum": "25 december",
+      "tillfalle": "Juldagen",
+      "datumtyp": "fast datum",
+      "forklaring": "Jesu födelse."
+    }
+  ],
+  "meta": {
+    "title": "Allmänna flaggdagar i Sverige - Free Download",
+    "description": "De allmänna flaggdagarna i Sverige enligt förordningen om allmänna flaggdagar: datum eller regel för datum, tillfälle och förklaring, inklusive kungliga namns- och födelsedagar och valdagar. Contains 19 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Allmänna flaggdagar i Sverige | ListBase",
+    "seo_description": "Download Allmänna flaggdagar i Sverige — 19 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 19 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sv.wikipedia.org/wiki/Flaggdagar_i_Sverige"
+    ]
+  }
+}

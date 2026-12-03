@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-02T02:27:18.711Z",
-  "total_datasets": 595,
-  "total_records": 2283799,
+  "generated": "2026-12-03T02:24:00.319Z",
+  "total_datasets": 596,
+  "total_records": 2283818,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "tourism",
@@ -14222,6 +14222,31 @@
         "xlsx": {
           "name": "sv-tidszoner-pacific_SV.xlsx",
           "size": 7236
+        }
+      }
+    },
+    {
+      "id": "sv-allmanna-flaggdagar",
+      "name": "Allmänna flaggdagar i Sverige",
+      "category": "time",
+      "record_count": 19,
+      "columns": [
+        "datum",
+        "tillfalle",
+        "datumtyp",
+        "forklaring"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Flaggdagar_i_Sverige",
+      "updated": "2026-12",
+      "size": 5161,
+      "files": {
+        "csv": {
+          "name": "sv-allmanna-flaggdagar_SV.csv",
+          "size": 1846
+        },
+        "xlsx": {
+          "name": "sv-allmanna-flaggdagar_SV.xlsx",
+          "size": 7871
         }
       }
     },
