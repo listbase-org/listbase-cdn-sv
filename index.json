@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-03T02:24:09.072Z",
-  "total_datasets": 597,
-  "total_records": 2283876,
+  "generated": "2026-12-04T02:19:00.380Z",
+  "total_datasets": 598,
+  "total_records": 2283908,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "society",
@@ -13169,6 +13169,31 @@
         "xlsx": {
           "name": "sv-fou-utgifter-per-lan_SV.xlsx",
           "size": 17749
+        }
+      }
+    },
+    {
+      "id": "sv-kebnekaise-hojdmatningar",
+      "name": "Höjdmätningar av Kebnekaise",
+      "category": "science",
+      "record_count": 32,
+      "columns": [
+        "ar",
+        "nordtoppen_m_o_h",
+        "sydtoppen_m_o_h",
+        "kommentar"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Lista_över_höjdmätningar_av_Kebnekaise",
+      "updated": "2026-12",
+      "size": 7501,
+      "files": {
+        "csv": {
+          "name": "sv-kebnekaise-hojdmatningar_SV.csv",
+          "size": 2728
+        },
+        "xlsx": {
+          "name": "sv-kebnekaise-hojdmatningar_SV.xlsx",
+          "size": 8260
         }
       }
     },

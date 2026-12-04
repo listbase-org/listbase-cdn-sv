@@ -1,0 +1,238 @@
+{
+  "id": "sv-kebnekaise-hojdmatningar",
+  "name": "Höjdmätningar av Kebnekaise",
+  "title": "Höjdmätningar av Kebnekaise",
+  "description": "Uppmätta höjder för Kebnekaises nord- och sydtopp (meter över havet) från 1880 till idag, som visar hur den glaciärtäckta sydtoppen krympt, med kommentarer om mätmetod och källor.",
+  "category": "science",
+  "source": "https://sv.wikipedia.org/wiki/Lista_över_höjdmätningar_av_Kebnekaise",
+  "source_url": "https://sv.wikipedia.org/wiki/Lista_över_höjdmätningar_av_Kebnekaise",
+  "updated": "2026-12",
+  "record_count": 32,
+  "columns": [
+    {
+      "key": "ar",
+      "label": "Ar",
+      "type": "number"
+    },
+    {
+      "key": "nordtoppen_m_o_h",
+      "label": "Nordtoppen M O H",
+      "type": "string"
+    },
+    {
+      "key": "sydtoppen_m_o_h",
+      "label": "Sydtoppen M O H",
+      "type": "string"
+    },
+    {
+      "key": "kommentar",
+      "label": "Kommentar",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "ar": 1880,
+      "nordtoppen_m_o_h": "",
+      "sydtoppen_m_o_h": "~2 115",
+      "kommentar": "Kartografen Gustaf Wilhelm Bucht, Generalstaben, uppmäter på avstånd höjden av Sydtoppen till cirka 2 135 m ö.h., vilket senare nedjusterats 20 meter till cirka 2115 m ö.h."
+    },
+    {
+      "ar": 1883,
+      "nordtoppen_m_o_h": "",
+      "sydtoppen_m_o_h": "~2 130?",
+      "kommentar": "Charles Rabot, vid första bestigningen av Kebnekaise, uppmäter med barometer höjden till 2130 m ö.h. Kalibreringen av barometern är oklar."
+    },
+    {
+      "ar": 1902,
+      "nordtoppen_m_o_h": "",
+      "sydtoppen_m_o_h": "2 121",
+      "kommentar": "Chefsgeodeten Per Rosén och hans son Karl D.P. Rosén uppmäter höjden 2123 m ö.h., vilket senare nedjusteras 2 meter till 2121 m. ö.h."
+    },
+    {
+      "ar": 1910,
+      "nordtoppen_m_o_h": "glaciär",
+      "sydtoppen_m_o_h": "glaciär",
+      "kommentar": "Många fotografier av Fredrik Enquist visar tydlig toppglaciär över båda Kebnekaisetopparna."
+    },
+    {
+      "ar": 1922,
+      "nordtoppen_m_o_h": "glaciär",
+      "sydtoppen_m_o_h": "2 123",
+      "kommentar": "Höjden 2135 m ö.h. för Nordtoppen angavs i Nordisk Familjebok och har därefter fått spridning, men enligt Per Holmlund och Anna Schytt (2020) är detta en felmätning som olyckligt slunkit ut."
+    },
+    {
+      "ar": 1927,
+      "nordtoppen_m_o_h": "~2 115?",
+      "sydtoppen_m_o_h": "glaciär",
+      "kommentar": "Höjden för Nordtoppen uppskattad till 2115 m ö.h. av H.N. Pallin (1927), vilket Per Holmlund och Anna Schytt (2020) anser vara \"i högsta laget, men ligger kanske inom möjligheternas ram\"."
+    },
+    {
+      "ar": 1947,
+      "nordtoppen_m_o_h": "barmark",
+      "sydtoppen_m_o_h": "2 115",
+      "kommentar": "Sydtoppens höjd uppmätt till 2117 m ö.h. av Valter Schytt, Tarfala forskningsstation, senare nedjusterad 2 meter till 2115 m ö.h. Glaciären på Nordtoppen har nu smält bort."
+    },
+    {
+      "ar": 1960,
+      "nordtoppen_m_o_h": "",
+      "sydtoppen_m_o_h": "2 113",
+      "kommentar": ""
+    },
+    {
+      "ar": 1970,
+      "nordtoppen_m_o_h": "",
+      "sydtoppen_m_o_h": "2 115",
+      "kommentar": ""
+    },
+    {
+      "ar": 1975,
+      "nordtoppen_m_o_h": "",
+      "sydtoppen_m_o_h": "2 116",
+      "kommentar": ""
+    },
+    {
+      "ar": 1980,
+      "nordtoppen_m_o_h": "",
+      "sydtoppen_m_o_h": "2 112",
+      "kommentar": ""
+    },
+    {
+      "ar": 1985,
+      "nordtoppen_m_o_h": "",
+      "sydtoppen_m_o_h": "2 111",
+      "kommentar": ""
+    },
+    {
+      "ar": 1990,
+      "nordtoppen_m_o_h": "",
+      "sydtoppen_m_o_h": "2 114",
+      "kommentar": ""
+    },
+    {
+      "ar": 1995,
+      "nordtoppen_m_o_h": "",
+      "sydtoppen_m_o_h": "2 118",
+      "kommentar": ""
+    },
+    {
+      "ar": 2000,
+      "nordtoppen_m_o_h": "",
+      "sydtoppen_m_o_h": "2 108",
+      "kommentar": ""
+    },
+    {
+      "ar": 2005,
+      "nordtoppen_m_o_h": "",
+      "sydtoppen_m_o_h": "2 104",
+      "kommentar": ""
+    },
+    {
+      "ar": 2010,
+      "nordtoppen_m_o_h": "2 097",
+      "sydtoppen_m_o_h": "2 102",
+      "kommentar": ""
+    },
+    {
+      "ar": 2011,
+      "nordtoppen_m_o_h": "2 097",
+      "sydtoppen_m_o_h": "2 100",
+      "kommentar": ""
+    },
+    {
+      "ar": 2012,
+      "nordtoppen_m_o_h": "2 097",
+      "sydtoppen_m_o_h": "2 102",
+      "kommentar": ""
+    },
+    {
+      "ar": 2013,
+      "nordtoppen_m_o_h": "2 097",
+      "sydtoppen_m_o_h": "2 099",
+      "kommentar": ""
+    },
+    {
+      "ar": 2014,
+      "nordtoppen_m_o_h": "2 096,8",
+      "sydtoppen_m_o_h": "2 097,5",
+      "kommentar": ""
+    },
+    {
+      "ar": 2015,
+      "nordtoppen_m_o_h": "2 096,8",
+      "sydtoppen_m_o_h": "2 097,8",
+      "kommentar": ""
+    },
+    {
+      "ar": 2016,
+      "nordtoppen_m_o_h": "2 096,8",
+      "sydtoppen_m_o_h": "2 097,1",
+      "kommentar": "GPS -mätning av Pia Eriksson och Gunhild Ninis Rosqvist, Tarfala forskningsstation."
+    },
+    {
+      "ar": 2017,
+      "nordtoppen_m_o_h": "2 096,8",
+      "sydtoppen_m_o_h": "2 098,5",
+      "kommentar": "GPS -mätning av Tarfala forskningsstation."
+    },
+    {
+      "ar": 2018,
+      "nordtoppen_m_o_h": "2 096,8",
+      "sydtoppen_m_o_h": "2 096,5",
+      "kommentar": "GPS -mätning av Ninis Rosqvist, Tarfala forskningsstation den 5 augusti 2018. Detta är den första mätningen där Sydtoppen blivit lägre än Nordtoppen."
+    },
+    {
+      "ar": 2019,
+      "nordtoppen_m_o_h": "2 096,8",
+      "sydtoppen_m_o_h": "2 095,6",
+      "kommentar": "GPS -mätning av Tarfala forskningsstation."
+    },
+    {
+      "ar": 2020,
+      "nordtoppen_m_o_h": "2 096,8",
+      "sydtoppen_m_o_h": "2 096,0",
+      "kommentar": "GPS -mätning av Tarfala forskningsstation den 17 september 2020."
+    },
+    {
+      "ar": 2021,
+      "nordtoppen_m_o_h": "2 096,8",
+      "sydtoppen_m_o_h": "2 094,6",
+      "kommentar": "GPS -mätning av Tarfala forskningsstation den 14 augusti 2021."
+    },
+    {
+      "ar": 2022,
+      "nordtoppen_m_o_h": "2 096,8",
+      "sydtoppen_m_o_h": "2 094,6",
+      "kommentar": "GPS -mätning av Tarfala forskningsstation den 9 september 2022."
+    },
+    {
+      "ar": 2023,
+      "nordtoppen_m_o_h": "2 096,8",
+      "sydtoppen_m_o_h": "2 093,2",
+      "kommentar": "GPS -mätning av Tarfala forskningsstation den 11 september 2023."
+    },
+    {
+      "ar": 2024,
+      "nordtoppen_m_o_h": "2 096,8",
+      "sydtoppen_m_o_h": "2 089,9",
+      "kommentar": "GPS -mätning av Tarfala forskningsstation den 15 september 2024."
+    },
+    {
+      "ar": 2025,
+      "nordtoppen_m_o_h": "2 096,8",
+      "sydtoppen_m_o_h": "2 088,4",
+      "kommentar": "Mätning av Tarfala forskningsstation den 10 september 2025."
+    }
+  ],
+  "meta": {
+    "title": "Höjdmätningar av Kebnekaise - Free Download",
+    "description": "Uppmätta höjder för Kebnekaises nord- och sydtopp (meter över havet) från 1880 till idag, som visar hur den glaciärtäckta sydtoppen krympt, med kommentarer om mätmetod och källor. Contains 32 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Höjdmätningar av Kebnekaise | ListBase",
+    "seo_description": "Download Höjdmätningar av Kebnekaise — 32 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 32 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sv.wikipedia.org/wiki/Lista_över_höjdmätningar_av_Kebnekaise"
+    ]
+  }
+}
