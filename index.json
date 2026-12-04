@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-04T02:19:08.818Z",
-  "total_datasets": 599,
-  "total_records": 2284008,
+  "generated": "2026-12-04T02:19:16.965Z",
+  "total_datasets": 600,
+  "total_records": 2284131,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "language",
@@ -5709,6 +5709,32 @@
         "xlsx": {
           "name": "sv-slag-finska-kriget_SV.xlsx",
           "size": 13841
+        }
+      }
+    },
+    {
+      "id": "sv-stora-stadsbrander",
+      "name": "Stora stadsbränder i Sverige",
+      "category": "history",
+      "record_count": 123,
+      "columns": [
+        "ar",
+        "stad",
+        "beskrivning",
+        "se_aven",
+        "arhundrade"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Lista_över_stora_stadsbränder_i_Sverige",
+      "updated": "2026-12",
+      "size": 21002,
+      "files": {
+        "csv": {
+          "name": "sv-stora-stadsbrander_SV.csv",
+          "size": 7101
+        },
+        "xlsx": {
+          "name": "sv-stora-stadsbrander_SV.xlsx",
+          "size": 11142
         }
       }
     },

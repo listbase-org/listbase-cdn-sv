@@ -1,0 +1,912 @@
+{
+  "id": "sv-stora-stadsbrander",
+  "name": "Stora stadsbränder i Sverige",
+  "title": "Stora stadsbränder i Sverige",
+  "description": "Kronologisk lista över stora stadsbränder i Sverige från 1300-talet till 1900-talet med år, stad och omfattning (t.ex. antal förstörda byggnader eller fastigheter).",
+  "category": "history",
+  "source": "https://sv.wikipedia.org/wiki/Lista_över_stora_stadsbränder_i_Sverige",
+  "source_url": "https://sv.wikipedia.org/wiki/Lista_över_stora_stadsbränder_i_Sverige",
+  "updated": "2026-12",
+  "record_count": 123,
+  "columns": [
+    {
+      "key": "ar",
+      "label": "Ar",
+      "type": "number"
+    },
+    {
+      "key": "stad",
+      "label": "Stad",
+      "type": "string"
+    },
+    {
+      "key": "beskrivning",
+      "label": "Beskrivning",
+      "type": "string"
+    },
+    {
+      "key": "se_aven",
+      "label": "Se Aven",
+      "type": "string"
+    },
+    {
+      "key": "arhundrade",
+      "label": "Arhundrade",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "ar": 1369,
+      "stad": "Örebro",
+      "beskrivning": "",
+      "se_aven": "Örebro stadsbränder",
+      "arhundrade": "1300-talet"
+    },
+    {
+      "ar": 1380,
+      "stad": "Örebro",
+      "beskrivning": "",
+      "se_aven": "Örebro stadsbränder",
+      "arhundrade": "1300-talet"
+    },
+    {
+      "ar": 1380,
+      "stad": "Västerås",
+      "beskrivning": "första större branden i Västerås",
+      "se_aven": "",
+      "arhundrade": "1300-talet"
+    },
+    {
+      "ar": 1390,
+      "stad": "Västerås",
+      "beskrivning": "anlagd av tyska styrkor",
+      "se_aven": "",
+      "arhundrade": "1300-talet"
+    },
+    {
+      "ar": 1423,
+      "stad": "Vadstena",
+      "beskrivning": "",
+      "se_aven": "",
+      "arhundrade": "1400-talet"
+    },
+    {
+      "ar": 1521,
+      "stad": "Västerås",
+      "beskrivning": "danska trupper bränner staden, inklusive domkyrkan",
+      "se_aven": "",
+      "arhundrade": "1500-talet"
+    },
+    {
+      "ar": 1543,
+      "stad": "Uppsala",
+      "beskrivning": "stora delar av stadens östra sida brinner.",
+      "se_aven": "",
+      "arhundrade": "1500-talet"
+    },
+    {
+      "ar": 1569,
+      "stad": "Örebro",
+      "beskrivning": "24 gårdar - södra delen av staden",
+      "se_aven": "Örebro stadsbränder",
+      "arhundrade": "1500-talet"
+    },
+    {
+      "ar": 1569,
+      "stad": "Västerås",
+      "beskrivning": "nästan hela staden",
+      "se_aven": "",
+      "arhundrade": "1500-talet"
+    },
+    {
+      "ar": 1572,
+      "stad": "Enköping (del av staden).",
+      "beskrivning": "",
+      "se_aven": "",
+      "arhundrade": "1500-talet"
+    },
+    {
+      "ar": 1625,
+      "stad": "Stockholm",
+      "beskrivning": "",
+      "se_aven": "Stora branden 1625",
+      "arhundrade": "1600-talet"
+    },
+    {
+      "ar": 1630,
+      "stad": "Södertälje",
+      "beskrivning": "mer än halva staden, år 1648 var fortfarande 1/4 av tomterna öde",
+      "se_aven": "",
+      "arhundrade": "1600-talet"
+    },
+    {
+      "ar": 1650,
+      "stad": "Södertälje så mycket hade förstörts att stadens varande var satt ifråga",
+      "beskrivning": "",
+      "se_aven": "",
+      "arhundrade": "1600-talet"
+    },
+    {
+      "ar": 1668,
+      "stad": "Västerås",
+      "beskrivning": "nästan hela staden",
+      "se_aven": "",
+      "arhundrade": "1600-talet"
+    },
+    {
+      "ar": 1681,
+      "stad": "Borås",
+      "beskrivning": "",
+      "se_aven": "",
+      "arhundrade": "1600-talet"
+    },
+    {
+      "ar": 1697,
+      "stad": "Stockholm",
+      "beskrivning": "",
+      "se_aven": "Slottsbranden 1697",
+      "arhundrade": "1600-talet"
+    },
+    {
+      "ar": 1700,
+      "stad": "Linköping",
+      "beskrivning": "",
+      "se_aven": "Linköpings brand 1700",
+      "arhundrade": "1700-talet"
+    },
+    {
+      "ar": 1702,
+      "stad": "Uppsala",
+      "beskrivning": "",
+      "se_aven": "Stadsbranden i Uppsala 1702",
+      "arhundrade": "1700-talet"
+    },
+    {
+      "ar": 1714,
+      "stad": "Västerås",
+      "beskrivning": "startade i ett boktryckeri, nästan hela staden",
+      "se_aven": "",
+      "arhundrade": "1700-talet"
+    },
+    {
+      "ar": 1719,
+      "stad": "Skara",
+      "beskrivning": "",
+      "se_aven": "",
+      "arhundrade": "1700-talet"
+    },
+    {
+      "ar": 1719,
+      "stad": "Norrköping (rysshärjningar 30 juli",
+      "beskrivning": "",
+      "se_aven": "Norrköpings historia), Södertälje, rysshärjningarna, stadens förluster vilka uppgick till över 100.000 riksdaler silvermynt",
+      "arhundrade": "1700-talet"
+    },
+    {
+      "ar": 1721,
+      "stad": "Göteborg (15 april",
+      "beskrivning": "",
+      "se_aven": "Göteborgs historia)",
+      "arhundrade": "1700-talet"
+    },
+    {
+      "ar": 1721,
+      "stad": "Hudiksvall",
+      "beskrivning": "Härnösand, Piteå, Sundsvall, Söderhamn och Umeå (rysshärjningarna maj-juni)",
+      "se_aven": "",
+      "arhundrade": "1700-talet"
+    },
+    {
+      "ar": 1727,
+      "stad": "Borås",
+      "beskrivning": "",
+      "se_aven": "",
+      "arhundrade": "1700-talet"
+    },
+    {
+      "ar": 1731,
+      "stad": "Nora",
+      "beskrivning": "nästan hela staden",
+      "se_aven": "",
+      "arhundrade": "1700-talet"
+    },
+    {
+      "ar": 1736,
+      "stad": "Sala",
+      "beskrivning": "nästan hela staden",
+      "se_aven": "",
+      "arhundrade": "1700-talet"
+    },
+    {
+      "ar": 1742,
+      "stad": "Båstad",
+      "beskrivning": "",
+      "se_aven": "",
+      "arhundrade": "1700-talet"
+    },
+    {
+      "ar": 1754,
+      "stad": "Hedemora",
+      "beskrivning": "",
+      "se_aven": "",
+      "arhundrade": "1700-talet"
+    },
+    {
+      "ar": 1759,
+      "stad": "Skövde",
+      "beskrivning": "55 gårdar mm",
+      "se_aven": "",
+      "arhundrade": "1700-talet"
+    },
+    {
+      "ar": 1759,
+      "stad": "Stockholm",
+      "beskrivning": "300 gårdar",
+      "se_aven": "",
+      "arhundrade": "1700-talet"
+    },
+    {
+      "ar": 1761,
+      "stad": "Falun",
+      "beskrivning": "1000 hus - 2/3 av staden",
+      "se_aven": "",
+      "arhundrade": "1700-talet"
+    },
+    {
+      "ar": 1765,
+      "stad": "Kalmar",
+      "beskrivning": "",
+      "se_aven": "",
+      "arhundrade": "1700-talet"
+    },
+    {
+      "ar": 1766,
+      "stad": "Uppsala",
+      "beskrivning": "ett 100-tal byggnader",
+      "se_aven": "",
+      "arhundrade": "1700-talet"
+    },
+    {
+      "ar": 1767,
+      "stad": "Varberg",
+      "beskrivning": "",
+      "se_aven": "",
+      "arhundrade": "1700-talet"
+    },
+    {
+      "ar": 1771,
+      "stad": "Mjölby",
+      "beskrivning": "",
+      "se_aven": "",
+      "arhundrade": "1700-talet"
+    },
+    {
+      "ar": 1775,
+      "stad": "Stockholm",
+      "beskrivning": "50 byggnader",
+      "se_aven": "",
+      "arhundrade": "1700-talet"
+    },
+    {
+      "ar": 1775,
+      "stad": "Ängelholm",
+      "beskrivning": "hela staden",
+      "se_aven": "",
+      "arhundrade": "1700-talet"
+    },
+    {
+      "ar": 1775,
+      "stad": "Filipstad",
+      "beskrivning": "30 gårdar",
+      "se_aven": "",
+      "arhundrade": "1700-talet"
+    },
+    {
+      "ar": 1776,
+      "stad": "Askersund",
+      "beskrivning": "nästan hela staden",
+      "se_aven": "",
+      "arhundrade": "1700-talet"
+    },
+    {
+      "ar": 1776,
+      "stad": "Gävle",
+      "beskrivning": "",
+      "se_aven": "",
+      "arhundrade": "1700-talet"
+    },
+    {
+      "ar": 1777,
+      "stad": "Kristinehamn",
+      "beskrivning": "hela staden",
+      "se_aven": "",
+      "arhundrade": "1700-talet"
+    },
+    {
+      "ar": 1777,
+      "stad": "Åmål",
+      "beskrivning": "33 tomter - 1/3 av staden",
+      "se_aven": "",
+      "arhundrade": "1700-talet"
+    },
+    {
+      "ar": 1783,
+      "stad": "Laholm",
+      "beskrivning": "70 gårdar",
+      "se_aven": "",
+      "arhundrade": "1700-talet"
+    },
+    {
+      "ar": 1785,
+      "stad": "Jönköping",
+      "beskrivning": "",
+      "se_aven": "",
+      "arhundrade": "1700-talet"
+    },
+    {
+      "ar": 1790,
+      "stad": "Karlskrona",
+      "beskrivning": "",
+      "se_aven": "",
+      "arhundrade": "1700-talet"
+    },
+    {
+      "ar": 1792,
+      "stad": "Göteborg",
+      "beskrivning": "110 byggnader",
+      "se_aven": "",
+      "arhundrade": "1700-talet"
+    },
+    {
+      "ar": 1793,
+      "stad": "Göteborg",
+      "beskrivning": "större delen av Kvarnberget",
+      "se_aven": "",
+      "arhundrade": "1700-talet"
+    },
+    {
+      "ar": 1794,
+      "stad": "Göteborg",
+      "beskrivning": "84 byggnader",
+      "se_aven": "",
+      "arhundrade": "1700-talet"
+    },
+    {
+      "ar": 1798,
+      "stad": "Torshälla stad",
+      "beskrivning": "",
+      "se_aven": "",
+      "arhundrade": "1700-talet"
+    },
+    {
+      "ar": 1799,
+      "stad": "Enköping",
+      "beskrivning": "nästan hela staden",
+      "se_aven": "",
+      "arhundrade": "1700-talet"
+    },
+    {
+      "ar": 1799,
+      "stad": "Växjö",
+      "beskrivning": "2/3 av staden",
+      "se_aven": "",
+      "arhundrade": "1700-talet"
+    },
+    {
+      "ar": 1800,
+      "stad": "Kalmar (halva staden)",
+      "beskrivning": "Södertälje ca 30 gårdar",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1802,
+      "stad": "Ängelholm",
+      "beskrivning": "180 byggnader",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1802,
+      "stad": "Stockholm",
+      "beskrivning": "",
+      "se_aven": "Riddarholmsbranden 1802",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1803,
+      "stad": "Sundsvall",
+      "beskrivning": "nästan hela staden",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1804,
+      "stad": "Göteborg",
+      "beskrivning": "218 byggnader",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1804,
+      "stad": "Kristinehamn",
+      "beskrivning": "halva staden",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1806,
+      "stad": "Uddevalla",
+      "beskrivning": "hela staden",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1809,
+      "stad": "Åmål",
+      "beskrivning": "20 bostadshus + ett större antal uthus och lador",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1809,
+      "stad": "Uppsala",
+      "beskrivning": "flera kvarter",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1811,
+      "stad": "Laholm",
+      "beskrivning": "nästan halva staden",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1813,
+      "stad": "Göteborg",
+      "beskrivning": "96 byggnader",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1821,
+      "stad": "Vimmerby",
+      "beskrivning": "större delen av staden",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1822,
+      "stad": "Norrköping",
+      "beskrivning": "358 gårdar",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1822,
+      "stad": "Stockholm",
+      "beskrivning": "större delen av Basieholmen och Skeppsholmen",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1822,
+      "stad": "Borås",
+      "beskrivning": "200 byggnader",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1826,
+      "stad": "Norrköping",
+      "beskrivning": "",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1827,
+      "stad": "Borås",
+      "beskrivning": "",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1834,
+      "stad": "Vänersborg",
+      "beskrivning": "187 fastigheter",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1835,
+      "stad": "Söderhamn",
+      "beskrivning": "minst 50 byggnader",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1838,
+      "stad": "Växjö",
+      "beskrivning": "60 fastigheter",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1843,
+      "stad": "Örebro (24 gårdar - norra delen av staden) -",
+      "beskrivning": "",
+      "se_aven": "Örebro stadsbränder",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1843,
+      "stad": "Växjö",
+      "beskrivning": "88 fastigheter",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1845,
+      "stad": "Halmstad",
+      "beskrivning": "16 fastigheter",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1846,
+      "stad": "Åmål",
+      "beskrivning": "38 fastigheter",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1846,
+      "stad": "Kungsbacka",
+      "beskrivning": "49 fastigheter",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1847,
+      "stad": "Falun",
+      "beskrivning": "",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1847,
+      "stad": "Kristianstad",
+      "beskrivning": "36 fastigheter",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1849,
+      "stad": "Hedemora",
+      "beskrivning": "25 fastigheter",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1849,
+      "stad": "Lidköping",
+      "beskrivning": "43 fastigheter",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1853,
+      "stad": "Jönköping",
+      "beskrivning": "",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1854,
+      "stad": "Jönköping",
+      "beskrivning": "flera kvarter",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1854,
+      "stad": "Örebro (62 gårdar - centrala delen av staden) -",
+      "beskrivning": "",
+      "se_aven": "Örebro stadsbränder",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1856,
+      "stad": "Eksjö",
+      "beskrivning": "minst 50 gårdar",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1858,
+      "stad": "Torekov",
+      "beskrivning": "minst 18 gårdar",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1859,
+      "stad": "Uddevalla",
+      "beskrivning": "26 fastigheter",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1860,
+      "stad": "Söderhamn",
+      "beskrivning": "",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1862,
+      "stad": "Göteborg",
+      "beskrivning": "Majorna (33 fastigheter)",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1863,
+      "stad": "Varberg",
+      "beskrivning": "91 fastigheter",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1864,
+      "stad": "Ronneby",
+      "beskrivning": "145 fastigheter",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1865,
+      "stad": "Karlstad",
+      "beskrivning": "hela staden",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1869,
+      "stad": "Lindesberg",
+      "beskrivning": "27 gårdar",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1869,
+      "stad": "Gävle",
+      "beskrivning": "ca 700 byggnader",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1870,
+      "stad": "Båstad",
+      "beskrivning": "60 fastigheter",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1871,
+      "stad": "Skänninge",
+      "beskrivning": "",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1871,
+      "stad": "Strängnäs",
+      "beskrivning": "80 fastigheter",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1871,
+      "stad": "Uddevalla",
+      "beskrivning": "28 fastigheter",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1874,
+      "stad": "Skanör",
+      "beskrivning": "",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1876,
+      "stad": "Söderhamn",
+      "beskrivning": "177 gårdar",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1877,
+      "stad": "Sundsvall",
+      "beskrivning": "23 fastigheter",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1878,
+      "stad": "Hudiksvall",
+      "beskrivning": "35 fastigheter",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1880,
+      "stad": "Sala",
+      "beskrivning": "45 fastigheter",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1881,
+      "stad": "Södertälje två stora gårdar ödelagda och S:ta Ragnhilds kyrka svårt skadad",
+      "beskrivning": "",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1885,
+      "stad": "Skanör",
+      "beskrivning": "",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1887,
+      "stad": "Luleå",
+      "beskrivning": "75 fastigheter), Södertälje (9 gårdar",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1888,
+      "stad": "Umeå",
+      "beskrivning": "3/4 av staden",
+      "se_aven": "Stadsbranden i Umeå",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1888,
+      "stad": "Sundsvall",
+      "beskrivning": "ca 400 fastigheter",
+      "se_aven": "Sundsvallsbranden",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1888,
+      "stad": "Lilla Edet",
+      "beskrivning": "",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1889,
+      "stad": "Köping",
+      "beskrivning": "49 fastigheter",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1893,
+      "stad": "Kristinehamn",
+      "beskrivning": "ca 200 byggnader",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1894,
+      "stad": "Lindesberg",
+      "beskrivning": "27 fastigheter",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1895,
+      "stad": "Mariestad",
+      "beskrivning": "34 fastigheter",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1897,
+      "stad": "Sävsjö",
+      "beskrivning": "ett stort antal byggnader",
+      "se_aven": "",
+      "arhundrade": "1800-talet"
+    },
+    {
+      "ar": 1901,
+      "stad": "Åmål",
+      "beskrivning": "59 gårdar",
+      "se_aven": "",
+      "arhundrade": "1900-talet"
+    },
+    {
+      "ar": 1906,
+      "stad": "Stockholm",
+      "beskrivning": "tre kvarter",
+      "se_aven": "",
+      "arhundrade": "1900-talet"
+    },
+    {
+      "ar": 1908,
+      "stad": "Karlstad",
+      "beskrivning": "39 byggnader",
+      "se_aven": "",
+      "arhundrade": "1900-talet"
+    },
+    {
+      "ar": 1910,
+      "stad": "Falsterbo",
+      "beskrivning": "14 byggnader",
+      "se_aven": "",
+      "arhundrade": "1900-talet"
+    },
+    {
+      "ar": 1911,
+      "stad": "Lycksele",
+      "beskrivning": "23 byggnader",
+      "se_aven": "",
+      "arhundrade": "1900-talet"
+    },
+    {
+      "ar": 1912,
+      "stad": "Norrtälje",
+      "beskrivning": "stort antal byggnader",
+      "se_aven": "",
+      "arhundrade": "1900-talet"
+    },
+    {
+      "ar": 1913,
+      "stad": "Piteå",
+      "beskrivning": "Öjebyn (36 byggnader)",
+      "se_aven": "",
+      "arhundrade": "1900-talet"
+    },
+    {
+      "ar": 1918,
+      "stad": "Ängelholm",
+      "beskrivning": "Mardals by (25 byggnader)",
+      "se_aven": "",
+      "arhundrade": "1900-talet"
+    },
+    {
+      "ar": 1920,
+      "stad": "Strömstad",
+      "beskrivning": "35 fastigheter",
+      "se_aven": "",
+      "arhundrade": "1900-talet"
+    },
+    {
+      "ar": 1953,
+      "stad": "Ljungby",
+      "beskrivning": "20 fastigheter; varav 28 bostadslägenheter, 24 affärslägenheter, 12 verkstäder, och 9 lager",
+      "se_aven": "",
+      "arhundrade": "1900-talet"
+    }
+  ],
+  "meta": {
+    "title": "Stora stadsbränder i Sverige - Free Download",
+    "description": "Kronologisk lista över stora stadsbränder i Sverige från 1300-talet till 1900-talet med år, stad och omfattning (t.ex. antal förstörda byggnader eller fastigheter). Contains 123 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Stora stadsbränder i Sverige | ListBase",
+    "seo_description": "Download Stora stadsbränder i Sverige — 123 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 123 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sv.wikipedia.org/wiki/Lista_över_stora_stadsbränder_i_Sverige"
+    ]
+  }
+}
