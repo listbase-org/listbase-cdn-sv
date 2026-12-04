@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-04T02:19:00.380Z",
-  "total_datasets": 598,
-  "total_records": 2283908,
+  "generated": "2026-12-04T02:19:08.818Z",
+  "total_datasets": 599,
+  "total_records": 2284008,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "economy",
@@ -512,6 +512,34 @@
         "xlsx": {
           "name": "sv-kulturministrar_SV.xlsx",
           "size": 7779
+        }
+      }
+    },
+    {
+      "id": "sv-kungshogar",
+      "name": "Kungshögar och storhögar i Sverige",
+      "category": "culture",
+      "record_count": 100,
+      "columns": [
+        "hog",
+        "landskap",
+        "diameter",
+        "fornlamning",
+        "socken",
+        "datering",
+        "bevarande_oversikt"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Lista_över_kungshögar_i_Sverige",
+      "updated": "2026-12",
+      "size": 51535,
+      "files": {
+        "csv": {
+          "name": "sv-kungshogar_SV.csv",
+          "size": 34550
+        },
+        "xlsx": {
+          "name": "sv-kungshogar_SV.xlsx",
+          "size": 21859
         }
       }
     },
