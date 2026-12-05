@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-05T02:20:36.480Z",
-  "total_datasets": 601,
-  "total_records": 2284639,
+  "generated": "2026-12-05T02:20:46.057Z",
+  "total_datasets": 602,
+  "total_records": 2284770,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 27
+      "dataset_count": 28
     },
     {
       "id": "reference",
@@ -6798,6 +6798,32 @@
         "xlsx": {
           "name": "sv-forsvarsministrar_SV.xlsx",
           "size": 15022
+        }
+      }
+    },
+    {
+      "id": "sv-kommunala-folkomrostningar",
+      "name": "Kommunala folkomröstningar i Sverige",
+      "category": "politics",
+      "record_count": 131,
+      "columns": [
+        "kommun",
+        "amne",
+        "initiativ",
+        "tidpunkt",
+        "resultat"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Lista_över_kommunala_folkomröstningar_i_Sverige",
+      "updated": "2026-12",
+      "size": 29709,
+      "files": {
+        "csv": {
+          "name": "sv-kommunala-folkomrostningar_SV.csv",
+          "size": 14521
+        },
+        "xlsx": {
+          "name": "sv-kommunala-folkomrostningar_SV.xlsx",
+          "size": 15335
         }
       }
     },

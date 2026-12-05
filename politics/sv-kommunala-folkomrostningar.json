@@ -1,0 +1,968 @@
+{
+  "id": "sv-kommunala-folkomrostningar",
+  "name": "Kommunala folkomröstningar i Sverige",
+  "title": "Kommunala folkomröstningar i Sverige",
+  "description": "Lista över kommunala folkomröstningar i Sverige sedan 1967 med kommun, frågans ämne, initiativ, tidpunkt och resultat (inklusive röstandelar och valdeltagande där uppgift finns).",
+  "category": "politics",
+  "source": "https://sv.wikipedia.org/wiki/Lista_över_kommunala_folkomröstningar_i_Sverige",
+  "source_url": "https://sv.wikipedia.org/wiki/Lista_över_kommunala_folkomröstningar_i_Sverige",
+  "updated": "2026-12",
+  "record_count": 131,
+  "columns": [
+    {
+      "key": "kommun",
+      "label": "Kommun",
+      "type": "string"
+    },
+    {
+      "key": "amne",
+      "label": "Amne",
+      "type": "string"
+    },
+    {
+      "key": "initiativ",
+      "label": "Initiativ",
+      "type": "string"
+    },
+    {
+      "key": "tidpunkt",
+      "label": "Tidpunkt",
+      "type": "number"
+    },
+    {
+      "key": "resultat",
+      "label": "Resultat",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "kommun": "Mörlunda",
+      "amne": "Kommuntillhörighet",
+      "initiativ": "",
+      "tidpunkt": "1967",
+      "resultat": "90 % för att tillhöra Oskarshamns kommun, 10 % för Hultsfred (regeringens beslut), endast 45 procent valdeltagande. Mörlunda blev en del av Hultsfreds kommun 1971. Bockaraområdet överfördes senare till Oskarshamn."
+    },
+    {
+      "kommun": "Vallentuna",
+      "amne": "Kollektivtrafik",
+      "initiativ": "",
+      "tidpunkt": "1980",
+      "resultat": "Nej till tunnelbana."
+    },
+    {
+      "kommun": "Täby",
+      "amne": "Kollektivtrafik - Utbyggd tunnelbana eller fortsatt trafik på Roslagsbanan",
+      "initiativ": "",
+      "tidpunkt": "1980",
+      "resultat": "Nej till utbyggd tunnelbana."
+    },
+    {
+      "kommun": "Ovanåker",
+      "amne": "Kommunnamn",
+      "initiativ": "",
+      "tidpunkt": "1980",
+      "resultat": "Namnet Ovanåker behölls."
+    },
+    {
+      "kommun": "Falkenberg",
+      "amne": "Brobygge",
+      "initiativ": "",
+      "tidpunkt": "1980",
+      "resultat": "Nej till brobygge."
+    },
+    {
+      "kommun": "Gullspång",
+      "amne": "Utbrytning av Hova",
+      "initiativ": "",
+      "tidpunkt": "1980",
+      "resultat": "Ingen kommundelning."
+    },
+    {
+      "kommun": "Vara",
+      "amne": "Utbrytning av Essunga",
+      "initiativ": "",
+      "tidpunkt": "1980",
+      "resultat": "Essunga blev egen kommun 1983."
+    },
+    {
+      "kommun": "Botkyrka",
+      "amne": "Utbrytning av Salem",
+      "initiativ": "",
+      "tidpunkt": "1981",
+      "resultat": "Salem blev egen kommun 1983."
+    },
+    {
+      "kommun": "Norsjö",
+      "amne": "Utbrytning av Malå",
+      "initiativ": "",
+      "tidpunkt": "1981",
+      "resultat": "Malå blev egen kommun 1983."
+    },
+    {
+      "kommun": "Vaxholm",
+      "amne": "Vaxholm bröt sig ur storkommunen Vaxholm (inkl Österåker 1974-83)",
+      "initiativ": "",
+      "tidpunkt": "1982",
+      "resultat": "Vaxholm blev åter egen kommun 1983."
+    },
+    {
+      "kommun": "Sigtuna",
+      "amne": "Utbrytning av Märsta",
+      "initiativ": "",
+      "tidpunkt": "19 september 1982",
+      "resultat": "Ingen kommundelning (80,9 % mot och 15,8 % för)."
+    },
+    {
+      "kommun": "Sandviken",
+      "amne": "Områdesindelning",
+      "initiativ": "",
+      "tidpunkt": "1985",
+      "resultat": "Området Jäderfors ska tillhöra kommunområdet Sandviken västra."
+    },
+    {
+      "kommun": "Uppsala",
+      "amne": "Vägsträckning",
+      "initiativ": "",
+      "tidpunkt": "24 mars 1985",
+      "resultat": "Nej till byggandet av Gredelbyleden."
+    },
+    {
+      "kommun": "Norsjö",
+      "amne": "Systembutik",
+      "initiativ": "",
+      "tidpunkt": "1987",
+      "resultat": "57 % mot och 42 % för en systembolagsbutik."
+    },
+    {
+      "kommun": "Sjöbo",
+      "amne": "Flyktingmottagning",
+      "initiativ": "",
+      "tidpunkt": "1988",
+      "resultat": "Nej till flyktingmottagning."
+    },
+    {
+      "kommun": "Linköping",
+      "amne": "Vägsträckning",
+      "initiativ": "",
+      "tidpunkt": "1989",
+      "resultat": "Nej till Vallaleden."
+    },
+    {
+      "kommun": "Örebro",
+      "amne": "Utbrytning av Lekeberg",
+      "initiativ": "",
+      "tidpunkt": "1990",
+      "resultat": "Lekeberg blev egen kommun 1995."
+    },
+    {
+      "kommun": "Ekerö",
+      "amne": "Vägsträckning",
+      "initiativ": "",
+      "tidpunkt": "1991",
+      "resultat": "Nej till utbyggnad av Västerleden."
+    },
+    {
+      "kommun": "Heby",
+      "amne": "Placering av servicehus i Tärnsjö",
+      "initiativ": "",
+      "tidpunkt": "1991",
+      "resultat": "Ja (54 %) till ett helt nytt hus."
+    },
+    {
+      "kommun": "Nacka",
+      "amne": "Utbrytning av Boo och Saltsjöbaden",
+      "initiativ": "",
+      "tidpunkt": "5 april 1992",
+      "resultat": "Nej till utbrytning 77 %, ja 21%. Valdeltagande 59 %. Starkast stöd för kommundelning fanns i södra Saltsjöbaden, områdena Solsidan och Neglinge."
+    },
+    {
+      "kommun": "Södertälje",
+      "amne": "Utbrytning av Järna, Hölö-Mörkö, Vårdinge",
+      "initiativ": "",
+      "tidpunkt": "1993",
+      "resultat": "Nej. (Ja i Järna, men nej i både Vårdinge och Hölö-Mörkö.)"
+    },
+    {
+      "kommun": "Borås",
+      "amne": "Utbrytning av Bollebygd",
+      "initiativ": "",
+      "tidpunkt": "1993",
+      "resultat": "Bollebygd blev egen kommun 1995."
+    },
+    {
+      "kommun": "Älvdalen",
+      "amne": "Bygge av kraftverk",
+      "initiativ": "",
+      "tidpunkt": "1994",
+      "resultat": "Nej"
+    },
+    {
+      "kommun": "Norrtälje",
+      "amne": "Utbrytning av Hallstavik och Rimbo",
+      "initiativ": "",
+      "tidpunkt": "1994",
+      "resultat": "Ingen kommundelning"
+    },
+    {
+      "kommun": "Hallsberg",
+      "amne": "Utbrytning av Bo, Sköllersta och Svennevad",
+      "initiativ": "",
+      "tidpunkt": "1994",
+      "resultat": "Nej till utbrytning, 1852 JA, 6980 NEJ, 78 Blanka och 4 ogiltiga."
+    },
+    {
+      "kommun": "Söderhamn",
+      "amne": "Landstingsfri kommun",
+      "initiativ": "",
+      "tidpunkt": "1994",
+      "resultat": "Ja till att vilja bli en landstingsfri kommun"
+    },
+    {
+      "kommun": "Mullsjö",
+      "amne": "Systembutik",
+      "initiativ": "",
+      "tidpunkt": "1994",
+      "resultat": "Ja till etablering"
+    },
+    {
+      "kommun": "Storuman",
+      "amne": "Deponering av kärnkraftsavfall",
+      "initiativ": "",
+      "tidpunkt": "1995",
+      "resultat": "Nej till platsundersökningar"
+    },
+    {
+      "kommun": "Gagnef",
+      "amne": "Systembutik",
+      "initiativ": "",
+      "tidpunkt": "1995",
+      "resultat": "Ja till etablering"
+    },
+    {
+      "kommun": "Norrköping",
+      "amne": "Utbrytning av Vikbolandet",
+      "initiativ": "",
+      "tidpunkt": "1996",
+      "resultat": "Nej till delning. 55,1 procent var mot en delning, 41,5 procent för. Valdeltagandet var drygt 70 procent."
+    },
+    {
+      "kommun": "Mullsjö, Habo",
+      "amne": "Länsbyte",
+      "initiativ": "",
+      "tidpunkt": "1997",
+      "resultat": "Ja (i båda kommunerna) till anslutning till Jönköpings län"
+    },
+    {
+      "kommun": "Malå",
+      "amne": "Provborrning för slutförvar av kärnbränsle",
+      "initiativ": "",
+      "tidpunkt": "september 1997",
+      "resultat": "Nej"
+    },
+    {
+      "kommun": "Södertälje",
+      "amne": "Utbrytning av Nykvarn",
+      "initiativ": "",
+      "tidpunkt": "1997",
+      "resultat": "Ja i Nykvarn (som bildade egen kommun 1999)"
+    },
+    {
+      "kommun": "Heby",
+      "amne": "Länsbyte",
+      "initiativ": "",
+      "tidpunkt": "1998",
+      "resultat": "Ja, 57.7% Nej, 39,9%. Heby gick över till Uppsala län 1 januari 2007"
+    },
+    {
+      "kommun": "Göteborg",
+      "amne": "Utbrytning av Askim, Torslanda och Älvsborg",
+      "initiativ": "",
+      "tidpunkt": "september 1998",
+      "resultat": "Nej"
+    },
+    {
+      "kommun": "Uppsala",
+      "amne": "Utbrytning av Knivsta",
+      "initiativ": "",
+      "tidpunkt": "13 juni 1999",
+      "resultat": "Knivsta kommun, tidigare del av Uppsala kommun, bildades 2003"
+    },
+    {
+      "kommun": "Huddinge",
+      "amne": "Utbrytning av Skogås och Trångsund",
+      "initiativ": "",
+      "tidpunkt": "1999",
+      "resultat": "Nej"
+    },
+    {
+      "kommun": "Öckerö",
+      "amne": "Bro från fastlandet",
+      "initiativ": "",
+      "tidpunkt": "nov 2001",
+      "resultat": "Nej"
+    },
+    {
+      "kommun": "Essunga, Håbo, Ljusnarsberg",
+      "amne": "Namnbyte",
+      "initiativ": "",
+      "tidpunkt": "2002",
+      "resultat": "Nej i samtliga"
+    },
+    {
+      "kommun": "Haninge",
+      "amne": "Återköp av bostadsbolag",
+      "initiativ": "",
+      "tidpunkt": "2002",
+      "resultat": "Ja"
+    },
+    {
+      "kommun": "Haparanda",
+      "amne": "Fortsatt samarbete med Torneå",
+      "initiativ": "",
+      "tidpunkt": "2002",
+      "resultat": "Nej (2 225 emot, 1 963 för)"
+    },
+    {
+      "kommun": "Karlstad, Uppvidinge",
+      "amne": "Bidrag för alternativ barnförsörjning",
+      "initiativ": "",
+      "tidpunkt": "2002",
+      "resultat": "Ja i båda kommuner"
+    },
+    {
+      "kommun": "Orust",
+      "amne": "Bro från fastlandet",
+      "initiativ": "",
+      "tidpunkt": "2002",
+      "resultat": "Ja till ny broförbindelse från Svanesund till fastlandet"
+    },
+    {
+      "kommun": "Skurup",
+      "amne": "Etablering av havsbaserad vindkraft",
+      "initiativ": "",
+      "tidpunkt": "2002",
+      "resultat": "Nej-sidan vann efter en kontrollräkning"
+    },
+    {
+      "kommun": "Danderyd, Ekerö, Lidingö, Nacka, Nykvarn, Salem, Sollentuna, Solna, Tyresö, Täby, Vaxholm, Österåker",
+      "amne": "Trängselskatt i Stockholm",
+      "initiativ": "",
+      "tidpunkt": "september 2003",
+      "resultat": "Nej i alla"
+    },
+    {
+      "kommun": "Södertälje",
+      "amne": "Brobygge",
+      "initiativ": "",
+      "tidpunkt": "2003",
+      "resultat": "Nej"
+    },
+    {
+      "kommun": "Örkelljunga",
+      "amne": "Avgifter inom barnomsorgen",
+      "initiativ": "",
+      "tidpunkt": "2003",
+      "resultat": "Ja till ett utvidgat vårdnadsbidrag"
+    },
+    {
+      "kommun": "Kungälv",
+      "amne": "Musikskolans nedläggande",
+      "initiativ": "",
+      "tidpunkt": "2004",
+      "resultat": "Musikskolan ska finnas kvar"
+    },
+    {
+      "kommun": "Partille",
+      "amne": "Vägbygge",
+      "initiativ": "",
+      "tidpunkt": "2004",
+      "resultat": "Nej till vägbygge i Finngösaravinen"
+    },
+    {
+      "kommun": "Bräcke och Ragunda",
+      "amne": "Sammanslagning av kommunerna",
+      "initiativ": "",
+      "tidpunkt": "juni 2004",
+      "resultat": "Nej i båda"
+    },
+    {
+      "kommun": "Norrköping",
+      "amne": "Ska kommunen uppmana landstinget att snarast återupprätta Vrinnevisjukhuset som ett komplett länssjukhus med dygnet runt öppen och komplett akutmottagning samt fullvärdig vård?",
+      "initiativ": "Medborgarinitiativ.",
+      "tidpunkt": "13 juni 2004",
+      "resultat": "Ja 96%"
+    },
+    {
+      "kommun": "Värmdö",
+      "amne": "Trängselskatt rent allmänt",
+      "initiativ": "",
+      "tidpunkt": "juni 2004",
+      "resultat": "Nej"
+    },
+    {
+      "kommun": "Värmdö",
+      "amne": "Barn och fritidssatsning, bl.a. simhall",
+      "initiativ": "",
+      "tidpunkt": "juni 2004",
+      "resultat": "Ja"
+    },
+    {
+      "kommun": "Kalix",
+      "amne": "Ny skolorganisation",
+      "initiativ": "",
+      "tidpunkt": "juni 2005",
+      "resultat": "Nej"
+    },
+    {
+      "kommun": "Öckerö",
+      "amne": "Bro från fastlandet",
+      "initiativ": "",
+      "tidpunkt": "nov 2005",
+      "resultat": "Nej"
+    },
+    {
+      "kommun": "Skövde",
+      "amne": "Vägbygge",
+      "initiativ": "",
+      "tidpunkt": "april 2006",
+      "resultat": "Nej"
+    },
+    {
+      "kommun": "Stockholm, Danderyd, Ekerö, Haninge, Lidingö, Nacka, Nynäshamn, Salem, Sollentuna, Solna, Tyresö, Täby, Vallentuna, Vaxholm, Österåker",
+      "amne": "Trängselskatt i Stockholm",
+      "initiativ": "",
+      "tidpunkt": "september 2006",
+      "resultat": "Ja i Stockholm, nej i övriga"
+    },
+    {
+      "kommun": "Eskilstuna",
+      "amne": "Delning av kommunen",
+      "initiativ": "",
+      "tidpunkt": "september 2006",
+      "resultat": "Nej"
+    },
+    {
+      "kommun": "Gällivare",
+      "amne": "Öppna centrum för biltrafik",
+      "initiativ": "",
+      "tidpunkt": "september 2006",
+      "resultat": "Nej (med 7 röster)"
+    },
+    {
+      "kommun": "Härnösand",
+      "amne": "Etablering av köpcentrum",
+      "initiativ": "",
+      "tidpunkt": "september 2006",
+      "resultat": "Nej"
+    },
+    {
+      "kommun": "Mora, Orsa, Rättvik, Älvdalen",
+      "amne": "Rätt att försvara tamdjur mot rovdjur",
+      "initiativ": "",
+      "tidpunkt": "september 2006",
+      "resultat": "Ja i samtliga"
+    },
+    {
+      "kommun": "Vilhelmina",
+      "amne": "Överledning av Vojmsjöns vatten",
+      "initiativ": "",
+      "tidpunkt": "2008",
+      "resultat": "Nej"
+    },
+    {
+      "kommun": "Huddinge",
+      "amne": "Delning av kommunen",
+      "initiativ": "",
+      "tidpunkt": "2008",
+      "resultat": "Nej"
+    },
+    {
+      "kommun": "Avesta",
+      "amne": "Placering av tågstopp",
+      "initiativ": "",
+      "tidpunkt": "juni 2009",
+      "resultat": "Krylbo"
+    },
+    {
+      "kommun": "Borgholm, Mörbylånga",
+      "amne": "slå samman kommunerna",
+      "initiativ": "",
+      "tidpunkt": "juni 2009",
+      "resultat": "Svagt ja i Borgholm, klart nej i Mörbylånga"
+    },
+    {
+      "kommun": "Lidköping",
+      "amne": "Stadsbibliotekets placering",
+      "initiativ": "",
+      "tidpunkt": "september 2010",
+      "resultat": "Ingen flytt"
+    },
+    {
+      "kommun": "Kinda",
+      "amne": "Försäljning av Villa Björksund",
+      "initiativ": "",
+      "tidpunkt": "september 2010",
+      "resultat": "Ja"
+    },
+    {
+      "kommun": "Ängelholm",
+      "amne": "Ny trafikled genom Pyttebroområdet",
+      "initiativ": "",
+      "tidpunkt": "27 nov 2011",
+      "resultat": "Nej 59,73% (Ja 37,27%, Avstod 2,74%). Valdeltagande 34,47%."
+    },
+    {
+      "kommun": "Ljungby",
+      "amne": "Ska skolorna i Kånna, Södra Ljunga och Torpa åter öppnas i kommunal regi?",
+      "initiativ": "",
+      "tidpunkt": "25 mars 2012",
+      "resultat": "Ja 59,48% (Nej 35,69%, Avstår 4,41%). Valdeltagande 28,13%"
+    },
+    {
+      "kommun": "Ekerö",
+      "amne": "Försäljning av AB Ekerö Bostäder",
+      "initiativ": "",
+      "tidpunkt": "2012",
+      "resultat": "Nej 66% (ja 33%) Valdeltagande 45%"
+    },
+    {
+      "kommun": "Tyresö",
+      "amne": "Avgifter inom äldreomsorgen",
+      "initiativ": "",
+      "tidpunkt": "2012",
+      "resultat": "Nej 83% (ja 13%)"
+    },
+    {
+      "kommun": "Sunne",
+      "amne": "Ska skolorna i Bäckalund, Rottneros och Stöpafors läggas ner?",
+      "initiativ": "",
+      "tidpunkt": "2012",
+      "resultat": "Nej 69% (ja 24%)"
+    },
+    {
+      "kommun": "Trosa",
+      "amne": "Länsbyte från Södermanlands till Stockholms län",
+      "initiativ": "",
+      "tidpunkt": "2013",
+      "resultat": "Nej 58,6% (ja 41,2%) Valdeltagande 63%"
+    },
+    {
+      "kommun": "Grums",
+      "amne": "Ny skolorganisation",
+      "initiativ": "",
+      "tidpunkt": "24 mars 2013",
+      "resultat": "Nej 77,16% (Ja 20,71%, 2,13% avstod). Valdeltagande 37,91%."
+    },
+    {
+      "kommun": "Laxå",
+      "amne": "Ny skolorganisation",
+      "initiativ": "",
+      "tidpunkt": "24 mars 2013",
+      "resultat": "Nej 71,33% (Ja 25,58%, Avstod 1,5%). Valdeltagande 44%"
+    },
+    {
+      "kommun": "Årjäng",
+      "amne": "Ny skolorganisation",
+      "initiativ": "",
+      "tidpunkt": "9 juni 2013",
+      "resultat": "Nej 58,53 (Ja 38,92, Avstod 2,56). Valdeltagande 51%"
+    },
+    {
+      "kommun": "Strängnäs",
+      "amne": "Ny skolorganisation",
+      "initiativ": "",
+      "tidpunkt": "9 juni 2013",
+      "resultat": "Alt B 77% (Alt A 18%, Alt C 5%) Valdeltagande 17%"
+    },
+    {
+      "kommun": "Västerbottens landsting",
+      "amne": "Sjukvården i länet, förändringar i Dorotea och Åsele",
+      "initiativ": "",
+      "tidpunkt": "8 september 2013",
+      "resultat": "Ja, 88%"
+    },
+    {
+      "kommun": "Bromölla",
+      "amne": "Byggande av arrangemangshall",
+      "initiativ": "",
+      "tidpunkt": "25 maj 2014",
+      "resultat": "Ja 50,9%, Nej 49,1%, valdeltagande 48,8%."
+    },
+    {
+      "kommun": "Värmdö",
+      "amne": "Ny skolorganisation",
+      "initiativ": "",
+      "tidpunkt": "25 maj 2014",
+      "resultat": "Ja, 75%"
+    },
+    {
+      "kommun": "Essunga",
+      "amne": "Nossebrobadets framtid.",
+      "initiativ": "",
+      "tidpunkt": "25 maj 2014",
+      "resultat": "Nej till utbyggnad 60%"
+    },
+    {
+      "kommun": "Skellefteå",
+      "amne": "Centrumbron",
+      "initiativ": "",
+      "tidpunkt": "25 maj 2014",
+      "resultat": "Nej till byggande 54%"
+    },
+    {
+      "kommun": "Surahammar",
+      "amne": "Högstadiet i Virsboskolan",
+      "initiativ": "",
+      "tidpunkt": "25 maj 2014",
+      "resultat": "Nej, 61%"
+    },
+    {
+      "kommun": "Höganäs",
+      "amne": "Hamnens utveckling",
+      "initiativ": "",
+      "tidpunkt": "25 maj 2014",
+      "resultat": "Nej till nybyggen"
+    },
+    {
+      "kommun": "Bengtsfors",
+      "amne": "Bildandet av gemensam Dalslandskommun",
+      "initiativ": "",
+      "tidpunkt": "14 september 2014",
+      "resultat": "Nej"
+    },
+    {
+      "kommun": "Botkyrka",
+      "amne": "Delning av kommunen (ska Tullinge kommun bildas?)",
+      "initiativ": "",
+      "tidpunkt": "14 september 2014",
+      "resultat": "Tullinge: Ja 67%, Hela Botkyrka: Nej, 69%"
+    },
+    {
+      "kommun": "Göteborg",
+      "amne": "Trängselskatt",
+      "initiativ": "",
+      "tidpunkt": "14 september 2014",
+      "resultat": "Nej, 57%"
+    },
+    {
+      "kommun": "Ljusnarsberg",
+      "amne": "Kommunens namn",
+      "initiativ": "",
+      "tidpunkt": "14 september 2014",
+      "resultat": "Nej till namnbyte, 65%"
+    },
+    {
+      "kommun": "Tjörn",
+      "amne": "Anläggande av simhall",
+      "initiativ": "",
+      "tidpunkt": "14 september 2014",
+      "resultat": "Nej, 51%"
+    },
+    {
+      "kommun": "Upplands Väsby",
+      "amne": "Översiktsplan för Nordvästra Väsby, byggande av Väsby Sjöstad",
+      "initiativ": "",
+      "tidpunkt": "14 september 2014",
+      "resultat": "Nej, 49%"
+    },
+    {
+      "kommun": "Hagfors",
+      "amne": "Råda skolas framtid",
+      "initiativ": "",
+      "tidpunkt": "2016",
+      "resultat": "Ja, 89,43% (Nej 9,29%) Valdeltagande 36,38%"
+    },
+    {
+      "kommun": "Sorsele",
+      "amne": "Utbyggnad av vindkraft",
+      "initiativ": "",
+      "tidpunkt": "20 mars 2016",
+      "resultat": "Nej, 51%"
+    },
+    {
+      "kommun": "Vimmerby",
+      "amne": "Nedläggning av tre skolenheter på landsbygden, alternativt bevara enheterna låta politiken besluta om andra besparingar inom skola och förskola.",
+      "initiativ": "Medborgarinitiativ, underskrivet av 23 % av de röstberättigade.",
+      "tidpunkt": "21 februari 2016",
+      "resultat": "Bevara skolorna, 86%"
+    },
+    {
+      "kommun": "Norrtälje",
+      "amne": "Behålla och utveckla glesbygdsskolor",
+      "initiativ": "",
+      "tidpunkt": "2017",
+      "resultat": "Ja"
+    },
+    {
+      "kommun": "Vaxholm",
+      "amne": "Bebyggelse på Norrberget",
+      "initiativ": "",
+      "tidpunkt": "september 2017",
+      "resultat": "Nej, 54,9%"
+    },
+    {
+      "kommun": "Gislaved",
+      "amne": "Bygga simhall",
+      "initiativ": "",
+      "tidpunkt": "9 september 2018",
+      "resultat": "Bygga i Gisle, 62%"
+    },
+    {
+      "kommun": "Ljusnarsberg",
+      "amne": "Bygga idrottshall",
+      "initiativ": "",
+      "tidpunkt": "9 september 2018",
+      "resultat": "Bygga en ny stor hall"
+    },
+    {
+      "kommun": "Strängnäs",
+      "amne": "Bevara/lägga ned skolor",
+      "initiativ": "",
+      "tidpunkt": "9 september 2018",
+      "resultat": "Bevara dem, 70%"
+    },
+    {
+      "kommun": "Tibro",
+      "amne": "Bygga gymnasium",
+      "initiativ": "",
+      "tidpunkt": "9 september 2018",
+      "resultat": "Ja, 58%"
+    },
+    {
+      "kommun": "Svedala",
+      "amne": "Acceptera bygge av fängelse",
+      "initiativ": "",
+      "tidpunkt": "26 maj 2019",
+      "resultat": "Nej, 67,5%"
+    },
+    {
+      "kommun": "Borgholm, Mörbylånga",
+      "amne": "Slå samman kommunerna",
+      "initiativ": "",
+      "tidpunkt": "26 maj 2019",
+      "resultat": "Nej i båda"
+    },
+    {
+      "kommun": "Helsingborg",
+      "amne": "Försäljning av kraftbolaget Öresundskraft",
+      "initiativ": "",
+      "tidpunkt": "12 januari 2020",
+      "resultat": "Nej, 96,37% (Ja, 3,34%) Valdeltagande 50,06%"
+    },
+    {
+      "kommun": "Malung-Sälen",
+      "amne": "Vindkraft på Ripfjället",
+      "initiativ": "",
+      "tidpunkt": "2020",
+      "resultat": "Nej, 52,5%"
+    },
+    {
+      "kommun": "Luleå",
+      "amne": "Nedläggning av skolor",
+      "initiativ": "",
+      "tidpunkt": "8 november 2020",
+      "resultat": "Nej 91.02% (Ja 7,37%)"
+    },
+    {
+      "kommun": "Västerås",
+      "amne": "Avveckling av flygplatsen",
+      "initiativ": "",
+      "tidpunkt": "2021",
+      "resultat": "Nej"
+    },
+    {
+      "kommun": "Vellinge",
+      "amne": "Naturum och konsthall i kommunal regi eller inte",
+      "initiativ": "",
+      "tidpunkt": "2021",
+      "resultat": "Vara kvar i kommunal regi, 78%"
+    },
+    {
+      "kommun": "Tidaholm",
+      "amne": "Flytt av äldreboende",
+      "initiativ": "",
+      "tidpunkt": "2021",
+      "resultat": "Ja, 83,80% till att behålla äldreboendet (Nej 13,62%) Valdeltagande 37,66%"
+    },
+    {
+      "kommun": "Värmdö",
+      "amne": "Drift av skola",
+      "initiativ": "",
+      "tidpunkt": "2021",
+      "resultat": "Ja 89,52% (Nej 4,69%) Valdeltagande 18,71%"
+    },
+    {
+      "kommun": "Arjeplog",
+      "amne": "Drift av skola",
+      "initiativ": "",
+      "tidpunkt": "2021",
+      "resultat": "Ja (57,2%) till fortsatt drift av Hornavanskolan"
+    },
+    {
+      "kommun": "Oskarshamn",
+      "amne": "Öppna äldreboende i Misterhult",
+      "initiativ": "",
+      "tidpunkt": "2021",
+      "resultat": "Ja 54,78% (Nej 43,18%) Valdeltagande 28,45%"
+    },
+    {
+      "kommun": "Svalöv",
+      "amne": "Förändrad bolagsstyrning",
+      "initiativ": "",
+      "tidpunkt": "12 december 2021",
+      "resultat": "Nej 74% (Ja 5%) Valdeltagande 14%"
+    },
+    {
+      "kommun": "Haparanda",
+      "amne": "Drift av särskilt boende",
+      "initiativ": "",
+      "tidpunkt": "2022",
+      "resultat": "Nej 79,93% (Ja 18,48%) Valdeltagande 28,71%"
+    },
+    {
+      "kommun": "Halmstad",
+      "amne": "Byggnation av hotell",
+      "initiativ": "",
+      "tidpunkt": "11 september 2022",
+      "resultat": "Nej 56% (Ja 41,6%) Valdeltagande 76%"
+    },
+    {
+      "kommun": "Söderhamn",
+      "amne": "Etablering av vindkraft",
+      "initiativ": "",
+      "tidpunkt": "11 september 2022",
+      "resultat": "Nej till båda förslagen"
+    },
+    {
+      "kommun": "Trelleborg",
+      "amne": "Infart till Trelleborgs hamn",
+      "initiativ": "",
+      "tidpunkt": "11 september 2022",
+      "resultat": "Öst 42,79%, Valdeltagande 69,28%"
+    },
+    {
+      "kommun": "Uppsala",
+      "amne": "Var och hur tätt ska nya bostäder planeras i kommunen; omröstningen utgör underlag för kommande beslut om översiktsplan.",
+      "initiativ": "Politikerinitiativ.",
+      "tidpunkt": "9 juni 2024",
+      "resultat": ""
+    },
+    {
+      "kommun": "Mora",
+      "amne": "Fullfölja eller avbryta bygge av ny högstadieskola, idrottshallar samt kultur- och fritidsverksamhet på Strandenområdet.",
+      "initiativ": "Politikerinitiativ.",
+      "tidpunkt": "9 juni 2024",
+      "resultat": "Nej 67% (Ja 33%) om att fullfölja"
+    },
+    {
+      "kommun": "Orsa",
+      "amne": "Tillåta eller avstyrka vindkraftsprojekt i Noppikoski och Jordikamäck.",
+      "initiativ": "Politikerdrivet initiativ.",
+      "tidpunkt": "9 juni 2024",
+      "resultat": "I slutet av maj drog byggherren tillbaka sin ansökan om att få bygga vindkraftverk i Orsa och Ljusdals kommuner. Orsa kommunfullmäktige tog upp frågan om att avbryta folkomröstningen vid ett extrainkallat sammanträde den 4 juni 2024. Sammanträdet beslutade att avbryta folkomröstningen."
+    },
+    {
+      "kommun": "Söderhamn",
+      "amne": "Tillåta eller stoppa etablering av vindkraft i kommunens inre vatten och territorialhav; stopp innebär även återkallelse av tidigare givna samtycken.",
+      "initiativ": "Medborgarinitiativ.",
+      "tidpunkt": "9 juni 2024",
+      "resultat": ""
+    },
+    {
+      "kommun": "Nynäshamn",
+      "amne": "Organisation av hemtjänsten i både kommunal och privat regi eller återgång till enbart kommunal regi.",
+      "initiativ": "Medborgarinitiativ.",
+      "tidpunkt": "9 juni 2024",
+      "resultat": ""
+    },
+    {
+      "kommun": "Lomma",
+      "amne": "Fullfölja eller avbryta bygge av kommunhus och gymnasieskola.",
+      "initiativ": "Medborgarinitiativ.",
+      "tidpunkt": "9 juni 2024",
+      "resultat": "Nej 60% (Ja 31%) om att fullfölja. Kommunfullmäktige gick vidare med bygget ändå."
+    },
+    {
+      "kommun": "Lomma",
+      "amne": "Möta minskat antal skolbarn med färre antal klasser eller tillskott av ekonomiska medel och bevarat antal klasser.",
+      "initiativ": "Medborgarinitiativ.",
+      "tidpunkt": "9 juni 2024",
+      "resultat": "Bevarat antal klasser 51%, färre klasser 32%"
+    },
+    {
+      "kommun": "Örkelljunga",
+      "amne": "Organisation av personlig assistans enligt lag om valfrihetssystem (LOV) och utan kommunal utförare.",
+      "initiativ": "Medborgarinitiativ.",
+      "tidpunkt": "9 juni 2024",
+      "resultat": ""
+    },
+    {
+      "kommun": "Ulricehamn",
+      "amne": "Om Marknadsplatsen ska användas till annat än enbart parkering i framtiden",
+      "initiativ": "Medborgarinitiativ",
+      "tidpunkt": "29 mars 2025",
+      "resultat": "Ja: 40,6 % Nej: 57,2 % Avstår: 1,9 % Ogiltiga: 0,3 % Valdeltagande: 34,8 %"
+    },
+    {
+      "kommun": "Hässleholm",
+      "amne": "Bibehållandet av simhallar i Bjärnum och Tyringe",
+      "initiativ": "Medborgarinitiativ",
+      "tidpunkt": "14 december 2025",
+      "resultat": "80,8 % röstade ja i folkomröstningen, 17,5 % röstade nej. 1,3 % avstod. 0,5 % ogiltiga Valdeltagande 32,1 %."
+    },
+    {
+      "kommun": "Piteå",
+      "amne": "Norrbotniabanans dragning",
+      "initiativ": "Medborgarinitiativ",
+      "tidpunkt": "22 februari 2026",
+      "resultat": "Alternativ 1 Centrum: 64,7 %, Alternativ 2 E4: 34,2 % Valdeltagande: 34,7 %"
+    },
+    {
+      "kommun": "Karlshamn",
+      "amne": "Etablering av kärnkraft om frågan tas upp i framtiden.",
+      "initiativ": "Medborgarinitiativ",
+      "tidpunkt": "14 juni 2026",
+      "resultat": "Ja: 37,0 % Nej: 60,9 % Avstår: 2,0 % Valdeltagande: 48,4 %"
+    },
+    {
+      "kommun": "Ljungby",
+      "amne": "Ska kommunen, via en överföringsledning mellan Ljungby och Bollstad, bygga ut kommunalt vatten och avlopp längs Bolmens östra strand samt möjliggöra för ny gång- och cykelväg på den aktuella sträckan?",
+      "initiativ": "Medborgarinitiativ",
+      "tidpunkt": "13 september 2026",
+      "resultat": "Preliminärt resultat: Ja 4 296 röster Nej 7 293 röster Avstår 2 131 röster Valdeltagandet var 61 %."
+    },
+    {
+      "kommun": "Leksand",
+      "amne": "Bör kommunen verka för att kunna erbjuda stöd till esnkilda vägar enligt gällande rätt, regelverk och avtal?",
+      "initiativ": "Medborgarinitiativ",
+      "tidpunkt": "13 september 2026",
+      "resultat": "Preliminärt resultat: 1. Ja, om det kan ske utan neddragning av kommunal välfärd och/eller skattehöjning. 37,4 % 2. Ja, även om det påverkar kommunens verksamhet eller leder till skattehöjning. 45,3 % 3. Nej. 5,3 % 4. Avstår. 11,0 % Valdeltagandet var 70,3 %"
+    },
+    {
+      "kommun": "Mark",
+      "amne": "Kan mellanstadierna (årskurs 4–6) vid skolorna i Björketorp, Fotskäl, Öxabäck och Torestorp flyttas",
+      "initiativ": "Medborgarinitiativ",
+      "tidpunkt": "13 september 2026",
+      "resultat": "Preliminärt resultat: Ja 2 009 röster Nej 11 927 röster Avstår 2 205 röster"
+    },
+    {
+      "kommun": "Tierp",
+      "amne": "Hur ska Tierps kommuns verksamhetslokaler ägas",
+      "initiativ": "Medborgarinitiativ",
+      "tidpunkt": "13 september 2026",
+      "resultat": "Preliminärt resultat: Av ett kommunalt bolag 11,7 % Direkt av kommunen 71,7 % Blank 16,0 %"
+    }
+  ],
+  "meta": {
+    "title": "Kommunala folkomröstningar i Sverige - Free Download",
+    "description": "Lista över kommunala folkomröstningar i Sverige sedan 1967 med kommun, frågans ämne, initiativ, tidpunkt och resultat (inklusive röstandelar och valdeltagande där uppgift finns). Contains 131 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Kommunala folkomröstningar i Sverige | ListBase",
+    "seo_description": "Download Kommunala folkomröstningar i Sverige — 131 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 131 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sv.wikipedia.org/wiki/Lista_över_kommunala_folkomröstningar_i_Sverige"
+    ]
+  }
+}
