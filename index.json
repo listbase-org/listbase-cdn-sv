@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-04T02:19:16.965Z",
-  "total_datasets": 600,
-  "total_records": 2284131,
+  "generated": "2026-12-05T02:20:36.480Z",
+  "total_datasets": 601,
+  "total_records": 2284639,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "law",
@@ -6081,6 +6081,30 @@
         "xlsx": {
           "name": "sv-svenska-homofoner_SV.xlsx",
           "size": 9602
+        }
+      }
+    },
+    {
+      "id": "sv-svenska-idiomatiska-uttryck",
+      "name": "Svenska idiomatiska uttryck",
+      "category": "language",
+      "record_count": 508,
+      "columns": [
+        "uttryck",
+        "betydelse",
+        "bokstav"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Lista_över_svenska_idiomatiska_uttryck",
+      "updated": "2026-12",
+      "size": 88536,
+      "files": {
+        "csv": {
+          "name": "sv-svenska-idiomatiska-uttryck_SV.csv",
+          "size": 52529
+        },
+        "xlsx": {
+          "name": "sv-svenska-idiomatiska-uttryck_SV.xlsx",
+          "size": 35682
         }
       }
     },
