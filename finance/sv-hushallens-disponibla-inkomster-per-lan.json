@@ -1,0 +1,3901 @@
+{
+  "id": "sv-hushallens-disponibla-inkomster-per-lan",
+  "name": "Hushållens disponibla inkomster per län 2000–2024",
+  "title": "Hushållens disponibla inkomster per län 2000–2024",
+  "description": "Hushållssektorns disponibla inkomst (netto) per län och för riket 2000–2024 enligt SCB:s regionalräkenskaper, i miljoner kronor och i tusen kronor per invånare (löpande priser).",
+  "category": "finance",
+  "source": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__NR__NR0105__NR0105A/NR0105ENS2010T02A/",
+  "source_url": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__NR__NR0105__NR0105A/NR0105ENS2010T02A/",
+  "updated": "2026-12",
+  "record_count": 550,
+  "columns": [
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "lanskod",
+      "label": "Lanskod",
+      "type": "number"
+    },
+    {
+      "key": "ar",
+      "label": "Ar",
+      "type": "number"
+    },
+    {
+      "key": "disponibel_inkomst_mnkr",
+      "label": "Disponibel Inkomst Mnkr",
+      "type": "number"
+    },
+    {
+      "key": "disponibel_inkomst_tkr_per_invanare",
+      "label": "Disponibel Inkomst Tkr Per Invanare",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "region": "Riket",
+      "lanskod": "00",
+      "ar": 2000,
+      "disponibel_inkomst_mnkr": 1012138,
+      "disponibel_inkomst_tkr_per_invanare": 114
+    },
+    {
+      "region": "Riket",
+      "lanskod": "00",
+      "ar": 2001,
+      "disponibel_inkomst_mnkr": 1090487,
+      "disponibel_inkomst_tkr_per_invanare": 123
+    },
+    {
+      "region": "Riket",
+      "lanskod": "00",
+      "ar": 2002,
+      "disponibel_inkomst_mnkr": 1159100,
+      "disponibel_inkomst_tkr_per_invanare": 130
+    },
+    {
+      "region": "Riket",
+      "lanskod": "00",
+      "ar": 2003,
+      "disponibel_inkomst_mnkr": 1189119,
+      "disponibel_inkomst_tkr_per_invanare": 133
+    },
+    {
+      "region": "Riket",
+      "lanskod": "00",
+      "ar": 2004,
+      "disponibel_inkomst_mnkr": 1212586,
+      "disponibel_inkomst_tkr_per_invanare": 135
+    },
+    {
+      "region": "Riket",
+      "lanskod": "00",
+      "ar": 2005,
+      "disponibel_inkomst_mnkr": 1263741,
+      "disponibel_inkomst_tkr_per_invanare": 140
+    },
+    {
+      "region": "Riket",
+      "lanskod": "00",
+      "ar": 2006,
+      "disponibel_inkomst_mnkr": 1341109,
+      "disponibel_inkomst_tkr_per_invanare": 148
+    },
+    {
+      "region": "Riket",
+      "lanskod": "00",
+      "ar": 2007,
+      "disponibel_inkomst_mnkr": 1442037,
+      "disponibel_inkomst_tkr_per_invanare": 158
+    },
+    {
+      "region": "Riket",
+      "lanskod": "00",
+      "ar": 2008,
+      "disponibel_inkomst_mnkr": 1533582,
+      "disponibel_inkomst_tkr_per_invanare": 166
+    },
+    {
+      "region": "Riket",
+      "lanskod": "00",
+      "ar": 2009,
+      "disponibel_inkomst_mnkr": 1600954,
+      "disponibel_inkomst_tkr_per_invanare": 172
+    },
+    {
+      "region": "Riket",
+      "lanskod": "00",
+      "ar": 2010,
+      "disponibel_inkomst_mnkr": 1666786,
+      "disponibel_inkomst_tkr_per_invanare": 178
+    },
+    {
+      "region": "Riket",
+      "lanskod": "00",
+      "ar": 2011,
+      "disponibel_inkomst_mnkr": 1749386,
+      "disponibel_inkomst_tkr_per_invanare": 185
+    },
+    {
+      "region": "Riket",
+      "lanskod": "00",
+      "ar": 2012,
+      "disponibel_inkomst_mnkr": 1826835,
+      "disponibel_inkomst_tkr_per_invanare": 192
+    },
+    {
+      "region": "Riket",
+      "lanskod": "00",
+      "ar": 2013,
+      "disponibel_inkomst_mnkr": 1876625,
+      "disponibel_inkomst_tkr_per_invanare": 195
+    },
+    {
+      "region": "Riket",
+      "lanskod": "00",
+      "ar": 2014,
+      "disponibel_inkomst_mnkr": 1941502,
+      "disponibel_inkomst_tkr_per_invanare": 200
+    },
+    {
+      "region": "Riket",
+      "lanskod": "00",
+      "ar": 2015,
+      "disponibel_inkomst_mnkr": 2003226,
+      "disponibel_inkomst_tkr_per_invanare": 204
+    },
+    {
+      "region": "Riket",
+      "lanskod": "00",
+      "ar": 2016,
+      "disponibel_inkomst_mnkr": 2087260,
+      "disponibel_inkomst_tkr_per_invanare": 210
+    },
+    {
+      "region": "Riket",
+      "lanskod": "00",
+      "ar": 2017,
+      "disponibel_inkomst_mnkr": 2176550,
+      "disponibel_inkomst_tkr_per_invanare": 216
+    },
+    {
+      "region": "Riket",
+      "lanskod": "00",
+      "ar": 2018,
+      "disponibel_inkomst_mnkr": 2270241,
+      "disponibel_inkomst_tkr_per_invanare": 223
+    },
+    {
+      "region": "Riket",
+      "lanskod": "00",
+      "ar": 2019,
+      "disponibel_inkomst_mnkr": 2376332,
+      "disponibel_inkomst_tkr_per_invanare": 231
+    },
+    {
+      "region": "Riket",
+      "lanskod": "00",
+      "ar": 2020,
+      "disponibel_inkomst_mnkr": 2379568,
+      "disponibel_inkomst_tkr_per_invanare": 230
+    },
+    {
+      "region": "Riket",
+      "lanskod": "00",
+      "ar": 2021,
+      "disponibel_inkomst_mnkr": 2536407,
+      "disponibel_inkomst_tkr_per_invanare": 244
+    },
+    {
+      "region": "Riket",
+      "lanskod": "00",
+      "ar": 2022,
+      "disponibel_inkomst_mnkr": 2753841,
+      "disponibel_inkomst_tkr_per_invanare": 263
+    },
+    {
+      "region": "Riket",
+      "lanskod": "00",
+      "ar": 2023,
+      "disponibel_inkomst_mnkr": 2907109,
+      "disponibel_inkomst_tkr_per_invanare": 276
+    },
+    {
+      "region": "Riket",
+      "lanskod": "00",
+      "ar": 2024,
+      "disponibel_inkomst_mnkr": 3045248,
+      "disponibel_inkomst_tkr_per_invanare": 286
+    },
+    {
+      "region": "Stockholms län",
+      "lanskod": "01",
+      "ar": 2000,
+      "disponibel_inkomst_mnkr": 236023,
+      "disponibel_inkomst_tkr_per_invanare": 130
+    },
+    {
+      "region": "Stockholms län",
+      "lanskod": "01",
+      "ar": 2001,
+      "disponibel_inkomst_mnkr": 262050,
+      "disponibel_inkomst_tkr_per_invanare": 143
+    },
+    {
+      "region": "Stockholms län",
+      "lanskod": "01",
+      "ar": 2002,
+      "disponibel_inkomst_mnkr": 278993,
+      "disponibel_inkomst_tkr_per_invanare": 151
+    },
+    {
+      "region": "Stockholms län",
+      "lanskod": "01",
+      "ar": 2003,
+      "disponibel_inkomst_mnkr": 281421,
+      "disponibel_inkomst_tkr_per_invanare": 152
+    },
+    {
+      "region": "Stockholms län",
+      "lanskod": "01",
+      "ar": 2004,
+      "disponibel_inkomst_mnkr": 283968,
+      "disponibel_inkomst_tkr_per_invanare": 152
+    },
+    {
+      "region": "Stockholms län",
+      "lanskod": "01",
+      "ar": 2005,
+      "disponibel_inkomst_mnkr": 298833,
+      "disponibel_inkomst_tkr_per_invanare": 159
+    },
+    {
+      "region": "Stockholms län",
+      "lanskod": "01",
+      "ar": 2006,
+      "disponibel_inkomst_mnkr": 318545,
+      "disponibel_inkomst_tkr_per_invanare": 167
+    },
+    {
+      "region": "Stockholms län",
+      "lanskod": "01",
+      "ar": 2007,
+      "disponibel_inkomst_mnkr": 346202,
+      "disponibel_inkomst_tkr_per_invanare": 179
+    },
+    {
+      "region": "Stockholms län",
+      "lanskod": "01",
+      "ar": 2008,
+      "disponibel_inkomst_mnkr": 373672,
+      "disponibel_inkomst_tkr_per_invanare": 190
+    },
+    {
+      "region": "Stockholms län",
+      "lanskod": "01",
+      "ar": 2009,
+      "disponibel_inkomst_mnkr": 393468,
+      "disponibel_inkomst_tkr_per_invanare": 197
+    },
+    {
+      "region": "Stockholms län",
+      "lanskod": "01",
+      "ar": 2010,
+      "disponibel_inkomst_mnkr": 413455,
+      "disponibel_inkomst_tkr_per_invanare": 203
+    },
+    {
+      "region": "Stockholms län",
+      "lanskod": "01",
+      "ar": 2011,
+      "disponibel_inkomst_mnkr": 433073,
+      "disponibel_inkomst_tkr_per_invanare": 209
+    },
+    {
+      "region": "Stockholms län",
+      "lanskod": "01",
+      "ar": 2012,
+      "disponibel_inkomst_mnkr": 457462,
+      "disponibel_inkomst_tkr_per_invanare": 217
+    },
+    {
+      "region": "Stockholms län",
+      "lanskod": "01",
+      "ar": 2013,
+      "disponibel_inkomst_mnkr": 478246,
+      "disponibel_inkomst_tkr_per_invanare": 223
+    },
+    {
+      "region": "Stockholms län",
+      "lanskod": "01",
+      "ar": 2014,
+      "disponibel_inkomst_mnkr": 492300,
+      "disponibel_inkomst_tkr_per_invanare": 226
+    },
+    {
+      "region": "Stockholms län",
+      "lanskod": "01",
+      "ar": 2015,
+      "disponibel_inkomst_mnkr": 510888,
+      "disponibel_inkomst_tkr_per_invanare": 231
+    },
+    {
+      "region": "Stockholms län",
+      "lanskod": "01",
+      "ar": 2016,
+      "disponibel_inkomst_mnkr": 537273,
+      "disponibel_inkomst_tkr_per_invanare": 239
+    },
+    {
+      "region": "Stockholms län",
+      "lanskod": "01",
+      "ar": 2017,
+      "disponibel_inkomst_mnkr": 558863,
+      "disponibel_inkomst_tkr_per_invanare": 244
+    },
+    {
+      "region": "Stockholms län",
+      "lanskod": "01",
+      "ar": 2018,
+      "disponibel_inkomst_mnkr": 587043,
+      "disponibel_inkomst_tkr_per_invanare": 252
+    },
+    {
+      "region": "Stockholms län",
+      "lanskod": "01",
+      "ar": 2019,
+      "disponibel_inkomst_mnkr": 630035,
+      "disponibel_inkomst_tkr_per_invanare": 267
+    },
+    {
+      "region": "Stockholms län",
+      "lanskod": "01",
+      "ar": 2020,
+      "disponibel_inkomst_mnkr": 636648,
+      "disponibel_inkomst_tkr_per_invanare": 267
+    },
+    {
+      "region": "Stockholms län",
+      "lanskod": "01",
+      "ar": 2021,
+      "disponibel_inkomst_mnkr": 678753,
+      "disponibel_inkomst_tkr_per_invanare": 282
+    },
+    {
+      "region": "Stockholms län",
+      "lanskod": "01",
+      "ar": 2022,
+      "disponibel_inkomst_mnkr": 746633,
+      "disponibel_inkomst_tkr_per_invanare": 308
+    },
+    {
+      "region": "Stockholms län",
+      "lanskod": "01",
+      "ar": 2023,
+      "disponibel_inkomst_mnkr": 789288,
+      "disponibel_inkomst_tkr_per_invanare": 322
+    },
+    {
+      "region": "Stockholms län",
+      "lanskod": "01",
+      "ar": 2024,
+      "disponibel_inkomst_mnkr": 823682,
+      "disponibel_inkomst_tkr_per_invanare": 332
+    },
+    {
+      "region": "Uppsala län",
+      "lanskod": "03",
+      "ar": 2000,
+      "disponibel_inkomst_mnkr": 34776,
+      "disponibel_inkomst_tkr_per_invanare": 113
+    },
+    {
+      "region": "Uppsala län",
+      "lanskod": "03",
+      "ar": 2001,
+      "disponibel_inkomst_mnkr": 37904,
+      "disponibel_inkomst_tkr_per_invanare": 123
+    },
+    {
+      "region": "Uppsala län",
+      "lanskod": "03",
+      "ar": 2002,
+      "disponibel_inkomst_mnkr": 40315,
+      "disponibel_inkomst_tkr_per_invanare": 129
+    },
+    {
+      "region": "Uppsala län",
+      "lanskod": "03",
+      "ar": 2003,
+      "disponibel_inkomst_mnkr": 41367,
+      "disponibel_inkomst_tkr_per_invanare": 132
+    },
+    {
+      "region": "Uppsala län",
+      "lanskod": "03",
+      "ar": 2004,
+      "disponibel_inkomst_mnkr": 42405,
+      "disponibel_inkomst_tkr_per_invanare": 135
+    },
+    {
+      "region": "Uppsala län",
+      "lanskod": "03",
+      "ar": 2005,
+      "disponibel_inkomst_mnkr": 43949,
+      "disponibel_inkomst_tkr_per_invanare": 139
+    },
+    {
+      "region": "Uppsala län",
+      "lanskod": "03",
+      "ar": 2006,
+      "disponibel_inkomst_mnkr": 46726,
+      "disponibel_inkomst_tkr_per_invanare": 146
+    },
+    {
+      "region": "Uppsala län",
+      "lanskod": "03",
+      "ar": 2007,
+      "disponibel_inkomst_mnkr": 50072,
+      "disponibel_inkomst_tkr_per_invanare": 156
+    },
+    {
+      "region": "Uppsala län",
+      "lanskod": "03",
+      "ar": 2008,
+      "disponibel_inkomst_mnkr": 53189,
+      "disponibel_inkomst_tkr_per_invanare": 164
+    },
+    {
+      "region": "Uppsala län",
+      "lanskod": "03",
+      "ar": 2009,
+      "disponibel_inkomst_mnkr": 55719,
+      "disponibel_inkomst_tkr_per_invanare": 169
+    },
+    {
+      "region": "Uppsala län",
+      "lanskod": "03",
+      "ar": 2010,
+      "disponibel_inkomst_mnkr": 58422,
+      "disponibel_inkomst_tkr_per_invanare": 175
+    },
+    {
+      "region": "Uppsala län",
+      "lanskod": "03",
+      "ar": 2011,
+      "disponibel_inkomst_mnkr": 61433,
+      "disponibel_inkomst_tkr_per_invanare": 182
+    },
+    {
+      "region": "Uppsala län",
+      "lanskod": "03",
+      "ar": 2012,
+      "disponibel_inkomst_mnkr": 64561,
+      "disponibel_inkomst_tkr_per_invanare": 190
+    },
+    {
+      "region": "Uppsala län",
+      "lanskod": "03",
+      "ar": 2013,
+      "disponibel_inkomst_mnkr": 66324,
+      "disponibel_inkomst_tkr_per_invanare": 193
+    },
+    {
+      "region": "Uppsala län",
+      "lanskod": "03",
+      "ar": 2014,
+      "disponibel_inkomst_mnkr": 68925,
+      "disponibel_inkomst_tkr_per_invanare": 199
+    },
+    {
+      "region": "Uppsala län",
+      "lanskod": "03",
+      "ar": 2015,
+      "disponibel_inkomst_mnkr": 71228,
+      "disponibel_inkomst_tkr_per_invanare": 203
+    },
+    {
+      "region": "Uppsala län",
+      "lanskod": "03",
+      "ar": 2016,
+      "disponibel_inkomst_mnkr": 73924,
+      "disponibel_inkomst_tkr_per_invanare": 207
+    },
+    {
+      "region": "Uppsala län",
+      "lanskod": "03",
+      "ar": 2017,
+      "disponibel_inkomst_mnkr": 77472,
+      "disponibel_inkomst_tkr_per_invanare": 212
+    },
+    {
+      "region": "Uppsala län",
+      "lanskod": "03",
+      "ar": 2018,
+      "disponibel_inkomst_mnkr": 81014,
+      "disponibel_inkomst_tkr_per_invanare": 217
+    },
+    {
+      "region": "Uppsala län",
+      "lanskod": "03",
+      "ar": 2019,
+      "disponibel_inkomst_mnkr": 85861,
+      "disponibel_inkomst_tkr_per_invanare": 226
+    },
+    {
+      "region": "Uppsala län",
+      "lanskod": "03",
+      "ar": 2020,
+      "disponibel_inkomst_mnkr": 86363,
+      "disponibel_inkomst_tkr_per_invanare": 224
+    },
+    {
+      "region": "Uppsala län",
+      "lanskod": "03",
+      "ar": 2021,
+      "disponibel_inkomst_mnkr": 93144,
+      "disponibel_inkomst_tkr_per_invanare": 238
+    },
+    {
+      "region": "Uppsala län",
+      "lanskod": "03",
+      "ar": 2022,
+      "disponibel_inkomst_mnkr": 100491,
+      "disponibel_inkomst_tkr_per_invanare": 253
+    },
+    {
+      "region": "Uppsala län",
+      "lanskod": "03",
+      "ar": 2023,
+      "disponibel_inkomst_mnkr": 106666,
+      "disponibel_inkomst_tkr_per_invanare": 265
+    },
+    {
+      "region": "Uppsala län",
+      "lanskod": "03",
+      "ar": 2024,
+      "disponibel_inkomst_mnkr": 112539,
+      "disponibel_inkomst_tkr_per_invanare": 275
+    },
+    {
+      "region": "Södermanlands län",
+      "lanskod": "04",
+      "ar": 2000,
+      "disponibel_inkomst_mnkr": 28392,
+      "disponibel_inkomst_tkr_per_invanare": 111
+    },
+    {
+      "region": "Södermanlands län",
+      "lanskod": "04",
+      "ar": 2001,
+      "disponibel_inkomst_mnkr": 30181,
+      "disponibel_inkomst_tkr_per_invanare": 118
+    },
+    {
+      "region": "Södermanlands län",
+      "lanskod": "04",
+      "ar": 2002,
+      "disponibel_inkomst_mnkr": 32268,
+      "disponibel_inkomst_tkr_per_invanare": 125
+    },
+    {
+      "region": "Södermanlands län",
+      "lanskod": "04",
+      "ar": 2003,
+      "disponibel_inkomst_mnkr": 33449,
+      "disponibel_inkomst_tkr_per_invanare": 129
+    },
+    {
+      "region": "Södermanlands län",
+      "lanskod": "04",
+      "ar": 2004,
+      "disponibel_inkomst_mnkr": 33947,
+      "disponibel_inkomst_tkr_per_invanare": 130
+    },
+    {
+      "region": "Södermanlands län",
+      "lanskod": "04",
+      "ar": 2005,
+      "disponibel_inkomst_mnkr": 35183,
+      "disponibel_inkomst_tkr_per_invanare": 135
+    },
+    {
+      "region": "Södermanlands län",
+      "lanskod": "04",
+      "ar": 2006,
+      "disponibel_inkomst_mnkr": 37428,
+      "disponibel_inkomst_tkr_per_invanare": 143
+    },
+    {
+      "region": "Södermanlands län",
+      "lanskod": "04",
+      "ar": 2007,
+      "disponibel_inkomst_mnkr": 40145,
+      "disponibel_inkomst_tkr_per_invanare": 152
+    },
+    {
+      "region": "Södermanlands län",
+      "lanskod": "04",
+      "ar": 2008,
+      "disponibel_inkomst_mnkr": 42411,
+      "disponibel_inkomst_tkr_per_invanare": 159
+    },
+    {
+      "region": "Södermanlands län",
+      "lanskod": "04",
+      "ar": 2009,
+      "disponibel_inkomst_mnkr": 43688,
+      "disponibel_inkomst_tkr_per_invanare": 163
+    },
+    {
+      "region": "Södermanlands län",
+      "lanskod": "04",
+      "ar": 2010,
+      "disponibel_inkomst_mnkr": 45376,
+      "disponibel_inkomst_tkr_per_invanare": 168
+    },
+    {
+      "region": "Södermanlands län",
+      "lanskod": "04",
+      "ar": 2011,
+      "disponibel_inkomst_mnkr": 47711,
+      "disponibel_inkomst_tkr_per_invanare": 176
+    },
+    {
+      "region": "Södermanlands län",
+      "lanskod": "04",
+      "ar": 2012,
+      "disponibel_inkomst_mnkr": 49544,
+      "disponibel_inkomst_tkr_per_invanare": 181
+    },
+    {
+      "region": "Södermanlands län",
+      "lanskod": "04",
+      "ar": 2013,
+      "disponibel_inkomst_mnkr": 50528,
+      "disponibel_inkomst_tkr_per_invanare": 183
+    },
+    {
+      "region": "Södermanlands län",
+      "lanskod": "04",
+      "ar": 2014,
+      "disponibel_inkomst_mnkr": 52410,
+      "disponibel_inkomst_tkr_per_invanare": 188
+    },
+    {
+      "region": "Södermanlands län",
+      "lanskod": "04",
+      "ar": 2015,
+      "disponibel_inkomst_mnkr": 53729,
+      "disponibel_inkomst_tkr_per_invanare": 190
+    },
+    {
+      "region": "Södermanlands län",
+      "lanskod": "04",
+      "ar": 2016,
+      "disponibel_inkomst_mnkr": 56151,
+      "disponibel_inkomst_tkr_per_invanare": 196
+    },
+    {
+      "region": "Södermanlands län",
+      "lanskod": "04",
+      "ar": 2017,
+      "disponibel_inkomst_mnkr": 58167,
+      "disponibel_inkomst_tkr_per_invanare": 201
+    },
+    {
+      "region": "Södermanlands län",
+      "lanskod": "04",
+      "ar": 2018,
+      "disponibel_inkomst_mnkr": 60811,
+      "disponibel_inkomst_tkr_per_invanare": 208
+    },
+    {
+      "region": "Södermanlands län",
+      "lanskod": "04",
+      "ar": 2019,
+      "disponibel_inkomst_mnkr": 62986,
+      "disponibel_inkomst_tkr_per_invanare": 213
+    },
+    {
+      "region": "Södermanlands län",
+      "lanskod": "04",
+      "ar": 2020,
+      "disponibel_inkomst_mnkr": 62564,
+      "disponibel_inkomst_tkr_per_invanare": 210
+    },
+    {
+      "region": "Södermanlands län",
+      "lanskod": "04",
+      "ar": 2021,
+      "disponibel_inkomst_mnkr": 66994,
+      "disponibel_inkomst_tkr_per_invanare": 223
+    },
+    {
+      "region": "Södermanlands län",
+      "lanskod": "04",
+      "ar": 2022,
+      "disponibel_inkomst_mnkr": 72223,
+      "disponibel_inkomst_tkr_per_invanare": 239
+    },
+    {
+      "region": "Södermanlands län",
+      "lanskod": "04",
+      "ar": 2023,
+      "disponibel_inkomst_mnkr": 76007,
+      "disponibel_inkomst_tkr_per_invanare": 251
+    },
+    {
+      "region": "Södermanlands län",
+      "lanskod": "04",
+      "ar": 2024,
+      "disponibel_inkomst_mnkr": 78787,
+      "disponibel_inkomst_tkr_per_invanare": 259
+    },
+    {
+      "region": "Östergötlands län",
+      "lanskod": "05",
+      "ar": 2000,
+      "disponibel_inkomst_mnkr": 44503,
+      "disponibel_inkomst_tkr_per_invanare": 108
+    },
+    {
+      "region": "Östergötlands län",
+      "lanskod": "05",
+      "ar": 2001,
+      "disponibel_inkomst_mnkr": 47466,
+      "disponibel_inkomst_tkr_per_invanare": 115
+    },
+    {
+      "region": "Östergötlands län",
+      "lanskod": "05",
+      "ar": 2002,
+      "disponibel_inkomst_mnkr": 50637,
+      "disponibel_inkomst_tkr_per_invanare": 123
+    },
+    {
+      "region": "Östergötlands län",
+      "lanskod": "05",
+      "ar": 2003,
+      "disponibel_inkomst_mnkr": 52268,
+      "disponibel_inkomst_tkr_per_invanare": 126
+    },
+    {
+      "region": "Östergötlands län",
+      "lanskod": "05",
+      "ar": 2004,
+      "disponibel_inkomst_mnkr": 53629,
+      "disponibel_inkomst_tkr_per_invanare": 129
+    },
+    {
+      "region": "Östergötlands län",
+      "lanskod": "05",
+      "ar": 2005,
+      "disponibel_inkomst_mnkr": 55200,
+      "disponibel_inkomst_tkr_per_invanare": 133
+    },
+    {
+      "region": "Östergötlands län",
+      "lanskod": "05",
+      "ar": 2006,
+      "disponibel_inkomst_mnkr": 58200,
+      "disponibel_inkomst_tkr_per_invanare": 140
+    },
+    {
+      "region": "Östergötlands län",
+      "lanskod": "05",
+      "ar": 2007,
+      "disponibel_inkomst_mnkr": 62278,
+      "disponibel_inkomst_tkr_per_invanare": 148
+    },
+    {
+      "region": "Östergötlands län",
+      "lanskod": "05",
+      "ar": 2008,
+      "disponibel_inkomst_mnkr": 65734,
+      "disponibel_inkomst_tkr_per_invanare": 156
+    },
+    {
+      "region": "Östergötlands län",
+      "lanskod": "05",
+      "ar": 2009,
+      "disponibel_inkomst_mnkr": 69038,
+      "disponibel_inkomst_tkr_per_invanare": 162
+    },
+    {
+      "region": "Östergötlands län",
+      "lanskod": "05",
+      "ar": 2010,
+      "disponibel_inkomst_mnkr": 71827,
+      "disponibel_inkomst_tkr_per_invanare": 168
+    },
+    {
+      "region": "Östergötlands län",
+      "lanskod": "05",
+      "ar": 2011,
+      "disponibel_inkomst_mnkr": 75378,
+      "disponibel_inkomst_tkr_per_invanare": 175
+    },
+    {
+      "region": "Östergötlands län",
+      "lanskod": "05",
+      "ar": 2012,
+      "disponibel_inkomst_mnkr": 78375,
+      "disponibel_inkomst_tkr_per_invanare": 181
+    },
+    {
+      "region": "Östergötlands län",
+      "lanskod": "05",
+      "ar": 2013,
+      "disponibel_inkomst_mnkr": 80128,
+      "disponibel_inkomst_tkr_per_invanare": 184
+    },
+    {
+      "region": "Östergötlands län",
+      "lanskod": "05",
+      "ar": 2014,
+      "disponibel_inkomst_mnkr": 82957,
+      "disponibel_inkomst_tkr_per_invanare": 189
+    },
+    {
+      "region": "Östergötlands län",
+      "lanskod": "05",
+      "ar": 2015,
+      "disponibel_inkomst_mnkr": 86373,
+      "disponibel_inkomst_tkr_per_invanare": 195
+    },
+    {
+      "region": "Östergötlands län",
+      "lanskod": "05",
+      "ar": 2016,
+      "disponibel_inkomst_mnkr": 89475,
+      "disponibel_inkomst_tkr_per_invanare": 199
+    },
+    {
+      "region": "Östergötlands län",
+      "lanskod": "05",
+      "ar": 2017,
+      "disponibel_inkomst_mnkr": 93243,
+      "disponibel_inkomst_tkr_per_invanare": 205
+    },
+    {
+      "region": "Östergötlands län",
+      "lanskod": "05",
+      "ar": 2018,
+      "disponibel_inkomst_mnkr": 97750,
+      "disponibel_inkomst_tkr_per_invanare": 213
+    },
+    {
+      "region": "Östergötlands län",
+      "lanskod": "05",
+      "ar": 2019,
+      "disponibel_inkomst_mnkr": 101071,
+      "disponibel_inkomst_tkr_per_invanare": 218
+    },
+    {
+      "region": "Östergötlands län",
+      "lanskod": "05",
+      "ar": 2020,
+      "disponibel_inkomst_mnkr": 100891,
+      "disponibel_inkomst_tkr_per_invanare": 216
+    },
+    {
+      "region": "Östergötlands län",
+      "lanskod": "05",
+      "ar": 2021,
+      "disponibel_inkomst_mnkr": 106463,
+      "disponibel_inkomst_tkr_per_invanare": 227
+    },
+    {
+      "region": "Östergötlands län",
+      "lanskod": "05",
+      "ar": 2022,
+      "disponibel_inkomst_mnkr": 115529,
+      "disponibel_inkomst_tkr_per_invanare": 245
+    },
+    {
+      "region": "Östergötlands län",
+      "lanskod": "05",
+      "ar": 2023,
+      "disponibel_inkomst_mnkr": 121499,
+      "disponibel_inkomst_tkr_per_invanare": 257
+    },
+    {
+      "region": "Östergötlands län",
+      "lanskod": "05",
+      "ar": 2024,
+      "disponibel_inkomst_mnkr": 127668,
+      "disponibel_inkomst_tkr_per_invanare": 269
+    },
+    {
+      "region": "Jönköpings län",
+      "lanskod": "06",
+      "ar": 2000,
+      "disponibel_inkomst_mnkr": 35042,
+      "disponibel_inkomst_tkr_per_invanare": 107
+    },
+    {
+      "region": "Jönköpings län",
+      "lanskod": "06",
+      "ar": 2001,
+      "disponibel_inkomst_mnkr": 37431,
+      "disponibel_inkomst_tkr_per_invanare": 114
+    },
+    {
+      "region": "Jönköpings län",
+      "lanskod": "06",
+      "ar": 2002,
+      "disponibel_inkomst_mnkr": 39963,
+      "disponibel_inkomst_tkr_per_invanare": 122
+    },
+    {
+      "region": "Jönköpings län",
+      "lanskod": "06",
+      "ar": 2003,
+      "disponibel_inkomst_mnkr": 41177,
+      "disponibel_inkomst_tkr_per_invanare": 125
+    },
+    {
+      "region": "Jönköpings län",
+      "lanskod": "06",
+      "ar": 2004,
+      "disponibel_inkomst_mnkr": 42003,
+      "disponibel_inkomst_tkr_per_invanare": 128
+    },
+    {
+      "region": "Jönköpings län",
+      "lanskod": "06",
+      "ar": 2005,
+      "disponibel_inkomst_mnkr": 43756,
+      "disponibel_inkomst_tkr_per_invanare": 133
+    },
+    {
+      "region": "Jönköpings län",
+      "lanskod": "06",
+      "ar": 2006,
+      "disponibel_inkomst_mnkr": 46825,
+      "disponibel_inkomst_tkr_per_invanare": 142
+    },
+    {
+      "region": "Jönköpings län",
+      "lanskod": "06",
+      "ar": 2007,
+      "disponibel_inkomst_mnkr": 50338,
+      "disponibel_inkomst_tkr_per_invanare": 151
+    },
+    {
+      "region": "Jönköpings län",
+      "lanskod": "06",
+      "ar": 2008,
+      "disponibel_inkomst_mnkr": 53089,
+      "disponibel_inkomst_tkr_per_invanare": 159
+    },
+    {
+      "region": "Jönköpings län",
+      "lanskod": "06",
+      "ar": 2009,
+      "disponibel_inkomst_mnkr": 54101,
+      "disponibel_inkomst_tkr_per_invanare": 161
+    },
+    {
+      "region": "Jönköpings län",
+      "lanskod": "06",
+      "ar": 2010,
+      "disponibel_inkomst_mnkr": 56734,
+      "disponibel_inkomst_tkr_per_invanare": 169
+    },
+    {
+      "region": "Jönköpings län",
+      "lanskod": "06",
+      "ar": 2011,
+      "disponibel_inkomst_mnkr": 59631,
+      "disponibel_inkomst_tkr_per_invanare": 177
+    },
+    {
+      "region": "Jönköpings län",
+      "lanskod": "06",
+      "ar": 2012,
+      "disponibel_inkomst_mnkr": 61896,
+      "disponibel_inkomst_tkr_per_invanare": 183
+    },
+    {
+      "region": "Jönköpings län",
+      "lanskod": "06",
+      "ar": 2013,
+      "disponibel_inkomst_mnkr": 63179,
+      "disponibel_inkomst_tkr_per_invanare": 186
+    },
+    {
+      "region": "Jönköpings län",
+      "lanskod": "06",
+      "ar": 2014,
+      "disponibel_inkomst_mnkr": 65358,
+      "disponibel_inkomst_tkr_per_invanare": 191
+    },
+    {
+      "region": "Jönköpings län",
+      "lanskod": "06",
+      "ar": 2015,
+      "disponibel_inkomst_mnkr": 66989,
+      "disponibel_inkomst_tkr_per_invanare": 194
+    },
+    {
+      "region": "Jönköpings län",
+      "lanskod": "06",
+      "ar": 2016,
+      "disponibel_inkomst_mnkr": 70482,
+      "disponibel_inkomst_tkr_per_invanare": 201
+    },
+    {
+      "region": "Jönköpings län",
+      "lanskod": "06",
+      "ar": 2017,
+      "disponibel_inkomst_mnkr": 73832,
+      "disponibel_inkomst_tkr_per_invanare": 208
+    },
+    {
+      "region": "Jönköpings län",
+      "lanskod": "06",
+      "ar": 2018,
+      "disponibel_inkomst_mnkr": 76393,
+      "disponibel_inkomst_tkr_per_invanare": 213
+    },
+    {
+      "region": "Jönköpings län",
+      "lanskod": "06",
+      "ar": 2019,
+      "disponibel_inkomst_mnkr": 78106,
+      "disponibel_inkomst_tkr_per_invanare": 216
+    },
+    {
+      "region": "Jönköpings län",
+      "lanskod": "06",
+      "ar": 2020,
+      "disponibel_inkomst_mnkr": 76998,
+      "disponibel_inkomst_tkr_per_invanare": 211
+    },
+    {
+      "region": "Jönköpings län",
+      "lanskod": "06",
+      "ar": 2021,
+      "disponibel_inkomst_mnkr": 83495,
+      "disponibel_inkomst_tkr_per_invanare": 228
+    },
+    {
+      "region": "Jönköpings län",
+      "lanskod": "06",
+      "ar": 2022,
+      "disponibel_inkomst_mnkr": 90224,
+      "disponibel_inkomst_tkr_per_invanare": 245
+    },
+    {
+      "region": "Jönköpings län",
+      "lanskod": "06",
+      "ar": 2023,
+      "disponibel_inkomst_mnkr": 94375,
+      "disponibel_inkomst_tkr_per_invanare": 256
+    },
+    {
+      "region": "Jönköpings län",
+      "lanskod": "06",
+      "ar": 2024,
+      "disponibel_inkomst_mnkr": 98339,
+      "disponibel_inkomst_tkr_per_invanare": 265
+    },
+    {
+      "region": "Kronobergs län",
+      "lanskod": "07",
+      "ar": 2000,
+      "disponibel_inkomst_mnkr": 19029,
+      "disponibel_inkomst_tkr_per_invanare": 108
+    },
+    {
+      "region": "Kronobergs län",
+      "lanskod": "07",
+      "ar": 2001,
+      "disponibel_inkomst_mnkr": 20509,
+      "disponibel_inkomst_tkr_per_invanare": 116
+    },
+    {
+      "region": "Kronobergs län",
+      "lanskod": "07",
+      "ar": 2002,
+      "disponibel_inkomst_mnkr": 21870,
+      "disponibel_inkomst_tkr_per_invanare": 124
+    },
+    {
+      "region": "Kronobergs län",
+      "lanskod": "07",
+      "ar": 2003,
+      "disponibel_inkomst_mnkr": 22381,
+      "disponibel_inkomst_tkr_per_invanare": 126
+    },
+    {
+      "region": "Kronobergs län",
+      "lanskod": "07",
+      "ar": 2004,
+      "disponibel_inkomst_mnkr": 23092,
+      "disponibel_inkomst_tkr_per_invanare": 130
+    },
+    {
+      "region": "Kronobergs län",
+      "lanskod": "07",
+      "ar": 2005,
+      "disponibel_inkomst_mnkr": 24260,
+      "disponibel_inkomst_tkr_per_invanare": 136
+    },
+    {
+      "region": "Kronobergs län",
+      "lanskod": "07",
+      "ar": 2006,
+      "disponibel_inkomst_mnkr": 25972,
+      "disponibel_inkomst_tkr_per_invanare": 145
+    },
+    {
+      "region": "Kronobergs län",
+      "lanskod": "07",
+      "ar": 2007,
+      "disponibel_inkomst_mnkr": 27404,
+      "disponibel_inkomst_tkr_per_invanare": 152
+    },
+    {
+      "region": "Kronobergs län",
+      "lanskod": "07",
+      "ar": 2008,
+      "disponibel_inkomst_mnkr": 29054,
+      "disponibel_inkomst_tkr_per_invanare": 160
+    },
+    {
+      "region": "Kronobergs län",
+      "lanskod": "07",
+      "ar": 2009,
+      "disponibel_inkomst_mnkr": 29956,
+      "disponibel_inkomst_tkr_per_invanare": 164
+    },
+    {
+      "region": "Kronobergs län",
+      "lanskod": "07",
+      "ar": 2010,
+      "disponibel_inkomst_mnkr": 31052,
+      "disponibel_inkomst_tkr_per_invanare": 169
+    },
+    {
+      "region": "Kronobergs län",
+      "lanskod": "07",
+      "ar": 2011,
+      "disponibel_inkomst_mnkr": 32537,
+      "disponibel_inkomst_tkr_per_invanare": 177
+    },
+    {
+      "region": "Kronobergs län",
+      "lanskod": "07",
+      "ar": 2012,
+      "disponibel_inkomst_mnkr": 33604,
+      "disponibel_inkomst_tkr_per_invanare": 181
+    },
+    {
+      "region": "Kronobergs län",
+      "lanskod": "07",
+      "ar": 2013,
+      "disponibel_inkomst_mnkr": 33925,
+      "disponibel_inkomst_tkr_per_invanare": 182
+    },
+    {
+      "region": "Kronobergs län",
+      "lanskod": "07",
+      "ar": 2014,
+      "disponibel_inkomst_mnkr": 35358,
+      "disponibel_inkomst_tkr_per_invanare": 188
+    },
+    {
+      "region": "Kronobergs län",
+      "lanskod": "07",
+      "ar": 2015,
+      "disponibel_inkomst_mnkr": 36678,
+      "disponibel_inkomst_tkr_per_invanare": 193
+    },
+    {
+      "region": "Kronobergs län",
+      "lanskod": "07",
+      "ar": 2016,
+      "disponibel_inkomst_mnkr": 38068,
+      "disponibel_inkomst_tkr_per_invanare": 197
+    },
+    {
+      "region": "Kronobergs län",
+      "lanskod": "07",
+      "ar": 2017,
+      "disponibel_inkomst_mnkr": 40213,
+      "disponibel_inkomst_tkr_per_invanare": 205
+    },
+    {
+      "region": "Kronobergs län",
+      "lanskod": "07",
+      "ar": 2018,
+      "disponibel_inkomst_mnkr": 41447,
+      "disponibel_inkomst_tkr_per_invanare": 209
+    },
+    {
+      "region": "Kronobergs län",
+      "lanskod": "07",
+      "ar": 2019,
+      "disponibel_inkomst_mnkr": 42857,
+      "disponibel_inkomst_tkr_per_invanare": 214
+    },
+    {
+      "region": "Kronobergs län",
+      "lanskod": "07",
+      "ar": 2020,
+      "disponibel_inkomst_mnkr": 42164,
+      "disponibel_inkomst_tkr_per_invanare": 209
+    },
+    {
+      "region": "Kronobergs län",
+      "lanskod": "07",
+      "ar": 2021,
+      "disponibel_inkomst_mnkr": 45269,
+      "disponibel_inkomst_tkr_per_invanare": 223
+    },
+    {
+      "region": "Kronobergs län",
+      "lanskod": "07",
+      "ar": 2022,
+      "disponibel_inkomst_mnkr": 49134,
+      "disponibel_inkomst_tkr_per_invanare": 241
+    },
+    {
+      "region": "Kronobergs län",
+      "lanskod": "07",
+      "ar": 2023,
+      "disponibel_inkomst_mnkr": 51947,
+      "disponibel_inkomst_tkr_per_invanare": 255
+    },
+    {
+      "region": "Kronobergs län",
+      "lanskod": "07",
+      "ar": 2024,
+      "disponibel_inkomst_mnkr": 53596,
+      "disponibel_inkomst_tkr_per_invanare": 262
+    },
+    {
+      "region": "Kalmar län",
+      "lanskod": "08",
+      "ar": 2000,
+      "disponibel_inkomst_mnkr": 24954,
+      "disponibel_inkomst_tkr_per_invanare": 106
+    },
+    {
+      "region": "Kalmar län",
+      "lanskod": "08",
+      "ar": 2001,
+      "disponibel_inkomst_mnkr": 26401,
+      "disponibel_inkomst_tkr_per_invanare": 112
+    },
+    {
+      "region": "Kalmar län",
+      "lanskod": "08",
+      "ar": 2002,
+      "disponibel_inkomst_mnkr": 27834,
+      "disponibel_inkomst_tkr_per_invanare": 119
+    },
+    {
+      "region": "Kalmar län",
+      "lanskod": "08",
+      "ar": 2003,
+      "disponibel_inkomst_mnkr": 28748,
+      "disponibel_inkomst_tkr_per_invanare": 122
+    },
+    {
+      "region": "Kalmar län",
+      "lanskod": "08",
+      "ar": 2004,
+      "disponibel_inkomst_mnkr": 29517,
+      "disponibel_inkomst_tkr_per_invanare": 126
+    },
+    {
+      "region": "Kalmar län",
+      "lanskod": "08",
+      "ar": 2005,
+      "disponibel_inkomst_mnkr": 30333,
+      "disponibel_inkomst_tkr_per_invanare": 130
+    },
+    {
+      "region": "Kalmar län",
+      "lanskod": "08",
+      "ar": 2006,
+      "disponibel_inkomst_mnkr": 31864,
+      "disponibel_inkomst_tkr_per_invanare": 136
+    },
+    {
+      "region": "Kalmar län",
+      "lanskod": "08",
+      "ar": 2007,
+      "disponibel_inkomst_mnkr": 34130,
+      "disponibel_inkomst_tkr_per_invanare": 146
+    },
+    {
+      "region": "Kalmar län",
+      "lanskod": "08",
+      "ar": 2008,
+      "disponibel_inkomst_mnkr": 35808,
+      "disponibel_inkomst_tkr_per_invanare": 153
+    },
+    {
+      "region": "Kalmar län",
+      "lanskod": "08",
+      "ar": 2009,
+      "disponibel_inkomst_mnkr": 37013,
+      "disponibel_inkomst_tkr_per_invanare": 159
+    },
+    {
+      "region": "Kalmar län",
+      "lanskod": "08",
+      "ar": 2010,
+      "disponibel_inkomst_mnkr": 38540,
+      "disponibel_inkomst_tkr_per_invanare": 165
+    },
+    {
+      "region": "Kalmar län",
+      "lanskod": "08",
+      "ar": 2011,
+      "disponibel_inkomst_mnkr": 40308,
+      "disponibel_inkomst_tkr_per_invanare": 173
+    },
+    {
+      "region": "Kalmar län",
+      "lanskod": "08",
+      "ar": 2012,
+      "disponibel_inkomst_mnkr": 41696,
+      "disponibel_inkomst_tkr_per_invanare": 179
+    },
+    {
+      "region": "Kalmar län",
+      "lanskod": "08",
+      "ar": 2013,
+      "disponibel_inkomst_mnkr": 42335,
+      "disponibel_inkomst_tkr_per_invanare": 181
+    },
+    {
+      "region": "Kalmar län",
+      "lanskod": "08",
+      "ar": 2014,
+      "disponibel_inkomst_mnkr": 43873,
+      "disponibel_inkomst_tkr_per_invanare": 187
+    },
+    {
+      "region": "Kalmar län",
+      "lanskod": "08",
+      "ar": 2015,
+      "disponibel_inkomst_mnkr": 45127,
+      "disponibel_inkomst_tkr_per_invanare": 191
+    },
+    {
+      "region": "Kalmar län",
+      "lanskod": "08",
+      "ar": 2016,
+      "disponibel_inkomst_mnkr": 46728,
+      "disponibel_inkomst_tkr_per_invanare": 195
+    },
+    {
+      "region": "Kalmar län",
+      "lanskod": "08",
+      "ar": 2017,
+      "disponibel_inkomst_mnkr": 49092,
+      "disponibel_inkomst_tkr_per_invanare": 202
+    },
+    {
+      "region": "Kalmar län",
+      "lanskod": "08",
+      "ar": 2018,
+      "disponibel_inkomst_mnkr": 50839,
+      "disponibel_inkomst_tkr_per_invanare": 208
+    },
+    {
+      "region": "Kalmar län",
+      "lanskod": "08",
+      "ar": 2019,
+      "disponibel_inkomst_mnkr": 52042,
+      "disponibel_inkomst_tkr_per_invanare": 212
+    },
+    {
+      "region": "Kalmar län",
+      "lanskod": "08",
+      "ar": 2020,
+      "disponibel_inkomst_mnkr": 51625,
+      "disponibel_inkomst_tkr_per_invanare": 210
+    },
+    {
+      "region": "Kalmar län",
+      "lanskod": "08",
+      "ar": 2021,
+      "disponibel_inkomst_mnkr": 54615,
+      "disponibel_inkomst_tkr_per_invanare": 221
+    },
+    {
+      "region": "Kalmar län",
+      "lanskod": "08",
+      "ar": 2022,
+      "disponibel_inkomst_mnkr": 58960,
+      "disponibel_inkomst_tkr_per_invanare": 238
+    },
+    {
+      "region": "Kalmar län",
+      "lanskod": "08",
+      "ar": 2023,
+      "disponibel_inkomst_mnkr": 62412,
+      "disponibel_inkomst_tkr_per_invanare": 252
+    },
+    {
+      "region": "Kalmar län",
+      "lanskod": "08",
+      "ar": 2024,
+      "disponibel_inkomst_mnkr": 64847,
+      "disponibel_inkomst_tkr_per_invanare": 261
+    },
+    {
+      "region": "Gotlands län",
+      "lanskod": "09",
+      "ar": 2000,
+      "disponibel_inkomst_mnkr": 5983,
+      "disponibel_inkomst_tkr_per_invanare": 104
+    },
+    {
+      "region": "Gotlands län",
+      "lanskod": "09",
+      "ar": 2001,
+      "disponibel_inkomst_mnkr": 6415,
+      "disponibel_inkomst_tkr_per_invanare": 112
+    },
+    {
+      "region": "Gotlands län",
+      "lanskod": "09",
+      "ar": 2002,
+      "disponibel_inkomst_mnkr": 6725,
+      "disponibel_inkomst_tkr_per_invanare": 117
+    },
+    {
+      "region": "Gotlands län",
+      "lanskod": "09",
+      "ar": 2003,
+      "disponibel_inkomst_mnkr": 6947,
+      "disponibel_inkomst_tkr_per_invanare": 121
+    },
+    {
+      "region": "Gotlands län",
+      "lanskod": "09",
+      "ar": 2004,
+      "disponibel_inkomst_mnkr": 7106,
+      "disponibel_inkomst_tkr_per_invanare": 123
+    },
+    {
+      "region": "Gotlands län",
+      "lanskod": "09",
+      "ar": 2005,
+      "disponibel_inkomst_mnkr": 7307,
+      "disponibel_inkomst_tkr_per_invanare": 127
+    },
+    {
+      "region": "Gotlands län",
+      "lanskod": "09",
+      "ar": 2006,
+      "disponibel_inkomst_mnkr": 7715,
+      "disponibel_inkomst_tkr_per_invanare": 134
+    },
+    {
+      "region": "Gotlands län",
+      "lanskod": "09",
+      "ar": 2007,
+      "disponibel_inkomst_mnkr": 8207,
+      "disponibel_inkomst_tkr_per_invanare": 143
+    },
+    {
+      "region": "Gotlands län",
+      "lanskod": "09",
+      "ar": 2008,
+      "disponibel_inkomst_mnkr": 8524,
+      "disponibel_inkomst_tkr_per_invanare": 149
+    },
+    {
+      "region": "Gotlands län",
+      "lanskod": "09",
+      "ar": 2009,
+      "disponibel_inkomst_mnkr": 8962,
+      "disponibel_inkomst_tkr_per_invanare": 157
+    },
+    {
+      "region": "Gotlands län",
+      "lanskod": "09",
+      "ar": 2010,
+      "disponibel_inkomst_mnkr": 9379,
+      "disponibel_inkomst_tkr_per_invanare": 164
+    },
+    {
+      "region": "Gotlands län",
+      "lanskod": "09",
+      "ar": 2011,
+      "disponibel_inkomst_mnkr": 9819,
+      "disponibel_inkomst_tkr_per_invanare": 171
+    },
+    {
+      "region": "Gotlands län",
+      "lanskod": "09",
+      "ar": 2012,
+      "disponibel_inkomst_mnkr": 10085,
+      "disponibel_inkomst_tkr_per_invanare": 176
+    },
+    {
+      "region": "Gotlands län",
+      "lanskod": "09",
+      "ar": 2013,
+      "disponibel_inkomst_mnkr": 10432,
+      "disponibel_inkomst_tkr_per_invanare": 182
+    },
+    {
+      "region": "Gotlands län",
+      "lanskod": "09",
+      "ar": 2014,
+      "disponibel_inkomst_mnkr": 10554,
+      "disponibel_inkomst_tkr_per_invanare": 184
+    },
+    {
+      "region": "Gotlands län",
+      "lanskod": "09",
+      "ar": 2015,
+      "disponibel_inkomst_mnkr": 10839,
+      "disponibel_inkomst_tkr_per_invanare": 189
+    },
+    {
+      "region": "Gotlands län",
+      "lanskod": "09",
+      "ar": 2016,
+      "disponibel_inkomst_mnkr": 11251,
+      "disponibel_inkomst_tkr_per_invanare": 195
+    },
+    {
+      "region": "Gotlands län",
+      "lanskod": "09",
+      "ar": 2017,
+      "disponibel_inkomst_mnkr": 11550,
+      "disponibel_inkomst_tkr_per_invanare": 198
+    },
+    {
+      "region": "Gotlands län",
+      "lanskod": "09",
+      "ar": 2018,
+      "disponibel_inkomst_mnkr": 12233,
+      "disponibel_inkomst_tkr_per_invanare": 208
+    },
+    {
+      "region": "Gotlands län",
+      "lanskod": "09",
+      "ar": 2019,
+      "disponibel_inkomst_mnkr": 12697,
+      "disponibel_inkomst_tkr_per_invanare": 214
+    },
+    {
+      "region": "Gotlands län",
+      "lanskod": "09",
+      "ar": 2020,
+      "disponibel_inkomst_mnkr": 12637,
+      "disponibel_inkomst_tkr_per_invanare": 211
+    },
+    {
+      "region": "Gotlands län",
+      "lanskod": "09",
+      "ar": 2021,
+      "disponibel_inkomst_mnkr": 13434,
+      "disponibel_inkomst_tkr_per_invanare": 222
+    },
+    {
+      "region": "Gotlands län",
+      "lanskod": "09",
+      "ar": 2022,
+      "disponibel_inkomst_mnkr": 14516,
+      "disponibel_inkomst_tkr_per_invanare": 238
+    },
+    {
+      "region": "Gotlands län",
+      "lanskod": "09",
+      "ar": 2023,
+      "disponibel_inkomst_mnkr": 15494,
+      "disponibel_inkomst_tkr_per_invanare": 254
+    },
+    {
+      "region": "Gotlands län",
+      "lanskod": "09",
+      "ar": 2024,
+      "disponibel_inkomst_mnkr": 16423,
+      "disponibel_inkomst_tkr_per_invanare": 268
+    },
+    {
+      "region": "Blekinge län",
+      "lanskod": "10",
+      "ar": 2000,
+      "disponibel_inkomst_mnkr": 15963,
+      "disponibel_inkomst_tkr_per_invanare": 106
+    },
+    {
+      "region": "Blekinge län",
+      "lanskod": "10",
+      "ar": 2001,
+      "disponibel_inkomst_mnkr": 17063,
+      "disponibel_inkomst_tkr_per_invanare": 114
+    },
+    {
+      "region": "Blekinge län",
+      "lanskod": "10",
+      "ar": 2002,
+      "disponibel_inkomst_mnkr": 17941,
+      "disponibel_inkomst_tkr_per_invanare": 120
+    },
+    {
+      "region": "Blekinge län",
+      "lanskod": "10",
+      "ar": 2003,
+      "disponibel_inkomst_mnkr": 18566,
+      "disponibel_inkomst_tkr_per_invanare": 124
+    },
+    {
+      "region": "Blekinge län",
+      "lanskod": "10",
+      "ar": 2004,
+      "disponibel_inkomst_mnkr": 18948,
+      "disponibel_inkomst_tkr_per_invanare": 126
+    },
+    {
+      "region": "Blekinge län",
+      "lanskod": "10",
+      "ar": 2005,
+      "disponibel_inkomst_mnkr": 19583,
+      "disponibel_inkomst_tkr_per_invanare": 130
+    },
+    {
+      "region": "Blekinge län",
+      "lanskod": "10",
+      "ar": 2006,
+      "disponibel_inkomst_mnkr": 20682,
+      "disponibel_inkomst_tkr_per_invanare": 137
+    },
+    {
+      "region": "Blekinge län",
+      "lanskod": "10",
+      "ar": 2007,
+      "disponibel_inkomst_mnkr": 21961,
+      "disponibel_inkomst_tkr_per_invanare": 145
+    },
+    {
+      "region": "Blekinge län",
+      "lanskod": "10",
+      "ar": 2008,
+      "disponibel_inkomst_mnkr": 23111,
+      "disponibel_inkomst_tkr_per_invanare": 152
+    },
+    {
+      "region": "Blekinge län",
+      "lanskod": "10",
+      "ar": 2009,
+      "disponibel_inkomst_mnkr": 24005,
+      "disponibel_inkomst_tkr_per_invanare": 157
+    },
+    {
+      "region": "Blekinge län",
+      "lanskod": "10",
+      "ar": 2010,
+      "disponibel_inkomst_mnkr": 24783,
+      "disponibel_inkomst_tkr_per_invanare": 162
+    },
+    {
+      "region": "Blekinge län",
+      "lanskod": "10",
+      "ar": 2011,
+      "disponibel_inkomst_mnkr": 25860,
+      "disponibel_inkomst_tkr_per_invanare": 169
+    },
+    {
+      "region": "Blekinge län",
+      "lanskod": "10",
+      "ar": 2012,
+      "disponibel_inkomst_mnkr": 26617,
+      "disponibel_inkomst_tkr_per_invanare": 174
+    },
+    {
+      "region": "Blekinge län",
+      "lanskod": "10",
+      "ar": 2013,
+      "disponibel_inkomst_mnkr": 27088,
+      "disponibel_inkomst_tkr_per_invanare": 178
+    },
+    {
+      "region": "Blekinge län",
+      "lanskod": "10",
+      "ar": 2014,
+      "disponibel_inkomst_mnkr": 28105,
+      "disponibel_inkomst_tkr_per_invanare": 183
+    },
+    {
+      "region": "Blekinge län",
+      "lanskod": "10",
+      "ar": 2015,
+      "disponibel_inkomst_mnkr": 28851,
+      "disponibel_inkomst_tkr_per_invanare": 186
+    },
+    {
+      "region": "Blekinge län",
+      "lanskod": "10",
+      "ar": 2016,
+      "disponibel_inkomst_mnkr": 30152,
+      "disponibel_inkomst_tkr_per_invanare": 192
+    },
+    {
+      "region": "Blekinge län",
+      "lanskod": "10",
+      "ar": 2017,
+      "disponibel_inkomst_mnkr": 31500,
+      "disponibel_inkomst_tkr_per_invanare": 198
+    },
+    {
+      "region": "Blekinge län",
+      "lanskod": "10",
+      "ar": 2018,
+      "disponibel_inkomst_mnkr": 32764,
+      "disponibel_inkomst_tkr_per_invanare": 205
+    },
+    {
+      "region": "Blekinge län",
+      "lanskod": "10",
+      "ar": 2019,
+      "disponibel_inkomst_mnkr": 33135,
+      "disponibel_inkomst_tkr_per_invanare": 208
+    },
+    {
+      "region": "Blekinge län",
+      "lanskod": "10",
+      "ar": 2020,
+      "disponibel_inkomst_mnkr": 33142,
+      "disponibel_inkomst_tkr_per_invanare": 208
+    },
+    {
+      "region": "Blekinge län",
+      "lanskod": "10",
+      "ar": 2021,
+      "disponibel_inkomst_mnkr": 34987,
+      "disponibel_inkomst_tkr_per_invanare": 220
+    },
+    {
+      "region": "Blekinge län",
+      "lanskod": "10",
+      "ar": 2022,
+      "disponibel_inkomst_mnkr": 37695,
+      "disponibel_inkomst_tkr_per_invanare": 237
+    },
+    {
+      "region": "Blekinge län",
+      "lanskod": "10",
+      "ar": 2023,
+      "disponibel_inkomst_mnkr": 39660,
+      "disponibel_inkomst_tkr_per_invanare": 250
+    },
+    {
+      "region": "Blekinge län",
+      "lanskod": "10",
+      "ar": 2024,
+      "disponibel_inkomst_mnkr": 41443,
+      "disponibel_inkomst_tkr_per_invanare": 261
+    },
+    {
+      "region": "Skåne län",
+      "lanskod": "12",
+      "ar": 2000,
+      "disponibel_inkomst_mnkr": 127451,
+      "disponibel_inkomst_tkr_per_invanare": 113
+    },
+    {
+      "region": "Skåne län",
+      "lanskod": "12",
+      "ar": 2001,
+      "disponibel_inkomst_mnkr": 137884,
+      "disponibel_inkomst_tkr_per_invanare": 122
+    },
+    {
+      "region": "Skåne län",
+      "lanskod": "12",
+      "ar": 2002,
+      "disponibel_inkomst_mnkr": 147046,
+      "disponibel_inkomst_tkr_per_invanare": 129
+    },
+    {
+      "region": "Skåne län",
+      "lanskod": "12",
+      "ar": 2003,
+      "disponibel_inkomst_mnkr": 150797,
+      "disponibel_inkomst_tkr_per_invanare": 131
+    },
+    {
+      "region": "Skåne län",
+      "lanskod": "12",
+      "ar": 2004,
+      "disponibel_inkomst_mnkr": 154263,
+      "disponibel_inkomst_tkr_per_invanare": 133
+    },
+    {
+      "region": "Skåne län",
+      "lanskod": "12",
+      "ar": 2005,
+      "disponibel_inkomst_mnkr": 161548,
+      "disponibel_inkomst_tkr_per_invanare": 139
+    },
+    {
+      "region": "Skåne län",
+      "lanskod": "12",
+      "ar": 2006,
+      "disponibel_inkomst_mnkr": 172388,
+      "disponibel_inkomst_tkr_per_invanare": 146
+    },
+    {
+      "region": "Skåne län",
+      "lanskod": "12",
+      "ar": 2007,
+      "disponibel_inkomst_mnkr": 186308,
+      "disponibel_inkomst_tkr_per_invanare": 156
+    },
+    {
+      "region": "Skåne län",
+      "lanskod": "12",
+      "ar": 2008,
+      "disponibel_inkomst_mnkr": 198952,
+      "disponibel_inkomst_tkr_per_invanare": 165
+    },
+    {
+      "region": "Skåne län",
+      "lanskod": "12",
+      "ar": 2009,
+      "disponibel_inkomst_mnkr": 210104,
+      "disponibel_inkomst_tkr_per_invanare": 172
+    },
+    {
+      "region": "Skåne län",
+      "lanskod": "12",
+      "ar": 2010,
+      "disponibel_inkomst_mnkr": 217638,
+      "disponibel_inkomst_tkr_per_invanare": 176
+    },
+    {
+      "region": "Skåne län",
+      "lanskod": "12",
+      "ar": 2011,
+      "disponibel_inkomst_mnkr": 227520,
+      "disponibel_inkomst_tkr_per_invanare": 182
+    },
+    {
+      "region": "Skåne län",
+      "lanskod": "12",
+      "ar": 2012,
+      "disponibel_inkomst_mnkr": 236691,
+      "disponibel_inkomst_tkr_per_invanare": 188
+    },
+    {
+      "region": "Skåne län",
+      "lanskod": "12",
+      "ar": 2013,
+      "disponibel_inkomst_mnkr": 243291,
+      "disponibel_inkomst_tkr_per_invanare": 192
+    },
+    {
+      "region": "Skåne län",
+      "lanskod": "12",
+      "ar": 2014,
+      "disponibel_inkomst_mnkr": 251222,
+      "disponibel_inkomst_tkr_per_invanare": 196
+    },
+    {
+      "region": "Skåne län",
+      "lanskod": "12",
+      "ar": 2015,
+      "disponibel_inkomst_mnkr": 259789,
+      "disponibel_inkomst_tkr_per_invanare": 200
+    },
+    {
+      "region": "Skåne län",
+      "lanskod": "12",
+      "ar": 2016,
+      "disponibel_inkomst_mnkr": 269377,
+      "disponibel_inkomst_tkr_per_invanare": 205
+    },
+    {
+      "region": "Skåne län",
+      "lanskod": "12",
+      "ar": 2017,
+      "disponibel_inkomst_mnkr": 281181,
+      "disponibel_inkomst_tkr_per_invanare": 211
+    },
+    {
+      "region": "Skåne län",
+      "lanskod": "12",
+      "ar": 2018,
+      "disponibel_inkomst_mnkr": 292612,
+      "disponibel_inkomst_tkr_per_invanare": 216
+    },
+    {
+      "region": "Skåne län",
+      "lanskod": "12",
+      "ar": 2019,
+      "disponibel_inkomst_mnkr": 306562,
+      "disponibel_inkomst_tkr_per_invanare": 224
+    },
+    {
+      "region": "Skåne län",
+      "lanskod": "12",
+      "ar": 2020,
+      "disponibel_inkomst_mnkr": 307740,
+      "disponibel_inkomst_tkr_per_invanare": 222
+    },
+    {
+      "region": "Skåne län",
+      "lanskod": "12",
+      "ar": 2021,
+      "disponibel_inkomst_mnkr": 328064,
+      "disponibel_inkomst_tkr_per_invanare": 235
+    },
+    {
+      "region": "Skåne län",
+      "lanskod": "12",
+      "ar": 2022,
+      "disponibel_inkomst_mnkr": 357088,
+      "disponibel_inkomst_tkr_per_invanare": 254
+    },
+    {
+      "region": "Skåne län",
+      "lanskod": "12",
+      "ar": 2023,
+      "disponibel_inkomst_mnkr": 376266,
+      "disponibel_inkomst_tkr_per_invanare": 265
+    },
+    {
+      "region": "Skåne län",
+      "lanskod": "12",
+      "ar": 2024,
+      "disponibel_inkomst_mnkr": 396357,
+      "disponibel_inkomst_tkr_per_invanare": 276
+    },
+    {
+      "region": "Hallands län",
+      "lanskod": "13",
+      "ar": 2000,
+      "disponibel_inkomst_mnkr": 31073,
+      "disponibel_inkomst_tkr_per_invanare": 113
+    },
+    {
+      "region": "Hallands län",
+      "lanskod": "13",
+      "ar": 2001,
+      "disponibel_inkomst_mnkr": 33496,
+      "disponibel_inkomst_tkr_per_invanare": 121
+    },
+    {
+      "region": "Hallands län",
+      "lanskod": "13",
+      "ar": 2002,
+      "disponibel_inkomst_mnkr": 35987,
+      "disponibel_inkomst_tkr_per_invanare": 130
+    },
+    {
+      "region": "Hallands län",
+      "lanskod": "13",
+      "ar": 2003,
+      "disponibel_inkomst_mnkr": 37498,
+      "disponibel_inkomst_tkr_per_invanare": 134
+    },
+    {
+      "region": "Hallands län",
+      "lanskod": "13",
+      "ar": 2004,
+      "disponibel_inkomst_mnkr": 38488,
+      "disponibel_inkomst_tkr_per_invanare": 136
+    },
+    {
+      "region": "Hallands län",
+      "lanskod": "13",
+      "ar": 2005,
+      "disponibel_inkomst_mnkr": 40486,
+      "disponibel_inkomst_tkr_per_invanare": 142
+    },
+    {
+      "region": "Hallands län",
+      "lanskod": "13",
+      "ar": 2006,
+      "disponibel_inkomst_mnkr": 43667,
+      "disponibel_inkomst_tkr_per_invanare": 152
+    },
+    {
+      "region": "Hallands län",
+      "lanskod": "13",
+      "ar": 2007,
+      "disponibel_inkomst_mnkr": 46618,
+      "disponibel_inkomst_tkr_per_invanare": 161
+    },
+    {
+      "region": "Hallands län",
+      "lanskod": "13",
+      "ar": 2008,
+      "disponibel_inkomst_mnkr": 49639,
+      "disponibel_inkomst_tkr_per_invanare": 170
+    },
+    {
+      "region": "Hallands län",
+      "lanskod": "13",
+      "ar": 2009,
+      "disponibel_inkomst_mnkr": 52164,
+      "disponibel_inkomst_tkr_per_invanare": 177
+    },
+    {
+      "region": "Hallands län",
+      "lanskod": "13",
+      "ar": 2010,
+      "disponibel_inkomst_mnkr": 54366,
+      "disponibel_inkomst_tkr_per_invanare": 182
+    },
+    {
+      "region": "Hallands län",
+      "lanskod": "13",
+      "ar": 2011,
+      "disponibel_inkomst_mnkr": 57547,
+      "disponibel_inkomst_tkr_per_invanare": 191
+    },
+    {
+      "region": "Hallands län",
+      "lanskod": "13",
+      "ar": 2012,
+      "disponibel_inkomst_mnkr": 59883,
+      "disponibel_inkomst_tkr_per_invanare": 198
+    },
+    {
+      "region": "Hallands län",
+      "lanskod": "13",
+      "ar": 2013,
+      "disponibel_inkomst_mnkr": 61530,
+      "disponibel_inkomst_tkr_per_invanare": 201
+    },
+    {
+      "region": "Hallands län",
+      "lanskod": "13",
+      "ar": 2014,
+      "disponibel_inkomst_mnkr": 63894,
+      "disponibel_inkomst_tkr_per_invanare": 207
+    },
+    {
+      "region": "Hallands län",
+      "lanskod": "13",
+      "ar": 2015,
+      "disponibel_inkomst_mnkr": 66532,
+      "disponibel_inkomst_tkr_per_invanare": 213
+    },
+    {
+      "region": "Hallands län",
+      "lanskod": "13",
+      "ar": 2016,
+      "disponibel_inkomst_mnkr": 69079,
+      "disponibel_inkomst_tkr_per_invanare": 218
+    },
+    {
+      "region": "Hallands län",
+      "lanskod": "13",
+      "ar": 2017,
+      "disponibel_inkomst_mnkr": 72707,
+      "disponibel_inkomst_tkr_per_invanare": 225
+    },
+    {
+      "region": "Hallands län",
+      "lanskod": "13",
+      "ar": 2018,
+      "disponibel_inkomst_mnkr": 75676,
+      "disponibel_inkomst_tkr_per_invanare": 231
+    },
+    {
+      "region": "Hallands län",
+      "lanskod": "13",
+      "ar": 2019,
+      "disponibel_inkomst_mnkr": 78382,
+      "disponibel_inkomst_tkr_per_invanare": 236
+    },
+    {
+      "region": "Hallands län",
+      "lanskod": "13",
+      "ar": 2020,
+      "disponibel_inkomst_mnkr": 77437,
+      "disponibel_inkomst_tkr_per_invanare": 231
+    },
+    {
+      "region": "Hallands län",
+      "lanskod": "13",
+      "ar": 2021,
+      "disponibel_inkomst_mnkr": 84107,
+      "disponibel_inkomst_tkr_per_invanare": 248
+    },
+    {
+      "region": "Hallands län",
+      "lanskod": "13",
+      "ar": 2022,
+      "disponibel_inkomst_mnkr": 91413,
+      "disponibel_inkomst_tkr_per_invanare": 268
+    },
+    {
+      "region": "Hallands län",
+      "lanskod": "13",
+      "ar": 2023,
+      "disponibel_inkomst_mnkr": 96583,
+      "disponibel_inkomst_tkr_per_invanare": 281
+    },
+    {
+      "region": "Hallands län",
+      "lanskod": "13",
+      "ar": 2024,
+      "disponibel_inkomst_mnkr": 101096,
+      "disponibel_inkomst_tkr_per_invanare": 292
+    },
+    {
+      "region": "Västra Götalands län",
+      "lanskod": "14",
+      "ar": 2000,
+      "disponibel_inkomst_mnkr": 167231,
+      "disponibel_inkomst_tkr_per_invanare": 112
+    },
+    {
+      "region": "Västra Götalands län",
+      "lanskod": "14",
+      "ar": 2001,
+      "disponibel_inkomst_mnkr": 178615,
+      "disponibel_inkomst_tkr_per_invanare": 119
+    },
+    {
+      "region": "Västra Götalands län",
+      "lanskod": "14",
+      "ar": 2002,
+      "disponibel_inkomst_mnkr": 190669,
+      "disponibel_inkomst_tkr_per_invanare": 127
+    },
+    {
+      "region": "Västra Götalands län",
+      "lanskod": "14",
+      "ar": 2003,
+      "disponibel_inkomst_mnkr": 197248,
+      "disponibel_inkomst_tkr_per_invanare": 130
+    },
+    {
+      "region": "Västra Götalands län",
+      "lanskod": "14",
+      "ar": 2004,
+      "disponibel_inkomst_mnkr": 201890,
+      "disponibel_inkomst_tkr_per_invanare": 133
+    },
+    {
+      "region": "Västra Götalands län",
+      "lanskod": "14",
+      "ar": 2005,
+      "disponibel_inkomst_mnkr": 210552,
+      "disponibel_inkomst_tkr_per_invanare": 138
+    },
+    {
+      "region": "Västra Götalands län",
+      "lanskod": "14",
+      "ar": 2006,
+      "disponibel_inkomst_mnkr": 223108,
+      "disponibel_inkomst_tkr_per_invanare": 146
+    },
+    {
+      "region": "Västra Götalands län",
+      "lanskod": "14",
+      "ar": 2007,
+      "disponibel_inkomst_mnkr": 239896,
+      "disponibel_inkomst_tkr_per_invanare": 155
+    },
+    {
+      "region": "Västra Götalands län",
+      "lanskod": "14",
+      "ar": 2008,
+      "disponibel_inkomst_mnkr": 254824,
+      "disponibel_inkomst_tkr_per_invanare": 164
+    },
+    {
+      "region": "Västra Götalands län",
+      "lanskod": "14",
+      "ar": 2009,
+      "disponibel_inkomst_mnkr": 264809,
+      "disponibel_inkomst_tkr_per_invanare": 169
+    },
+    {
+      "region": "Västra Götalands län",
+      "lanskod": "14",
+      "ar": 2010,
+      "disponibel_inkomst_mnkr": 274758,
+      "disponibel_inkomst_tkr_per_invanare": 174
+    },
+    {
+      "region": "Västra Götalands län",
+      "lanskod": "14",
+      "ar": 2011,
+      "disponibel_inkomst_mnkr": 290213,
+      "disponibel_inkomst_tkr_per_invanare": 183
+    },
+    {
+      "region": "Västra Götalands län",
+      "lanskod": "14",
+      "ar": 2012,
+      "disponibel_inkomst_mnkr": 303279,
+      "disponibel_inkomst_tkr_per_invanare": 190
+    },
+    {
+      "region": "Västra Götalands län",
+      "lanskod": "14",
+      "ar": 2013,
+      "disponibel_inkomst_mnkr": 309514,
+      "disponibel_inkomst_tkr_per_invanare": 193
+    },
+    {
+      "region": "Västra Götalands län",
+      "lanskod": "14",
+      "ar": 2014,
+      "disponibel_inkomst_mnkr": 321914,
+      "disponibel_inkomst_tkr_per_invanare": 198
+    },
+    {
+      "region": "Västra Götalands län",
+      "lanskod": "14",
+      "ar": 2015,
+      "disponibel_inkomst_mnkr": 330504,
+      "disponibel_inkomst_tkr_per_invanare": 201
+    },
+    {
+      "region": "Västra Götalands län",
+      "lanskod": "14",
+      "ar": 2016,
+      "disponibel_inkomst_mnkr": 346973,
+      "disponibel_inkomst_tkr_per_invanare": 209
+    },
+    {
+      "region": "Västra Götalands län",
+      "lanskod": "14",
+      "ar": 2017,
+      "disponibel_inkomst_mnkr": 361185,
+      "disponibel_inkomst_tkr_per_invanare": 215
+    },
+    {
+      "region": "Västra Götalands län",
+      "lanskod": "14",
+      "ar": 2018,
+      "disponibel_inkomst_mnkr": 377058,
+      "disponibel_inkomst_tkr_per_invanare": 222
+    },
+    {
+      "region": "Västra Götalands län",
+      "lanskod": "14",
+      "ar": 2019,
+      "disponibel_inkomst_mnkr": 393650,
+      "disponibel_inkomst_tkr_per_invanare": 229
+    },
+    {
+      "region": "Västra Götalands län",
+      "lanskod": "14",
+      "ar": 2020,
+      "disponibel_inkomst_mnkr": 392486,
+      "disponibel_inkomst_tkr_per_invanare": 227
+    },
+    {
+      "region": "Västra Götalands län",
+      "lanskod": "14",
+      "ar": 2021,
+      "disponibel_inkomst_mnkr": 417483,
+      "disponibel_inkomst_tkr_per_invanare": 240
+    },
+    {
+      "region": "Västra Götalands län",
+      "lanskod": "14",
+      "ar": 2022,
+      "disponibel_inkomst_mnkr": 452724,
+      "disponibel_inkomst_tkr_per_invanare": 258
+    },
+    {
+      "region": "Västra Götalands län",
+      "lanskod": "14",
+      "ar": 2023,
+      "disponibel_inkomst_mnkr": 479415,
+      "disponibel_inkomst_tkr_per_invanare": 272
+    },
+    {
+      "region": "Västra Götalands län",
+      "lanskod": "14",
+      "ar": 2024,
+      "disponibel_inkomst_mnkr": 504078,
+      "disponibel_inkomst_tkr_per_invanare": 283
+    },
+    {
+      "region": "Värmlands län",
+      "lanskod": "17",
+      "ar": 2000,
+      "disponibel_inkomst_mnkr": 29429,
+      "disponibel_inkomst_tkr_per_invanare": 107
+    },
+    {
+      "region": "Värmlands län",
+      "lanskod": "17",
+      "ar": 2001,
+      "disponibel_inkomst_mnkr": 30960,
+      "disponibel_inkomst_tkr_per_invanare": 113
+    },
+    {
+      "region": "Värmlands län",
+      "lanskod": "17",
+      "ar": 2002,
+      "disponibel_inkomst_mnkr": 32520,
+      "disponibel_inkomst_tkr_per_invanare": 119
+    },
+    {
+      "region": "Värmlands län",
+      "lanskod": "17",
+      "ar": 2003,
+      "disponibel_inkomst_mnkr": 33600,
+      "disponibel_inkomst_tkr_per_invanare": 123
+    },
+    {
+      "region": "Värmlands län",
+      "lanskod": "17",
+      "ar": 2004,
+      "disponibel_inkomst_mnkr": 34366,
+      "disponibel_inkomst_tkr_per_invanare": 126
+    },
+    {
+      "region": "Värmlands län",
+      "lanskod": "17",
+      "ar": 2005,
+      "disponibel_inkomst_mnkr": 35501,
+      "disponibel_inkomst_tkr_per_invanare": 130
+    },
+    {
+      "region": "Värmlands län",
+      "lanskod": "17",
+      "ar": 2006,
+      "disponibel_inkomst_mnkr": 37645,
+      "disponibel_inkomst_tkr_per_invanare": 138
+    },
+    {
+      "region": "Värmlands län",
+      "lanskod": "17",
+      "ar": 2007,
+      "disponibel_inkomst_mnkr": 40142,
+      "disponibel_inkomst_tkr_per_invanare": 147
+    },
+    {
+      "region": "Värmlands län",
+      "lanskod": "17",
+      "ar": 2008,
+      "disponibel_inkomst_mnkr": 42236,
+      "disponibel_inkomst_tkr_per_invanare": 154
+    },
+    {
+      "region": "Värmlands län",
+      "lanskod": "17",
+      "ar": 2009,
+      "disponibel_inkomst_mnkr": 43760,
+      "disponibel_inkomst_tkr_per_invanare": 160
+    },
+    {
+      "region": "Värmlands län",
+      "lanskod": "17",
+      "ar": 2010,
+      "disponibel_inkomst_mnkr": 45198,
+      "disponibel_inkomst_tkr_per_invanare": 165
+    },
+    {
+      "region": "Värmlands län",
+      "lanskod": "17",
+      "ar": 2011,
+      "disponibel_inkomst_mnkr": 47210,
+      "disponibel_inkomst_tkr_per_invanare": 173
+    },
+    {
+      "region": "Värmlands län",
+      "lanskod": "17",
+      "ar": 2012,
+      "disponibel_inkomst_mnkr": 48833,
+      "disponibel_inkomst_tkr_per_invanare": 179
+    },
+    {
+      "region": "Värmlands län",
+      "lanskod": "17",
+      "ar": 2013,
+      "disponibel_inkomst_mnkr": 49595,
+      "disponibel_inkomst_tkr_per_invanare": 181
+    },
+    {
+      "region": "Värmlands län",
+      "lanskod": "17",
+      "ar": 2014,
+      "disponibel_inkomst_mnkr": 51204,
+      "disponibel_inkomst_tkr_per_invanare": 187
+    },
+    {
+      "region": "Värmlands län",
+      "lanskod": "17",
+      "ar": 2015,
+      "disponibel_inkomst_mnkr": 52500,
+      "disponibel_inkomst_tkr_per_invanare": 191
+    },
+    {
+      "region": "Värmlands län",
+      "lanskod": "17",
+      "ar": 2016,
+      "disponibel_inkomst_mnkr": 53890,
+      "disponibel_inkomst_tkr_per_invanare": 194
+    },
+    {
+      "region": "Värmlands län",
+      "lanskod": "17",
+      "ar": 2017,
+      "disponibel_inkomst_mnkr": 56401,
+      "disponibel_inkomst_tkr_per_invanare": 202
+    },
+    {
+      "region": "Värmlands län",
+      "lanskod": "17",
+      "ar": 2018,
+      "disponibel_inkomst_mnkr": 58569,
+      "disponibel_inkomst_tkr_per_invanare": 208
+    },
+    {
+      "region": "Värmlands län",
+      "lanskod": "17",
+      "ar": 2019,
+      "disponibel_inkomst_mnkr": 60371,
+      "disponibel_inkomst_tkr_per_invanare": 214
+    },
+    {
+      "region": "Värmlands län",
+      "lanskod": "17",
+      "ar": 2020,
+      "disponibel_inkomst_mnkr": 59697,
+      "disponibel_inkomst_tkr_per_invanare": 211
+    },
+    {
+      "region": "Värmlands län",
+      "lanskod": "17",
+      "ar": 2021,
+      "disponibel_inkomst_mnkr": 63518,
+      "disponibel_inkomst_tkr_per_invanare": 224
+    },
+    {
+      "region": "Värmlands län",
+      "lanskod": "17",
+      "ar": 2022,
+      "disponibel_inkomst_mnkr": 67933,
+      "disponibel_inkomst_tkr_per_invanare": 240
+    },
+    {
+      "region": "Värmlands län",
+      "lanskod": "17",
+      "ar": 2023,
+      "disponibel_inkomst_mnkr": 71571,
+      "disponibel_inkomst_tkr_per_invanare": 252
+    },
+    {
+      "region": "Värmlands län",
+      "lanskod": "17",
+      "ar": 2024,
+      "disponibel_inkomst_mnkr": 74793,
+      "disponibel_inkomst_tkr_per_invanare": 262
+    },
+    {
+      "region": "Örebro län",
+      "lanskod": "18",
+      "ar": 2000,
+      "disponibel_inkomst_mnkr": 29531,
+      "disponibel_inkomst_tkr_per_invanare": 108
+    },
+    {
+      "region": "Örebro län",
+      "lanskod": "18",
+      "ar": 2001,
+      "disponibel_inkomst_mnkr": 31255,
+      "disponibel_inkomst_tkr_per_invanare": 114
+    },
+    {
+      "region": "Örebro län",
+      "lanskod": "18",
+      "ar": 2002,
+      "disponibel_inkomst_mnkr": 32993,
+      "disponibel_inkomst_tkr_per_invanare": 121
+    },
+    {
+      "region": "Örebro län",
+      "lanskod": "18",
+      "ar": 2003,
+      "disponibel_inkomst_mnkr": 34029,
+      "disponibel_inkomst_tkr_per_invanare": 124
+    },
+    {
+      "region": "Örebro län",
+      "lanskod": "18",
+      "ar": 2004,
+      "disponibel_inkomst_mnkr": 34862,
+      "disponibel_inkomst_tkr_per_invanare": 127
+    },
+    {
+      "region": "Örebro län",
+      "lanskod": "18",
+      "ar": 2005,
+      "disponibel_inkomst_mnkr": 36028,
+      "disponibel_inkomst_tkr_per_invanare": 131
+    },
+    {
+      "region": "Örebro län",
+      "lanskod": "18",
+      "ar": 2006,
+      "disponibel_inkomst_mnkr": 37688,
+      "disponibel_inkomst_tkr_per_invanare": 137
+    },
+    {
+      "region": "Örebro län",
+      "lanskod": "18",
+      "ar": 2007,
+      "disponibel_inkomst_mnkr": 40453,
+      "disponibel_inkomst_tkr_per_invanare": 147
+    },
+    {
+      "region": "Örebro län",
+      "lanskod": "18",
+      "ar": 2008,
+      "disponibel_inkomst_mnkr": 42469,
+      "disponibel_inkomst_tkr_per_invanare": 153
+    },
+    {
+      "region": "Örebro län",
+      "lanskod": "18",
+      "ar": 2009,
+      "disponibel_inkomst_mnkr": 44153,
+      "disponibel_inkomst_tkr_per_invanare": 159
+    },
+    {
+      "region": "Örebro län",
+      "lanskod": "18",
+      "ar": 2010,
+      "disponibel_inkomst_mnkr": 45782,
+      "disponibel_inkomst_tkr_per_invanare": 164
+    },
+    {
+      "region": "Örebro län",
+      "lanskod": "18",
+      "ar": 2011,
+      "disponibel_inkomst_mnkr": 48028,
+      "disponibel_inkomst_tkr_per_invanare": 171
+    },
+    {
+      "region": "Örebro län",
+      "lanskod": "18",
+      "ar": 2012,
+      "disponibel_inkomst_mnkr": 49872,
+      "disponibel_inkomst_tkr_per_invanare": 177
+    },
+    {
+      "region": "Örebro län",
+      "lanskod": "18",
+      "ar": 2013,
+      "disponibel_inkomst_mnkr": 50865,
+      "disponibel_inkomst_tkr_per_invanare": 179
+    },
+    {
+      "region": "Örebro län",
+      "lanskod": "18",
+      "ar": 2014,
+      "disponibel_inkomst_mnkr": 52692,
+      "disponibel_inkomst_tkr_per_invanare": 184
+    },
+    {
+      "region": "Örebro län",
+      "lanskod": "18",
+      "ar": 2015,
+      "disponibel_inkomst_mnkr": 54633,
+      "disponibel_inkomst_tkr_per_invanare": 189
+    },
+    {
+      "region": "Örebro län",
+      "lanskod": "18",
+      "ar": 2016,
+      "disponibel_inkomst_mnkr": 56692,
+      "disponibel_inkomst_tkr_per_invanare": 194
+    },
+    {
+      "region": "Örebro län",
+      "lanskod": "18",
+      "ar": 2017,
+      "disponibel_inkomst_mnkr": 59426,
+      "disponibel_inkomst_tkr_per_invanare": 200
+    },
+    {
+      "region": "Örebro län",
+      "lanskod": "18",
+      "ar": 2018,
+      "disponibel_inkomst_mnkr": 61882,
+      "disponibel_inkomst_tkr_per_invanare": 206
+    },
+    {
+      "region": "Örebro län",
+      "lanskod": "18",
+      "ar": 2019,
+      "disponibel_inkomst_mnkr": 63821,
+      "disponibel_inkomst_tkr_per_invanare": 210
+    },
+    {
+      "region": "Örebro län",
+      "lanskod": "18",
+      "ar": 2020,
+      "disponibel_inkomst_mnkr": 64017,
+      "disponibel_inkomst_tkr_per_invanare": 210
+    },
+    {
+      "region": "Örebro län",
+      "lanskod": "18",
+      "ar": 2021,
+      "disponibel_inkomst_mnkr": 67396,
+      "disponibel_inkomst_tkr_per_invanare": 220
+    },
+    {
+      "region": "Örebro län",
+      "lanskod": "18",
+      "ar": 2022,
+      "disponibel_inkomst_mnkr": 73178,
+      "disponibel_inkomst_tkr_per_invanare": 238
+    },
+    {
+      "region": "Örebro län",
+      "lanskod": "18",
+      "ar": 2023,
+      "disponibel_inkomst_mnkr": 76338,
+      "disponibel_inkomst_tkr_per_invanare": 248
+    },
+    {
+      "region": "Örebro län",
+      "lanskod": "18",
+      "ar": 2024,
+      "disponibel_inkomst_mnkr": 79518,
+      "disponibel_inkomst_tkr_per_invanare": 256
+    },
+    {
+      "region": "Västmanlands län",
+      "lanskod": "19",
+      "ar": 2000,
+      "disponibel_inkomst_mnkr": 27190,
+      "disponibel_inkomst_tkr_per_invanare": 112
+    },
+    {
+      "region": "Västmanlands län",
+      "lanskod": "19",
+      "ar": 2001,
+      "disponibel_inkomst_mnkr": 28833,
+      "disponibel_inkomst_tkr_per_invanare": 118
+    },
+    {
+      "region": "Västmanlands län",
+      "lanskod": "19",
+      "ar": 2002,
+      "disponibel_inkomst_mnkr": 30676,
+      "disponibel_inkomst_tkr_per_invanare": 125
+    },
+    {
+      "region": "Västmanlands län",
+      "lanskod": "19",
+      "ar": 2003,
+      "disponibel_inkomst_mnkr": 31489,
+      "disponibel_inkomst_tkr_per_invanare": 128
+    },
+    {
+      "region": "Västmanlands län",
+      "lanskod": "19",
+      "ar": 2004,
+      "disponibel_inkomst_mnkr": 32356,
+      "disponibel_inkomst_tkr_per_invanare": 131
+    },
+    {
+      "region": "Västmanlands län",
+      "lanskod": "19",
+      "ar": 2005,
+      "disponibel_inkomst_mnkr": 33309,
+      "disponibel_inkomst_tkr_per_invanare": 135
+    },
+    {
+      "region": "Västmanlands län",
+      "lanskod": "19",
+      "ar": 2006,
+      "disponibel_inkomst_mnkr": 35222,
+      "disponibel_inkomst_tkr_per_invanare": 142
+    },
+    {
+      "region": "Västmanlands län",
+      "lanskod": "19",
+      "ar": 2007,
+      "disponibel_inkomst_mnkr": 37524,
+      "disponibel_inkomst_tkr_per_invanare": 151
+    },
+    {
+      "region": "Västmanlands län",
+      "lanskod": "19",
+      "ar": 2008,
+      "disponibel_inkomst_mnkr": 39930,
+      "disponibel_inkomst_tkr_per_invanare": 160
+    },
+    {
+      "region": "Västmanlands län",
+      "lanskod": "19",
+      "ar": 2009,
+      "disponibel_inkomst_mnkr": 41367,
+      "disponibel_inkomst_tkr_per_invanare": 165
+    },
+    {
+      "region": "Västmanlands län",
+      "lanskod": "19",
+      "ar": 2010,
+      "disponibel_inkomst_mnkr": 43026,
+      "disponibel_inkomst_tkr_per_invanare": 171
+    },
+    {
+      "region": "Västmanlands län",
+      "lanskod": "19",
+      "ar": 2011,
+      "disponibel_inkomst_mnkr": 45258,
+      "disponibel_inkomst_tkr_per_invanare": 179
+    },
+    {
+      "region": "Västmanlands län",
+      "lanskod": "19",
+      "ar": 2012,
+      "disponibel_inkomst_mnkr": 47477,
+      "disponibel_inkomst_tkr_per_invanare": 186
+    },
+    {
+      "region": "Västmanlands län",
+      "lanskod": "19",
+      "ar": 2013,
+      "disponibel_inkomst_mnkr": 48304,
+      "disponibel_inkomst_tkr_per_invanare": 187
+    },
+    {
+      "region": "Västmanlands län",
+      "lanskod": "19",
+      "ar": 2014,
+      "disponibel_inkomst_mnkr": 50099,
+      "disponibel_inkomst_tkr_per_invanare": 192
+    },
+    {
+      "region": "Västmanlands län",
+      "lanskod": "19",
+      "ar": 2015,
+      "disponibel_inkomst_mnkr": 51628,
+      "disponibel_inkomst_tkr_per_invanare": 196
+    },
+    {
+      "region": "Västmanlands län",
+      "lanskod": "19",
+      "ar": 2016,
+      "disponibel_inkomst_mnkr": 53267,
+      "disponibel_inkomst_tkr_per_invanare": 200
+    },
+    {
+      "region": "Västmanlands län",
+      "lanskod": "19",
+      "ar": 2017,
+      "disponibel_inkomst_mnkr": 55577,
+      "disponibel_inkomst_tkr_per_invanare": 206
+    },
+    {
+      "region": "Västmanlands län",
+      "lanskod": "19",
+      "ar": 2018,
+      "disponibel_inkomst_mnkr": 57732,
+      "disponibel_inkomst_tkr_per_invanare": 212
+    },
+    {
+      "region": "Västmanlands län",
+      "lanskod": "19",
+      "ar": 2019,
+      "disponibel_inkomst_mnkr": 60161,
+      "disponibel_inkomst_tkr_per_invanare": 219
+    },
+    {
+      "region": "Västmanlands län",
+      "lanskod": "19",
+      "ar": 2020,
+      "disponibel_inkomst_mnkr": 60453,
+      "disponibel_inkomst_tkr_per_invanare": 219
+    },
+    {
+      "region": "Västmanlands län",
+      "lanskod": "19",
+      "ar": 2021,
+      "disponibel_inkomst_mnkr": 63519,
+      "disponibel_inkomst_tkr_per_invanare": 228
+    },
+    {
+      "region": "Västmanlands län",
+      "lanskod": "19",
+      "ar": 2022,
+      "disponibel_inkomst_mnkr": 68812,
+      "disponibel_inkomst_tkr_per_invanare": 246
+    },
+    {
+      "region": "Västmanlands län",
+      "lanskod": "19",
+      "ar": 2023,
+      "disponibel_inkomst_mnkr": 72174,
+      "disponibel_inkomst_tkr_per_invanare": 257
+    },
+    {
+      "region": "Västmanlands län",
+      "lanskod": "19",
+      "ar": 2024,
+      "disponibel_inkomst_mnkr": 76107,
+      "disponibel_inkomst_tkr_per_invanare": 269
+    },
+    {
+      "region": "Dalarnas län",
+      "lanskod": "20",
+      "ar": 2000,
+      "disponibel_inkomst_mnkr": 30088,
+      "disponibel_inkomst_tkr_per_invanare": 108
+    },
+    {
+      "region": "Dalarnas län",
+      "lanskod": "20",
+      "ar": 2001,
+      "disponibel_inkomst_mnkr": 31588,
+      "disponibel_inkomst_tkr_per_invanare": 114
+    },
+    {
+      "region": "Dalarnas län",
+      "lanskod": "20",
+      "ar": 2002,
+      "disponibel_inkomst_mnkr": 33507,
+      "disponibel_inkomst_tkr_per_invanare": 121
+    },
+    {
+      "region": "Dalarnas län",
+      "lanskod": "20",
+      "ar": 2003,
+      "disponibel_inkomst_mnkr": 34621,
+      "disponibel_inkomst_tkr_per_invanare": 125
+    },
+    {
+      "region": "Dalarnas län",
+      "lanskod": "20",
+      "ar": 2004,
+      "disponibel_inkomst_mnkr": 34961,
+      "disponibel_inkomst_tkr_per_invanare": 127
+    },
+    {
+      "region": "Dalarnas län",
+      "lanskod": "20",
+      "ar": 2005,
+      "disponibel_inkomst_mnkr": 35996,
+      "disponibel_inkomst_tkr_per_invanare": 130
+    },
+    {
+      "region": "Dalarnas län",
+      "lanskod": "20",
+      "ar": 2006,
+      "disponibel_inkomst_mnkr": 38098,
+      "disponibel_inkomst_tkr_per_invanare": 138
+    },
+    {
+      "region": "Dalarnas län",
+      "lanskod": "20",
+      "ar": 2007,
+      "disponibel_inkomst_mnkr": 40691,
+      "disponibel_inkomst_tkr_per_invanare": 148
+    },
+    {
+      "region": "Dalarnas län",
+      "lanskod": "20",
+      "ar": 2008,
+      "disponibel_inkomst_mnkr": 42778,
+      "disponibel_inkomst_tkr_per_invanare": 155
+    },
+    {
+      "region": "Dalarnas län",
+      "lanskod": "20",
+      "ar": 2009,
+      "disponibel_inkomst_mnkr": 44372,
+      "disponibel_inkomst_tkr_per_invanare": 161
+    },
+    {
+      "region": "Dalarnas län",
+      "lanskod": "20",
+      "ar": 2010,
+      "disponibel_inkomst_mnkr": 45745,
+      "disponibel_inkomst_tkr_per_invanare": 165
+    },
+    {
+      "region": "Dalarnas län",
+      "lanskod": "20",
+      "ar": 2011,
+      "disponibel_inkomst_mnkr": 47993,
+      "disponibel_inkomst_tkr_per_invanare": 173
+    },
+    {
+      "region": "Dalarnas län",
+      "lanskod": "20",
+      "ar": 2012,
+      "disponibel_inkomst_mnkr": 49715,
+      "disponibel_inkomst_tkr_per_invanare": 180
+    },
+    {
+      "region": "Dalarnas län",
+      "lanskod": "20",
+      "ar": 2013,
+      "disponibel_inkomst_mnkr": 50515,
+      "disponibel_inkomst_tkr_per_invanare": 182
+    },
+    {
+      "region": "Dalarnas län",
+      "lanskod": "20",
+      "ar": 2014,
+      "disponibel_inkomst_mnkr": 52296,
+      "disponibel_inkomst_tkr_per_invanare": 188
+    },
+    {
+      "region": "Dalarnas län",
+      "lanskod": "20",
+      "ar": 2015,
+      "disponibel_inkomst_mnkr": 53724,
+      "disponibel_inkomst_tkr_per_invanare": 192
+    },
+    {
+      "region": "Dalarnas län",
+      "lanskod": "20",
+      "ar": 2016,
+      "disponibel_inkomst_mnkr": 55414,
+      "disponibel_inkomst_tkr_per_invanare": 196
+    },
+    {
+      "region": "Dalarnas län",
+      "lanskod": "20",
+      "ar": 2017,
+      "disponibel_inkomst_mnkr": 57735,
+      "disponibel_inkomst_tkr_per_invanare": 202
+    },
+    {
+      "region": "Dalarnas län",
+      "lanskod": "20",
+      "ar": 2018,
+      "disponibel_inkomst_mnkr": 59791,
+      "disponibel_inkomst_tkr_per_invanare": 209
+    },
+    {
+      "region": "Dalarnas län",
+      "lanskod": "20",
+      "ar": 2019,
+      "disponibel_inkomst_mnkr": 61275,
+      "disponibel_inkomst_tkr_per_invanare": 213
+    },
+    {
+      "region": "Dalarnas län",
+      "lanskod": "20",
+      "ar": 2020,
+      "disponibel_inkomst_mnkr": 60887,
+      "disponibel_inkomst_tkr_per_invanare": 212
+    },
+    {
+      "region": "Dalarnas län",
+      "lanskod": "20",
+      "ar": 2021,
+      "disponibel_inkomst_mnkr": 64860,
+      "disponibel_inkomst_tkr_per_invanare": 225
+    },
+    {
+      "region": "Dalarnas län",
+      "lanskod": "20",
+      "ar": 2022,
+      "disponibel_inkomst_mnkr": 69895,
+      "disponibel_inkomst_tkr_per_invanare": 242
+    },
+    {
+      "region": "Dalarnas län",
+      "lanskod": "20",
+      "ar": 2023,
+      "disponibel_inkomst_mnkr": 72975,
+      "disponibel_inkomst_tkr_per_invanare": 254
+    },
+    {
+      "region": "Dalarnas län",
+      "lanskod": "20",
+      "ar": 2024,
+      "disponibel_inkomst_mnkr": 76587,
+      "disponibel_inkomst_tkr_per_invanare": 265
+    },
+    {
+      "region": "Gävleborgs län",
+      "lanskod": "21",
+      "ar": 2000,
+      "disponibel_inkomst_mnkr": 30167,
+      "disponibel_inkomst_tkr_per_invanare": 108
+    },
+    {
+      "region": "Gävleborgs län",
+      "lanskod": "21",
+      "ar": 2001,
+      "disponibel_inkomst_mnkr": 31845,
+      "disponibel_inkomst_tkr_per_invanare": 114
+    },
+    {
+      "region": "Gävleborgs län",
+      "lanskod": "21",
+      "ar": 2002,
+      "disponibel_inkomst_mnkr": 33336,
+      "disponibel_inkomst_tkr_per_invanare": 120
+    },
+    {
+      "region": "Gävleborgs län",
+      "lanskod": "21",
+      "ar": 2003,
+      "disponibel_inkomst_mnkr": 34398,
+      "disponibel_inkomst_tkr_per_invanare": 124
+    },
+    {
+      "region": "Gävleborgs län",
+      "lanskod": "21",
+      "ar": 2004,
+      "disponibel_inkomst_mnkr": 35080,
+      "disponibel_inkomst_tkr_per_invanare": 127
+    },
+    {
+      "region": "Gävleborgs län",
+      "lanskod": "21",
+      "ar": 2005,
+      "disponibel_inkomst_mnkr": 36400,
+      "disponibel_inkomst_tkr_per_invanare": 132
+    },
+    {
+      "region": "Gävleborgs län",
+      "lanskod": "21",
+      "ar": 2006,
+      "disponibel_inkomst_mnkr": 37963,
+      "disponibel_inkomst_tkr_per_invanare": 138
+    },
+    {
+      "region": "Gävleborgs län",
+      "lanskod": "21",
+      "ar": 2007,
+      "disponibel_inkomst_mnkr": 40301,
+      "disponibel_inkomst_tkr_per_invanare": 146
+    },
+    {
+      "region": "Gävleborgs län",
+      "lanskod": "21",
+      "ar": 2008,
+      "disponibel_inkomst_mnkr": 42586,
+      "disponibel_inkomst_tkr_per_invanare": 154
+    },
+    {
+      "region": "Gävleborgs län",
+      "lanskod": "21",
+      "ar": 2009,
+      "disponibel_inkomst_mnkr": 44031,
+      "disponibel_inkomst_tkr_per_invanare": 159
+    },
+    {
+      "region": "Gävleborgs län",
+      "lanskod": "21",
+      "ar": 2010,
+      "disponibel_inkomst_mnkr": 45447,
+      "disponibel_inkomst_tkr_per_invanare": 164
+    },
+    {
+      "region": "Gävleborgs län",
+      "lanskod": "21",
+      "ar": 2011,
+      "disponibel_inkomst_mnkr": 47576,
+      "disponibel_inkomst_tkr_per_invanare": 172
+    },
+    {
+      "region": "Gävleborgs län",
+      "lanskod": "21",
+      "ar": 2012,
+      "disponibel_inkomst_mnkr": 49028,
+      "disponibel_inkomst_tkr_per_invanare": 177
+    },
+    {
+      "region": "Gävleborgs län",
+      "lanskod": "21",
+      "ar": 2013,
+      "disponibel_inkomst_mnkr": 49904,
+      "disponibel_inkomst_tkr_per_invanare": 180
+    },
+    {
+      "region": "Gävleborgs län",
+      "lanskod": "21",
+      "ar": 2014,
+      "disponibel_inkomst_mnkr": 51598,
+      "disponibel_inkomst_tkr_per_invanare": 185
+    },
+    {
+      "region": "Gävleborgs län",
+      "lanskod": "21",
+      "ar": 2015,
+      "disponibel_inkomst_mnkr": 52798,
+      "disponibel_inkomst_tkr_per_invanare": 188
+    },
+    {
+      "region": "Gävleborgs län",
+      "lanskod": "21",
+      "ar": 2016,
+      "disponibel_inkomst_mnkr": 54398,
+      "disponibel_inkomst_tkr_per_invanare": 192
+    },
+    {
+      "region": "Gävleborgs län",
+      "lanskod": "21",
+      "ar": 2017,
+      "disponibel_inkomst_mnkr": 57025,
+      "disponibel_inkomst_tkr_per_invanare": 200
+    },
+    {
+      "region": "Gävleborgs län",
+      "lanskod": "21",
+      "ar": 2018,
+      "disponibel_inkomst_mnkr": 58915,
+      "disponibel_inkomst_tkr_per_invanare": 206
+    },
+    {
+      "region": "Gävleborgs län",
+      "lanskod": "21",
+      "ar": 2019,
+      "disponibel_inkomst_mnkr": 60283,
+      "disponibel_inkomst_tkr_per_invanare": 210
+    },
+    {
+      "region": "Gävleborgs län",
+      "lanskod": "21",
+      "ar": 2020,
+      "disponibel_inkomst_mnkr": 59930,
+      "disponibel_inkomst_tkr_per_invanare": 208
+    },
+    {
+      "region": "Gävleborgs län",
+      "lanskod": "21",
+      "ar": 2021,
+      "disponibel_inkomst_mnkr": 63843,
+      "disponibel_inkomst_tkr_per_invanare": 222
+    },
+    {
+      "region": "Gävleborgs län",
+      "lanskod": "21",
+      "ar": 2022,
+      "disponibel_inkomst_mnkr": 67910,
+      "disponibel_inkomst_tkr_per_invanare": 236
+    },
+    {
+      "region": "Gävleborgs län",
+      "lanskod": "21",
+      "ar": 2023,
+      "disponibel_inkomst_mnkr": 71247,
+      "disponibel_inkomst_tkr_per_invanare": 249
+    },
+    {
+      "region": "Gävleborgs län",
+      "lanskod": "21",
+      "ar": 2024,
+      "disponibel_inkomst_mnkr": 74288,
+      "disponibel_inkomst_tkr_per_invanare": 259
+    },
+    {
+      "region": "Västernorrlands län",
+      "lanskod": "22",
+      "ar": 2000,
+      "disponibel_inkomst_mnkr": 26768,
+      "disponibel_inkomst_tkr_per_invanare": 108
+    },
+    {
+      "region": "Västernorrlands län",
+      "lanskod": "22",
+      "ar": 2001,
+      "disponibel_inkomst_mnkr": 28381,
+      "disponibel_inkomst_tkr_per_invanare": 115
+    },
+    {
+      "region": "Västernorrlands län",
+      "lanskod": "22",
+      "ar": 2002,
+      "disponibel_inkomst_mnkr": 29803,
+      "disponibel_inkomst_tkr_per_invanare": 122
+    },
+    {
+      "region": "Västernorrlands län",
+      "lanskod": "22",
+      "ar": 2003,
+      "disponibel_inkomst_mnkr": 30698,
+      "disponibel_inkomst_tkr_per_invanare": 126
+    },
+    {
+      "region": "Västernorrlands län",
+      "lanskod": "22",
+      "ar": 2004,
+      "disponibel_inkomst_mnkr": 31121,
+      "disponibel_inkomst_tkr_per_invanare": 127
+    },
+    {
+      "region": "Västernorrlands län",
+      "lanskod": "22",
+      "ar": 2005,
+      "disponibel_inkomst_mnkr": 32183,
+      "disponibel_inkomst_tkr_per_invanare": 132
+    },
+    {
+      "region": "Västernorrlands län",
+      "lanskod": "22",
+      "ar": 2006,
+      "disponibel_inkomst_mnkr": 34092,
+      "disponibel_inkomst_tkr_per_invanare": 140
+    },
+    {
+      "region": "Västernorrlands län",
+      "lanskod": "22",
+      "ar": 2007,
+      "disponibel_inkomst_mnkr": 36245,
+      "disponibel_inkomst_tkr_per_invanare": 149
+    },
+    {
+      "region": "Västernorrlands län",
+      "lanskod": "22",
+      "ar": 2008,
+      "disponibel_inkomst_mnkr": 38005,
+      "disponibel_inkomst_tkr_per_invanare": 156
+    },
+    {
+      "region": "Västernorrlands län",
+      "lanskod": "22",
+      "ar": 2009,
+      "disponibel_inkomst_mnkr": 39300,
+      "disponibel_inkomst_tkr_per_invanare": 162
+    },
+    {
+      "region": "Västernorrlands län",
+      "lanskod": "22",
+      "ar": 2010,
+      "disponibel_inkomst_mnkr": 40393,
+      "disponibel_inkomst_tkr_per_invanare": 166
+    },
+    {
+      "region": "Västernorrlands län",
+      "lanskod": "22",
+      "ar": 2011,
+      "disponibel_inkomst_mnkr": 42219,
+      "disponibel_inkomst_tkr_per_invanare": 174
+    },
+    {
+      "region": "Västernorrlands län",
+      "lanskod": "22",
+      "ar": 2012,
+      "disponibel_inkomst_mnkr": 43850,
+      "disponibel_inkomst_tkr_per_invanare": 181
+    },
+    {
+      "region": "Västernorrlands län",
+      "lanskod": "22",
+      "ar": 2013,
+      "disponibel_inkomst_mnkr": 44268,
+      "disponibel_inkomst_tkr_per_invanare": 183
+    },
+    {
+      "region": "Västernorrlands län",
+      "lanskod": "22",
+      "ar": 2014,
+      "disponibel_inkomst_mnkr": 45968,
+      "disponibel_inkomst_tkr_per_invanare": 189
+    },
+    {
+      "region": "Västernorrlands län",
+      "lanskod": "22",
+      "ar": 2015,
+      "disponibel_inkomst_mnkr": 46993,
+      "disponibel_inkomst_tkr_per_invanare": 193
+    },
+    {
+      "region": "Västernorrlands län",
+      "lanskod": "22",
+      "ar": 2016,
+      "disponibel_inkomst_mnkr": 48114,
+      "disponibel_inkomst_tkr_per_invanare": 197
+    },
+    {
+      "region": "Västernorrlands län",
+      "lanskod": "22",
+      "ar": 2017,
+      "disponibel_inkomst_mnkr": 49777,
+      "disponibel_inkomst_tkr_per_invanare": 203
+    },
+    {
+      "region": "Västernorrlands län",
+      "lanskod": "22",
+      "ar": 2018,
+      "disponibel_inkomst_mnkr": 51381,
+      "disponibel_inkomst_tkr_per_invanare": 209
+    },
+    {
+      "region": "Västernorrlands län",
+      "lanskod": "22",
+      "ar": 2019,
+      "disponibel_inkomst_mnkr": 52468,
+      "disponibel_inkomst_tkr_per_invanare": 214
+    },
+    {
+      "region": "Västernorrlands län",
+      "lanskod": "22",
+      "ar": 2020,
+      "disponibel_inkomst_mnkr": 52334,
+      "disponibel_inkomst_tkr_per_invanare": 214
+    },
+    {
+      "region": "Västernorrlands län",
+      "lanskod": "22",
+      "ar": 2021,
+      "disponibel_inkomst_mnkr": 55433,
+      "disponibel_inkomst_tkr_per_invanare": 227
+    },
+    {
+      "region": "Västernorrlands län",
+      "lanskod": "22",
+      "ar": 2022,
+      "disponibel_inkomst_mnkr": 58666,
+      "disponibel_inkomst_tkr_per_invanare": 241
+    },
+    {
+      "region": "Västernorrlands län",
+      "lanskod": "22",
+      "ar": 2023,
+      "disponibel_inkomst_mnkr": 61992,
+      "disponibel_inkomst_tkr_per_invanare": 255
+    },
+    {
+      "region": "Västernorrlands län",
+      "lanskod": "22",
+      "ar": 2024,
+      "disponibel_inkomst_mnkr": 64771,
+      "disponibel_inkomst_tkr_per_invanare": 266
+    },
+    {
+      "region": "Jämtlands län",
+      "lanskod": "23",
+      "ar": 2000,
+      "disponibel_inkomst_mnkr": 13835,
+      "disponibel_inkomst_tkr_per_invanare": 106
+    },
+    {
+      "region": "Jämtlands län",
+      "lanskod": "23",
+      "ar": 2001,
+      "disponibel_inkomst_mnkr": 14517,
+      "disponibel_inkomst_tkr_per_invanare": 112
+    },
+    {
+      "region": "Jämtlands län",
+      "lanskod": "23",
+      "ar": 2002,
+      "disponibel_inkomst_mnkr": 15281,
+      "disponibel_inkomst_tkr_per_invanare": 119
+    },
+    {
+      "region": "Jämtlands län",
+      "lanskod": "23",
+      "ar": 2003,
+      "disponibel_inkomst_mnkr": 15702,
+      "disponibel_inkomst_tkr_per_invanare": 123
+    },
+    {
+      "region": "Jämtlands län",
+      "lanskod": "23",
+      "ar": 2004,
+      "disponibel_inkomst_mnkr": 16035,
+      "disponibel_inkomst_tkr_per_invanare": 126
+    },
+    {
+      "region": "Jämtlands län",
+      "lanskod": "23",
+      "ar": 2005,
+      "disponibel_inkomst_mnkr": 16558,
+      "disponibel_inkomst_tkr_per_invanare": 130
+    },
+    {
+      "region": "Jämtlands län",
+      "lanskod": "23",
+      "ar": 2006,
+      "disponibel_inkomst_mnkr": 17659,
+      "disponibel_inkomst_tkr_per_invanare": 139
+    },
+    {
+      "region": "Jämtlands län",
+      "lanskod": "23",
+      "ar": 2007,
+      "disponibel_inkomst_mnkr": 18945,
+      "disponibel_inkomst_tkr_per_invanare": 149
+    },
+    {
+      "region": "Jämtlands län",
+      "lanskod": "23",
+      "ar": 2008,
+      "disponibel_inkomst_mnkr": 19271,
+      "disponibel_inkomst_tkr_per_invanare": 152
+    },
+    {
+      "region": "Jämtlands län",
+      "lanskod": "23",
+      "ar": 2009,
+      "disponibel_inkomst_mnkr": 19950,
+      "disponibel_inkomst_tkr_per_invanare": 157
+    },
+    {
+      "region": "Jämtlands län",
+      "lanskod": "23",
+      "ar": 2010,
+      "disponibel_inkomst_mnkr": 20671,
+      "disponibel_inkomst_tkr_per_invanare": 163
+    },
+    {
+      "region": "Jämtlands län",
+      "lanskod": "23",
+      "ar": 2011,
+      "disponibel_inkomst_mnkr": 21567,
+      "disponibel_inkomst_tkr_per_invanare": 170
+    },
+    {
+      "region": "Jämtlands län",
+      "lanskod": "23",
+      "ar": 2012,
+      "disponibel_inkomst_mnkr": 22323,
+      "disponibel_inkomst_tkr_per_invanare": 177
+    },
+    {
+      "region": "Jämtlands län",
+      "lanskod": "23",
+      "ar": 2013,
+      "disponibel_inkomst_mnkr": 22700,
+      "disponibel_inkomst_tkr_per_invanare": 180
+    },
+    {
+      "region": "Jämtlands län",
+      "lanskod": "23",
+      "ar": 2014,
+      "disponibel_inkomst_mnkr": 23535,
+      "disponibel_inkomst_tkr_per_invanare": 186
+    },
+    {
+      "region": "Jämtlands län",
+      "lanskod": "23",
+      "ar": 2015,
+      "disponibel_inkomst_mnkr": 24200,
+      "disponibel_inkomst_tkr_per_invanare": 190
+    },
+    {
+      "region": "Jämtlands län",
+      "lanskod": "23",
+      "ar": 2016,
+      "disponibel_inkomst_mnkr": 24831,
+      "disponibel_inkomst_tkr_per_invanare": 194
+    },
+    {
+      "region": "Jämtlands län",
+      "lanskod": "23",
+      "ar": 2017,
+      "disponibel_inkomst_mnkr": 25938,
+      "disponibel_inkomst_tkr_per_invanare": 201
+    },
+    {
+      "region": "Jämtlands län",
+      "lanskod": "23",
+      "ar": 2018,
+      "disponibel_inkomst_mnkr": 26902,
+      "disponibel_inkomst_tkr_per_invanare": 207
+    },
+    {
+      "region": "Jämtlands län",
+      "lanskod": "23",
+      "ar": 2019,
+      "disponibel_inkomst_mnkr": 27710,
+      "disponibel_inkomst_tkr_per_invanare": 212
+    },
+    {
+      "region": "Jämtlands län",
+      "lanskod": "23",
+      "ar": 2020,
+      "disponibel_inkomst_mnkr": 27675,
+      "disponibel_inkomst_tkr_per_invanare": 211
+    },
+    {
+      "region": "Jämtlands län",
+      "lanskod": "23",
+      "ar": 2021,
+      "disponibel_inkomst_mnkr": 29486,
+      "disponibel_inkomst_tkr_per_invanare": 224
+    },
+    {
+      "region": "Jämtlands län",
+      "lanskod": "23",
+      "ar": 2022,
+      "disponibel_inkomst_mnkr": 31588,
+      "disponibel_inkomst_tkr_per_invanare": 239
+    },
+    {
+      "region": "Jämtlands län",
+      "lanskod": "23",
+      "ar": 2023,
+      "disponibel_inkomst_mnkr": 33457,
+      "disponibel_inkomst_tkr_per_invanare": 252
+    },
+    {
+      "region": "Jämtlands län",
+      "lanskod": "23",
+      "ar": 2024,
+      "disponibel_inkomst_mnkr": 35486,
+      "disponibel_inkomst_tkr_per_invanare": 266
+    },
+    {
+      "region": "Västerbottens län",
+      "lanskod": "24",
+      "ar": 2000,
+      "disponibel_inkomst_mnkr": 26946,
+      "disponibel_inkomst_tkr_per_invanare": 105
+    },
+    {
+      "region": "Västerbottens län",
+      "lanskod": "24",
+      "ar": 2001,
+      "disponibel_inkomst_mnkr": 28348,
+      "disponibel_inkomst_tkr_per_invanare": 111
+    },
+    {
+      "region": "Västerbottens län",
+      "lanskod": "24",
+      "ar": 2002,
+      "disponibel_inkomst_mnkr": 29960,
+      "disponibel_inkomst_tkr_per_invanare": 117
+    },
+    {
+      "region": "Västerbottens län",
+      "lanskod": "24",
+      "ar": 2003,
+      "disponibel_inkomst_mnkr": 31065,
+      "disponibel_inkomst_tkr_per_invanare": 122
+    },
+    {
+      "region": "Västerbottens län",
+      "lanskod": "24",
+      "ar": 2004,
+      "disponibel_inkomst_mnkr": 32084,
+      "disponibel_inkomst_tkr_per_invanare": 125
+    },
+    {
+      "region": "Västerbottens län",
+      "lanskod": "24",
+      "ar": 2005,
+      "disponibel_inkomst_mnkr": 33200,
+      "disponibel_inkomst_tkr_per_invanare": 129
+    },
+    {
+      "region": "Västerbottens län",
+      "lanskod": "24",
+      "ar": 2006,
+      "disponibel_inkomst_mnkr": 34589,
+      "disponibel_inkomst_tkr_per_invanare": 134
+    },
+    {
+      "region": "Västerbottens län",
+      "lanskod": "24",
+      "ar": 2007,
+      "disponibel_inkomst_mnkr": 36886,
+      "disponibel_inkomst_tkr_per_invanare": 143
+    },
+    {
+      "region": "Västerbottens län",
+      "lanskod": "24",
+      "ar": 2008,
+      "disponibel_inkomst_mnkr": 39005,
+      "disponibel_inkomst_tkr_per_invanare": 151
+    },
+    {
+      "region": "Västerbottens län",
+      "lanskod": "24",
+      "ar": 2009,
+      "disponibel_inkomst_mnkr": 40583,
+      "disponibel_inkomst_tkr_per_invanare": 157
+    },
+    {
+      "region": "Västerbottens län",
+      "lanskod": "24",
+      "ar": 2010,
+      "disponibel_inkomst_mnkr": 42041,
+      "disponibel_inkomst_tkr_per_invanare": 162
+    },
+    {
+      "region": "Västerbottens län",
+      "lanskod": "24",
+      "ar": 2011,
+      "disponibel_inkomst_mnkr": 44372,
+      "disponibel_inkomst_tkr_per_invanare": 171
+    },
+    {
+      "region": "Västerbottens län",
+      "lanskod": "24",
+      "ar": 2012,
+      "disponibel_inkomst_mnkr": 46000,
+      "disponibel_inkomst_tkr_per_invanare": 177
+    },
+    {
+      "region": "Västerbottens län",
+      "lanskod": "24",
+      "ar": 2013,
+      "disponibel_inkomst_mnkr": 46801,
+      "disponibel_inkomst_tkr_per_invanare": 180
+    },
+    {
+      "region": "Västerbottens län",
+      "lanskod": "24",
+      "ar": 2014,
+      "disponibel_inkomst_mnkr": 48292,
+      "disponibel_inkomst_tkr_per_invanare": 185
+    },
+    {
+      "region": "Västerbottens län",
+      "lanskod": "24",
+      "ar": 2015,
+      "disponibel_inkomst_mnkr": 49421,
+      "disponibel_inkomst_tkr_per_invanare": 188
+    },
+    {
+      "region": "Västerbottens län",
+      "lanskod": "24",
+      "ar": 2016,
+      "disponibel_inkomst_mnkr": 51257,
+      "disponibel_inkomst_tkr_per_invanare": 194
+    },
+    {
+      "region": "Västerbottens län",
+      "lanskod": "24",
+      "ar": 2017,
+      "disponibel_inkomst_mnkr": 53027,
+      "disponibel_inkomst_tkr_per_invanare": 198
+    },
+    {
+      "region": "Västerbottens län",
+      "lanskod": "24",
+      "ar": 2018,
+      "disponibel_inkomst_mnkr": 55336,
+      "disponibel_inkomst_tkr_per_invanare": 205
+    },
+    {
+      "region": "Västerbottens län",
+      "lanskod": "24",
+      "ar": 2019,
+      "disponibel_inkomst_mnkr": 57417,
+      "disponibel_inkomst_tkr_per_invanare": 212
+    },
+    {
+      "region": "Västerbottens län",
+      "lanskod": "24",
+      "ar": 2020,
+      "disponibel_inkomst_mnkr": 57852,
+      "disponibel_inkomst_tkr_per_invanare": 212
+    },
+    {
+      "region": "Västerbottens län",
+      "lanskod": "24",
+      "ar": 2021,
+      "disponibel_inkomst_mnkr": 62242,
+      "disponibel_inkomst_tkr_per_invanare": 227
+    },
+    {
+      "region": "Västerbottens län",
+      "lanskod": "24",
+      "ar": 2022,
+      "disponibel_inkomst_mnkr": 66140,
+      "disponibel_inkomst_tkr_per_invanare": 240
+    },
+    {
+      "region": "Västerbottens län",
+      "lanskod": "24",
+      "ar": 2023,
+      "disponibel_inkomst_mnkr": 70946,
+      "disponibel_inkomst_tkr_per_invanare": 256
+    },
+    {
+      "region": "Västerbottens län",
+      "lanskod": "24",
+      "ar": 2024,
+      "disponibel_inkomst_mnkr": 74780,
+      "disponibel_inkomst_tkr_per_invanare": 265
+    },
+    {
+      "region": "Norrbottens län",
+      "lanskod": "25",
+      "ar": 2000,
+      "disponibel_inkomst_mnkr": 27764,
+      "disponibel_inkomst_tkr_per_invanare": 108
+    },
+    {
+      "region": "Norrbottens län",
+      "lanskod": "25",
+      "ar": 2001,
+      "disponibel_inkomst_mnkr": 29345,
+      "disponibel_inkomst_tkr_per_invanare": 115
+    },
+    {
+      "region": "Norrbottens län",
+      "lanskod": "25",
+      "ar": 2002,
+      "disponibel_inkomst_mnkr": 30776,
+      "disponibel_inkomst_tkr_per_invanare": 121
+    },
+    {
+      "region": "Norrbottens län",
+      "lanskod": "25",
+      "ar": 2003,
+      "disponibel_inkomst_mnkr": 31650,
+      "disponibel_inkomst_tkr_per_invanare": 125
+    },
+    {
+      "region": "Norrbottens län",
+      "lanskod": "25",
+      "ar": 2004,
+      "disponibel_inkomst_mnkr": 32465,
+      "disponibel_inkomst_tkr_per_invanare": 128
+    },
+    {
+      "region": "Norrbottens län",
+      "lanskod": "25",
+      "ar": 2005,
+      "disponibel_inkomst_mnkr": 33576,
+      "disponibel_inkomst_tkr_per_invanare": 133
+    },
+    {
+      "region": "Norrbottens län",
+      "lanskod": "25",
+      "ar": 2006,
+      "disponibel_inkomst_mnkr": 35033,
+      "disponibel_inkomst_tkr_per_invanare": 139
+    },
+    {
+      "region": "Norrbottens län",
+      "lanskod": "25",
+      "ar": 2007,
+      "disponibel_inkomst_mnkr": 37291,
+      "disponibel_inkomst_tkr_per_invanare": 148
+    },
+    {
+      "region": "Norrbottens län",
+      "lanskod": "25",
+      "ar": 2008,
+      "disponibel_inkomst_mnkr": 39295,
+      "disponibel_inkomst_tkr_per_invanare": 157
+    },
+    {
+      "region": "Norrbottens län",
+      "lanskod": "25",
+      "ar": 2009,
+      "disponibel_inkomst_mnkr": 40411,
+      "disponibel_inkomst_tkr_per_invanare": 162
+    },
+    {
+      "region": "Norrbottens län",
+      "lanskod": "25",
+      "ar": 2010,
+      "disponibel_inkomst_mnkr": 42153,
+      "disponibel_inkomst_tkr_per_invanare": 169
+    },
+    {
+      "region": "Norrbottens län",
+      "lanskod": "25",
+      "ar": 2011,
+      "disponibel_inkomst_mnkr": 44133,
+      "disponibel_inkomst_tkr_per_invanare": 178
+    },
+    {
+      "region": "Norrbottens län",
+      "lanskod": "25",
+      "ar": 2012,
+      "disponibel_inkomst_mnkr": 46044,
+      "disponibel_inkomst_tkr_per_invanare": 185
+    },
+    {
+      "region": "Norrbottens län",
+      "lanskod": "25",
+      "ar": 2013,
+      "disponibel_inkomst_mnkr": 47153,
+      "disponibel_inkomst_tkr_per_invanare": 189
+    },
+    {
+      "region": "Norrbottens län",
+      "lanskod": "25",
+      "ar": 2014,
+      "disponibel_inkomst_mnkr": 48948,
+      "disponibel_inkomst_tkr_per_invanare": 196
+    },
+    {
+      "region": "Norrbottens län",
+      "lanskod": "25",
+      "ar": 2015,
+      "disponibel_inkomst_mnkr": 49802,
+      "disponibel_inkomst_tkr_per_invanare": 199
+    },
+    {
+      "region": "Norrbottens län",
+      "lanskod": "25",
+      "ar": 2016,
+      "disponibel_inkomst_mnkr": 50464,
+      "disponibel_inkomst_tkr_per_invanare": 202
+    },
+    {
+      "region": "Norrbottens län",
+      "lanskod": "25",
+      "ar": 2017,
+      "disponibel_inkomst_mnkr": 52639,
+      "disponibel_inkomst_tkr_per_invanare": 210
+    },
+    {
+      "region": "Norrbottens län",
+      "lanskod": "25",
+      "ar": 2018,
+      "disponibel_inkomst_mnkr": 54093,
+      "disponibel_inkomst_tkr_per_invanare": 216
+    },
+    {
+      "region": "Norrbottens län",
+      "lanskod": "25",
+      "ar": 2019,
+      "disponibel_inkomst_mnkr": 55442,
+      "disponibel_inkomst_tkr_per_invanare": 222
+    },
+    {
+      "region": "Norrbottens län",
+      "lanskod": "25",
+      "ar": 2020,
+      "disponibel_inkomst_mnkr": 56028,
+      "disponibel_inkomst_tkr_per_invanare": 224
+    },
+    {
+      "region": "Norrbottens län",
+      "lanskod": "25",
+      "ar": 2021,
+      "disponibel_inkomst_mnkr": 59302,
+      "disponibel_inkomst_tkr_per_invanare": 238
+    },
+    {
+      "region": "Norrbottens län",
+      "lanskod": "25",
+      "ar": 2022,
+      "disponibel_inkomst_mnkr": 63089,
+      "disponibel_inkomst_tkr_per_invanare": 253
+    },
+    {
+      "region": "Norrbottens län",
+      "lanskod": "25",
+      "ar": 2023,
+      "disponibel_inkomst_mnkr": 66797,
+      "disponibel_inkomst_tkr_per_invanare": 268
+    },
+    {
+      "region": "Norrbottens län",
+      "lanskod": "25",
+      "ar": 2024,
+      "disponibel_inkomst_mnkr": 70063,
+      "disponibel_inkomst_tkr_per_invanare": 280
+    }
+  ],
+  "meta": {
+    "title": "Hushållens disponibla inkomster per län 2000–2024 - Free Download",
+    "description": "Hushållssektorns disponibla inkomst (netto) per län och för riket 2000–2024 enligt SCB:s regionalräkenskaper, i miljoner kronor och i tusen kronor per invånare (löpande priser). Contains 550 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Hushållens disponibla inkomster per län 2000–2024 | ListBase",
+    "seo_description": "Download Hushållens disponibla inkomster per län 2000–2024 — 550 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 550 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__NR__NR0105__NR0105A/NR0105ENS2010T02A/"
+    ]
+  }
+}

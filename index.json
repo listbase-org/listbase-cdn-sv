@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-06T02:28:10.950Z",
-  "total_datasets": 603,
-  "total_records": 2284792,
+  "generated": "2026-12-06T02:28:20.387Z",
+  "total_datasets": 604,
+  "total_records": 2285342,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "food",
@@ -2521,6 +2521,32 @@
         "xlsx": {
           "name": "sv-bankomater_SV.xlsx",
           "size": 11092
+        }
+      }
+    },
+    {
+      "id": "sv-hushallens-disponibla-inkomster-per-lan",
+      "name": "Hushållens disponibla inkomster per län 2000–2024",
+      "category": "finance",
+      "record_count": 550,
+      "columns": [
+        "region",
+        "lanskod",
+        "ar",
+        "disponibel_inkomst_mnkr",
+        "disponibel_inkomst_tkr_per_invanare"
+      ],
+      "source": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__NR__NR0105__NR0105A/NR0105ENS2010T02A/",
+      "updated": "2026-12",
+      "size": 100172,
+      "files": {
+        "csv": {
+          "name": "sv-hushallens-disponibla-inkomster-per-lan_SV.csv",
+          "size": 24463
+        },
+        "xlsx": {
+          "name": "sv-hushallens-disponibla-inkomster-per-lan_SV.xlsx",
+          "size": 19869
         }
       }
     },
