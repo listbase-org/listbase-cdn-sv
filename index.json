@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-06T02:28:20.387Z",
-  "total_datasets": 604,
-  "total_records": 2285342,
+  "generated": "2026-12-06T02:28:30.781Z",
+  "total_datasets": 605,
+  "total_records": 2285359,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "music",
@@ -6310,6 +6310,30 @@
         "xlsx": {
           "name": "sv-ledamoter-hogsta-forvaltningsdomstolen_SV.xlsx",
           "size": 11750
+        }
+      }
+    },
+    {
+      "id": "sv-polisens-grader-engelsk-oversattning",
+      "name": "Svenska polisens grader med engelsk översättning",
+      "category": "law",
+      "record_count": 17,
+      "columns": [
+        "rangordning",
+        "svensk_grad",
+        "engelsk_oversattning"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Polisens_grader_i_Sverige",
+      "updated": "2026-12",
+      "size": 3981,
+      "files": {
+        "csv": {
+          "name": "sv-polisens-grader-engelsk-oversattning_SV.csv",
+          "size": 965
+        },
+        "xlsx": {
+          "name": "sv-polisens-grader-engelsk-oversattning_SV.xlsx",
+          "size": 7311
         }
       }
     },
