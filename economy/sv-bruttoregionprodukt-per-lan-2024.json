@@ -1,0 +1,286 @@
+{
+  "id": "sv-bruttoregionprodukt-per-lan-2024",
+  "name": "Bruttoregionprodukt (BRP) per län 2024",
+  "title": "Bruttoregionprodukt (BRP) per län 2024",
+  "description": "Bruttoregionprodukt (BRP) för Sveriges 21 län och riket 2024 enligt SCB:s regionalräkenskaper: BRP i löpande priser, volymutveckling, BRP per invånare och per sysselsatt, medelantal sysselsatta samt lönesumma.",
+  "category": "economy",
+  "source": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__NR__NR0105__NR0105A/NR0105ENS2010T01A/",
+  "source_url": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__NR__NR0105__NR0105A/NR0105ENS2010T01A/",
+  "updated": "2026-12",
+  "record_count": 22,
+  "columns": [
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "lanskod",
+      "label": "Lanskod",
+      "type": "number"
+    },
+    {
+      "key": "brp_mnkr",
+      "label": "Brp Mnkr",
+      "type": "number"
+    },
+    {
+      "key": "brp_volymutveckling_procent",
+      "label": "Brp Volymutveckling Procent",
+      "type": "number"
+    },
+    {
+      "key": "brp_per_invanare_tkr",
+      "label": "Brp Per Invanare Tkr",
+      "type": "number"
+    },
+    {
+      "key": "brp_per_sysselsatt_tkr",
+      "label": "Brp Per Sysselsatt Tkr",
+      "type": "number"
+    },
+    {
+      "key": "medelantal_sysselsatta_tusental",
+      "label": "Medelantal Sysselsatta Tusental",
+      "type": "number"
+    },
+    {
+      "key": "lonesumma_mnkr",
+      "label": "Lonesumma Mnkr",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "region": "Riket",
+      "lanskod": "00",
+      "brp_mnkr": 6443039,
+      "brp_volymutveckling_procent": 2,
+      "brp_per_invanare_tkr": 606,
+      "brp_per_sysselsatt_tkr": 1184,
+      "medelantal_sysselsatta_tusental": 5441,
+      "lonesumma_mnkr": 2511277
+    },
+    {
+      "region": "Stockholms län",
+      "lanskod": "01",
+      "brp_mnkr": 2128287,
+      "brp_volymutveckling_procent": 5.8,
+      "brp_per_invanare_tkr": 858,
+      "brp_per_sysselsatt_tkr": 1506,
+      "medelantal_sysselsatta_tusental": 1413.1,
+      "lonesumma_mnkr": 757472
+    },
+    {
+      "region": "Uppsala län",
+      "lanskod": "03",
+      "brp_mnkr": 236709,
+      "brp_volymutveckling_procent": 4.2,
+      "brp_per_invanare_tkr": 579,
+      "brp_per_sysselsatt_tkr": 1215,
+      "medelantal_sysselsatta_tusental": 194.9,
+      "lonesumma_mnkr": 86952
+    },
+    {
+      "region": "Södermanlands län",
+      "lanskod": "04",
+      "brp_mnkr": 131009,
+      "brp_volymutveckling_procent": -7.2,
+      "brp_per_invanare_tkr": 431,
+      "brp_per_sysselsatt_tkr": 1014,
+      "medelantal_sysselsatta_tusental": 129.2,
+      "lonesumma_mnkr": 53636
+    },
+    {
+      "region": "Östergötlands län",
+      "lanskod": "05",
+      "brp_mnkr": 247845,
+      "brp_volymutveckling_procent": -1.5,
+      "brp_per_invanare_tkr": 521,
+      "brp_per_sysselsatt_tkr": 996,
+      "medelantal_sysselsatta_tusental": 248.9,
+      "lonesumma_mnkr": 104073
+    },
+    {
+      "region": "Jönköpings län",
+      "lanskod": "06",
+      "brp_mnkr": 187413,
+      "brp_volymutveckling_procent": -2.3,
+      "brp_per_invanare_tkr": 504,
+      "brp_per_sysselsatt_tkr": 951,
+      "medelantal_sysselsatta_tusental": 197,
+      "lonesumma_mnkr": 80915
+    },
+    {
+      "region": "Kronobergs län",
+      "lanskod": "07",
+      "brp_mnkr": 117337,
+      "brp_volymutveckling_procent": -3.1,
+      "brp_per_invanare_tkr": 573,
+      "brp_per_sysselsatt_tkr": 1101,
+      "medelantal_sysselsatta_tusental": 106.6,
+      "lonesumma_mnkr": 45483
+    },
+    {
+      "region": "Kalmar län",
+      "lanskod": "08",
+      "brp_mnkr": 110877,
+      "brp_volymutveckling_procent": 0.9,
+      "brp_per_invanare_tkr": 447,
+      "brp_per_sysselsatt_tkr": 968,
+      "medelantal_sysselsatta_tusental": 114.5,
+      "lonesumma_mnkr": 46970
+    },
+    {
+      "region": "Gotlands län",
+      "lanskod": "09",
+      "brp_mnkr": 28282,
+      "brp_volymutveckling_procent": -1.3,
+      "brp_per_invanare_tkr": 461,
+      "brp_per_sysselsatt_tkr": 860,
+      "medelantal_sysselsatta_tusental": 32.9,
+      "lonesumma_mnkr": 11508
+    },
+    {
+      "region": "Blekinge län",
+      "lanskod": "10",
+      "brp_mnkr": 79261,
+      "brp_volymutveckling_procent": 5.9,
+      "brp_per_invanare_tkr": 500,
+      "brp_per_sysselsatt_tkr": 1075,
+      "medelantal_sysselsatta_tusental": 73.7,
+      "lonesumma_mnkr": 31776
+    },
+    {
+      "region": "Skåne län",
+      "lanskod": "12",
+      "brp_mnkr": 737733,
+      "brp_volymutveckling_procent": 1.9,
+      "brp_per_invanare_tkr": 514,
+      "brp_per_sysselsatt_tkr": 1081,
+      "medelantal_sysselsatta_tusental": 682.6,
+      "lonesumma_mnkr": 302405
+    },
+    {
+      "region": "Hallands län",
+      "lanskod": "13",
+      "brp_mnkr": 159454,
+      "brp_volymutveckling_procent": 2.2,
+      "brp_per_invanare_tkr": 460,
+      "brp_per_sysselsatt_tkr": 999,
+      "medelantal_sysselsatta_tusental": 159.6,
+      "lonesumma_mnkr": 63496
+    },
+    {
+      "region": "Västra Götalands län",
+      "lanskod": "14",
+      "brp_mnkr": 1088764,
+      "brp_volymutveckling_procent": -1,
+      "brp_per_invanare_tkr": 611,
+      "brp_per_sysselsatt_tkr": 1164,
+      "medelantal_sysselsatta_tusental": 935.2,
+      "lonesumma_mnkr": 430928
+    },
+    {
+      "region": "Värmlands län",
+      "lanskod": "17",
+      "brp_mnkr": 129885,
+      "brp_volymutveckling_procent": 0.3,
+      "brp_per_invanare_tkr": 455,
+      "brp_per_sysselsatt_tkr": 985,
+      "medelantal_sysselsatta_tusental": 131.8,
+      "lonesumma_mnkr": 54554
+    },
+    {
+      "region": "Örebro län",
+      "lanskod": "18",
+      "brp_mnkr": 162546,
+      "brp_volymutveckling_procent": 0.4,
+      "brp_per_invanare_tkr": 524,
+      "brp_per_sysselsatt_tkr": 1058,
+      "medelantal_sysselsatta_tusental": 153.7,
+      "lonesumma_mnkr": 65088
+    },
+    {
+      "region": "Västmanlands län",
+      "lanskod": "19",
+      "brp_mnkr": 128996,
+      "brp_volymutveckling_procent": -0.1,
+      "brp_per_invanare_tkr": 456,
+      "brp_per_sysselsatt_tkr": 964,
+      "medelantal_sysselsatta_tusental": 133.8,
+      "lonesumma_mnkr": 58741
+    },
+    {
+      "region": "Dalarnas län",
+      "lanskod": "20",
+      "brp_mnkr": 140616,
+      "brp_volymutveckling_procent": 1.8,
+      "brp_per_invanare_tkr": 487,
+      "brp_per_sysselsatt_tkr": 1011,
+      "medelantal_sysselsatta_tusental": 139.1,
+      "lonesumma_mnkr": 59372
+    },
+    {
+      "region": "Gävleborgs län",
+      "lanskod": "21",
+      "brp_mnkr": 126083,
+      "brp_volymutveckling_procent": 2.5,
+      "brp_per_invanare_tkr": 439,
+      "brp_per_sysselsatt_tkr": 951,
+      "medelantal_sysselsatta_tusental": 132.6,
+      "lonesumma_mnkr": 57204
+    },
+    {
+      "region": "Västernorrlands län",
+      "lanskod": "22",
+      "brp_mnkr": 133894,
+      "brp_volymutveckling_procent": 5.6,
+      "brp_per_invanare_tkr": 550,
+      "brp_per_sysselsatt_tkr": 1102,
+      "medelantal_sysselsatta_tusental": 121.5,
+      "lonesumma_mnkr": 50877
+    },
+    {
+      "region": "Jämtlands län",
+      "lanskod": "23",
+      "brp_mnkr": 63542,
+      "brp_volymutveckling_procent": -0.5,
+      "brp_per_invanare_tkr": 476,
+      "brp_per_sysselsatt_tkr": 994,
+      "medelantal_sysselsatta_tusental": 63.9,
+      "lonesumma_mnkr": 25936
+    },
+    {
+      "region": "Västerbottens län",
+      "lanskod": "24",
+      "brp_mnkr": 147743,
+      "brp_volymutveckling_procent": 0.1,
+      "brp_per_invanare_tkr": 524,
+      "brp_per_sysselsatt_tkr": 996,
+      "medelantal_sysselsatta_tusental": 148.3,
+      "lonesumma_mnkr": 64916
+    },
+    {
+      "region": "Norrbottens län",
+      "lanskod": "25",
+      "brp_mnkr": 155681,
+      "brp_volymutveckling_procent": -2.6,
+      "brp_per_invanare_tkr": 622,
+      "brp_per_sysselsatt_tkr": 1221,
+      "medelantal_sysselsatta_tusental": 127.5,
+      "lonesumma_mnkr": 58428
+    }
+  ],
+  "meta": {
+    "title": "Bruttoregionprodukt (BRP) per län 2024 - Free Download",
+    "description": "Bruttoregionprodukt (BRP) för Sveriges 21 län och riket 2024 enligt SCB:s regionalräkenskaper: BRP i löpande priser, volymutveckling, BRP per invånare och per sysselsatt, medelantal sysselsatta samt lönesumma. Contains 22 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Bruttoregionprodukt (BRP) per län 2024 | ListBase",
+    "seo_description": "Download Bruttoregionprodukt (BRP) per län 2024 — 22 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 22 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__NR__NR0105__NR0105A/NR0105ENS2010T01A/"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-05T02:20:46.057Z",
-  "total_datasets": 602,
-  "total_records": 2284770,
+  "generated": "2026-12-06T02:28:10.950Z",
+  "total_datasets": 603,
+  "total_records": 2284792,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "education",
@@ -788,6 +788,35 @@
         "xlsx": {
           "name": "sv-banker-nyckeltal_SV.xlsx",
           "size": 8379
+        }
+      }
+    },
+    {
+      "id": "sv-bruttoregionprodukt-per-lan-2024",
+      "name": "Bruttoregionprodukt (BRP) per län 2024",
+      "category": "economy",
+      "record_count": 22,
+      "columns": [
+        "region",
+        "lanskod",
+        "brp_mnkr",
+        "brp_volymutveckling_procent",
+        "brp_per_invanare_tkr",
+        "brp_per_sysselsatt_tkr",
+        "medelantal_sysselsatta_tusental",
+        "lonesumma_mnkr"
+      ],
+      "source": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__NR__NR0105__NR0105A/NR0105ENS2010T01A/",
+      "updated": "2026-12",
+      "size": 8796,
+      "files": {
+        "csv": {
+          "name": "sv-bruttoregionprodukt-per-lan-2024_SV.csv",
+          "size": 1633
+        },
+        "xlsx": {
+          "name": "sv-bruttoregionprodukt-per-lan-2024_SV.xlsx",
+          "size": 8151
         }
       }
     },
