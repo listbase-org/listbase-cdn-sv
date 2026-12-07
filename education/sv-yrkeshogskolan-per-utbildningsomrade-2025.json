@@ -1,0 +1,196 @@
+{
+  "id": "sv-yrkeshogskolan-per-utbildningsomrade-2025",
+  "name": "Yrkeshögskolan per utbildningsområde 2025",
+  "title": "Yrkeshögskolan per utbildningsområde 2025",
+  "description": "Antagna, studerande (totalt, kvinnor och män), examinerade och examensgrad inom yrkeshögskolan (YH) efter utbildningsområde år 2025 enligt SCB.",
+  "category": "education",
+  "source": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__UF__UF0701__UF0701B/YHStudT1aN/",
+  "source_url": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__UF__UF0701__UF0701B/YHStudT1aN/",
+  "updated": "2026-12",
+  "record_count": 15,
+  "columns": [
+    {
+      "key": "utbildningsinriktning",
+      "label": "Utbildningsinriktning",
+      "type": "string"
+    },
+    {
+      "key": "antagna",
+      "label": "Antagna",
+      "type": "number"
+    },
+    {
+      "key": "studerande",
+      "label": "Studerande",
+      "type": "number"
+    },
+    {
+      "key": "studerande_kvinnor",
+      "label": "Studerande Kvinnor",
+      "type": "number"
+    },
+    {
+      "key": "studerande_man",
+      "label": "Studerande Man",
+      "type": "number"
+    },
+    {
+      "key": "examinerade",
+      "label": "Examinerade",
+      "type": "number"
+    },
+    {
+      "key": "examensgrad_procent",
+      "label": "Examensgrad Procent",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "utbildningsinriktning": "Data/it",
+      "antagna": 5724,
+      "studerande": 16315,
+      "studerande_kvinnor": 5022,
+      "studerande_man": 11293,
+      "examinerade": 4154,
+      "examensgrad_procent": 65.6
+    },
+    {
+      "utbildningsinriktning": "Ekonomi, administration och försäljning",
+      "antagna": 6276,
+      "studerande": 16669,
+      "studerande_kvinnor": 11877,
+      "studerande_man": 4792,
+      "examinerade": 5338,
+      "examensgrad_procent": 76.3
+    },
+    {
+      "utbildningsinriktning": "Friskvård och kroppsvård",
+      "antagna": 85,
+      "studerande": 271,
+      "studerande_kvinnor": 262,
+      "studerande_man": 9,
+      "examinerade": 76,
+      "examensgrad_procent": 75.2
+    },
+    {
+      "utbildningsinriktning": "Hotell, restaurang och turism",
+      "antagna": 1030,
+      "studerande": 2706,
+      "studerande_kvinnor": 2061,
+      "studerande_man": 645,
+      "examinerade": 860,
+      "examensgrad_procent": 66.8
+    },
+    {
+      "utbildningsinriktning": "Hälso- och sjukvård samt socialt arbete",
+      "antagna": 4975,
+      "studerande": 11816,
+      "studerande_kvinnor": 10364,
+      "studerande_man": 1452,
+      "examinerade": 3556,
+      "examensgrad_procent": 69.8
+    },
+    {
+      "utbildningsinriktning": "Journalistik och information",
+      "antagna": 277,
+      "studerande": 622,
+      "studerande_kvinnor": 492,
+      "studerande_man": 130,
+      "examinerade": 194,
+      "examensgrad_procent": 73.8
+    },
+    {
+      "utbildningsinriktning": "Juridik",
+      "antagna": 191,
+      "studerande": 422,
+      "studerande_kvinnor": 373,
+      "studerande_man": 49,
+      "examinerade": 101,
+      "examensgrad_procent": 70.1
+    },
+    {
+      "utbildningsinriktning": "Kultur, media och design",
+      "antagna": 1563,
+      "studerande": 4450,
+      "studerande_kvinnor": 2381,
+      "studerande_man": 2069,
+      "examinerade": 1351,
+      "examensgrad_procent": 79.8
+    },
+    {
+      "utbildningsinriktning": "Lantbruk, djurvård, trädgård, skog och fiske",
+      "antagna": 1010,
+      "studerande": 2433,
+      "studerande_kvinnor": 1748,
+      "studerande_man": 685,
+      "examinerade": 632,
+      "examensgrad_procent": 68.5
+    },
+    {
+      "utbildningsinriktning": "Pedagogik och undervisning",
+      "antagna": 415,
+      "studerande": 826,
+      "studerande_kvinnor": 363,
+      "studerande_man": 463,
+      "examinerade": 354,
+      "examensgrad_procent": 73.3
+    },
+    {
+      "utbildningsinriktning": "Samhällsbyggnad och byggteknik",
+      "antagna": 5634,
+      "studerande": 13745,
+      "studerande_kvinnor": 4683,
+      "studerande_man": 9062,
+      "examinerade": 3036,
+      "examensgrad_procent": 59.4
+    },
+    {
+      "utbildningsinriktning": "Säkerhetstjänster",
+      "antagna": 274,
+      "studerande": 784,
+      "studerande_kvinnor": 385,
+      "studerande_man": 399,
+      "examinerade": 246,
+      "examensgrad_procent": 75
+    },
+    {
+      "utbildningsinriktning": "Teknik och tillverkning",
+      "antagna": 6388,
+      "studerande": 14315,
+      "studerande_kvinnor": 3423,
+      "studerande_man": 10892,
+      "examinerade": 3190,
+      "examensgrad_procent": 58.2
+    },
+    {
+      "utbildningsinriktning": "Transporttjänster",
+      "antagna": 755,
+      "studerande": 1624,
+      "studerande_kvinnor": 496,
+      "studerande_man": 1128,
+      "examinerade": 588,
+      "examensgrad_procent": 78.6
+    },
+    {
+      "utbildningsinriktning": "Övrigt",
+      "antagna": 139,
+      "studerande": 381,
+      "studerande_kvinnor": 258,
+      "studerande_man": 123,
+      "examinerade": 85,
+      "examensgrad_procent": 69.7
+    }
+  ],
+  "meta": {
+    "title": "Yrkeshögskolan per utbildningsområde 2025 - Free Download",
+    "description": "Antagna, studerande (totalt, kvinnor och män), examinerade och examensgrad inom yrkeshögskolan (YH) efter utbildningsområde år 2025 enligt SCB. Contains 15 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Yrkeshögskolan per utbildningsområde 2025 | ListBase",
+    "seo_description": "Download Yrkeshögskolan per utbildningsområde 2025 — 15 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 15 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__UF__UF0701__UF0701B/YHStudT1aN/"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-07T02:26:48.982Z",
-  "total_datasets": 606,
-  "total_records": 2285539,
+  "generated": "2026-12-07T02:26:57.710Z",
+  "total_datasets": 607,
+  "total_records": 2285554,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "entertainment",
@@ -1363,6 +1363,34 @@
         "xlsx": {
           "name": "sv-utbildningsniva-per-kommun-2025_SV.xlsx",
           "size": 30693
+        }
+      }
+    },
+    {
+      "id": "sv-yrkeshogskolan-per-utbildningsomrade-2025",
+      "name": "Yrkeshögskolan per utbildningsområde 2025",
+      "category": "education",
+      "record_count": 15,
+      "columns": [
+        "utbildningsinriktning",
+        "antagna",
+        "studerande",
+        "studerande_kvinnor",
+        "studerande_man",
+        "examinerade",
+        "examensgrad_procent"
+      ],
+      "source": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__UF__UF0701__UF0701B/YHStudT1aN/",
+      "updated": "2026-12",
+      "size": 5818,
+      "files": {
+        "csv": {
+          "name": "sv-yrkeshogskolan-per-utbildningsomrade-2025_SV.csv",
+          "size": 1136
+        },
+        "xlsx": {
+          "name": "sv-yrkeshogskolan-per-utbildningsomrade-2025_SV.xlsx",
+          "size": 7705
         }
       }
     },
