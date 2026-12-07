@@ -1,0 +1,1681 @@
+{
+  "id": "sv-bmi-befolkningen-16-ar-och-aldre",
+  "name": "BMI i befolkningen 16 år och äldre 2008–2025",
+  "title": "BMI i befolkningen 16 år och äldre 2008–2025",
+  "description": "Andel personer 16 år och äldre med undervikt, normalvikt, övervikt och obesitas (fetma) efter åldersgrupp, kön och årsintervall 2008–2025 enligt SCB:s undersökningar av levnadsförhållanden (ULF/SILC).",
+  "category": "health",
+  "source": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__LE__LE0101__LE0101H/LE01012021H01N/",
+  "source_url": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__LE__LE0101__LE0101H/LE01012021H01N/",
+  "updated": "2026-12",
+  "record_count": 180,
+  "columns": [
+    {
+      "key": "arsintervall",
+      "label": "Arsintervall",
+      "type": "string"
+    },
+    {
+      "key": "aldersgrupp",
+      "label": "Aldersgrupp",
+      "type": "string"
+    },
+    {
+      "key": "kon",
+      "label": "Kon",
+      "type": "string"
+    },
+    {
+      "key": "undervikt_procent",
+      "label": "Undervikt Procent",
+      "type": "number"
+    },
+    {
+      "key": "normalvikt_procent",
+      "label": "Normalvikt Procent",
+      "type": "number"
+    },
+    {
+      "key": "overvikt_procent",
+      "label": "Overvikt Procent",
+      "type": "number"
+    },
+    {
+      "key": "obesitas_procent",
+      "label": "Obesitas Procent",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "arsintervall": "2008-2009",
+      "aldersgrupp": "Totalt 16+ år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 2.4,
+      "normalvikt_procent": 52.5,
+      "overvikt_procent": 34.6,
+      "obesitas_procent": 10.6
+    },
+    {
+      "arsintervall": "2010-2011",
+      "aldersgrupp": "Totalt 16+ år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 2.2,
+      "normalvikt_procent": 51.5,
+      "overvikt_procent": 35.2,
+      "obesitas_procent": 11.2
+    },
+    {
+      "arsintervall": "2012-2013",
+      "aldersgrupp": "Totalt 16+ år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 2.2,
+      "normalvikt_procent": 50.9,
+      "overvikt_procent": 35.2,
+      "obesitas_procent": 11.7
+    },
+    {
+      "arsintervall": "2014-2015",
+      "aldersgrupp": "Totalt 16+ år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 2.1,
+      "normalvikt_procent": 50.6,
+      "overvikt_procent": 35.2,
+      "obesitas_procent": 12.1
+    },
+    {
+      "arsintervall": "2016-2017",
+      "aldersgrupp": "Totalt 16+ år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 2.4,
+      "normalvikt_procent": 49.1,
+      "overvikt_procent": 35.5,
+      "obesitas_procent": 13.1
+    },
+    {
+      "arsintervall": "2018-2019",
+      "aldersgrupp": "Totalt 16+ år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 2.1,
+      "normalvikt_procent": 48.4,
+      "overvikt_procent": 35.6,
+      "obesitas_procent": 13.9
+    },
+    {
+      "arsintervall": "2020-2020",
+      "aldersgrupp": "Totalt 16+ år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 1.8,
+      "normalvikt_procent": 48.2,
+      "overvikt_procent": 35.6,
+      "obesitas_procent": 14.4
+    },
+    {
+      "arsintervall": "2021-2021",
+      "aldersgrupp": "Totalt 16+ år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 1.6,
+      "normalvikt_procent": 47.1,
+      "overvikt_procent": 36,
+      "obesitas_procent": 15.3
+    },
+    {
+      "arsintervall": "2022-2022",
+      "aldersgrupp": "Totalt 16+ år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 1.9,
+      "normalvikt_procent": 46,
+      "overvikt_procent": 36,
+      "obesitas_procent": 16.1
+    },
+    {
+      "arsintervall": "2023-2023",
+      "aldersgrupp": "Totalt 16+ år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 1.7,
+      "normalvikt_procent": 46.4,
+      "overvikt_procent": 35.5,
+      "obesitas_procent": 16.5
+    },
+    {
+      "arsintervall": "2024-2024",
+      "aldersgrupp": "Totalt 16+ år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 1.9,
+      "normalvikt_procent": 45.5,
+      "overvikt_procent": 36.3,
+      "obesitas_procent": 16.2
+    },
+    {
+      "arsintervall": "2025-2025",
+      "aldersgrupp": "Totalt 16+ år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 1.8,
+      "normalvikt_procent": 45.2,
+      "overvikt_procent": 35.8,
+      "obesitas_procent": 17.3
+    },
+    {
+      "arsintervall": "2008-2009",
+      "aldersgrupp": "Totalt 16+ år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 3.5,
+      "normalvikt_procent": 59.3,
+      "overvikt_procent": 27.1,
+      "obesitas_procent": 10.1
+    },
+    {
+      "arsintervall": "2010-2011",
+      "aldersgrupp": "Totalt 16+ år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 3.3,
+      "normalvikt_procent": 57.8,
+      "overvikt_procent": 28.4,
+      "obesitas_procent": 10.5
+    },
+    {
+      "arsintervall": "2012-2013",
+      "aldersgrupp": "Totalt 16+ år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 3.4,
+      "normalvikt_procent": 57.1,
+      "overvikt_procent": 28.3,
+      "obesitas_procent": 11.2
+    },
+    {
+      "arsintervall": "2014-2015",
+      "aldersgrupp": "Totalt 16+ år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 3.2,
+      "normalvikt_procent": 56.3,
+      "overvikt_procent": 28.4,
+      "obesitas_procent": 12.1
+    },
+    {
+      "arsintervall": "2016-2017",
+      "aldersgrupp": "Totalt 16+ år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 3.5,
+      "normalvikt_procent": 55.7,
+      "overvikt_procent": 28.9,
+      "obesitas_procent": 12
+    },
+    {
+      "arsintervall": "2018-2019",
+      "aldersgrupp": "Totalt 16+ år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 2.9,
+      "normalvikt_procent": 54.3,
+      "overvikt_procent": 29.5,
+      "obesitas_procent": 13.3
+    },
+    {
+      "arsintervall": "2020-2020",
+      "aldersgrupp": "Totalt 16+ år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 2.2,
+      "normalvikt_procent": 54.6,
+      "overvikt_procent": 29.1,
+      "obesitas_procent": 14.1
+    },
+    {
+      "arsintervall": "2021-2021",
+      "aldersgrupp": "Totalt 16+ år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 2,
+      "normalvikt_procent": 52.6,
+      "overvikt_procent": 30.4,
+      "obesitas_procent": 14.9
+    },
+    {
+      "arsintervall": "2022-2022",
+      "aldersgrupp": "Totalt 16+ år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 2.6,
+      "normalvikt_procent": 50.8,
+      "overvikt_procent": 30.4,
+      "obesitas_procent": 16.1
+    },
+    {
+      "arsintervall": "2023-2023",
+      "aldersgrupp": "Totalt 16+ år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 2.3,
+      "normalvikt_procent": 52.4,
+      "overvikt_procent": 29.3,
+      "obesitas_procent": 16
+    },
+    {
+      "arsintervall": "2024-2024",
+      "aldersgrupp": "Totalt 16+ år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 2.4,
+      "normalvikt_procent": 51.1,
+      "overvikt_procent": 30.7,
+      "obesitas_procent": 15.8
+    },
+    {
+      "arsintervall": "2025-2025",
+      "aldersgrupp": "Totalt 16+ år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 2.4,
+      "normalvikt_procent": 50,
+      "overvikt_procent": 30.5,
+      "obesitas_procent": 17.1
+    },
+    {
+      "arsintervall": "2008-2009",
+      "aldersgrupp": "Totalt 16+ år",
+      "kon": "Män",
+      "undervikt_procent": 1.2,
+      "normalvikt_procent": 45.7,
+      "overvikt_procent": 42.1,
+      "obesitas_procent": 11.1
+    },
+    {
+      "arsintervall": "2010-2011",
+      "aldersgrupp": "Totalt 16+ år",
+      "kon": "Män",
+      "undervikt_procent": 1.1,
+      "normalvikt_procent": 45.1,
+      "overvikt_procent": 42,
+      "obesitas_procent": 11.8
+    },
+    {
+      "arsintervall": "2012-2013",
+      "aldersgrupp": "Totalt 16+ år",
+      "kon": "Män",
+      "undervikt_procent": 1,
+      "normalvikt_procent": 44.7,
+      "overvikt_procent": 42.1,
+      "obesitas_procent": 12.1
+    },
+    {
+      "arsintervall": "2014-2015",
+      "aldersgrupp": "Totalt 16+ år",
+      "kon": "Män",
+      "undervikt_procent": 1,
+      "normalvikt_procent": 45,
+      "overvikt_procent": 41.8,
+      "obesitas_procent": 12.2
+    },
+    {
+      "arsintervall": "2016-2017",
+      "aldersgrupp": "Totalt 16+ år",
+      "kon": "Män",
+      "undervikt_procent": 1.3,
+      "normalvikt_procent": 42.6,
+      "overvikt_procent": 42,
+      "obesitas_procent": 14.1
+    },
+    {
+      "arsintervall": "2018-2019",
+      "aldersgrupp": "Totalt 16+ år",
+      "kon": "Män",
+      "undervikt_procent": 1.3,
+      "normalvikt_procent": 42.7,
+      "overvikt_procent": 41.5,
+      "obesitas_procent": 14.5
+    },
+    {
+      "arsintervall": "2020-2020",
+      "aldersgrupp": "Totalt 16+ år",
+      "kon": "Män",
+      "undervikt_procent": 1.4,
+      "normalvikt_procent": 41.9,
+      "overvikt_procent": 42,
+      "obesitas_procent": 14.7
+    },
+    {
+      "arsintervall": "2021-2021",
+      "aldersgrupp": "Totalt 16+ år",
+      "kon": "Män",
+      "undervikt_procent": 1.1,
+      "normalvikt_procent": 41.8,
+      "overvikt_procent": 41.4,
+      "obesitas_procent": 15.7
+    },
+    {
+      "arsintervall": "2022-2022",
+      "aldersgrupp": "Totalt 16+ år",
+      "kon": "Män",
+      "undervikt_procent": 1.1,
+      "normalvikt_procent": 41.5,
+      "overvikt_procent": 41.3,
+      "obesitas_procent": 16.1
+    },
+    {
+      "arsintervall": "2023-2023",
+      "aldersgrupp": "Totalt 16+ år",
+      "kon": "Män",
+      "undervikt_procent": 1.1,
+      "normalvikt_procent": 40.6,
+      "overvikt_procent": 41.3,
+      "obesitas_procent": 17
+    },
+    {
+      "arsintervall": "2024-2024",
+      "aldersgrupp": "Totalt 16+ år",
+      "kon": "Män",
+      "undervikt_procent": 1.4,
+      "normalvikt_procent": 40.3,
+      "overvikt_procent": 41.7,
+      "obesitas_procent": 16.6
+    },
+    {
+      "arsintervall": "2025-2025",
+      "aldersgrupp": "Totalt 16+ år",
+      "kon": "Män",
+      "undervikt_procent": 1.3,
+      "normalvikt_procent": 40.5,
+      "overvikt_procent": 40.7,
+      "obesitas_procent": 17.5
+    },
+    {
+      "arsintervall": "2008-2009",
+      "aldersgrupp": "30–49 år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 1,
+      "normalvikt_procent": 51.5,
+      "overvikt_procent": 36.2,
+      "obesitas_procent": 11.3
+    },
+    {
+      "arsintervall": "2010-2011",
+      "aldersgrupp": "30–49 år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 1.1,
+      "normalvikt_procent": 50.7,
+      "overvikt_procent": 36.6,
+      "obesitas_procent": 11.5
+    },
+    {
+      "arsintervall": "2012-2013",
+      "aldersgrupp": "30–49 år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 1.5,
+      "normalvikt_procent": 49.2,
+      "overvikt_procent": 37.2,
+      "obesitas_procent": 12.2
+    },
+    {
+      "arsintervall": "2014-2015",
+      "aldersgrupp": "30–49 år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 0.9,
+      "normalvikt_procent": 52.4,
+      "overvikt_procent": 35.6,
+      "obesitas_procent": 11.1
+    },
+    {
+      "arsintervall": "2016-2017",
+      "aldersgrupp": "30–49 år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 1.3,
+      "normalvikt_procent": 49.5,
+      "overvikt_procent": 35.6,
+      "obesitas_procent": 13.7
+    },
+    {
+      "arsintervall": "2018-2019",
+      "aldersgrupp": "30–49 år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 1.4,
+      "normalvikt_procent": 48.5,
+      "overvikt_procent": 37,
+      "obesitas_procent": 13.1
+    },
+    {
+      "arsintervall": "2020-2020",
+      "aldersgrupp": "30–49 år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 0.9,
+      "normalvikt_procent": 47.6,
+      "overvikt_procent": 37.7,
+      "obesitas_procent": 13.8
+    },
+    {
+      "arsintervall": "2021-2021",
+      "aldersgrupp": "30–49 år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 1.1,
+      "normalvikt_procent": 47.1,
+      "overvikt_procent": 36.4,
+      "obesitas_procent": 15.4
+    },
+    {
+      "arsintervall": "2022-2022",
+      "aldersgrupp": "30–49 år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 1.8,
+      "normalvikt_procent": 45.5,
+      "overvikt_procent": 36.1,
+      "obesitas_procent": 16.6
+    },
+    {
+      "arsintervall": "2023-2023",
+      "aldersgrupp": "30–49 år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 1,
+      "normalvikt_procent": 45.5,
+      "overvikt_procent": 36.6,
+      "obesitas_procent": 17
+    },
+    {
+      "arsintervall": "2024-2024",
+      "aldersgrupp": "30–49 år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 1,
+      "normalvikt_procent": 44.9,
+      "overvikt_procent": 36,
+      "obesitas_procent": 18.2
+    },
+    {
+      "arsintervall": "2025-2025",
+      "aldersgrupp": "30–49 år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 0.9,
+      "normalvikt_procent": 44,
+      "overvikt_procent": 36.2,
+      "obesitas_procent": 18.9
+    },
+    {
+      "arsintervall": "2008-2009",
+      "aldersgrupp": "30–49 år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 1.6,
+      "normalvikt_procent": 62.9,
+      "overvikt_procent": 25.5,
+      "obesitas_procent": 10
+    },
+    {
+      "arsintervall": "2010-2011",
+      "aldersgrupp": "30–49 år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 1.7,
+      "normalvikt_procent": 61.4,
+      "overvikt_procent": 26.5,
+      "obesitas_procent": 10.4
+    },
+    {
+      "arsintervall": "2012-2013",
+      "aldersgrupp": "30–49 år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 2.4,
+      "normalvikt_procent": 58,
+      "overvikt_procent": 28.8,
+      "obesitas_procent": 10.8
+    },
+    {
+      "arsintervall": "2014-2015",
+      "aldersgrupp": "30–49 år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 1.7,
+      "normalvikt_procent": 61.6,
+      "overvikt_procent": 26.3,
+      "obesitas_procent": 10.4
+    },
+    {
+      "arsintervall": "2016-2017",
+      "aldersgrupp": "30–49 år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 2.3,
+      "normalvikt_procent": 58.7,
+      "overvikt_procent": 26.2,
+      "obesitas_procent": 12.8
+    },
+    {
+      "arsintervall": "2018-2019",
+      "aldersgrupp": "30–49 år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 2.2,
+      "normalvikt_procent": 56.7,
+      "overvikt_procent": 28.5,
+      "obesitas_procent": 12.5
+    },
+    {
+      "arsintervall": "2020-2020",
+      "aldersgrupp": "30–49 år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 1.6,
+      "normalvikt_procent": 56.5,
+      "overvikt_procent": 28.7,
+      "obesitas_procent": 13.2
+    },
+    {
+      "arsintervall": "2021-2021",
+      "aldersgrupp": "30–49 år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 1.7,
+      "normalvikt_procent": 53.7,
+      "overvikt_procent": 29.8,
+      "obesitas_procent": 14.8
+    },
+    {
+      "arsintervall": "2022-2022",
+      "aldersgrupp": "30–49 år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 2.9,
+      "normalvikt_procent": 50.8,
+      "overvikt_procent": 28.3,
+      "obesitas_procent": 18
+    },
+    {
+      "arsintervall": "2023-2023",
+      "aldersgrupp": "30–49 år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 1.8,
+      "normalvikt_procent": 52.8,
+      "overvikt_procent": 29.5,
+      "obesitas_procent": 15.9
+    },
+    {
+      "arsintervall": "2024-2024",
+      "aldersgrupp": "30–49 år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 1.5,
+      "normalvikt_procent": 51.9,
+      "overvikt_procent": 28.9,
+      "obesitas_procent": 17.6
+    },
+    {
+      "arsintervall": "2025-2025",
+      "aldersgrupp": "30–49 år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 1.4,
+      "normalvikt_procent": 50.2,
+      "overvikt_procent": 29.2,
+      "obesitas_procent": 19.1
+    },
+    {
+      "arsintervall": "2008-2009",
+      "aldersgrupp": "30–49 år",
+      "kon": "Män",
+      "undervikt_procent": 0.4,
+      "normalvikt_procent": 40.8,
+      "overvikt_procent": 46.2,
+      "obesitas_procent": 12.6
+    },
+    {
+      "arsintervall": "2010-2011",
+      "aldersgrupp": "30–49 år",
+      "kon": "Män",
+      "undervikt_procent": 0.5,
+      "normalvikt_procent": 40.3,
+      "overvikt_procent": 46.5,
+      "obesitas_procent": 12.7
+    },
+    {
+      "arsintervall": "2012-2013",
+      "aldersgrupp": "30–49 år",
+      "kon": "Män",
+      "undervikt_procent": 0.6,
+      "normalvikt_procent": 40.8,
+      "overvikt_procent": 45.3,
+      "obesitas_procent": 13.4
+    },
+    {
+      "arsintervall": "2014-2015",
+      "aldersgrupp": "30–49 år",
+      "kon": "Män",
+      "undervikt_procent": 0.2,
+      "normalvikt_procent": 43.9,
+      "overvikt_procent": 44.2,
+      "obesitas_procent": 11.7
+    },
+    {
+      "arsintervall": "2016-2017",
+      "aldersgrupp": "30–49 år",
+      "kon": "Män",
+      "undervikt_procent": 0.3,
+      "normalvikt_procent": 40.6,
+      "overvikt_procent": 44.5,
+      "obesitas_procent": 14.5
+    },
+    {
+      "arsintervall": "2018-2019",
+      "aldersgrupp": "30–49 år",
+      "kon": "Män",
+      "undervikt_procent": 0.6,
+      "normalvikt_procent": 40.7,
+      "overvikt_procent": 45,
+      "obesitas_procent": 13.7
+    },
+    {
+      "arsintervall": "2020-2020",
+      "aldersgrupp": "30–49 år",
+      "kon": "Män",
+      "undervikt_procent": 0.3,
+      "normalvikt_procent": 39.3,
+      "overvikt_procent": 46.1,
+      "obesitas_procent": 14.3
+    },
+    {
+      "arsintervall": "2021-2021",
+      "aldersgrupp": "30–49 år",
+      "kon": "Män",
+      "undervikt_procent": 0.5,
+      "normalvikt_procent": 41.1,
+      "overvikt_procent": 42.4,
+      "obesitas_procent": 16
+    },
+    {
+      "arsintervall": "2022-2022",
+      "aldersgrupp": "30–49 år",
+      "kon": "Män",
+      "undervikt_procent": 0.8,
+      "normalvikt_procent": 40.6,
+      "overvikt_procent": 43.2,
+      "obesitas_procent": 15.4
+    },
+    {
+      "arsintervall": "2023-2023",
+      "aldersgrupp": "30–49 år",
+      "kon": "Män",
+      "undervikt_procent": 0.3,
+      "normalvikt_procent": 38.9,
+      "overvikt_procent": 42.9,
+      "obesitas_procent": 17.9
+    },
+    {
+      "arsintervall": "2024-2024",
+      "aldersgrupp": "30–49 år",
+      "kon": "Män",
+      "undervikt_procent": 0.4,
+      "normalvikt_procent": 38.6,
+      "overvikt_procent": 42.2,
+      "obesitas_procent": 18.8
+    },
+    {
+      "arsintervall": "2025-2025",
+      "aldersgrupp": "30–49 år",
+      "kon": "Män",
+      "undervikt_procent": 0.4,
+      "normalvikt_procent": 38.5,
+      "overvikt_procent": 42.5,
+      "obesitas_procent": 18.7
+    },
+    {
+      "arsintervall": "2008-2009",
+      "aldersgrupp": "50–64 år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 1,
+      "normalvikt_procent": 43.4,
+      "overvikt_procent": 42.2,
+      "obesitas_procent": 13.4
+    },
+    {
+      "arsintervall": "2010-2011",
+      "aldersgrupp": "50–64 år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 1,
+      "normalvikt_procent": 41.8,
+      "overvikt_procent": 43.2,
+      "obesitas_procent": 13.9
+    },
+    {
+      "arsintervall": "2012-2013",
+      "aldersgrupp": "50–64 år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 0.5,
+      "normalvikt_procent": 41.9,
+      "overvikt_procent": 42.6,
+      "obesitas_procent": 14.9
+    },
+    {
+      "arsintervall": "2014-2015",
+      "aldersgrupp": "50–64 år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 0.9,
+      "normalvikt_procent": 40.1,
+      "overvikt_procent": 42.5,
+      "obesitas_procent": 16.5
+    },
+    {
+      "arsintervall": "2016-2017",
+      "aldersgrupp": "50–64 år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 1,
+      "normalvikt_procent": 38.2,
+      "overvikt_procent": 42.9,
+      "obesitas_procent": 17.8
+    },
+    {
+      "arsintervall": "2018-2019",
+      "aldersgrupp": "50–64 år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 0.5,
+      "normalvikt_procent": 39.4,
+      "overvikt_procent": 40.2,
+      "obesitas_procent": 19.9
+    },
+    {
+      "arsintervall": "2020-2020",
+      "aldersgrupp": "50–64 år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 1,
+      "normalvikt_procent": 37.3,
+      "overvikt_procent": 42.5,
+      "obesitas_procent": 19.2
+    },
+    {
+      "arsintervall": "2021-2021",
+      "aldersgrupp": "50–64 år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 0.5,
+      "normalvikt_procent": 37.8,
+      "overvikt_procent": 40.9,
+      "obesitas_procent": 20.7
+    },
+    {
+      "arsintervall": "2022-2022",
+      "aldersgrupp": "50–64 år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 0.4,
+      "normalvikt_procent": 36,
+      "overvikt_procent": 41.7,
+      "obesitas_procent": 21.8
+    },
+    {
+      "arsintervall": "2023-2023",
+      "aldersgrupp": "50–64 år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 0.3,
+      "normalvikt_procent": 36.9,
+      "overvikt_procent": 41.4,
+      "obesitas_procent": 21.4
+    },
+    {
+      "arsintervall": "2024-2024",
+      "aldersgrupp": "50–64 år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 0.3,
+      "normalvikt_procent": 37.2,
+      "overvikt_procent": 41.6,
+      "obesitas_procent": 20.9
+    },
+    {
+      "arsintervall": "2025-2025",
+      "aldersgrupp": "50–64 år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 0.4,
+      "normalvikt_procent": 36.1,
+      "overvikt_procent": 40.5,
+      "obesitas_procent": 23
+    },
+    {
+      "arsintervall": "2008-2009",
+      "aldersgrupp": "50–64 år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 1.3,
+      "normalvikt_procent": 52,
+      "overvikt_procent": 33.7,
+      "obesitas_procent": 12.9
+    },
+    {
+      "arsintervall": "2010-2011",
+      "aldersgrupp": "50–64 år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 1.7,
+      "normalvikt_procent": 49.2,
+      "overvikt_procent": 36.6,
+      "obesitas_procent": 12.5
+    },
+    {
+      "arsintervall": "2012-2013",
+      "aldersgrupp": "50–64 år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 0.7,
+      "normalvikt_procent": 51.3,
+      "overvikt_procent": 34.7,
+      "obesitas_procent": 13.2
+    },
+    {
+      "arsintervall": "2014-2015",
+      "aldersgrupp": "50–64 år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 1.3,
+      "normalvikt_procent": 48,
+      "overvikt_procent": 34.8,
+      "obesitas_procent": 15.8
+    },
+    {
+      "arsintervall": "2016-2017",
+      "aldersgrupp": "50–64 år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 1.7,
+      "normalvikt_procent": 47.3,
+      "overvikt_procent": 35,
+      "obesitas_procent": 16
+    },
+    {
+      "arsintervall": "2018-2019",
+      "aldersgrupp": "50–64 år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 0.7,
+      "normalvikt_procent": 49.1,
+      "overvikt_procent": 32.7,
+      "obesitas_procent": 17.5
+    },
+    {
+      "arsintervall": "2020-2020",
+      "aldersgrupp": "50–64 år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 1.6,
+      "normalvikt_procent": 44,
+      "overvikt_procent": 35.9,
+      "obesitas_procent": 18.5
+    },
+    {
+      "arsintervall": "2021-2021",
+      "aldersgrupp": "50–64 år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 0.7,
+      "normalvikt_procent": 45,
+      "overvikt_procent": 34.6,
+      "obesitas_procent": 19.7
+    },
+    {
+      "arsintervall": "2022-2022",
+      "aldersgrupp": "50–64 år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 0.6,
+      "normalvikt_procent": 42.7,
+      "overvikt_procent": 36.3,
+      "obesitas_procent": 20.4
+    },
+    {
+      "arsintervall": "2023-2023",
+      "aldersgrupp": "50–64 år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 0.6,
+      "normalvikt_procent": 44,
+      "overvikt_procent": 35,
+      "obesitas_procent": 20.4
+    },
+    {
+      "arsintervall": "2024-2024",
+      "aldersgrupp": "50–64 år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 0.5,
+      "normalvikt_procent": 43.8,
+      "overvikt_procent": 35.5,
+      "obesitas_procent": 20.2
+    },
+    {
+      "arsintervall": "2025-2025",
+      "aldersgrupp": "50–64 år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 0.6,
+      "normalvikt_procent": 43.3,
+      "overvikt_procent": 34.7,
+      "obesitas_procent": 21.4
+    },
+    {
+      "arsintervall": "2008-2009",
+      "aldersgrupp": "50–64 år",
+      "kon": "Män",
+      "undervikt_procent": 0.6,
+      "normalvikt_procent": 35,
+      "overvikt_procent": 50.6,
+      "obesitas_procent": 13.8
+    },
+    {
+      "arsintervall": "2010-2011",
+      "aldersgrupp": "50–64 år",
+      "kon": "Män",
+      "undervikt_procent": 0.3,
+      "normalvikt_procent": 34.7,
+      "overvikt_procent": 49.7,
+      "obesitas_procent": 15.3
+    },
+    {
+      "arsintervall": "2012-2013",
+      "aldersgrupp": "50–64 år",
+      "kon": "Män",
+      "undervikt_procent": 0.3,
+      "normalvikt_procent": 32.9,
+      "overvikt_procent": 50.3,
+      "obesitas_procent": 16.6
+    },
+    {
+      "arsintervall": "2014-2015",
+      "aldersgrupp": "50–64 år",
+      "kon": "Män",
+      "undervikt_procent": 0.6,
+      "normalvikt_procent": 32.3,
+      "overvikt_procent": 49.9,
+      "obesitas_procent": 17.2
+    },
+    {
+      "arsintervall": "2016-2017",
+      "aldersgrupp": "50–64 år",
+      "kon": "Män",
+      "undervikt_procent": 0.5,
+      "normalvikt_procent": 29.4,
+      "overvikt_procent": 50.6,
+      "obesitas_procent": 19.5
+    },
+    {
+      "arsintervall": "2018-2019",
+      "aldersgrupp": "50–64 år",
+      "kon": "Män",
+      "undervikt_procent": 0.2,
+      "normalvikt_procent": 29.9,
+      "overvikt_procent": 47.6,
+      "obesitas_procent": 22.2
+    },
+    {
+      "arsintervall": "2020-2020",
+      "aldersgrupp": "50–64 år",
+      "kon": "Män",
+      "undervikt_procent": 0.4,
+      "normalvikt_procent": 30.8,
+      "overvikt_procent": 48.9,
+      "obesitas_procent": 19.9
+    },
+    {
+      "arsintervall": "2021-2021",
+      "aldersgrupp": "50–64 år",
+      "kon": "Män",
+      "undervikt_procent": 0.3,
+      "normalvikt_procent": 31,
+      "overvikt_procent": 46.9,
+      "obesitas_procent": 21.7
+    },
+    {
+      "arsintervall": "2022-2022",
+      "aldersgrupp": "50–64 år",
+      "kon": "Män",
+      "undervikt_procent": 0.3,
+      "normalvikt_procent": 29.9,
+      "overvikt_procent": 46.7,
+      "obesitas_procent": 23.1
+    },
+    {
+      "arsintervall": "2023-2023",
+      "aldersgrupp": "50–64 år",
+      "kon": "Män",
+      "undervikt_procent": 0.1,
+      "normalvikt_procent": 30.1,
+      "overvikt_procent": 47.6,
+      "obesitas_procent": 22.3
+    },
+    {
+      "arsintervall": "2024-2024",
+      "aldersgrupp": "50–64 år",
+      "kon": "Män",
+      "undervikt_procent": 0,
+      "normalvikt_procent": 31,
+      "overvikt_procent": 47.4,
+      "obesitas_procent": 21.6
+    },
+    {
+      "arsintervall": "2025-2025",
+      "aldersgrupp": "50–64 år",
+      "kon": "Män",
+      "undervikt_procent": 0.2,
+      "normalvikt_procent": 29.3,
+      "overvikt_procent": 45.9,
+      "obesitas_procent": 24.6
+    },
+    {
+      "arsintervall": "2008-2009",
+      "aldersgrupp": "65+ år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 2.1,
+      "normalvikt_procent": 44.7,
+      "overvikt_procent": 40.7,
+      "obesitas_procent": 12.5
+    },
+    {
+      "arsintervall": "2010-2011",
+      "aldersgrupp": "65+ år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 1.9,
+      "normalvikt_procent": 44,
+      "overvikt_procent": 40.9,
+      "obesitas_procent": 13.2
+    },
+    {
+      "arsintervall": "2012-2013",
+      "aldersgrupp": "65+ år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 1.5,
+      "normalvikt_procent": 43.8,
+      "overvikt_procent": 40.6,
+      "obesitas_procent": 14.1
+    },
+    {
+      "arsintervall": "2014-2015",
+      "aldersgrupp": "65+ år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 1.7,
+      "normalvikt_procent": 43.9,
+      "overvikt_procent": 39.9,
+      "obesitas_procent": 14.5
+    },
+    {
+      "arsintervall": "2016-2017",
+      "aldersgrupp": "65+ år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 1.8,
+      "normalvikt_procent": 43.3,
+      "overvikt_procent": 40.4,
+      "obesitas_procent": 14.5
+    },
+    {
+      "arsintervall": "2018-2019",
+      "aldersgrupp": "65+ år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 1.7,
+      "normalvikt_procent": 42.2,
+      "overvikt_procent": 41.6,
+      "obesitas_procent": 14.5
+    },
+    {
+      "arsintervall": "2020-2020",
+      "aldersgrupp": "65+ år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 0.9,
+      "normalvikt_procent": 44.3,
+      "overvikt_procent": 38.7,
+      "obesitas_procent": 16.1
+    },
+    {
+      "arsintervall": "2021-2021",
+      "aldersgrupp": "65+ år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 1.4,
+      "normalvikt_procent": 42,
+      "overvikt_procent": 41.1,
+      "obesitas_procent": 15.4
+    },
+    {
+      "arsintervall": "2022-2022",
+      "aldersgrupp": "65+ år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 1.4,
+      "normalvikt_procent": 41.3,
+      "overvikt_procent": 40.5,
+      "obesitas_procent": 16.7
+    },
+    {
+      "arsintervall": "2023-2023",
+      "aldersgrupp": "65+ år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 1.8,
+      "normalvikt_procent": 42,
+      "overvikt_procent": 38.8,
+      "obesitas_procent": 17.4
+    },
+    {
+      "arsintervall": "2024-2024",
+      "aldersgrupp": "65+ år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 1.8,
+      "normalvikt_procent": 42,
+      "overvikt_procent": 39.8,
+      "obesitas_procent": 16.4
+    },
+    {
+      "arsintervall": "2025-2025",
+      "aldersgrupp": "65+ år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 1.2,
+      "normalvikt_procent": 42.1,
+      "overvikt_procent": 40.2,
+      "obesitas_procent": 16.4
+    },
+    {
+      "arsintervall": "2008-2009",
+      "aldersgrupp": "65+ år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 3.3,
+      "normalvikt_procent": 47.2,
+      "overvikt_procent": 36.3,
+      "obesitas_procent": 13.2
+    },
+    {
+      "arsintervall": "2010-2011",
+      "aldersgrupp": "65+ år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 3.1,
+      "normalvikt_procent": 47.2,
+      "overvikt_procent": 36.2,
+      "obesitas_procent": 13.4
+    },
+    {
+      "arsintervall": "2012-2013",
+      "aldersgrupp": "65+ år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 2.1,
+      "normalvikt_procent": 47,
+      "overvikt_procent": 35.6,
+      "obesitas_procent": 15.3
+    },
+    {
+      "arsintervall": "2014-2015",
+      "aldersgrupp": "65+ år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 2.6,
+      "normalvikt_procent": 47.1,
+      "overvikt_procent": 35.1,
+      "obesitas_procent": 15.2
+    },
+    {
+      "arsintervall": "2016-2017",
+      "aldersgrupp": "65+ år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 2.7,
+      "normalvikt_procent": 46.8,
+      "overvikt_procent": 36.6,
+      "obesitas_procent": 13.8
+    },
+    {
+      "arsintervall": "2018-2019",
+      "aldersgrupp": "65+ år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 2.6,
+      "normalvikt_procent": 44.8,
+      "overvikt_procent": 37.3,
+      "obesitas_procent": 15.3
+    },
+    {
+      "arsintervall": "2020-2020",
+      "aldersgrupp": "65+ år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 1.5,
+      "normalvikt_procent": 49.1,
+      "overvikt_procent": 32.4,
+      "obesitas_procent": 17
+    },
+    {
+      "arsintervall": "2021-2021",
+      "aldersgrupp": "65+ år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 2.1,
+      "normalvikt_procent": 46.1,
+      "overvikt_procent": 34.9,
+      "obesitas_procent": 16.9
+    },
+    {
+      "arsintervall": "2022-2022",
+      "aldersgrupp": "65+ år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 2.1,
+      "normalvikt_procent": 45.9,
+      "overvikt_procent": 35.2,
+      "obesitas_procent": 16.8
+    },
+    {
+      "arsintervall": "2023-2023",
+      "aldersgrupp": "65+ år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 2.8,
+      "normalvikt_procent": 47.1,
+      "overvikt_procent": 32.3,
+      "obesitas_procent": 17.8
+    },
+    {
+      "arsintervall": "2024-2024",
+      "aldersgrupp": "65+ år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 3.1,
+      "normalvikt_procent": 46.5,
+      "overvikt_procent": 34.5,
+      "obesitas_procent": 15.9
+    },
+    {
+      "arsintervall": "2025-2025",
+      "aldersgrupp": "65+ år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 2,
+      "normalvikt_procent": 46.4,
+      "overvikt_procent": 36.2,
+      "obesitas_procent": 15.5
+    },
+    {
+      "arsintervall": "2008-2009",
+      "aldersgrupp": "65+ år",
+      "kon": "Män",
+      "undervikt_procent": 0.8,
+      "normalvikt_procent": 42,
+      "overvikt_procent": 45.6,
+      "obesitas_procent": 11.6
+    },
+    {
+      "arsintervall": "2010-2011",
+      "aldersgrupp": "65+ år",
+      "kon": "Män",
+      "undervikt_procent": 0.4,
+      "normalvikt_procent": 40.3,
+      "overvikt_procent": 46.2,
+      "obesitas_procent": 13.1
+    },
+    {
+      "arsintervall": "2012-2013",
+      "aldersgrupp": "65+ år",
+      "kon": "Män",
+      "undervikt_procent": 0.7,
+      "normalvikt_procent": 40.2,
+      "overvikt_procent": 46.3,
+      "obesitas_procent": 12.8
+    },
+    {
+      "arsintervall": "2014-2015",
+      "aldersgrupp": "65+ år",
+      "kon": "Män",
+      "undervikt_procent": 0.6,
+      "normalvikt_procent": 40.2,
+      "overvikt_procent": 45.4,
+      "obesitas_procent": 13.7
+    },
+    {
+      "arsintervall": "2016-2017",
+      "aldersgrupp": "65+ år",
+      "kon": "Män",
+      "undervikt_procent": 0.7,
+      "normalvikt_procent": 39.4,
+      "overvikt_procent": 44.6,
+      "obesitas_procent": 15.3
+    },
+    {
+      "arsintervall": "2018-2019",
+      "aldersgrupp": "65+ år",
+      "kon": "Män",
+      "undervikt_procent": 0.7,
+      "normalvikt_procent": 39.3,
+      "overvikt_procent": 46.3,
+      "obesitas_procent": 13.7
+    },
+    {
+      "arsintervall": "2020-2020",
+      "aldersgrupp": "65+ år",
+      "kon": "Män",
+      "undervikt_procent": 0.2,
+      "normalvikt_procent": 38.8,
+      "overvikt_procent": 45.9,
+      "obesitas_procent": 15.1
+    },
+    {
+      "arsintervall": "2021-2021",
+      "aldersgrupp": "65+ år",
+      "kon": "Män",
+      "undervikt_procent": 0.6,
+      "normalvikt_procent": 37.6,
+      "overvikt_procent": 47.9,
+      "obesitas_procent": 13.8
+    },
+    {
+      "arsintervall": "2022-2022",
+      "aldersgrupp": "65+ år",
+      "kon": "Män",
+      "undervikt_procent": 0.6,
+      "normalvikt_procent": 36.3,
+      "overvikt_procent": 46.3,
+      "obesitas_procent": 16.7
+    },
+    {
+      "arsintervall": "2023-2023",
+      "aldersgrupp": "65+ år",
+      "kon": "Män",
+      "undervikt_procent": 0.8,
+      "normalvikt_procent": 36.5,
+      "overvikt_procent": 45.8,
+      "obesitas_procent": 16.9
+    },
+    {
+      "arsintervall": "2024-2024",
+      "aldersgrupp": "65+ år",
+      "kon": "Män",
+      "undervikt_procent": 0.4,
+      "normalvikt_procent": 37.2,
+      "overvikt_procent": 45.5,
+      "obesitas_procent": 16.9
+    },
+    {
+      "arsintervall": "2025-2025",
+      "aldersgrupp": "65+ år",
+      "kon": "Män",
+      "undervikt_procent": 0.4,
+      "normalvikt_procent": 37.6,
+      "overvikt_procent": 44.6,
+      "obesitas_procent": 17.4
+    },
+    {
+      "arsintervall": "2008-2009",
+      "aldersgrupp": "16–29 år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 6.2,
+      "normalvikt_procent": 71.7,
+      "overvikt_procent": 17.7,
+      "obesitas_procent": 4.4
+    },
+    {
+      "arsintervall": "2010-2011",
+      "aldersgrupp": "16–29 år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 5.5,
+      "normalvikt_procent": 70.8,
+      "overvikt_procent": 18.3,
+      "obesitas_procent": 5.4
+    },
+    {
+      "arsintervall": "2012-2013",
+      "aldersgrupp": "16–29 år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 5.8,
+      "normalvikt_procent": 69.2,
+      "overvikt_procent": 19.8,
+      "obesitas_procent": 5.3
+    },
+    {
+      "arsintervall": "2014-2015",
+      "aldersgrupp": "16–29 år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 5.5,
+      "normalvikt_procent": 66.4,
+      "overvikt_procent": 21.5,
+      "obesitas_procent": 6.5
+    },
+    {
+      "arsintervall": "2016-2017",
+      "aldersgrupp": "16–29 år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 6.2,
+      "normalvikt_procent": 66.8,
+      "overvikt_procent": 21.7,
+      "obesitas_procent": 5.2
+    },
+    {
+      "arsintervall": "2018-2019",
+      "aldersgrupp": "16–29 år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 5.5,
+      "normalvikt_procent": 65.2,
+      "overvikt_procent": 21.4,
+      "obesitas_procent": 7.9
+    },
+    {
+      "arsintervall": "2020-2020",
+      "aldersgrupp": "16–29 år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 5.2,
+      "normalvikt_procent": 65.6,
+      "overvikt_procent": 21.2,
+      "obesitas_procent": 8
+    },
+    {
+      "arsintervall": "2021-2021",
+      "aldersgrupp": "16–29 år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 3.8,
+      "normalvikt_procent": 63.6,
+      "overvikt_procent": 23.7,
+      "obesitas_procent": 8.9
+    },
+    {
+      "arsintervall": "2022-2022",
+      "aldersgrupp": "16–29 år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 4.1,
+      "normalvikt_procent": 64.2,
+      "overvikt_procent": 23.7,
+      "obesitas_procent": 8
+    },
+    {
+      "arsintervall": "2023-2023",
+      "aldersgrupp": "16–29 år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 4.4,
+      "normalvikt_procent": 65,
+      "overvikt_procent": 22,
+      "obesitas_procent": 8.5
+    },
+    {
+      "arsintervall": "2024-2024",
+      "aldersgrupp": "16–29 år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 5.6,
+      "normalvikt_procent": 61.5,
+      "overvikt_procent": 26,
+      "obesitas_procent": 6.9
+    },
+    {
+      "arsintervall": "2025-2025",
+      "aldersgrupp": "16–29 år",
+      "kon": "Kvinnor och män",
+      "undervikt_procent": 5.9,
+      "normalvikt_procent": 61.8,
+      "overvikt_procent": 23.5,
+      "obesitas_procent": 8.8
+    },
+    {
+      "arsintervall": "2008-2009",
+      "aldersgrupp": "16–29 år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 9.1,
+      "normalvikt_procent": 75.5,
+      "overvikt_procent": 11.8,
+      "obesitas_procent": 3.6
+    },
+    {
+      "arsintervall": "2010-2011",
+      "aldersgrupp": "16–29 år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 7.8,
+      "normalvikt_procent": 74.6,
+      "overvikt_procent": 12.7,
+      "obesitas_procent": 5
+    },
+    {
+      "arsintervall": "2012-2013",
+      "aldersgrupp": "16–29 år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 9,
+      "normalvikt_procent": 72.7,
+      "overvikt_procent": 12.9,
+      "obesitas_procent": 5.3
+    },
+    {
+      "arsintervall": "2014-2015",
+      "aldersgrupp": "16–29 år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 8,
+      "normalvikt_procent": 68.4,
+      "overvikt_procent": 16.8,
+      "obesitas_procent": 6.8
+    },
+    {
+      "arsintervall": "2016-2017",
+      "aldersgrupp": "16–29 år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 8.3,
+      "normalvikt_procent": 71.4,
+      "overvikt_procent": 16.6,
+      "obesitas_procent": 3.7
+    },
+    {
+      "arsintervall": "2018-2019",
+      "aldersgrupp": "16–29 år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 6.9,
+      "normalvikt_procent": 68.2,
+      "overvikt_procent": 17.4,
+      "obesitas_procent": 7.5
+    },
+    {
+      "arsintervall": "2020-2020",
+      "aldersgrupp": "16–29 år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 5,
+      "normalvikt_procent": 70.8,
+      "overvikt_procent": 17.7,
+      "obesitas_procent": 6.6
+    },
+    {
+      "arsintervall": "2021-2021",
+      "aldersgrupp": "16–29 år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 4.2,
+      "normalvikt_procent": 68.3,
+      "overvikt_procent": 20.5,
+      "obesitas_procent": 7
+    },
+    {
+      "arsintervall": "2022-2022",
+      "aldersgrupp": "16–29 år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 5.2,
+      "normalvikt_procent": 67,
+      "overvikt_procent": 20.7,
+      "obesitas_procent": 7.1
+    },
+    {
+      "arsintervall": "2023-2023",
+      "aldersgrupp": "16–29 år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 4.6,
+      "normalvikt_procent": 69.9,
+      "overvikt_procent": 17.7,
+      "obesitas_procent": 7.8
+    },
+    {
+      "arsintervall": "2024-2024",
+      "aldersgrupp": "16–29 år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 5.1,
+      "normalvikt_procent": 65.5,
+      "overvikt_procent": 22.3,
+      "obesitas_procent": 7.1
+    },
+    {
+      "arsintervall": "2025-2025",
+      "aldersgrupp": "16–29 år",
+      "kon": "Kvinnor",
+      "undervikt_procent": 6.9,
+      "normalvikt_procent": 63.6,
+      "overvikt_procent": 19.1,
+      "obesitas_procent": 10.4
+    },
+    {
+      "arsintervall": "2008-2009",
+      "aldersgrupp": "16–29 år",
+      "kon": "Män",
+      "undervikt_procent": 3.4,
+      "normalvikt_procent": 68.2,
+      "overvikt_procent": 23.3,
+      "obesitas_procent": 5.2
+    },
+    {
+      "arsintervall": "2010-2011",
+      "aldersgrupp": "16–29 år",
+      "kon": "Män",
+      "undervikt_procent": 3.3,
+      "normalvikt_procent": 67.4,
+      "overvikt_procent": 23.4,
+      "obesitas_procent": 5.8
+    },
+    {
+      "arsintervall": "2012-2013",
+      "aldersgrupp": "16–29 år",
+      "kon": "Män",
+      "undervikt_procent": 2.7,
+      "normalvikt_procent": 65.9,
+      "overvikt_procent": 26.1,
+      "obesitas_procent": 5.3
+    },
+    {
+      "arsintervall": "2014-2015",
+      "aldersgrupp": "16–29 år",
+      "kon": "Män",
+      "undervikt_procent": 3.2,
+      "normalvikt_procent": 64.5,
+      "overvikt_procent": 26,
+      "obesitas_procent": 6.3
+    },
+    {
+      "arsintervall": "2016-2017",
+      "aldersgrupp": "16–29 år",
+      "kon": "Män",
+      "undervikt_procent": 4.3,
+      "normalvikt_procent": 62.6,
+      "overvikt_procent": 26.4,
+      "obesitas_procent": 6.7
+    },
+    {
+      "arsintervall": "2018-2019",
+      "aldersgrupp": "16–29 år",
+      "kon": "Män",
+      "undervikt_procent": 4.2,
+      "normalvikt_procent": 62.5,
+      "overvikt_procent": 24.9,
+      "obesitas_procent": 8.4
+    },
+    {
+      "arsintervall": "2020-2020",
+      "aldersgrupp": "16–29 år",
+      "kon": "Män",
+      "undervikt_procent": 5.3,
+      "normalvikt_procent": 61.1,
+      "overvikt_procent": 24.4,
+      "obesitas_procent": 9.2
+    },
+    {
+      "arsintervall": "2021-2021",
+      "aldersgrupp": "16–29 år",
+      "kon": "Män",
+      "undervikt_procent": 3.4,
+      "normalvikt_procent": 59.3,
+      "overvikt_procent": 26.5,
+      "obesitas_procent": 10.7
+    },
+    {
+      "arsintervall": "2022-2022",
+      "aldersgrupp": "16–29 år",
+      "kon": "Män",
+      "undervikt_procent": 3.2,
+      "normalvikt_procent": 61.7,
+      "overvikt_procent": 26.3,
+      "obesitas_procent": 8.8
+    },
+    {
+      "arsintervall": "2023-2023",
+      "aldersgrupp": "16–29 år",
+      "kon": "Män",
+      "undervikt_procent": 4.3,
+      "normalvikt_procent": 60.7,
+      "overvikt_procent": 25.9,
+      "obesitas_procent": 9.2
+    },
+    {
+      "arsintervall": "2024-2024",
+      "aldersgrupp": "16–29 år",
+      "kon": "Män",
+      "undervikt_procent": 6.1,
+      "normalvikt_procent": 57.9,
+      "overvikt_procent": 29.3,
+      "obesitas_procent": 6.7
+    },
+    {
+      "arsintervall": "2025-2025",
+      "aldersgrupp": "16–29 år",
+      "kon": "Män",
+      "undervikt_procent": 5.1,
+      "normalvikt_procent": 60.3,
+      "overvikt_procent": 27.2,
+      "obesitas_procent": 7.4
+    }
+  ],
+  "meta": {
+    "title": "BMI i befolkningen 16 år och äldre 2008–2025 - Free Download",
+    "description": "Andel personer 16 år och äldre med undervikt, normalvikt, övervikt och obesitas (fetma) efter åldersgrupp, kön och årsintervall 2008–2025 enligt SCB:s undersökningar av levnadsförhållanden (ULF/SILC). Contains 180 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "BMI i befolkningen 16 år och äldre 2008–2025 | ListBase",
+    "seo_description": "Download BMI i befolkningen 16 år och äldre 2008–2025 — 180 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 180 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__LE__LE0101__LE0101H/LE01012021H01N/"
+    ]
+  }
+}

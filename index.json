@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-06T02:28:30.781Z",
-  "total_datasets": 605,
-  "total_records": 2285359,
+  "generated": "2026-12-07T02:26:48.982Z",
+  "total_datasets": 606,
+  "total_records": 2285539,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "history",
@@ -5347,6 +5347,34 @@
         "xlsx": {
           "name": "sv-aterstaende-medellivslangd-30-ar-lan-utbildning_SV.xlsx",
           "size": 35007
+        }
+      }
+    },
+    {
+      "id": "sv-bmi-befolkningen-16-ar-och-aldre",
+      "name": "BMI i befolkningen 16 år och äldre 2008–2025",
+      "category": "health",
+      "record_count": 180,
+      "columns": [
+        "arsintervall",
+        "aldersgrupp",
+        "kon",
+        "undervikt_procent",
+        "normalvikt_procent",
+        "overvikt_procent",
+        "obesitas_procent"
+      ],
+      "source": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__LE__LE0101__LE0101H/LE01012021H01N/",
+      "updated": "2026-12",
+      "size": 45115,
+      "files": {
+        "csv": {
+          "name": "sv-bmi-befolkningen-16-ar-och-aldre_SV.csv",
+          "size": 11618
+        },
+        "xlsx": {
+          "name": "sv-bmi-befolkningen-16-ar-och-aldre_SV.xlsx",
+          "size": 12919
         }
       }
     },
