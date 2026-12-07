@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-07T02:26:57.710Z",
-  "total_datasets": 607,
-  "total_records": 2285554,
+  "generated": "2026-12-07T02:28:19.959Z",
+  "total_datasets": 608,
+  "total_records": 2285690,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "geography",
@@ -2881,6 +2881,34 @@
         "xlsx": {
           "name": "sv-livsmedelsforsaljning-efter-varugrupp_SV.xlsx",
           "size": 9972
+        }
+      }
+    },
+    {
+      "id": "sv-livsmedelskonsumtion-per-person-1960-2007",
+      "name": "Direktkonsumtion av livsmedel per person 1960–2007",
+      "category": "food",
+      "record_count": 136,
+      "columns": [
+        "vara",
+        "per_person_1960",
+        "per_person_1970",
+        "per_person_1980",
+        "per_person_1990",
+        "per_person_2000",
+        "per_person_2007"
+      ],
+      "source": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__JO__JO1901__JO1901K/Kap10T01/",
+      "updated": "2026-12",
+      "size": 35571,
+      "files": {
+        "csv": {
+          "name": "sv-livsmedelskonsumtion-per-person-1960-2007_SV.csv",
+          "size": 9788
+        },
+        "xlsx": {
+          "name": "sv-livsmedelskonsumtion-per-person-1960-2007_SV.xlsx",
+          "size": 13657
         }
       }
     },
