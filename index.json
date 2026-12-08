@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-07T02:28:19.959Z",
-  "total_datasets": 608,
-  "total_records": 2285690,
+  "generated": "2026-12-08T02:20:41.368Z",
+  "total_datasets": 609,
+  "total_records": 2285845,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "sports",
@@ -13767,6 +13767,32 @@
         "xlsx": {
           "name": "sv-invandring-per-ar_SV.xlsx",
           "size": 7604
+        }
+      }
+    },
+    {
+      "id": "sv-medelalder-vid-giftermal",
+      "name": "Medelålder vid giftermål i Sverige sedan 1871",
+      "category": "society",
+      "record_count": 155,
+      "columns": [
+        "år",
+        "medelalder_forsta_giftermalet_man",
+        "medelalder_omgifte_man",
+        "medelalder_forsta_giftermalet_kvinnor",
+        "medelalder_omgifte_kvinnor"
+      ],
+      "source": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__BE__BE0101__BE0101L/GiftMedelalder/",
+      "updated": "2026-12",
+      "size": 34946,
+      "files": {
+        "csv": {
+          "name": "sv-medelalder-vid-giftermal_SV.csv",
+          "size": 5443
+        },
+        "xlsx": {
+          "name": "sv-medelalder-vid-giftermal_SV.xlsx",
+          "size": 10809
         }
       }
     },
