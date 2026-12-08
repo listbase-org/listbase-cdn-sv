@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-08T02:20:50.903Z",
-  "total_datasets": 610,
-  "total_records": 2285868,
+  "generated": "2026-12-08T02:21:00.050Z",
+  "total_datasets": 611,
+  "total_records": 2286230,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "transport",
@@ -15064,6 +15064,39 @@
         "xlsx": {
           "name": "sv-sevardheter_SV.xlsx",
           "size": 50270
+        }
+      }
+    },
+    {
+      "id": "sv-skidanlaggningar",
+      "name": "Skidanläggningar i Sverige",
+      "category": "tourism",
+      "record_count": 362,
+      "columns": [
+        "landskap",
+        "anlaggning",
+        "kommun",
+        "liftar",
+        "backar",
+        "fallhojd_m",
+        "hogsta_akhojd_m",
+        "snokanon",
+        "oppningsar",
+        "senaste_ar_status",
+        "skidklubb",
+        "kommentar"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Lista_över_svenska_skidanläggningar",
+      "updated": "2026-12",
+      "size": 146077,
+      "files": {
+        "csv": {
+          "name": "sv-skidanlaggningar_SV.csv",
+          "size": 50255
+        },
+        "xlsx": {
+          "name": "sv-skidanlaggningar_SV.xlsx",
+          "size": 37254
         }
       }
     },
