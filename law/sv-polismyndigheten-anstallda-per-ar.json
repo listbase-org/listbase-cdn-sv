@@ -1,0 +1,184 @@
+{
+  "id": "sv-polismyndigheten-anstallda-per-ar",
+  "name": "Antal anställda inom svenska polisen per år",
+  "title": "Antal anställda inom svenska polisen per år",
+  "description": "Utvecklingen av antalet anställda inom Polisen/Polismyndigheten i Sverige åren 2000–2021 samt 2026, uppdelat på poliser och civilanställda.",
+  "category": "law",
+  "source": "https://sv.wikipedia.org/wiki/Polisen_i_Sverige",
+  "source_url": "https://sv.wikipedia.org/wiki/Polisen_i_Sverige",
+  "updated": "2026-12",
+  "record_count": 23,
+  "columns": [
+    {
+      "key": "år",
+      "label": "åR",
+      "type": "number"
+    },
+    {
+      "key": "anstallda_totalt",
+      "label": "Anstallda Totalt",
+      "type": "number"
+    },
+    {
+      "key": "poliser",
+      "label": "Poliser",
+      "type": "number"
+    },
+    {
+      "key": "civilanstallda",
+      "label": "Civilanstallda",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "år": 2000,
+      "anstallda_totalt": 22294,
+      "poliser": 16089,
+      "civilanstallda": 6205
+    },
+    {
+      "år": 2001,
+      "anstallda_totalt": 22708,
+      "poliser": 16120,
+      "civilanstallda": 6588
+    },
+    {
+      "år": 2002,
+      "anstallda_totalt": 22918,
+      "poliser": 16149,
+      "civilanstallda": 6769
+    },
+    {
+      "år": 2003,
+      "anstallda_totalt": 23062,
+      "poliser": 16292,
+      "civilanstallda": 6770
+    },
+    {
+      "år": 2004,
+      "anstallda_totalt": 23644,
+      "poliser": 16891,
+      "civilanstallda": 6753
+    },
+    {
+      "år": 2005,
+      "anstallda_totalt": 23940,
+      "poliser": 17073,
+      "civilanstallda": 6867
+    },
+    {
+      "år": 2006,
+      "anstallda_totalt": 24631,
+      "poliser": 17423,
+      "civilanstallda": 7208
+    },
+    {
+      "år": 2007,
+      "anstallda_totalt": 25838,
+      "poliser": 17866,
+      "civilanstallda": 7972
+    },
+    {
+      "år": 2008,
+      "anstallda_totalt": 26122,
+      "poliser": 18321,
+      "civilanstallda": 7801
+    },
+    {
+      "år": 2009,
+      "anstallda_totalt": 26891,
+      "poliser": 19144,
+      "civilanstallda": 7747
+    },
+    {
+      "år": 2010,
+      "anstallda_totalt": 28017,
+      "poliser": 20292,
+      "civilanstallda": 7725
+    },
+    {
+      "år": 2011,
+      "anstallda_totalt": 28382,
+      "poliser": 20398,
+      "civilanstallda": 7984
+    },
+    {
+      "år": 2012,
+      "anstallda_totalt": 28347,
+      "poliser": 19890,
+      "civilanstallda": 8457
+    },
+    {
+      "år": 2013,
+      "anstallda_totalt": 28488,
+      "poliser": 19911,
+      "civilanstallda": 8577
+    },
+    {
+      "år": 2014,
+      "anstallda_totalt": 28689,
+      "poliser": 20051,
+      "civilanstallda": 8638
+    },
+    {
+      "år": 2015,
+      "anstallda_totalt": 28264,
+      "poliser": 19903,
+      "civilanstallda": 8361
+    },
+    {
+      "år": 2016,
+      "anstallda_totalt": 29517,
+      "poliser": 20025,
+      "civilanstallda": 9492
+    },
+    {
+      "år": 2017,
+      "anstallda_totalt": 29599,
+      "poliser": 19741,
+      "civilanstallda": 9858
+    },
+    {
+      "år": 2018,
+      "anstallda_totalt": 30339,
+      "poliser": 20040,
+      "civilanstallda": 10299
+    },
+    {
+      "år": 2019,
+      "anstallda_totalt": 31728,
+      "poliser": 20423,
+      "civilanstallda": 11305
+    },
+    {
+      "år": 2020,
+      "anstallda_totalt": 33726,
+      "poliser": 20942,
+      "civilanstallda": 12784
+    },
+    {
+      "år": 2021,
+      "anstallda_totalt": 34211,
+      "poliser": 21386,
+      "civilanstallda": 12825
+    },
+    {
+      "år": 2026,
+      "anstallda_totalt": 41200,
+      "poliser": 25300,
+      "civilanstallda": 15900
+    }
+  ],
+  "meta": {
+    "title": "Antal anställda inom svenska polisen per år - Free Download",
+    "description": "Utvecklingen av antalet anställda inom Polisen/Polismyndigheten i Sverige åren 2000–2021 samt 2026, uppdelat på poliser och civilanställda. Contains 23 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Antal anställda inom svenska polisen per år | ListBase",
+    "seo_description": "Download Antal anställda inom svenska polisen per år — 23 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 23 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sv.wikipedia.org/wiki/Polisen_i_Sverige"
+    ]
+  }
+}
