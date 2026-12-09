@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-08T02:21:00.050Z",
-  "total_datasets": 611,
-  "total_records": 2286230,
+  "generated": "2026-12-09T02:25:52.113Z",
+  "total_datasets": 612,
+  "total_records": 2286310,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tech",
@@ -14052,6 +14052,30 @@
         "xlsx": {
           "name": "sv-allsvenskan-skyttekungar_SV.xlsx",
           "size": 12109
+        }
+      }
+    },
+    {
+      "id": "sv-guldbollen-pristagare",
+      "name": "Guldbollen – pristagare per år (1946–2025)",
+      "category": "sports",
+      "record_count": 80,
+      "columns": [
+        "ar",
+        "pristagare",
+        "klubb"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Guldbollen",
+      "updated": "2026-12",
+      "size": 9710,
+      "files": {
+        "csv": {
+          "name": "sv-guldbollen-pristagare_SV.csv",
+          "size": 3302
+        },
+        "xlsx": {
+          "name": "sv-guldbollen-pristagare_SV.xlsx",
+          "size": 9185
         }
       }
     },
