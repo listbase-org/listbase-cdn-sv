@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-09T02:25:52.113Z",
-  "total_datasets": 612,
-  "total_records": 2286310,
+  "generated": "2026-12-09T02:26:01.060Z",
+  "total_datasets": 613,
+  "total_records": 2287048,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "politics",
@@ -6797,6 +6797,32 @@
         "xlsx": {
           "name": "sv-rockbjornen-svenska-vinnare_SV.xlsx",
           "size": 9806
+        }
+      }
+    },
+    {
+      "id": "sv-singelettor-sverigetopplistan",
+      "name": "Singelettor på Sverigetopplistan (1975–2023)",
+      "category": "music",
+      "record_count": 738,
+      "columns": [
+        "forsta_vecka_etta",
+        "veckor_som_etta",
+        "lattitel",
+        "artist",
+        "bakgrund"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Lista_över_singelettor_på_Sverigetopplistan",
+      "updated": "2026-12",
+      "size": 135308,
+      "files": {
+        "csv": {
+          "name": "sv-singelettor-sverigetopplistan_SV.csv",
+          "size": 45538
+        },
+        "xlsx": {
+          "name": "sv-singelettor-sverigetopplistan_SV.xlsx",
+          "size": 39244
         }
       }
     },
