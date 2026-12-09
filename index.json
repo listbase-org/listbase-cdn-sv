@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-09T02:26:01.060Z",
-  "total_datasets": 613,
-  "total_records": 2287048,
+  "generated": "2026-12-09T02:26:09.397Z",
+  "total_datasets": 614,
+  "total_records": 2287150,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "tech",
@@ -14182,6 +14182,30 @@
         "xlsx": {
           "name": "sv-svenska-bandyfinaler_SV.xlsx",
           "size": 14776
+        }
+      }
+    },
+    {
+      "id": "sv-svenska-dagbladets-guldmedalj-bragdguldet",
+      "name": "Svenska Dagbladets guldmedalj (Bragdguldet) – pristagare 1925–2026",
+      "category": "sports",
+      "record_count": 102,
+      "columns": [
+        "ar",
+        "pristagare",
+        "idrott"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Svenska_Dagbladets_guldmedalj",
+      "updated": "2026-12",
+      "size": 13800,
+      "files": {
+        "csv": {
+          "name": "sv-svenska-dagbladets-guldmedalj-bragdguldet_SV.csv",
+          "size": 5841
+        },
+        "xlsx": {
+          "name": "sv-svenska-dagbladets-guldmedalj-bragdguldet_SV.xlsx",
+          "size": 10173
         }
       }
     },
