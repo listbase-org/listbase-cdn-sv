@@ -1,0 +1,456 @@
+{
+  "id": "sv-vaxthusgaser-fran-jordbruket-1990-2024",
+  "name": "Utsläpp av växthusgaser från jordbruket i Sverige 1990–2024",
+  "title": "Utsläpp av växthusgaser från jordbruket i Sverige 1990–2024",
+  "description": "Sveriges utsläpp av växthusgaser från jordbrukssektorn per år 1990–2024 i kiloton koldioxidekvivalenter, totalt och för djurens fodersmältning, jordbruksmark och lagring av gödsel (Naturvårdsverket/SCB).",
+  "category": "agriculture",
+  "source": "https://statistikdatabasen.scb.se/api/v2/tables/TAB1173/metadata?lang=sv",
+  "source_url": "https://statistikdatabasen.scb.se/api/v2/tables/TAB1173/metadata?lang=sv",
+  "updated": "2026-12",
+  "record_count": 35,
+  "columns": [
+    {
+      "key": "ar",
+      "label": "Ar",
+      "type": "number"
+    },
+    {
+      "key": "jordbruk_totalt_kt_co2ekv",
+      "label": "Jordbruk Totalt Kt Co2ekv",
+      "type": "number"
+    },
+    {
+      "key": "djurs_fodersmaltning_totalt_kt_co2ekv",
+      "label": "Djurs Fodersmaltning Totalt Kt Co2ekv",
+      "type": "number"
+    },
+    {
+      "key": "fodersmaltning_mjolkkor_kt_co2ekv",
+      "label": "Fodersmaltning Mjolkkor Kt Co2ekv",
+      "type": "number"
+    },
+    {
+      "key": "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv",
+      "label": "Fodersmaltning Notkreatur Exkl Mjolkkor Kt Co2ekv",
+      "type": "number"
+    },
+    {
+      "key": "jordbruksmark_totalt_kt_co2ekv",
+      "label": "Jordbruksmark Totalt Kt Co2ekv",
+      "type": "number"
+    },
+    {
+      "key": "mark_mineralgodsel_kt_co2ekv",
+      "label": "Mark Mineralgodsel Kt Co2ekv",
+      "type": "number"
+    },
+    {
+      "key": "mark_odling_organogena_jordar_kt_co2ekv",
+      "label": "Mark Odling Organogena Jordar Kt Co2ekv",
+      "type": "number"
+    },
+    {
+      "key": "lagring_av_godsel_totalt_kt_co2ekv",
+      "label": "Lagring Av Godsel Totalt Kt Co2ekv",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "ar": 1990,
+      "jordbruk_totalt_kt_co2ekv": 7292.9,
+      "djurs_fodersmaltning_totalt_kt_co2ekv": 3686.6,
+      "fodersmaltning_mjolkkor_kt_co2ekv": 1810.7,
+      "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv": 1418.9,
+      "jordbruksmark_totalt_kt_co2ekv": 2912,
+      "mark_mineralgodsel_kt_co2ekv": 934.9,
+      "mark_odling_organogena_jordar_kt_co2ekv": 697.6,
+      "lagring_av_godsel_totalt_kt_co2ekv": 694.3
+    },
+    {
+      "ar": 1991,
+      "jordbruk_totalt_kt_co2ekv": 6983.3,
+      "djurs_fodersmaltning_totalt_kt_co2ekv": 3598.2,
+      "fodersmaltning_mjolkkor_kt_co2ekv": 1657.3,
+      "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv": 1483.4,
+      "jordbruksmark_totalt_kt_co2ekv": 2711.2,
+      "mark_mineralgodsel_kt_co2ekv": 868.7,
+      "mark_odling_organogena_jordar_kt_co2ekv": 689.2,
+      "lagring_av_godsel_totalt_kt_co2ekv": 673.9
+    },
+    {
+      "ar": 1992,
+      "jordbruk_totalt_kt_co2ekv": 6947.7,
+      "djurs_fodersmaltning_totalt_kt_co2ekv": 3748.2,
+      "fodersmaltning_mjolkkor_kt_co2ekv": 1657.9,
+      "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv": 1622.2,
+      "jordbruksmark_totalt_kt_co2ekv": 2507.6,
+      "mark_mineralgodsel_kt_co2ekv": 742.9,
+      "mark_odling_organogena_jordar_kt_co2ekv": 681.1,
+      "lagring_av_godsel_totalt_kt_co2ekv": 692
+    },
+    {
+      "ar": 1993,
+      "jordbruk_totalt_kt_co2ekv": 7264.1,
+      "djurs_fodersmaltning_totalt_kt_co2ekv": 3852.7,
+      "fodersmaltning_mjolkkor_kt_co2ekv": 1719.8,
+      "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv": 1655.8,
+      "jordbruksmark_totalt_kt_co2ekv": 2723.5,
+      "mark_mineralgodsel_kt_co2ekv": 862.8,
+      "mark_odling_organogena_jordar_kt_co2ekv": 675.9,
+      "lagring_av_godsel_totalt_kt_co2ekv": 687.9
+    },
+    {
+      "ar": 1994,
+      "jordbruk_totalt_kt_co2ekv": 7410.6,
+      "djurs_fodersmaltning_totalt_kt_co2ekv": 3922,
+      "fodersmaltning_mjolkkor_kt_co2ekv": 1727.7,
+      "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv": 1710.1,
+      "jordbruksmark_totalt_kt_co2ekv": 2791.5,
+      "mark_mineralgodsel_kt_co2ekv": 901.2,
+      "mark_odling_organogena_jordar_kt_co2ekv": 672.9,
+      "lagring_av_godsel_totalt_kt_co2ekv": 697
+    },
+    {
+      "ar": 1995,
+      "jordbruk_totalt_kt_co2ekv": 7211.1,
+      "djurs_fodersmaltning_totalt_kt_co2ekv": 3835.6,
+      "fodersmaltning_mjolkkor_kt_co2ekv": 1645.1,
+      "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv": 1723.7,
+      "jordbruksmark_totalt_kt_co2ekv": 2691.9,
+      "mark_mineralgodsel_kt_co2ekv": 825.8,
+      "mark_odling_organogena_jordar_kt_co2ekv": 664.8,
+      "lagring_av_godsel_totalt_kt_co2ekv": 683.7
+    },
+    {
+      "ar": 1996,
+      "jordbruk_totalt_kt_co2ekv": 7279,
+      "djurs_fodersmaltning_totalt_kt_co2ekv": 3873.3,
+      "fodersmaltning_mjolkkor_kt_co2ekv": 1629.4,
+      "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv": 1778,
+      "jordbruksmark_totalt_kt_co2ekv": 2715.2,
+      "mark_mineralgodsel_kt_co2ekv": 800.8,
+      "mark_odling_organogena_jordar_kt_co2ekv": 657.1,
+      "lagring_av_godsel_totalt_kt_co2ekv": 690.5
+    },
+    {
+      "ar": 1997,
+      "jordbruk_totalt_kt_co2ekv": 7308.1,
+      "djurs_fodersmaltning_totalt_kt_co2ekv": 3859.6,
+      "fodersmaltning_mjolkkor_kt_co2ekv": 1627.3,
+      "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv": 1778.1,
+      "jordbruksmark_totalt_kt_co2ekv": 2752,
+      "mark_mineralgodsel_kt_co2ekv": 852,
+      "mark_odling_organogena_jordar_kt_co2ekv": 650,
+      "lagring_av_godsel_totalt_kt_co2ekv": 696.4
+    },
+    {
+      "ar": 1998,
+      "jordbruk_totalt_kt_co2ekv": 7191.6,
+      "djurs_fodersmaltning_totalt_kt_co2ekv": 3807.8,
+      "fodersmaltning_mjolkkor_kt_co2ekv": 1598.8,
+      "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv": 1763,
+      "jordbruksmark_totalt_kt_co2ekv": 2701.2,
+      "mark_mineralgodsel_kt_co2ekv": 856.2,
+      "mark_odling_organogena_jordar_kt_co2ekv": 641.8,
+      "lagring_av_godsel_totalt_kt_co2ekv": 682.6
+    },
+    {
+      "ar": 1999,
+      "jordbruk_totalt_kt_co2ekv": 6965.9,
+      "djurs_fodersmaltning_totalt_kt_co2ekv": 3762.3,
+      "fodersmaltning_mjolkkor_kt_co2ekv": 1595.1,
+      "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv": 1726.8,
+      "jordbruksmark_totalt_kt_co2ekv": 2542.4,
+      "mark_mineralgodsel_kt_co2ekv": 746.2,
+      "mark_odling_organogena_jordar_kt_co2ekv": 634.4,
+      "lagring_av_godsel_totalt_kt_co2ekv": 661.2
+    },
+    {
+      "ar": 2000,
+      "jordbruk_totalt_kt_co2ekv": 6942.1,
+      "djurs_fodersmaltning_totalt_kt_co2ekv": 3708.2,
+      "fodersmaltning_mjolkkor_kt_co2ekv": 1564.2,
+      "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv": 1713.3,
+      "jordbruksmark_totalt_kt_co2ekv": 2588.7,
+      "mark_mineralgodsel_kt_co2ekv": 788.7,
+      "mark_odling_organogena_jordar_kt_co2ekv": 626.6,
+      "lagring_av_godsel_totalt_kt_co2ekv": 645.1
+    },
+    {
+      "ar": 2001,
+      "jordbruk_totalt_kt_co2ekv": 6877.6,
+      "djurs_fodersmaltning_totalt_kt_co2ekv": 3669.7,
+      "fodersmaltning_mjolkkor_kt_co2ekv": 1556.4,
+      "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv": 1679.3,
+      "jordbruksmark_totalt_kt_co2ekv": 2562.2,
+      "mark_mineralgodsel_kt_co2ekv": 819.9,
+      "mark_odling_organogena_jordar_kt_co2ekv": 619.3,
+      "lagring_av_godsel_totalt_kt_co2ekv": 645.8
+    },
+    {
+      "ar": 2002,
+      "jordbruk_totalt_kt_co2ekv": 6796,
+      "djurs_fodersmaltning_totalt_kt_co2ekv": 3616.7,
+      "fodersmaltning_mjolkkor_kt_co2ekv": 1531.7,
+      "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv": 1654.3,
+      "jordbruksmark_totalt_kt_co2ekv": 2534.5,
+      "mark_mineralgodsel_kt_co2ekv": 769.6,
+      "mark_odling_organogena_jordar_kt_co2ekv": 611.3,
+      "lagring_av_godsel_totalt_kt_co2ekv": 644.9
+    },
+    {
+      "ar": 2003,
+      "jordbruk_totalt_kt_co2ekv": 6676.4,
+      "djurs_fodersmaltning_totalt_kt_co2ekv": 3560.8,
+      "fodersmaltning_mjolkkor_kt_co2ekv": 1513.4,
+      "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv": 1607.1,
+      "jordbruksmark_totalt_kt_co2ekv": 2471.3,
+      "mark_mineralgodsel_kt_co2ekv": 750,
+      "mark_odling_organogena_jordar_kt_co2ekv": 603.6,
+      "lagring_av_godsel_totalt_kt_co2ekv": 644.3
+    },
+    {
+      "ar": 2004,
+      "jordbruk_totalt_kt_co2ekv": 6715.7,
+      "djurs_fodersmaltning_totalt_kt_co2ekv": 3614.2,
+      "fodersmaltning_mjolkkor_kt_co2ekv": 1522.4,
+      "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv": 1646.4,
+      "jordbruksmark_totalt_kt_co2ekv": 2454.2,
+      "mark_mineralgodsel_kt_co2ekv": 736.2,
+      "mark_odling_organogena_jordar_kt_co2ekv": 600.4,
+      "lagring_av_godsel_totalt_kt_co2ekv": 647.3
+    },
+    {
+      "ar": 2005,
+      "jordbruk_totalt_kt_co2ekv": 6561.7,
+      "djurs_fodersmaltning_totalt_kt_co2ekv": 3577.2,
+      "fodersmaltning_mjolkkor_kt_co2ekv": 1489.2,
+      "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv": 1633.7,
+      "jordbruksmark_totalt_kt_co2ekv": 2347.5,
+      "mark_mineralgodsel_kt_co2ekv": 672.8,
+      "mark_odling_organogena_jordar_kt_co2ekv": 593,
+      "lagring_av_godsel_totalt_kt_co2ekv": 636.9
+    },
+    {
+      "ar": 2006,
+      "jordbruk_totalt_kt_co2ekv": 6437.9,
+      "djurs_fodersmaltning_totalt_kt_co2ekv": 3554.7,
+      "fodersmaltning_mjolkkor_kt_co2ekv": 1461.4,
+      "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv": 1634.5,
+      "jordbruksmark_totalt_kt_co2ekv": 2255.5,
+      "mark_mineralgodsel_kt_co2ekv": 667.7,
+      "mark_odling_organogena_jordar_kt_co2ekv": 584.8,
+      "lagring_av_godsel_totalt_kt_co2ekv": 627.6
+    },
+    {
+      "ar": 2007,
+      "jordbruk_totalt_kt_co2ekv": 6443.8,
+      "djurs_fodersmaltning_totalt_kt_co2ekv": 3482.9,
+      "fodersmaltning_mjolkkor_kt_co2ekv": 1396.9,
+      "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv": 1626.6,
+      "jordbruksmark_totalt_kt_co2ekv": 2339.8,
+      "mark_mineralgodsel_kt_co2ekv": 695.9,
+      "mark_odling_organogena_jordar_kt_co2ekv": 577.2,
+      "lagring_av_godsel_totalt_kt_co2ekv": 621.2
+    },
+    {
+      "ar": 2008,
+      "jordbruk_totalt_kt_co2ekv": 6545.3,
+      "djurs_fodersmaltning_totalt_kt_co2ekv": 3502.1,
+      "fodersmaltning_mjolkkor_kt_co2ekv": 1382,
+      "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv": 1649.6,
+      "jordbruksmark_totalt_kt_co2ekv": 2423.7,
+      "mark_mineralgodsel_kt_co2ekv": 776.6,
+      "mark_odling_organogena_jordar_kt_co2ekv": 575.8,
+      "lagring_av_godsel_totalt_kt_co2ekv": 619.5
+    },
+    {
+      "ar": 2009,
+      "jordbruk_totalt_kt_co2ekv": 6307.2,
+      "djurs_fodersmaltning_totalt_kt_co2ekv": 3445.2,
+      "fodersmaltning_mjolkkor_kt_co2ekv": 1355.7,
+      "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv": 1617.6,
+      "jordbruksmark_totalt_kt_co2ekv": 2256.4,
+      "mark_mineralgodsel_kt_co2ekv": 593,
+      "mark_odling_organogena_jordar_kt_co2ekv": 566.6,
+      "lagring_av_godsel_totalt_kt_co2ekv": 605.6
+    },
+    {
+      "ar": 2010,
+      "jordbruk_totalt_kt_co2ekv": 6401.8,
+      "djurs_fodersmaltning_totalt_kt_co2ekv": 3450.3,
+      "fodersmaltning_mjolkkor_kt_co2ekv": 1322.2,
+      "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv": 1644.6,
+      "jordbruksmark_totalt_kt_co2ekv": 2344.1,
+      "mark_mineralgodsel_kt_co2ekv": 699.6,
+      "mark_odling_organogena_jordar_kt_co2ekv": 558.8,
+      "lagring_av_godsel_totalt_kt_co2ekv": 607.5
+    },
+    {
+      "ar": 2011,
+      "jordbruk_totalt_kt_co2ekv": 6378.8,
+      "djurs_fodersmaltning_totalt_kt_co2ekv": 3419.2,
+      "fodersmaltning_mjolkkor_kt_co2ekv": 1313,
+      "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv": 1609.3,
+      "jordbruksmark_totalt_kt_co2ekv": 2353.7,
+      "mark_mineralgodsel_kt_co2ekv": 707.1,
+      "mark_odling_organogena_jordar_kt_co2ekv": 549.8,
+      "lagring_av_godsel_totalt_kt_co2ekv": 605.8
+    },
+    {
+      "ar": 2012,
+      "jordbruk_totalt_kt_co2ekv": 6284,
+      "djurs_fodersmaltning_totalt_kt_co2ekv": 3383,
+      "fodersmaltning_mjolkkor_kt_co2ekv": 1315.2,
+      "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv": 1577.8,
+      "jordbruksmark_totalt_kt_co2ekv": 2306.2,
+      "mark_mineralgodsel_kt_co2ekv": 616.7,
+      "mark_odling_organogena_jordar_kt_co2ekv": 541.1,
+      "lagring_av_godsel_totalt_kt_co2ekv": 594.7
+    },
+    {
+      "ar": 2013,
+      "jordbruk_totalt_kt_co2ekv": 6352.4,
+      "djurs_fodersmaltning_totalt_kt_co2ekv": 3387.8,
+      "fodersmaltning_mjolkkor_kt_co2ekv": 1318.9,
+      "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv": 1590.8,
+      "jordbruksmark_totalt_kt_co2ekv": 2348.6,
+      "mark_mineralgodsel_kt_co2ekv": 670.9,
+      "mark_odling_organogena_jordar_kt_co2ekv": 532.7,
+      "lagring_av_godsel_totalt_kt_co2ekv": 616
+    },
+    {
+      "ar": 2014,
+      "jordbruk_totalt_kt_co2ekv": 6439,
+      "djurs_fodersmaltning_totalt_kt_co2ekv": 3394.6,
+      "fodersmaltning_mjolkkor_kt_co2ekv": 1335,
+      "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv": 1576.2,
+      "jordbruksmark_totalt_kt_co2ekv": 2433.5,
+      "mark_mineralgodsel_kt_co2ekv": 754.1,
+      "mark_odling_organogena_jordar_kt_co2ekv": 520.4,
+      "lagring_av_godsel_totalt_kt_co2ekv": 610.9
+    },
+    {
+      "ar": 2015,
+      "jordbruk_totalt_kt_co2ekv": 6449.7,
+      "djurs_fodersmaltning_totalt_kt_co2ekv": 3380.9,
+      "fodersmaltning_mjolkkor_kt_co2ekv": 1331.8,
+      "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv": 1565.6,
+      "jordbruksmark_totalt_kt_co2ekv": 2458.9,
+      "mark_mineralgodsel_kt_co2ekv": 792,
+      "mark_odling_organogena_jordar_kt_co2ekv": 509.3,
+      "lagring_av_godsel_totalt_kt_co2ekv": 609.9
+    },
+    {
+      "ar": 2016,
+      "jordbruk_totalt_kt_co2ekv": 6408.8,
+      "djurs_fodersmaltning_totalt_kt_co2ekv": 3368.3,
+      "fodersmaltning_mjolkkor_kt_co2ekv": 1300,
+      "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv": 1593.5,
+      "jordbruksmark_totalt_kt_co2ekv": 2431.4,
+      "mark_mineralgodsel_kt_co2ekv": 774.6,
+      "mark_odling_organogena_jordar_kt_co2ekv": 507.7,
+      "lagring_av_godsel_totalt_kt_co2ekv": 609
+    },
+    {
+      "ar": 2017,
+      "jordbruk_totalt_kt_co2ekv": 6525.3,
+      "djurs_fodersmaltning_totalt_kt_co2ekv": 3402.9,
+      "fodersmaltning_mjolkkor_kt_co2ekv": 1274.2,
+      "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv": 1643.4,
+      "jordbruksmark_totalt_kt_co2ekv": 2510.4,
+      "mark_mineralgodsel_kt_co2ekv": 826.4,
+      "mark_odling_organogena_jordar_kt_co2ekv": 505.1,
+      "lagring_av_godsel_totalt_kt_co2ekv": 612
+    },
+    {
+      "ar": 2018,
+      "jordbruk_totalt_kt_co2ekv": 6336.3,
+      "djurs_fodersmaltning_totalt_kt_co2ekv": 3389.1,
+      "fodersmaltning_mjolkkor_kt_co2ekv": 1250.1,
+      "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv": 1659.2,
+      "jordbruksmark_totalt_kt_co2ekv": 2338.4,
+      "mark_mineralgodsel_kt_co2ekv": 767,
+      "mark_odling_organogena_jordar_kt_co2ekv": 502.1,
+      "lagring_av_godsel_totalt_kt_co2ekv": 608.8
+    },
+    {
+      "ar": 2019,
+      "jordbruk_totalt_kt_co2ekv": 6359.7,
+      "djurs_fodersmaltning_totalt_kt_co2ekv": 3330.8,
+      "fodersmaltning_mjolkkor_kt_co2ekv": 1225.9,
+      "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv": 1639,
+      "jordbruksmark_totalt_kt_co2ekv": 2418.5,
+      "mark_mineralgodsel_kt_co2ekv": 760.6,
+      "mark_odling_organogena_jordar_kt_co2ekv": 498.5,
+      "lagring_av_godsel_totalt_kt_co2ekv": 610.3
+    },
+    {
+      "ar": 2020,
+      "jordbruk_totalt_kt_co2ekv": 6461.1,
+      "djurs_fodersmaltning_totalt_kt_co2ekv": 3306.5,
+      "fodersmaltning_mjolkkor_kt_co2ekv": 1247.9,
+      "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv": 1604.1,
+      "jordbruksmark_totalt_kt_co2ekv": 2546.6,
+      "mark_mineralgodsel_kt_co2ekv": 896,
+      "mark_odling_organogena_jordar_kt_co2ekv": 495.4,
+      "lagring_av_godsel_totalt_kt_co2ekv": 608.1
+    },
+    {
+      "ar": 2021,
+      "jordbruk_totalt_kt_co2ekv": 6336.6,
+      "djurs_fodersmaltning_totalt_kt_co2ekv": 3317.8,
+      "fodersmaltning_mjolkkor_kt_co2ekv": 1253.5,
+      "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv": 1605.8,
+      "jordbruksmark_totalt_kt_co2ekv": 2413.4,
+      "mark_mineralgodsel_kt_co2ekv": 812.2,
+      "mark_odling_organogena_jordar_kt_co2ekv": 491.6,
+      "lagring_av_godsel_totalt_kt_co2ekv": 605.4
+    },
+    {
+      "ar": 2022,
+      "jordbruk_totalt_kt_co2ekv": 6412.7,
+      "djurs_fodersmaltning_totalt_kt_co2ekv": 3316.3,
+      "fodersmaltning_mjolkkor_kt_co2ekv": 1240.9,
+      "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv": 1619.6,
+      "jordbruksmark_totalt_kt_co2ekv": 2469.4,
+      "mark_mineralgodsel_kt_co2ekv": 769.8,
+      "mark_odling_organogena_jordar_kt_co2ekv": 489,
+      "lagring_av_godsel_totalt_kt_co2ekv": 627
+    },
+    {
+      "ar": 2023,
+      "jordbruk_totalt_kt_co2ekv": 6290.2,
+      "djurs_fodersmaltning_totalt_kt_co2ekv": 3316.4,
+      "fodersmaltning_mjolkkor_kt_co2ekv": 1262.6,
+      "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv": 1609.8,
+      "jordbruksmark_totalt_kt_co2ekv": 2355.4,
+      "mark_mineralgodsel_kt_co2ekv": 766.3,
+      "mark_odling_organogena_jordar_kt_co2ekv": 486.6,
+      "lagring_av_godsel_totalt_kt_co2ekv": 618.4
+    },
+    {
+      "ar": 2024,
+      "jordbruk_totalt_kt_co2ekv": 6262.8,
+      "djurs_fodersmaltning_totalt_kt_co2ekv": 3256.9,
+      "fodersmaltning_mjolkkor_kt_co2ekv": 1249.9,
+      "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv": 1570.5,
+      "jordbruksmark_totalt_kt_co2ekv": 2398,
+      "mark_mineralgodsel_kt_co2ekv": 770,
+      "mark_odling_organogena_jordar_kt_co2ekv": 484.2,
+      "lagring_av_godsel_totalt_kt_co2ekv": 607.9
+    }
+  ],
+  "meta": {
+    "title": "Utsläpp av växthusgaser från jordbruket i Sverige 1990–2024 - Free Download",
+    "description": "Sveriges utsläpp av växthusgaser från jordbrukssektorn per år 1990–2024 i kiloton koldioxidekvivalenter, totalt och för djurens fodersmältning, jordbruksmark och lagring av gödsel (Naturvårdsverket/SCB). Contains 35 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Utsläpp av växthusgaser från jordbruket i Sverige 1990–2024 | ListBase",
+    "seo_description": "Download Utsläpp av växthusgaser från jordbruket i Sverige 1990–2024 — 35 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 35 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://statistikdatabasen.scb.se/api/v2/tables/TAB1173/metadata?lang=sv"
+    ]
+  }
+}

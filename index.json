@@ -1,12 +1,12 @@
 {
   "lang": "sv",
-  "generated": "2026-12-10T02:23:25.024Z",
-  "total_datasets": 616,
-  "total_records": 2287325,
+  "generated": "2026-12-10T02:23:34.069Z",
+  "total_datasets": 617,
+  "total_records": 2287360,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "culture",
@@ -406,6 +406,36 @@
         "xlsx": {
           "name": "sv-svenska-lantraser_SV.xlsx",
           "size": 7597
+        }
+      }
+    },
+    {
+      "id": "sv-vaxthusgaser-fran-jordbruket-1990-2024",
+      "name": "Utsläpp av växthusgaser från jordbruket i Sverige 1990–2024",
+      "category": "agriculture",
+      "record_count": 35,
+      "columns": [
+        "ar",
+        "jordbruk_totalt_kt_co2ekv",
+        "djurs_fodersmaltning_totalt_kt_co2ekv",
+        "fodersmaltning_mjolkkor_kt_co2ekv",
+        "fodersmaltning_notkreatur_exkl_mjolkkor_kt_co2ekv",
+        "jordbruksmark_totalt_kt_co2ekv",
+        "mark_mineralgodsel_kt_co2ekv",
+        "mark_odling_organogena_jordar_kt_co2ekv",
+        "lagring_av_godsel_totalt_kt_co2ekv"
+      ],
+      "source": "https://statistikdatabasen.scb.se/api/v2/tables/TAB1173/metadata?lang=sv",
+      "updated": "2026-12",
+      "size": 18379,
+      "files": {
+        "csv": {
+          "name": "sv-vaxthusgaser-fran-jordbruket-1990-2024_SV.csv",
+          "size": 2902
+        },
+        "xlsx": {
+          "name": "sv-vaxthusgaser-fran-jordbruket-1990-2024_SV.xlsx",
+          "size": 8918
         }
       }
     },
