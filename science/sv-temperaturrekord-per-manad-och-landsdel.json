@@ -1,0 +1,1101 @@
+{
+  "id": "sv-temperaturrekord-per-manad-och-landsdel",
+  "name": "Temperaturrekord i Sverige per månad och landsdel",
+  "title": "Temperaturrekord i Sverige per månad och landsdel",
+  "description": "SMHI:s svenska temperaturrekord för varje månad i Götaland, Svealand och Norrland: högsta och lägsta uppmätta temperatur samt högsta och lägsta månads- och årsmedeltemperatur, med station och datum/år.",
+  "category": "science",
+  "source": "https://www.smhi.se/kunskapsbanken/meteorologi/svenska-temperaturrekord",
+  "source_url": "https://www.smhi.se/kunskapsbanken/meteorologi/svenska-temperaturrekord",
+  "updated": "2026-12",
+  "record_count": 150,
+  "columns": [
+    {
+      "key": "rekordtyp",
+      "label": "Rekordtyp",
+      "type": "string"
+    },
+    {
+      "key": "manad",
+      "label": "Manad",
+      "type": "string"
+    },
+    {
+      "key": "landsdel",
+      "label": "Landsdel",
+      "type": "string"
+    },
+    {
+      "key": "temperatur_c",
+      "label": "Temperatur C",
+      "type": "number"
+    },
+    {
+      "key": "station_och_datum",
+      "label": "Station Och Datum",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "rekordtyp": "Högsta uppmätta temperatur",
+      "manad": "Januari",
+      "landsdel": "Götaland",
+      "temperatur_c": 12.4,
+      "station_och_datum": "Allgunnen den 5 januari 1973"
+    },
+    {
+      "rekordtyp": "Högsta uppmätta temperatur",
+      "manad": "Januari",
+      "landsdel": "Svealand",
+      "temperatur_c": 12.1,
+      "station_och_datum": "Oxelösund den 9 och 10 januari 2007"
+    },
+    {
+      "rekordtyp": "Högsta uppmätta temperatur",
+      "manad": "Januari",
+      "landsdel": "Norrland",
+      "temperatur_c": 12.2,
+      "station_och_datum": "Bredbyn den 11 januari 1971"
+    },
+    {
+      "rekordtyp": "Högsta uppmätta temperatur",
+      "manad": "Februari",
+      "landsdel": "Götaland",
+      "temperatur_c": 17,
+      "station_och_datum": "Kalmar flygplats den 25 februari 2021"
+    },
+    {
+      "rekordtyp": "Högsta uppmätta temperatur",
+      "manad": "Februari",
+      "landsdel": "Svealand",
+      "temperatur_c": 15.7,
+      "station_och_datum": "Säffle den 28 februari 2012"
+    },
+    {
+      "rekordtyp": "Högsta uppmätta temperatur",
+      "manad": "Februari",
+      "landsdel": "Norrland",
+      "temperatur_c": 14.3,
+      "station_och_datum": "Söderhamn den 23 februari 1990"
+    },
+    {
+      "rekordtyp": "Högsta uppmätta temperatur",
+      "manad": "Mars",
+      "landsdel": "Götaland",
+      "temperatur_c": 22.2,
+      "station_och_datum": "Oskarshamn och Sandbäckshult den 30 mars 1968"
+    },
+    {
+      "rekordtyp": "Högsta uppmätta temperatur",
+      "manad": "Mars",
+      "landsdel": "Svealand",
+      "temperatur_c": 21.3,
+      "station_och_datum": "Säffle den 27 mars 2012"
+    },
+    {
+      "rekordtyp": "Högsta uppmätta temperatur",
+      "manad": "Mars",
+      "landsdel": "Norrland",
+      "temperatur_c": 18.3,
+      "station_och_datum": "Gävle den 27 mars 2007"
+    },
+    {
+      "rekordtyp": "Högsta uppmätta temperatur",
+      "manad": "April",
+      "landsdel": "Götaland",
+      "temperatur_c": 29,
+      "station_och_datum": "Genevad den 27 april 1993"
+    },
+    {
+      "rekordtyp": "Högsta uppmätta temperatur",
+      "manad": "April",
+      "landsdel": "Svealand",
+      "temperatur_c": 27.8,
+      "station_och_datum": "Risinge den 27 april 1993"
+    },
+    {
+      "rekordtyp": "Högsta uppmätta temperatur",
+      "manad": "April",
+      "landsdel": "Norrland",
+      "temperatur_c": 27.1,
+      "station_och_datum": "Gävle den 27 april 1993"
+    },
+    {
+      "rekordtyp": "Högsta uppmätta temperatur",
+      "manad": "Maj",
+      "landsdel": "Götaland",
+      "temperatur_c": 32.5,
+      "station_och_datum": "Kalmar den 28 maj 1892 och Kristianstad den 27 maj 1892"
+    },
+    {
+      "rekordtyp": "Högsta uppmätta temperatur",
+      "manad": "Maj",
+      "landsdel": "Svealand",
+      "temperatur_c": 31.3,
+      "station_och_datum": "Nora den 29 maj 1911"
+    },
+    {
+      "rekordtyp": "Högsta uppmätta temperatur",
+      "manad": "Maj",
+      "landsdel": "Norrland",
+      "temperatur_c": 30.6,
+      "station_och_datum": "Överkalix-Svartbyn den 31 maj 1971"
+    },
+    {
+      "rekordtyp": "Högsta uppmätta temperatur",
+      "manad": "Juni",
+      "landsdel": "Götaland",
+      "temperatur_c": 38,
+      "station_och_datum": "Målilla den 29 juni 1947"
+    },
+    {
+      "rekordtyp": "Högsta uppmätta temperatur",
+      "manad": "Juni",
+      "landsdel": "Svealand",
+      "temperatur_c": 35.3,
+      "station_och_datum": "Bromma den 30 juni 1947"
+    },
+    {
+      "rekordtyp": "Högsta uppmätta temperatur",
+      "manad": "Juni",
+      "landsdel": "Norrland",
+      "temperatur_c": 36.4,
+      "station_och_datum": "Gävle den 30 juni 1947"
+    },
+    {
+      "rekordtyp": "Högsta uppmätta temperatur",
+      "manad": "Juli",
+      "landsdel": "Götaland",
+      "temperatur_c": 37.2,
+      "station_och_datum": "Målilla den 21 juli 2022"
+    },
+    {
+      "rekordtyp": "Högsta uppmätta temperatur",
+      "manad": "Juli",
+      "landsdel": "Svealand",
+      "temperatur_c": 38,
+      "station_och_datum": "Ultuna den 9 juli 1933"
+    },
+    {
+      "rekordtyp": "Högsta uppmätta temperatur",
+      "manad": "Juli",
+      "landsdel": "Norrland",
+      "temperatur_c": 36.9,
+      "station_och_datum": "Harads den 17 juli 1945"
+    },
+    {
+      "rekordtyp": "Högsta uppmätta temperatur",
+      "manad": "Augusti",
+      "landsdel": "Götaland",
+      "temperatur_c": 36.8,
+      "station_och_datum": "Holma den 9 augusti 1975"
+    },
+    {
+      "rekordtyp": "Högsta uppmätta temperatur",
+      "manad": "Augusti",
+      "landsdel": "Svealand",
+      "temperatur_c": 36,
+      "station_och_datum": "Örebro den 7 augusti 1975 och Sala den 6 augusti 1975"
+    },
+    {
+      "rekordtyp": "Högsta uppmätta temperatur",
+      "manad": "Augusti",
+      "landsdel": "Norrland",
+      "temperatur_c": 34.6,
+      "station_och_datum": "Fränsta-Emnäs den 16 augusti 1947"
+    },
+    {
+      "rekordtyp": "Högsta uppmätta temperatur",
+      "manad": "September",
+      "landsdel": "Götaland",
+      "temperatur_c": 31.1,
+      "station_och_datum": "Helsingborg och Lund den 4 september 2024"
+    },
+    {
+      "rekordtyp": "Högsta uppmätta temperatur",
+      "manad": "September",
+      "landsdel": "Svealand",
+      "temperatur_c": 29.4,
+      "station_och_datum": "Eskilstuna den 5 september 2024"
+    },
+    {
+      "rekordtyp": "Högsta uppmätta temperatur",
+      "manad": "September",
+      "landsdel": "Norrland",
+      "temperatur_c": 28,
+      "station_och_datum": "Gävle den 2 sep. 1983 och Hede den 3 sep. 1958"
+    },
+    {
+      "rekordtyp": "Högsta uppmätta temperatur",
+      "manad": "Oktober",
+      "landsdel": "Götaland",
+      "temperatur_c": 24.5,
+      "station_och_datum": "Oskarshamn den 9 oktober 1995"
+    },
+    {
+      "rekordtyp": "Högsta uppmätta temperatur",
+      "manad": "Oktober",
+      "landsdel": "Svealand",
+      "temperatur_c": 22.8,
+      "station_och_datum": "Eklången den 9 oktober 1995"
+    },
+    {
+      "rekordtyp": "Högsta uppmätta temperatur",
+      "manad": "Oktober",
+      "landsdel": "Norrland",
+      "temperatur_c": 22.6,
+      "station_och_datum": "Gävle den 4 oktober 1973"
+    },
+    {
+      "rekordtyp": "Högsta uppmätta temperatur",
+      "manad": "November",
+      "landsdel": "Götaland",
+      "temperatur_c": 18.4,
+      "station_och_datum": "Gladhammar den 6 nov. 2020 och Ugerup den 2 nov. 1968"
+    },
+    {
+      "rekordtyp": "Högsta uppmätta temperatur",
+      "manad": "November",
+      "landsdel": "Svealand",
+      "temperatur_c": 18.1,
+      "station_och_datum": "Örebro flygplats den 2 november 2020"
+    },
+    {
+      "rekordtyp": "Högsta uppmätta temperatur",
+      "manad": "November",
+      "landsdel": "Norrland",
+      "temperatur_c": 17.6,
+      "station_och_datum": "Hudiksvall den 2 november 2015"
+    },
+    {
+      "rekordtyp": "Högsta uppmätta temperatur",
+      "manad": "December",
+      "landsdel": "Götaland",
+      "temperatur_c": 13.7,
+      "station_och_datum": "Fårösund-Ar den 20 dec 2015 och Simrishamn den 24 dec 1977"
+    },
+    {
+      "rekordtyp": "Högsta uppmätta temperatur",
+      "manad": "December",
+      "landsdel": "Svealand",
+      "temperatur_c": 13.3,
+      "station_och_datum": "Adelsö den 20 dec. 2015 och Oxelösund den 6 dec. 2015"
+    },
+    {
+      "rekordtyp": "Högsta uppmätta temperatur",
+      "manad": "December",
+      "landsdel": "Norrland",
+      "temperatur_c": 12.6,
+      "station_och_datum": "Gävle den 20 december 2015"
+    },
+    {
+      "rekordtyp": "Lägsta uppmätta temperatur",
+      "manad": "Januari",
+      "landsdel": "Götaland",
+      "temperatur_c": -38.5,
+      "station_och_datum": "Lommaryd den 13 och 14 januari 1918"
+    },
+    {
+      "rekordtyp": "Lägsta uppmätta temperatur",
+      "manad": "Januari",
+      "landsdel": "Svealand",
+      "temperatur_c": -46,
+      "station_och_datum": "Grundforsen den 1 jan. 1979 och Särna den 3 jan. 1941"
+    },
+    {
+      "rekordtyp": "Lägsta uppmätta temperatur",
+      "manad": "Januari",
+      "landsdel": "Norrland",
+      "temperatur_c": -49,
+      "station_och_datum": "Karesuando 27 jan. 1999 och Vuoggatjålme 1 jan. 1951"
+    },
+    {
+      "rekordtyp": "Lägsta uppmätta temperatur",
+      "manad": "Februari",
+      "landsdel": "Götaland",
+      "temperatur_c": -38.3,
+      "station_och_datum": "Bredviken den 9 februari 1966"
+    },
+    {
+      "rekordtyp": "Lägsta uppmätta temperatur",
+      "manad": "Februari",
+      "landsdel": "Svealand",
+      "temperatur_c": -44,
+      "station_och_datum": "Storbo den 4 februari 2001"
+    },
+    {
+      "rekordtyp": "Lägsta uppmätta temperatur",
+      "manad": "Februari",
+      "landsdel": "Norrland",
+      "temperatur_c": -52.6,
+      "station_och_datum": "Vuoggatjålme den 2 februari 1966"
+    },
+    {
+      "rekordtyp": "Lägsta uppmätta temperatur",
+      "manad": "Mars",
+      "landsdel": "Götaland",
+      "temperatur_c": -37,
+      "station_och_datum": "Viredaholm den 16 mars 1888"
+    },
+    {
+      "rekordtyp": "Lägsta uppmätta temperatur",
+      "manad": "Mars",
+      "landsdel": "Svealand",
+      "temperatur_c": -40,
+      "station_och_datum": "Flötningen den 4 mars 1971"
+    },
+    {
+      "rekordtyp": "Lägsta uppmätta temperatur",
+      "manad": "Mars",
+      "landsdel": "Norrland",
+      "temperatur_c": -45.8,
+      "station_och_datum": "Vuoggatjålme den 4 mars 1971"
+    },
+    {
+      "rekordtyp": "Lägsta uppmätta temperatur",
+      "manad": "April",
+      "landsdel": "Götaland",
+      "temperatur_c": -25.5,
+      "station_och_datum": "Flahult den 4 april 1942"
+    },
+    {
+      "rekordtyp": "Lägsta uppmätta temperatur",
+      "manad": "April",
+      "landsdel": "Svealand",
+      "temperatur_c": -31,
+      "station_och_datum": "Grundforsen och Noppikoski den 3 april 1942"
+    },
+    {
+      "rekordtyp": "Lägsta uppmätta temperatur",
+      "manad": "April",
+      "landsdel": "Norrland",
+      "temperatur_c": -36.5,
+      "station_och_datum": "Karesuando den 6 april 1916"
+    },
+    {
+      "rekordtyp": "Lägsta uppmätta temperatur",
+      "manad": "Maj",
+      "landsdel": "Götaland",
+      "temperatur_c": -12,
+      "station_och_datum": "Lommaryd den 1 maj 1917"
+    },
+    {
+      "rekordtyp": "Lägsta uppmätta temperatur",
+      "manad": "Maj",
+      "landsdel": "Svealand",
+      "temperatur_c": -18.4,
+      "station_och_datum": "Flötningen den 3 maj 1981"
+    },
+    {
+      "rekordtyp": "Lägsta uppmätta temperatur",
+      "manad": "Maj",
+      "landsdel": "Norrland",
+      "temperatur_c": -24.1,
+      "station_och_datum": "Fjällnäs den 3 maj 1981"
+    },
+    {
+      "rekordtyp": "Lägsta uppmätta temperatur",
+      "manad": "Juni",
+      "landsdel": "Götaland",
+      "temperatur_c": -7.5,
+      "station_och_datum": "Eckersholm den 1 juni 1907"
+    },
+    {
+      "rekordtyp": "Lägsta uppmätta temperatur",
+      "manad": "Juni",
+      "landsdel": "Svealand",
+      "temperatur_c": -8,
+      "station_och_datum": "Storsätern den 26 juni 1923"
+    },
+    {
+      "rekordtyp": "Lägsta uppmätta temperatur",
+      "manad": "Juni",
+      "landsdel": "Norrland",
+      "temperatur_c": -9.8,
+      "station_och_datum": "Gamla Vassijaure den 2 juni 1907"
+    },
+    {
+      "rekordtyp": "Lägsta uppmätta temperatur",
+      "manad": "Juli",
+      "landsdel": "Götaland",
+      "temperatur_c": -3.5,
+      "station_och_datum": "Eckersholm den 7-8 juli 1917 och Önnarp den 3 juli 1902"
+    },
+    {
+      "rekordtyp": "Lägsta uppmätta temperatur",
+      "manad": "Juli",
+      "landsdel": "Svealand",
+      "temperatur_c": -4,
+      "station_och_datum": "Särna den 16 juli 1921 och Storsätern den 7 juli 1921"
+    },
+    {
+      "rekordtyp": "Lägsta uppmätta temperatur",
+      "manad": "Juli",
+      "landsdel": "Norrland",
+      "temperatur_c": -5,
+      "station_och_datum": "Funäsdalen den 14 juli 1893 och den 22 juli 1888"
+    },
+    {
+      "rekordtyp": "Lägsta uppmätta temperatur",
+      "manad": "Augusti",
+      "landsdel": "Götaland",
+      "temperatur_c": -5.5,
+      "station_och_datum": "Axelfors den 26 augusti 1899"
+    },
+    {
+      "rekordtyp": "Lägsta uppmätta temperatur",
+      "manad": "Augusti",
+      "landsdel": "Svealand",
+      "temperatur_c": -6.5,
+      "station_och_datum": "Storsätern den 26 augusti 1919"
+    },
+    {
+      "rekordtyp": "Lägsta uppmätta temperatur",
+      "manad": "Augusti",
+      "landsdel": "Norrland",
+      "temperatur_c": -8.5,
+      "station_och_datum": "Nikkaluokta den 31 augusti 1959"
+    },
+    {
+      "rekordtyp": "Lägsta uppmätta temperatur",
+      "manad": "September",
+      "landsdel": "Götaland",
+      "temperatur_c": -10,
+      "station_och_datum": "Axelfors den 22 sep. 1902 och Önnarp den 21 sep. 1902"
+    },
+    {
+      "rekordtyp": "Lägsta uppmätta temperatur",
+      "manad": "September",
+      "landsdel": "Svealand",
+      "temperatur_c": -13,
+      "station_och_datum": "Storsätern den 29 september 1928"
+    },
+    {
+      "rekordtyp": "Lägsta uppmätta temperatur",
+      "manad": "September",
+      "landsdel": "Norrland",
+      "temperatur_c": -15.2,
+      "station_och_datum": "Brännberg den 29 september 1939"
+    },
+    {
+      "rekordtyp": "Lägsta uppmätta temperatur",
+      "manad": "Oktober",
+      "landsdel": "Götaland",
+      "temperatur_c": -20,
+      "station_och_datum": "Flahult den 20 oktober 1925, Axelfors den 23 oktober 1885 och Skeppsholmen den 23 oktober 1880"
+    },
+    {
+      "rekordtyp": "Lägsta uppmätta temperatur",
+      "manad": "Oktober",
+      "landsdel": "Svealand",
+      "temperatur_c": -28.6,
+      "station_och_datum": "Flötningen den 31 oktober 1980"
+    },
+    {
+      "rekordtyp": "Lägsta uppmätta temperatur",
+      "manad": "Oktober",
+      "landsdel": "Norrland",
+      "temperatur_c": -31.5,
+      "station_och_datum": "Myrheden den 28 oktober 1968"
+    },
+    {
+      "rekordtyp": "Lägsta uppmätta temperatur",
+      "manad": "November",
+      "landsdel": "Götaland",
+      "temperatur_c": -27,
+      "station_och_datum": "Vårgårda den 16 november 1901"
+    },
+    {
+      "rekordtyp": "Lägsta uppmätta temperatur",
+      "manad": "November",
+      "landsdel": "Svealand",
+      "temperatur_c": -36,
+      "station_och_datum": "Särna den 27 november 1890"
+    },
+    {
+      "rekordtyp": "Lägsta uppmätta temperatur",
+      "manad": "November",
+      "landsdel": "Norrland",
+      "temperatur_c": -43,
+      "station_och_datum": "Vittangi den 24, 25 och 26 november 1890"
+    },
+    {
+      "rekordtyp": "Lägsta uppmätta temperatur",
+      "manad": "December",
+      "landsdel": "Götaland",
+      "temperatur_c": -35,
+      "station_och_datum": "Klagstorp den 23 december 1915"
+    },
+    {
+      "rekordtyp": "Lägsta uppmätta temperatur",
+      "manad": "December",
+      "landsdel": "Svealand",
+      "temperatur_c": -45,
+      "station_och_datum": "Särna den 27 december 1887"
+    },
+    {
+      "rekordtyp": "Lägsta uppmätta temperatur",
+      "manad": "December",
+      "landsdel": "Norrland",
+      "temperatur_c": -48.9,
+      "station_och_datum": "Hemavan den 30 december 1978"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "Januari",
+      "landsdel": "Götaland",
+      "temperatur_c": 6.1,
+      "station_och_datum": "Måseskär och Väderöarna 2020"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "Januari",
+      "landsdel": "Svealand",
+      "temperatur_c": 4.6,
+      "station_och_datum": "Örebro flygplats 2020"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "Januari",
+      "landsdel": "Norrland",
+      "temperatur_c": 3.5,
+      "station_och_datum": "Kuggören 2020"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "Februari",
+      "landsdel": "Götaland",
+      "temperatur_c": 5.8,
+      "station_och_datum": "Malmö 1990"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "Februari",
+      "landsdel": "Svealand",
+      "temperatur_c": 4.7,
+      "station_och_datum": "Oxelösund 1990"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "Februari",
+      "landsdel": "Norrland",
+      "temperatur_c": 3.1,
+      "station_och_datum": "Gävle 1990"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "Mars",
+      "landsdel": "Götaland",
+      "temperatur_c": 6.6,
+      "station_och_datum": "Kristianstad, Malmö och Helsingborgs sockerbruk 1938"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "Mars",
+      "landsdel": "Svealand",
+      "temperatur_c": 5.6,
+      "station_och_datum": "Stockholm 2026"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "Mars",
+      "landsdel": "Norrland",
+      "temperatur_c": 4.6,
+      "station_och_datum": "Kuggören 2026"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "April",
+      "landsdel": "Götaland",
+      "temperatur_c": 10.4,
+      "station_och_datum": "Göteborg 2011"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "April",
+      "landsdel": "Svealand",
+      "temperatur_c": 9.9,
+      "station_och_datum": "Örebro flygplats 2011"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "April",
+      "landsdel": "Norrland",
+      "temperatur_c": 8,
+      "station_och_datum": "Gävle 2011"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "Maj",
+      "landsdel": "Götaland",
+      "temperatur_c": 17.6,
+      "station_och_datum": "Göteborg 2018"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "Maj",
+      "landsdel": "Svealand",
+      "temperatur_c": 16.3,
+      "station_och_datum": "Örebro flygplats 2018"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "Maj",
+      "landsdel": "Norrland",
+      "temperatur_c": 14.3,
+      "station_och_datum": "Edsbyn och Gävle 2018"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "Juni",
+      "landsdel": "Götaland",
+      "temperatur_c": 19.3,
+      "station_och_datum": "Strömstad 1889"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "Juni",
+      "landsdel": "Svealand",
+      "temperatur_c": 19.3,
+      "station_och_datum": "Stockholm och Stockholm A 2021"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "Juni",
+      "landsdel": "Norrland",
+      "temperatur_c": 17.9,
+      "station_och_datum": "Harads och Naisheden 1953"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "Juli",
+      "landsdel": "Götaland",
+      "temperatur_c": 22,
+      "station_och_datum": "Skövde 2018"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "Juli",
+      "landsdel": "Svealand",
+      "temperatur_c": 22.5,
+      "station_och_datum": "Stockholm A 2018"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "Juli",
+      "landsdel": "Norrland",
+      "temperatur_c": 20.4,
+      "station_och_datum": "Storön 2018"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "Augusti",
+      "landsdel": "Götaland",
+      "temperatur_c": 21.5,
+      "station_och_datum": "Falsterbo 1997"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "Augusti",
+      "landsdel": "Svealand",
+      "temperatur_c": 21.3,
+      "station_och_datum": "Stockholm 2002 och Stockholm 1997"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "Augusti",
+      "landsdel": "Norrland",
+      "temperatur_c": 20,
+      "station_och_datum": "Eggegrund 2002"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "September",
+      "landsdel": "Götaland",
+      "temperatur_c": 17.5,
+      "station_och_datum": "Falsterbo och Falsterbo A 2023"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "September",
+      "landsdel": "Svealand",
+      "temperatur_c": 16.3,
+      "station_och_datum": "Landsort 1999"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "September",
+      "landsdel": "Norrland",
+      "temperatur_c": 15.1,
+      "station_och_datum": "Eggegrund 2006"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "Oktober",
+      "landsdel": "Götaland",
+      "temperatur_c": 13.1,
+      "station_och_datum": "Falsterbo 2006"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "Oktober",
+      "landsdel": "Svealand",
+      "temperatur_c": 11.7,
+      "station_och_datum": "Landsort 1961"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "Oktober",
+      "landsdel": "Norrland",
+      "temperatur_c": 9.9,
+      "station_och_datum": "Gävle 1961"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "November",
+      "landsdel": "Götaland",
+      "temperatur_c": 9.1,
+      "station_och_datum": "Utklippan 2020"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "November",
+      "landsdel": "Svealand",
+      "temperatur_c": 8,
+      "station_och_datum": "Landsort och Landsort A 2000"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "November",
+      "landsdel": "Norrland",
+      "temperatur_c": 6.1,
+      "station_och_datum": "Eggegrund 2020"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "December",
+      "landsdel": "Götaland",
+      "temperatur_c": 7.8,
+      "station_och_datum": "Väderöarna 2006"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "December",
+      "landsdel": "Svealand",
+      "temperatur_c": 5.2,
+      "station_och_datum": "Landsort A 2006"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "December",
+      "landsdel": "Norrland",
+      "temperatur_c": 4.5,
+      "station_och_datum": "Eggegrund 2006"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "Året",
+      "landsdel": "Götaland",
+      "temperatur_c": 10.9,
+      "station_och_datum": "Falsterbo och Falsterbo A 2020"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "Året",
+      "landsdel": "Svealand",
+      "temperatur_c": 9.8,
+      "station_och_datum": "Oxelösund 2020"
+    },
+    {
+      "rekordtyp": "Högsta månads-/årsmedeltemperatur",
+      "manad": "Året",
+      "landsdel": "Norrland",
+      "temperatur_c": 8,
+      "station_och_datum": "Gävle 2020"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "Januari",
+      "landsdel": "Götaland",
+      "temperatur_c": -13.9,
+      "station_och_datum": "Äng 1941"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "Januari",
+      "landsdel": "Svealand",
+      "temperatur_c": -21.9,
+      "station_och_datum": "Särna 1987"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "Januari",
+      "landsdel": "Norrland",
+      "temperatur_c": -25.3,
+      "station_och_datum": "Vittangi 1893"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "Februari",
+      "landsdel": "Götaland",
+      "temperatur_c": -14.6,
+      "station_och_datum": "Äng 1947"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "Februari",
+      "landsdel": "Svealand",
+      "temperatur_c": -20.2,
+      "station_och_datum": "Särna 1947"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "Februari",
+      "landsdel": "Norrland",
+      "temperatur_c": -27.2,
+      "station_och_datum": "Vittangi 1985"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "Mars",
+      "landsdel": "Götaland",
+      "temperatur_c": -9,
+      "station_och_datum": "Ankarsrum 1888"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "Mars",
+      "landsdel": "Svealand",
+      "temperatur_c": -11.9,
+      "station_och_datum": "Stjärnsund 1888"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "Mars",
+      "landsdel": "Norrland",
+      "temperatur_c": -18,
+      "station_och_datum": "Karesuando 1966"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "April",
+      "landsdel": "Götaland",
+      "temperatur_c": -0.9,
+      "station_och_datum": "Vadstena 1881"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "April",
+      "landsdel": "Svealand",
+      "temperatur_c": -4,
+      "station_och_datum": "Grövelsjön 1966"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "April",
+      "landsdel": "Norrland",
+      "temperatur_c": -8.8,
+      "station_och_datum": "Naimakka 1956"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "Maj",
+      "landsdel": "Götaland",
+      "temperatur_c": 3.7,
+      "station_och_datum": "Visby 1867"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "Maj",
+      "landsdel": "Svealand",
+      "temperatur_c": 0.9,
+      "station_och_datum": "Grövelsjön 1955"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "Maj",
+      "landsdel": "Norrland",
+      "temperatur_c": -2.8,
+      "station_och_datum": "Gamla Vassijaure 1909"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "Juni",
+      "landsdel": "Götaland",
+      "temperatur_c": 8.9,
+      "station_och_datum": "Hoburg 1928 och Lommaryd 1923"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "Juni",
+      "landsdel": "Svealand",
+      "temperatur_c": 4.8,
+      "station_och_datum": "Storsätern 1923"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "Juni",
+      "landsdel": "Norrland",
+      "temperatur_c": 2.5,
+      "station_och_datum": "Riksgränsen 1923"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "Juli",
+      "landsdel": "Götaland",
+      "temperatur_c": 11.5,
+      "station_och_datum": "Lommaryd 1902"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "Juli",
+      "landsdel": "Svealand",
+      "temperatur_c": 9,
+      "station_och_datum": "Grövelsjön 1964, Grövelsjön 1962 och Storsätern 1928"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "Juli",
+      "landsdel": "Norrland",
+      "temperatur_c": 7.1,
+      "station_och_datum": "Västra Malmagen 1928"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "Augusti",
+      "landsdel": "Götaland",
+      "temperatur_c": 10.5,
+      "station_och_datum": "Lommaryd 1902"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "Augusti",
+      "landsdel": "Svealand",
+      "temperatur_c": 7.4,
+      "station_och_datum": "Grövelsjön 1956"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "Augusti",
+      "landsdel": "Norrland",
+      "temperatur_c": 5.6,
+      "station_och_datum": "Gamla Vassijaure 1899"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "September",
+      "landsdel": "Götaland",
+      "temperatur_c": 6.2,
+      "station_och_datum": "Eckersholm 1912"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "September",
+      "landsdel": "Svealand",
+      "temperatur_c": 3.2,
+      "station_och_datum": "Grövelsjön 1952"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "September",
+      "landsdel": "Norrland",
+      "temperatur_c": 0.6,
+      "station_och_datum": "Karesuando 1893"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "Oktober",
+      "landsdel": "Götaland",
+      "temperatur_c": -0.4,
+      "station_och_datum": "Godegård 1880"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "Oktober",
+      "landsdel": "Svealand",
+      "temperatur_c": -5.1,
+      "station_och_datum": "Älvdalen 1880"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "Oktober",
+      "landsdel": "Norrland",
+      "temperatur_c": -9.8,
+      "station_och_datum": "Naimakka 1992"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "November",
+      "landsdel": "Götaland",
+      "temperatur_c": -3.8,
+      "station_och_datum": "Grensholmen 1919"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "November",
+      "landsdel": "Svealand",
+      "temperatur_c": -10.9,
+      "station_och_datum": "Storbo 2010"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "November",
+      "landsdel": "Norrland",
+      "temperatur_c": -18.4,
+      "station_och_datum": "Vuonatjviken 1927"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "December",
+      "landsdel": "Götaland",
+      "temperatur_c": -10,
+      "station_och_datum": "Bastorp 1981"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "December",
+      "landsdel": "Svealand",
+      "temperatur_c": -19.1,
+      "station_och_datum": "Särna 1915"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "December",
+      "landsdel": "Norrland",
+      "temperatur_c": -23,
+      "station_och_datum": "Vittangi 1985"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "Året",
+      "landsdel": "Götaland",
+      "temperatur_c": 3.1,
+      "station_och_datum": "Flahult 1942"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "Året",
+      "landsdel": "Svealand",
+      "temperatur_c": -1.8,
+      "station_och_datum": "Flötningen 1985"
+    },
+    {
+      "rekordtyp": "Lägsta månads-/årsmedeltemperatur",
+      "manad": "Året",
+      "landsdel": "Norrland",
+      "temperatur_c": -4.9,
+      "station_och_datum": "Nikkaluokta 1966 och Karesuando 1893"
+    }
+  ],
+  "meta": {
+    "title": "Temperaturrekord i Sverige per månad och landsdel - Free Download",
+    "description": "SMHI:s svenska temperaturrekord för varje månad i Götaland, Svealand och Norrland: högsta och lägsta uppmätta temperatur samt högsta och lägsta månads- och årsmedeltemperatur, med station och datum/år. Contains 150 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Temperaturrekord i Sverige per månad och landsdel | ListBase",
+    "seo_description": "Download Temperaturrekord i Sverige per månad och landsdel — 150 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 150 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.smhi.se/kunskapsbanken/meteorologi/svenska-temperaturrekord"
+    ]
+  }
+}

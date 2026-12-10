@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-10T02:23:15.669Z",
-  "total_datasets": 615,
-  "total_records": 2287175,
+  "generated": "2026-12-10T02:23:25.024Z",
+  "total_datasets": 616,
+  "total_records": 2287325,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "society",
@@ -13719,6 +13719,32 @@
         "xlsx": {
           "name": "sv-svenska-uppfinnare_SV.xlsx",
           "size": 13492
+        }
+      }
+    },
+    {
+      "id": "sv-temperaturrekord-per-manad-och-landsdel",
+      "name": "Temperaturrekord i Sverige per månad och landsdel",
+      "category": "science",
+      "record_count": 150,
+      "columns": [
+        "rekordtyp",
+        "manad",
+        "landsdel",
+        "temperatur_c",
+        "station_och_datum"
+      ],
+      "source": "https://www.smhi.se/kunskapsbanken/meteorologi/svenska-temperaturrekord",
+      "updated": "2026-12",
+      "size": 33004,
+      "files": {
+        "csv": {
+          "name": "sv-temperaturrekord-per-manad-och-landsdel_SV.csv",
+          "size": 13653
+        },
+        "xlsx": {
+          "name": "sv-temperaturrekord-per-manad-och-landsdel_SV.xlsx",
+          "size": 12027
         }
       }
     },
