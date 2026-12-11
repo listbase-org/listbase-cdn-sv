@@ -1,0 +1,534 @@
+{
+  "id": "sv-kyrkoarets-sondagar-och-helgdagar",
+  "name": "Kyrkoårets söndagar och helgdagar i Svenska kyrkan",
+  "title": "Kyrkoårets söndagar och helgdagar i Svenska kyrkan",
+  "description": "Svenska kyrkans kyrkoår med alla sön- och helgdagar från första advent till domssöndagen – namn, liturgisk rubrik (tema), liturgisk färg, veckodag och när dagen infaller.",
+  "category": "time",
+  "source": "https://sv.wikipedia.org/wiki/Kyrkoåret",
+  "source_url": "https://sv.wikipedia.org/wiki/Kyrkoåret",
+  "updated": "2026-12",
+  "record_count": 69,
+  "columns": [
+    {
+      "key": "namn",
+      "label": "Namn",
+      "type": "string"
+    },
+    {
+      "key": "liturgisk_rubrik",
+      "label": "Liturgisk Rubrik",
+      "type": "string"
+    },
+    {
+      "key": "liturgisk_farg",
+      "label": "Liturgisk Farg",
+      "type": "string"
+    },
+    {
+      "key": "veckodag",
+      "label": "Veckodag",
+      "type": "string"
+    },
+    {
+      "key": "datum",
+      "label": "Datum",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "namn": "Första söndagen i advent",
+      "liturgisk_rubrik": "Ett nådens år",
+      "liturgisk_farg": "Vit (Blå / Violett e. 18)",
+      "veckodag": "Söndag",
+      "datum": "27 november–3 december (fjärde söndagen före juldagen)"
+    },
+    {
+      "namn": "Andra söndagen i advent",
+      "liturgisk_rubrik": "Guds rike är nära",
+      "liturgisk_farg": "Blå / Violett",
+      "veckodag": "Söndag",
+      "datum": "4–10 december (tredje söndagen före juldagen)"
+    },
+    {
+      "namn": "Tredje söndagen i advent",
+      "liturgisk_rubrik": "Bana väg för Herren",
+      "liturgisk_farg": "Blå / Violett",
+      "veckodag": "Söndag",
+      "datum": "11–17 december (andra söndagen före juldagen)"
+    },
+    {
+      "namn": "Fjärde söndagen i advent",
+      "liturgisk_rubrik": "Herrens moder",
+      "liturgisk_farg": "Blå / Violett",
+      "veckodag": "Söndag",
+      "datum": "18–24 december (söndagen före juldagen)"
+    },
+    {
+      "namn": "Julnatten eller julafton",
+      "liturgisk_rubrik": "Den heliga natten",
+      "liturgisk_farg": "Vit",
+      "veckodag": "Måndag–söndag",
+      "datum": "24 december"
+    },
+    {
+      "namn": "Juldagen",
+      "liturgisk_rubrik": "Jesu födelse",
+      "liturgisk_farg": "Vit",
+      "veckodag": "Måndag–söndag",
+      "datum": "25 december"
+    },
+    {
+      "namn": "Annandag jul eller Den helige Stefans dag",
+      "liturgisk_rubrik": "Martyrerna",
+      "liturgisk_farg": "Röd",
+      "veckodag": "Måndag–söndag",
+      "datum": "26 december"
+    },
+    {
+      "namn": "Söndagen efter jul",
+      "liturgisk_rubrik": "Guds barn",
+      "liturgisk_farg": "Vit",
+      "veckodag": "Söndag",
+      "datum": "27–31 december"
+    },
+    {
+      "namn": "Nyårsdagen",
+      "liturgisk_rubrik": "I Jesu namn",
+      "liturgisk_farg": "Vit",
+      "veckodag": "Måndag–söndag",
+      "datum": "1 januari"
+    },
+    {
+      "namn": "Söndagen efter nyår",
+      "liturgisk_rubrik": "Guds hus",
+      "liturgisk_farg": "Vit",
+      "veckodag": "Söndag",
+      "datum": "2–5 januari"
+    },
+    {
+      "namn": "Trettondedag jul",
+      "liturgisk_rubrik": "Guds härlighet i Kristus",
+      "liturgisk_farg": "Vit",
+      "veckodag": "Måndag–söndag",
+      "datum": "6 januari"
+    },
+    {
+      "namn": "Första söndagen efter trettondedagen",
+      "liturgisk_rubrik": "Jesu dop",
+      "liturgisk_farg": "Vit (ev. Grön)",
+      "veckodag": "Söndag",
+      "datum": "7–13 januari"
+    },
+    {
+      "namn": "Andra söndagen efter trettondedagen",
+      "liturgisk_rubrik": "Livets källa",
+      "liturgisk_farg": "Grön",
+      "veckodag": "Söndag",
+      "datum": "14–20 januari"
+    },
+    {
+      "namn": "Tredje söndagen efter trettondedagen",
+      "liturgisk_rubrik": "Jesus skapar tro",
+      "liturgisk_farg": "Grön",
+      "veckodag": "Söndag",
+      "datum": "21–27 januari"
+    },
+    {
+      "namn": "Fjärde söndagen efter trettondedagen",
+      "liturgisk_rubrik": "Jesus är vårt hopp",
+      "liturgisk_farg": "Grön",
+      "veckodag": "Söndag",
+      "datum": "28 januari–3 februari"
+    },
+    {
+      "namn": "Femte söndagen efter trettondedagen",
+      "liturgisk_rubrik": "Sådd och skörd",
+      "liturgisk_farg": "Grön",
+      "veckodag": "Söndag",
+      "datum": "4–10 februari"
+    },
+    {
+      "namn": "Sjätte söndagen efter trettondedagen",
+      "liturgisk_rubrik": "Gud verkar nu",
+      "liturgisk_farg": "Grön",
+      "veckodag": "Söndag",
+      "datum": "11–17 februari"
+    },
+    {
+      "namn": "Septuagesima",
+      "liturgisk_rubrik": "Nåd och tjänst",
+      "liturgisk_farg": "Blå / Violett",
+      "veckodag": "Söndag",
+      "datum": "18 januari–22 februari (9 veckor/63 dagar före påskdagen)"
+    },
+    {
+      "namn": "Sexagesima eller Reformationsdagen",
+      "liturgisk_rubrik": "Det levande ordet",
+      "liturgisk_farg": "Blå / Violett",
+      "veckodag": "Söndag",
+      "datum": "25 januari–29 februari (8 veckor/56 dagar före påskdagen)"
+    },
+    {
+      "namn": "Fastlagssöndagen (Esto mihi)",
+      "liturgisk_rubrik": "Kärlekens väg",
+      "liturgisk_farg": "Blå / Violett",
+      "veckodag": "Söndag",
+      "datum": "1 februari–7 mars (7 veckor/49 dagar före påskdagen)"
+    },
+    {
+      "namn": "Askonsdagen",
+      "liturgisk_rubrik": "Bön och fasta",
+      "liturgisk_farg": "Blå / Violett",
+      "veckodag": "Onsdag",
+      "datum": "4 februari–10 mars (3 dagar efter Fastlagssöndagen)"
+    },
+    {
+      "namn": "Första söndagen i fastan (Invocavit)",
+      "liturgisk_rubrik": "Prövningens stund",
+      "liturgisk_farg": "Blå / Violett",
+      "veckodag": "Söndag",
+      "datum": "8 februari–14 mars (6 veckor/42 dagar före påskdagen)"
+    },
+    {
+      "namn": "Andra söndagen i fastan (Reminiscere)",
+      "liturgisk_rubrik": "Den kämpande tron",
+      "liturgisk_farg": "Blå / Violett",
+      "veckodag": "Söndag",
+      "datum": "15 februari–21 mars (5 veckor/35 dagar före påskdagen)"
+    },
+    {
+      "namn": "Tredje söndagen i fastan (Oculi)",
+      "liturgisk_rubrik": "Kampen mot ondskan",
+      "liturgisk_farg": "Blå / Violett",
+      "veckodag": "Söndag",
+      "datum": "22 februari–28 mars (4 veckor/28 dagar före påskdagen)"
+    },
+    {
+      "namn": "Midfastosöndagen (Laetare)",
+      "liturgisk_rubrik": "Livets bröd",
+      "liturgisk_farg": "Blå / Violett",
+      "veckodag": "Söndag",
+      "datum": "1 mars–4 april (3 veckor/21 dagar före påskdagen)"
+    },
+    {
+      "namn": "Femte söndagen i fastan (Judica)",
+      "liturgisk_rubrik": "Försonaren",
+      "liturgisk_farg": "Blå / Violett",
+      "veckodag": "Söndag",
+      "datum": "8 mars–11 april (2 veckor/14 dagar före påskdagen)"
+    },
+    {
+      "namn": "Palmsöndagen",
+      "liturgisk_rubrik": "Vägen till korset",
+      "liturgisk_farg": "Blå / Violett",
+      "veckodag": "Söndag",
+      "datum": "15 mars–18 april (1 vecka/7 dagar före påskdagen)"
+    },
+    {
+      "namn": "Skärtorsdagen",
+      "liturgisk_rubrik": "Det nya förbundet",
+      "liturgisk_farg": "Vit",
+      "veckodag": "Torsdag",
+      "datum": "19 mars–22 april (3 dagar före påskdagen)"
+    },
+    {
+      "namn": "Långfredagen",
+      "liturgisk_rubrik": "Korset",
+      "liturgisk_farg": "Svart",
+      "veckodag": "Fredag",
+      "datum": "20 mars–23 april (2 dagar före påskdagen)"
+    },
+    {
+      "namn": "Påsknatten eller Påskafton",
+      "liturgisk_rubrik": "Genom död till liv",
+      "liturgisk_farg": "Vit",
+      "veckodag": "Lördag",
+      "datum": "21 mars–24 april (dagen före påskdagen)"
+    },
+    {
+      "namn": "Påskdagen",
+      "liturgisk_rubrik": "Kristus är uppstånden",
+      "liturgisk_farg": "Vit",
+      "veckodag": "Söndag",
+      "datum": "22 mars–25 april (första söndagen efter första ecklesiastiska fullmånen på eller efter ecklesiastiska vårdagjämningen [21 mars])"
+    },
+    {
+      "namn": "Annandag påsk",
+      "liturgisk_rubrik": "Möte med den uppståndne",
+      "liturgisk_farg": "Vit",
+      "veckodag": "Måndag",
+      "datum": "23 mars–26 april (dagen efter påskdagen)"
+    },
+    {
+      "namn": "Andra söndagen i påsktiden (Quasimodogeniti)",
+      "liturgisk_rubrik": "Påskens vittnen",
+      "liturgisk_farg": "Vit",
+      "veckodag": "Söndag",
+      "datum": "29 mars–2 maj (1 vecka/7 dagar efter påskdagen)"
+    },
+    {
+      "namn": "Tredje söndagen i påsktiden (Misericordias Domini)",
+      "liturgisk_rubrik": "Den gode Herden",
+      "liturgisk_farg": "Vit",
+      "veckodag": "Söndag",
+      "datum": "5 april–9 maj (2 veckor/14 dagar efter påskdagen)"
+    },
+    {
+      "namn": "Fjärde söndagen i påsktiden (Jubilate)",
+      "liturgisk_rubrik": "Vägen till livet",
+      "liturgisk_farg": "Vit",
+      "veckodag": "Söndag",
+      "datum": "12 april–16 maj (3 veckor/21 dagar efter påskdagen)"
+    },
+    {
+      "namn": "Femte söndagen i påsktiden (Cantate)",
+      "liturgisk_rubrik": "Att växa i tro",
+      "liturgisk_farg": "Vit",
+      "veckodag": "Söndag",
+      "datum": "19 april–23 maj (4 veckor/28 dagar efter påskdagen)"
+    },
+    {
+      "namn": "Bönsöndagen (Rogate)",
+      "liturgisk_rubrik": "Bönen",
+      "liturgisk_farg": "Vit (Blå / Violett efter 18)",
+      "veckodag": "Söndag",
+      "datum": "26 april–30 maj (5 veckor/35 dagar efter påskdagen)"
+    },
+    {
+      "namn": "Kristi himmelsfärdsdag",
+      "liturgisk_rubrik": "Herre över allting",
+      "liturgisk_farg": "Vit",
+      "veckodag": "Torsdag",
+      "datum": "30 april–3 juni (39 dagar efter påskdagen)"
+    },
+    {
+      "namn": "Söndagen före pingst (Exaudi)",
+      "liturgisk_rubrik": "Hjälparen kommer",
+      "liturgisk_farg": "Vit",
+      "veckodag": "Söndag",
+      "datum": "3 maj–6 juni (6 veckor/42 dagar efter påskdagen)"
+    },
+    {
+      "namn": "Pingstdagen",
+      "liturgisk_rubrik": "Den heliga Anden",
+      "liturgisk_farg": "Röd",
+      "veckodag": "Söndag",
+      "datum": "10 maj–13 juni (7 veckor/49 dagar efter påskdagen)"
+    },
+    {
+      "namn": "Annandag pingst",
+      "liturgisk_rubrik": "Andens vind över världen",
+      "liturgisk_farg": "Röd",
+      "veckodag": "Måndag",
+      "datum": "11 maj–14 juni (dagen efter pingstdagen)"
+    },
+    {
+      "namn": "Heliga Trefaldighets dag (Trinitatis) eller Missionsdagen",
+      "liturgisk_rubrik": "Gud - Fader, Son och Ande",
+      "liturgisk_farg": "Vit",
+      "veckodag": "Söndag",
+      "datum": "18 maj–21 juni (1 vecka/7 dagar efter pingstdagen)"
+    },
+    {
+      "namn": "Första söndagen efter trefaldighet",
+      "liturgisk_rubrik": "Vårt dop",
+      "liturgisk_farg": "Grön",
+      "veckodag": "Söndag",
+      "datum": "25 maj–28 juni (1 vecka/7 dagar efter trefaldighetsdagen)"
+    },
+    {
+      "namn": "Andra söndagen efter trefaldighet",
+      "liturgisk_rubrik": "Kallelsen till Guds rike",
+      "liturgisk_farg": "Grön",
+      "veckodag": "Söndag",
+      "datum": "1 juni–5 juli (2 veckor/14 dagar efter trefaldighetsdagen)"
+    },
+    {
+      "namn": "Tredje söndagen efter trefaldighet",
+      "liturgisk_rubrik": "Förlorad och återfunnen",
+      "liturgisk_farg": "Grön",
+      "veckodag": "Söndag",
+      "datum": "8 juni–12 juli (3 veckor/21 dagar efter trefaldighetsdagen)"
+    },
+    {
+      "namn": "Fjärde söndagen efter trefaldighet",
+      "liturgisk_rubrik": "Att inte döma",
+      "liturgisk_farg": "Grön",
+      "veckodag": "Söndag",
+      "datum": "15 juni–19 juli (4 veckor/28 dagar efter trefaldighetsdagen)"
+    },
+    {
+      "namn": "Apostladagen",
+      "liturgisk_rubrik": "Sänd mig",
+      "liturgisk_farg": "Röd",
+      "veckodag": "Söndag",
+      "datum": "22 juni–26 juli (5 veckor/35 dagar efter trefaldighetsdagen)"
+    },
+    {
+      "namn": "Sjätte söndagen efter trefaldighet",
+      "liturgisk_rubrik": "Efterföljelse",
+      "liturgisk_farg": "Grön",
+      "veckodag": "Söndag",
+      "datum": "29 juni–2 augusti (6 veckor/42 dagar efter trefaldighetsdagen)"
+    },
+    {
+      "namn": "Kristi förklarings dag",
+      "liturgisk_rubrik": "Jesus förhärligad",
+      "liturgisk_farg": "Vit",
+      "veckodag": "Söndag",
+      "datum": "6 juli–9 augusti (7 veckor/49 dagar efter trefaldighetsdagen)"
+    },
+    {
+      "namn": "Åttonde söndagen efter trefaldighet",
+      "liturgisk_rubrik": "Andlig klarsyn",
+      "liturgisk_farg": "Grön",
+      "veckodag": "Söndag",
+      "datum": "13 juli–16 augusti (8 veckor/56 dagar efter trefaldighetsdagen)"
+    },
+    {
+      "namn": "Nionde söndagen efter trefaldighet",
+      "liturgisk_rubrik": "Goda förvaltare",
+      "liturgisk_farg": "Grön",
+      "veckodag": "Söndag",
+      "datum": "20 juli–23 augusti (9 veckor/63 dagar efter trefaldighetsdagen)"
+    },
+    {
+      "namn": "Tionde söndagen efter trefaldighet",
+      "liturgisk_rubrik": "Nådens gåvor",
+      "liturgisk_farg": "Grön",
+      "veckodag": "Söndag",
+      "datum": "27 juli–30 augusti (10 veckor/70 dagar efter trefaldighetsdagen)"
+    },
+    {
+      "namn": "Elfte söndagen efter trefaldighet",
+      "liturgisk_rubrik": "Tro och liv",
+      "liturgisk_farg": "Grön",
+      "veckodag": "Söndag",
+      "datum": "3 augusti–6 september (11 veckor/77 dagar efter trefaldighetsdagen)"
+    },
+    {
+      "namn": "Tolfte söndagen efter trefaldighet",
+      "liturgisk_rubrik": "Friheten i Kristus",
+      "liturgisk_farg": "Grön",
+      "veckodag": "Söndag",
+      "datum": "10 augusti–13 september (12 veckor/84 dagar efter trefaldighetsdagen)"
+    },
+    {
+      "namn": "Trettonde söndagen efter trefaldighet",
+      "liturgisk_rubrik": "Medmänniskan",
+      "liturgisk_farg": "Grön",
+      "veckodag": "Söndag",
+      "datum": "17 augusti–20 september (13 veckor/91 dagar efter trefaldighetsdagen)"
+    },
+    {
+      "namn": "Fjortonde söndagen efter trefaldighet",
+      "liturgisk_rubrik": "Enheten i Kristus",
+      "liturgisk_farg": "Grön",
+      "veckodag": "Söndag",
+      "datum": "24 augusti–27 september (14 veckor/98 dagar efter trefaldighetsdagen)"
+    },
+    {
+      "namn": "Femtonde söndagen efter trefaldighet",
+      "liturgisk_rubrik": "Ett är nödvändigt",
+      "liturgisk_farg": "Grön",
+      "veckodag": "Söndag",
+      "datum": "31 augusti–4 oktober (15 veckor/105 dagar efter trefaldighetsdagen)"
+    },
+    {
+      "namn": "Sextonde söndagen efter trefaldighet",
+      "liturgisk_rubrik": "Döden och livet",
+      "liturgisk_farg": "Grön",
+      "veckodag": "Söndag",
+      "datum": "7 september–11 oktober (16 veckor/112 dagar efter trefaldighetsdagen)"
+    },
+    {
+      "namn": "Sjuttonde söndagen efter trefaldighet",
+      "liturgisk_rubrik": "Rik inför Gud",
+      "liturgisk_farg": "Grön",
+      "veckodag": "Söndag",
+      "datum": "14 september–18 oktober (17 veckor/119 dagar efter trefaldighetsdagen)"
+    },
+    {
+      "namn": "Artonde söndagen efter trefaldighet",
+      "liturgisk_rubrik": "Att lyssna i tro",
+      "liturgisk_farg": "Grön",
+      "veckodag": "Söndag",
+      "datum": "21 september–25 oktober (18 veckor/126 dagar efter trefaldighetsdagen)"
+    },
+    {
+      "namn": "Nittonde söndagen efter trefaldighet",
+      "liturgisk_rubrik": "Trons kraft",
+      "liturgisk_farg": "Grön",
+      "veckodag": "Söndag",
+      "datum": "28 september–1 november (19 veckor/133 dagar efter trefaldighetsdagen)"
+    },
+    {
+      "namn": "Tjugonde söndagen efter trefaldighet",
+      "liturgisk_rubrik": "Att leva tillsammans",
+      "liturgisk_farg": "Grön",
+      "veckodag": "Söndag",
+      "datum": "5 oktober–8 november (20 veckor/140 dagar efter trefaldighetsdagen)"
+    },
+    {
+      "namn": "Tjugoförsta söndagen efter trefaldighet",
+      "liturgisk_rubrik": "Samhällsansvar",
+      "liturgisk_farg": "Grön",
+      "veckodag": "Söndag",
+      "datum": "12 oktober–12 november (21 veckor/147 dagar efter trefaldighetsdagen)"
+    },
+    {
+      "namn": "Tjugoandra söndagen efter trefaldighet",
+      "liturgisk_rubrik": "Frälsningen",
+      "liturgisk_farg": "Grön",
+      "veckodag": "Söndag",
+      "datum": "19 oktober–12 november (22 veckor/154 dagar efter trefaldighetsdagen)"
+    },
+    {
+      "namn": "Tjugotredje söndagen efter trefaldighet",
+      "liturgisk_rubrik": "Förlåtelse utan gräns",
+      "liturgisk_farg": "Grön",
+      "veckodag": "Söndag",
+      "datum": "26 oktober–12 november (23 veckor/161 dagar efter trefaldighetsdagen)"
+    },
+    {
+      "namn": "Tjugofjärde söndagen efter trefaldighet",
+      "liturgisk_rubrik": "Den yttersta tiden",
+      "liturgisk_farg": "Grön",
+      "veckodag": "Söndag",
+      "datum": "2–12 november (24 veckor/168 dagar efter trefaldighetsdagen)"
+    },
+    {
+      "namn": "Tjugofemte söndagen efter trefaldighet",
+      "liturgisk_rubrik": "Den yttersta tiden",
+      "liturgisk_farg": "Grön",
+      "veckodag": "Söndag",
+      "datum": "9–12 november (25 veckor/175 dagar efter trefaldighetsdagen)"
+    },
+    {
+      "namn": "Söndagen före domssöndagen",
+      "liturgisk_rubrik": "Vaksamhet och väntan",
+      "liturgisk_farg": "Grön (eller Blå / Violett)",
+      "veckodag": "Söndag",
+      "datum": "13–19 november (söndagen före Domssöndagen)"
+    },
+    {
+      "namn": "Domssöndagen",
+      "liturgisk_rubrik": "Kristi återkomst",
+      "liturgisk_farg": "Grön (eller Blå / Violett)",
+      "veckodag": "Söndag",
+      "datum": "20–26 november (söndagen före första söndagen i advent)"
+    }
+  ],
+  "meta": {
+    "title": "Kyrkoårets söndagar och helgdagar i Svenska kyrkan - Free Download",
+    "description": "Svenska kyrkans kyrkoår med alla sön- och helgdagar från första advent till domssöndagen – namn, liturgisk rubrik (tema), liturgisk färg, veckodag och när dagen infaller. Contains 69 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Kyrkoårets söndagar och helgdagar i Svenska kyrkan | ListBase",
+    "seo_description": "Download Kyrkoårets söndagar och helgdagar i Svenska kyrkan — 69 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 69 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sv.wikipedia.org/wiki/Kyrkoåret"
+    ]
+  }
+}

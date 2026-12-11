@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-10T02:23:34.069Z",
-  "total_datasets": 617,
-  "total_records": 2287360,
+  "generated": "2026-12-11T02:23:51.343Z",
+  "total_datasets": 618,
+  "total_records": 2287429,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tourism",
@@ -14909,6 +14909,32 @@
         "xlsx": {
           "name": "sv-kalendermanader_SV.xlsx",
           "size": 9242
+        }
+      }
+    },
+    {
+      "id": "sv-kyrkoarets-sondagar-och-helgdagar",
+      "name": "Kyrkoårets söndagar och helgdagar i Svenska kyrkan",
+      "category": "time",
+      "record_count": 69,
+      "columns": [
+        "namn",
+        "liturgisk_rubrik",
+        "liturgisk_farg",
+        "veckodag",
+        "datum"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Kyrkoåret",
+      "updated": "2026-12",
+      "size": 18528,
+      "files": {
+        "csv": {
+          "name": "sv-kyrkoarets-sondagar-och-helgdagar_SV.csv",
+          "size": 8877
+        },
+        "xlsx": {
+          "name": "sv-kyrkoarets-sondagar-och-helgdagar_SV.xlsx",
+          "size": 10642
         }
       }
     },
