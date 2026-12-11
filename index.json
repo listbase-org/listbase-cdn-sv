@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-11T02:23:51.343Z",
-  "total_datasets": 618,
-  "total_records": 2287429,
+  "generated": "2026-12-11T02:23:59.879Z",
+  "total_datasets": 619,
+  "total_records": 2287457,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "entertainment",
@@ -1194,6 +1194,34 @@
         "xlsx": {
           "name": "sv-forskolor_SV.xlsx",
           "size": 140035
+        }
+      }
+    },
+    {
+      "id": "sv-gymnasieelever-per-program-2025-26",
+      "name": "Elever på gymnasieskolan per program läsåret 2025/26",
+      "category": "education",
+      "record_count": 28,
+      "columns": [
+        "program",
+        "programtyp",
+        "elever_totalt",
+        "kvinnor_svensk_bakgrund",
+        "man_svensk_bakgrund",
+        "kvinnor_utlandsk_bakgrund",
+        "man_utlandsk_bakgrund"
+      ],
+      "source": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__UF__UF0507__UF0507C/TAB5275/",
+      "updated": "2026-12",
+      "size": 10045,
+      "files": {
+        "csv": {
+          "name": "sv-gymnasieelever-per-program-2025-26_SV.csv",
+          "size": 2322
+        },
+        "xlsx": {
+          "name": "sv-gymnasieelever-per-program-2025-26_SV.xlsx",
+          "size": 8308
         }
       }
     },

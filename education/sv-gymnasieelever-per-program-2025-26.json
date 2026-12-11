@@ -1,0 +1,313 @@
+{
+  "id": "sv-gymnasieelever-per-program-2025-26",
+  "name": "Elever på gymnasieskolan per program läsåret 2025/26",
+  "title": "Elever på gymnasieskolan per program läsåret 2025/26",
+  "description": "Antal elever i den svenska gymnasieskolan läsåret 2025/26 per nationellt program, yrkes-, högskoleförberedande och introduktionsprogram, uppdelat på kön och svensk/utländsk bakgrund (SCB/Skolverket).",
+  "category": "education",
+  "source": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__UF__UF0507__UF0507C/TAB5275/",
+  "source_url": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__UF__UF0507__UF0507C/TAB5275/",
+  "updated": "2026-12",
+  "record_count": 28,
+  "columns": [
+    {
+      "key": "program",
+      "label": "Program",
+      "type": "string"
+    },
+    {
+      "key": "programtyp",
+      "label": "Programtyp",
+      "type": "string"
+    },
+    {
+      "key": "elever_totalt",
+      "label": "Elever Totalt",
+      "type": "number"
+    },
+    {
+      "key": "kvinnor_svensk_bakgrund",
+      "label": "Kvinnor Svensk Bakgrund",
+      "type": "number"
+    },
+    {
+      "key": "man_svensk_bakgrund",
+      "label": "Man Svensk Bakgrund",
+      "type": "number"
+    },
+    {
+      "key": "kvinnor_utlandsk_bakgrund",
+      "label": "Kvinnor Utlandsk Bakgrund",
+      "type": "number"
+    },
+    {
+      "key": "man_utlandsk_bakgrund",
+      "label": "Man Utlandsk Bakgrund",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "program": "Yrkesprogram (totalt)",
+      "programtyp": "Yrkesprogram",
+      "elever_totalt": 114692,
+      "kvinnor_svensk_bakgrund": 39638,
+      "man_svensk_bakgrund": 52911,
+      "kvinnor_utlandsk_bakgrund": 8663,
+      "man_utlandsk_bakgrund": 13480
+    },
+    {
+      "program": "barn och fritid",
+      "programtyp": "Yrkesprogram",
+      "elever_totalt": 11749,
+      "kvinnor_svensk_bakgrund": 6530,
+      "man_svensk_bakgrund": 2718,
+      "kvinnor_utlandsk_bakgrund": 1494,
+      "man_utlandsk_bakgrund": 1007
+    },
+    {
+      "program": "bygg och anläggning",
+      "programtyp": "Yrkesprogram",
+      "elever_totalt": 13183,
+      "kvinnor_svensk_bakgrund": 1403,
+      "man_svensk_bakgrund": 10129,
+      "kvinnor_utlandsk_bakgrund": 90,
+      "man_utlandsk_bakgrund": 1561
+    },
+    {
+      "program": "el och energi",
+      "programtyp": "Yrkesprogram",
+      "elever_totalt": 17063,
+      "kvinnor_svensk_bakgrund": 601,
+      "man_svensk_bakgrund": 12379,
+      "kvinnor_utlandsk_bakgrund": 118,
+      "man_utlandsk_bakgrund": 3965
+    },
+    {
+      "program": "fordon och transport",
+      "programtyp": "Yrkesprogram",
+      "elever_totalt": 13764,
+      "kvinnor_svensk_bakgrund": 2778,
+      "man_svensk_bakgrund": 9008,
+      "kvinnor_utlandsk_bakgrund": 133,
+      "man_utlandsk_bakgrund": 1845
+    },
+    {
+      "program": "försäljning och service",
+      "programtyp": "Yrkesprogram",
+      "elever_totalt": 12068,
+      "kvinnor_svensk_bakgrund": 4332,
+      "man_svensk_bakgrund": 4449,
+      "kvinnor_utlandsk_bakgrund": 1141,
+      "man_utlandsk_bakgrund": 2146
+    },
+    {
+      "program": "hantverk",
+      "programtyp": "Yrkesprogram",
+      "elever_totalt": 4730,
+      "kvinnor_svensk_bakgrund": 3923,
+      "man_svensk_bakgrund": 135,
+      "kvinnor_utlandsk_bakgrund": 581,
+      "man_utlandsk_bakgrund": 91
+    },
+    {
+      "program": "hotell och turism",
+      "programtyp": "Yrkesprogram",
+      "elever_totalt": 3657,
+      "kvinnor_svensk_bakgrund": 2551,
+      "man_svensk_bakgrund": 423,
+      "kvinnor_utlandsk_bakgrund": 550,
+      "man_utlandsk_bakgrund": 133
+    },
+    {
+      "program": "industritekniska",
+      "programtyp": "Yrkesprogram",
+      "elever_totalt": 5223,
+      "kvinnor_svensk_bakgrund": 533,
+      "man_svensk_bakgrund": 3925,
+      "kvinnor_utlandsk_bakgrund": 54,
+      "man_utlandsk_bakgrund": 711
+    },
+    {
+      "program": "naturbruk",
+      "programtyp": "Yrkesprogram",
+      "elever_totalt": 11205,
+      "kvinnor_svensk_bakgrund": 7314,
+      "man_svensk_bakgrund": 3301,
+      "kvinnor_utlandsk_bakgrund": 406,
+      "man_utlandsk_bakgrund": 184
+    },
+    {
+      "program": "restaurang och livsmedel",
+      "programtyp": "Yrkesprogram",
+      "elever_totalt": 5148,
+      "kvinnor_svensk_bakgrund": 2262,
+      "man_svensk_bakgrund": 2243,
+      "kvinnor_utlandsk_bakgrund": 318,
+      "man_utlandsk_bakgrund": 325
+    },
+    {
+      "program": "VVS och fastighet",
+      "programtyp": "Yrkesprogram",
+      "elever_totalt": 3541,
+      "kvinnor_svensk_bakgrund": 109,
+      "man_svensk_bakgrund": 2819,
+      "kvinnor_utlandsk_bakgrund": 9,
+      "man_utlandsk_bakgrund": 604
+    },
+    {
+      "program": "vård och omsorg",
+      "programtyp": "Yrkesprogram",
+      "elever_totalt": 9425,
+      "kvinnor_svensk_bakgrund": 4812,
+      "man_svensk_bakgrund": 504,
+      "kvinnor_utlandsk_bakgrund": 3417,
+      "man_utlandsk_bakgrund": 692
+    },
+    {
+      "program": "riksrekryterande utbildningar",
+      "programtyp": "Yrkesprogram",
+      "elever_totalt": 1314,
+      "kvinnor_svensk_bakgrund": 245,
+      "man_svensk_bakgrund": 843,
+      "kvinnor_utlandsk_bakgrund": 62,
+      "man_utlandsk_bakgrund": 164
+    },
+    {
+      "program": "Högskoleförberedande program (totalt)",
+      "programtyp": "Högskoleförberedande program",
+      "elever_totalt": 222201,
+      "kvinnor_svensk_bakgrund": 81793,
+      "man_svensk_bakgrund": 75144,
+      "kvinnor_utlandsk_bakgrund": 34579,
+      "man_utlandsk_bakgrund": 30685
+    },
+    {
+      "program": "ekonomi",
+      "programtyp": "Högskoleförberedande program",
+      "elever_totalt": 63271,
+      "kvinnor_svensk_bakgrund": 21451,
+      "man_svensk_bakgrund": 25135,
+      "kvinnor_utlandsk_bakgrund": 7790,
+      "man_utlandsk_bakgrund": 8895
+    },
+    {
+      "program": "estetiska",
+      "programtyp": "Högskoleförberedande program",
+      "elever_totalt": 19047,
+      "kvinnor_svensk_bakgrund": 10747,
+      "man_svensk_bakgrund": 5394,
+      "kvinnor_utlandsk_bakgrund": 1940,
+      "man_utlandsk_bakgrund": 966
+    },
+    {
+      "program": "humanistiska",
+      "programtyp": "Högskoleförberedande program",
+      "elever_totalt": 1719,
+      "kvinnor_svensk_bakgrund": 1121,
+      "man_svensk_bakgrund": 258,
+      "kvinnor_utlandsk_bakgrund": 270,
+      "man_utlandsk_bakgrund": 70
+    },
+    {
+      "program": "naturvetenskap",
+      "programtyp": "Högskoleförberedande program",
+      "elever_totalt": 43379,
+      "kvinnor_svensk_bakgrund": 13492,
+      "man_svensk_bakgrund": 12713,
+      "kvinnor_utlandsk_bakgrund": 10242,
+      "man_utlandsk_bakgrund": 6932
+    },
+    {
+      "program": "samhällsvetenskap",
+      "programtyp": "Högskoleförberedande program",
+      "elever_totalt": 65657,
+      "kvinnor_svensk_bakgrund": 31614,
+      "man_svensk_bakgrund": 16340,
+      "kvinnor_utlandsk_bakgrund": 11539,
+      "man_utlandsk_bakgrund": 6164
+    },
+    {
+      "program": "teknik",
+      "programtyp": "Högskoleförberedande program",
+      "elever_totalt": 26325,
+      "kvinnor_svensk_bakgrund": 3089,
+      "man_svensk_bakgrund": 15045,
+      "kvinnor_utlandsk_bakgrund": 1601,
+      "man_utlandsk_bakgrund": 6590
+    },
+    {
+      "program": "international baccalaureate",
+      "programtyp": "Högskoleförberedande program",
+      "elever_totalt": 2803,
+      "kvinnor_svensk_bakgrund": 279,
+      "man_svensk_bakgrund": 259,
+      "kvinnor_utlandsk_bakgrund": 1197,
+      "man_utlandsk_bakgrund": 1068
+    },
+    {
+      "program": "Introduktionsprogram (totalt)",
+      "programtyp": "Introduktionsprogram",
+      "elever_totalt": 35927,
+      "kvinnor_svensk_bakgrund": 9177,
+      "man_svensk_bakgrund": 9283,
+      "kvinnor_utlandsk_bakgrund": 7958,
+      "man_utlandsk_bakgrund": 9509
+    },
+    {
+      "program": "individuellt alternativ",
+      "programtyp": "Introduktionsprogram",
+      "elever_totalt": 15499,
+      "kvinnor_svensk_bakgrund": 4945,
+      "man_svensk_bakgrund": 5149,
+      "kvinnor_utlandsk_bakgrund": 2379,
+      "man_utlandsk_bakgrund": 3026
+    },
+    {
+      "program": "programinriktat val",
+      "programtyp": "Introduktionsprogram",
+      "elever_totalt": 8366,
+      "kvinnor_svensk_bakgrund": 1801,
+      "man_svensk_bakgrund": 2424,
+      "kvinnor_utlandsk_bakgrund": 1675,
+      "man_utlandsk_bakgrund": 2466
+    },
+    {
+      "program": "språkintroduktion",
+      "programtyp": "Introduktionsprogram",
+      "elever_totalt": 4264,
+      "kvinnor_svensk_bakgrund": 14,
+      "man_svensk_bakgrund": 26,
+      "kvinnor_utlandsk_bakgrund": 1907,
+      "man_utlandsk_bakgrund": 2317
+    },
+    {
+      "program": "yrkesintroduktion",
+      "programtyp": "Introduktionsprogram",
+      "elever_totalt": 7798,
+      "kvinnor_svensk_bakgrund": 2417,
+      "man_svensk_bakgrund": 1684,
+      "kvinnor_utlandsk_bakgrund": 1997,
+      "man_utlandsk_bakgrund": 1700
+    },
+    {
+      "program": "Gymnasieskolan totalt (totalt)",
+      "programtyp": "Totalt",
+      "elever_totalt": 372820,
+      "kvinnor_svensk_bakgrund": 130608,
+      "man_svensk_bakgrund": 137338,
+      "kvinnor_utlandsk_bakgrund": 51200,
+      "man_utlandsk_bakgrund": 53674
+    }
+  ],
+  "meta": {
+    "title": "Elever på gymnasieskolan per program läsåret 2025/26 - Free Download",
+    "description": "Antal elever i den svenska gymnasieskolan läsåret 2025/26 per nationellt program, yrkes-, högskoleförberedande och introduktionsprogram, uppdelat på kön och svensk/utländsk bakgrund (SCB/Skolverket). Contains 28 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Elever på gymnasieskolan per program läsåret 2025/26 | ListBase",
+    "seo_description": "Download Elever på gymnasieskolan per program läsåret 2025/26 — 28 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 28 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__UF__UF0507__UF0507C/TAB5275/"
+    ]
+  }
+}
