@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-11T02:23:59.879Z",
-  "total_datasets": 619,
-  "total_records": 2287457,
+  "generated": "2026-12-11T02:24:08.414Z",
+  "total_datasets": 620,
+  "total_records": 2287480,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "food",
@@ -2872,6 +2872,30 @@
         "xlsx": {
           "name": "sv-sparbanker_SV.xlsx",
           "size": 7625
+        }
+      }
+    },
+    {
+      "id": "sv-svenska-mynt-sedan-1855",
+      "name": "Svenska mynt sedan 1855",
+      "category": "finance",
+      "record_count": 23,
+      "columns": [
+        "valor",
+        "anvandes_aren",
+        "praglades_aren"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Svenska_mynt",
+      "updated": "2026-12",
+      "size": 6740,
+      "files": {
+        "csv": {
+          "name": "sv-svenska-mynt-sedan-1855_SV.csv",
+          "size": 3523
+        },
+        "xlsx": {
+          "name": "sv-svenska-mynt-sedan-1855_SV.xlsx",
+          "size": 8015
         }
       }
     },
