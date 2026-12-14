@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-14T02:30:45.496Z",
-  "total_datasets": 621,
-  "total_records": 2287558,
+  "generated": "2026-12-14T02:30:56.190Z",
+  "total_datasets": 622,
+  "total_records": 2287757,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "language",
@@ -5892,6 +5892,32 @@
         "xlsx": {
           "name": "sv-freder_SV.xlsx",
           "size": 8681
+        }
+      }
+    },
+    {
+      "id": "sv-glasbruk",
+      "name": "Glasbruk i Sverige – historisk lista",
+      "category": "history",
+      "record_count": 199,
+      "columns": [
+        "glasbruk",
+        "etablerat",
+        "nedlagt_eller_fusionerat",
+        "noteringar",
+        "lan"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Lista_över_glasbruk_i_Sverige",
+      "updated": "2026-12",
+      "size": 37419,
+      "files": {
+        "csv": {
+          "name": "sv-glasbruk_SV.csv",
+          "size": 11578
+        },
+        "xlsx": {
+          "name": "sv-glasbruk_SV.xlsx",
+          "size": 14331
         }
       }
     },
