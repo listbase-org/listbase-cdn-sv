@@ -1,12 +1,12 @@
 {
   "lang": "sv",
-  "generated": "2026-12-11T02:24:08.414Z",
-  "total_datasets": 620,
-  "total_records": 2287480,
+  "generated": "2026-12-14T02:30:45.496Z",
+  "total_datasets": 621,
+  "total_records": 2287558,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "culture",
@@ -102,6 +102,41 @@
     }
   ],
   "datasets": [
+    {
+      "id": "sv-avrakningspriser-jordbruksprodukter-1930-2007",
+      "name": "Avräkningspriser för jordbruksprodukter i Sverige 1930–2007",
+      "category": "agriculture",
+      "record_count": 78,
+      "columns": [
+        "ar",
+        "storboskap_kr_per_100kg",
+        "vete_kr_per_100kg",
+        "vallho_kr_per_100kg",
+        "hostsadshalm_kr_per_100kg",
+        "fabrikspotatis_kr_per_100kg",
+        "mjolk_kr_per_100kg",
+        "mellankalv_kr_per_100kg",
+        "slaktsvin_kr_per_100kg",
+        "matpotatis_kr_per_100kg",
+        "rag_kr_per_100kg",
+        "korn_kr_per_100kg",
+        "havre_kr_per_100kg",
+        "sockerbetor_kr_per_100kg"
+      ],
+      "source": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__JO__JO1901__JO1901I/Kap8T01/",
+      "updated": "2026-12",
+      "size": 42931,
+      "files": {
+        "csv": {
+          "name": "sv-avrakningspriser-jordbruksprodukter-1930-2007_SV.csv",
+          "size": 7451
+        },
+        "xlsx": {
+          "name": "sv-avrakningspriser-jordbruksprodukter-1930-2007_SV.xlsx",
+          "size": 12688
+        }
+      }
+    },
     {
       "id": "sv-fritidsfiske-fangster",
       "name": "Fritidsfiskets fångster efter art och område",
