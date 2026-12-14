@@ -1,0 +1,520 @@
+{
+  "id": "sv-halsotillstand-och-besvar-16-ar-och-aldre",
+  "name": "Hälsotillstånd och besvär i befolkningen 16 år och äldre 2008–2025",
+  "title": "Hälsotillstånd och besvär i befolkningen 16 år och äldre 2008–2025",
+  "description": "Andel personer 16 år och äldre i Sverige med bra respektive dålig självskattad hälsa, långvarig sjukdom, besvär av ängslan, oro eller ångest samt allergi och astma – totalt och per kön, enligt SCB:s undersökningar av levnadsförhållanden (ULF/SILC). Indikatorernas frågeformulering har ändrats över tid (anges inom parentes).",
+  "category": "health",
+  "source": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__LE__LE0101__LE0101H/LE01012021H03N/",
+  "source_url": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__LE__LE0101__LE0101H/LE01012021H03N/",
+  "updated": "2026-12",
+  "record_count": 67,
+  "columns": [
+    {
+      "key": "indikator",
+      "label": "Indikator",
+      "type": "string"
+    },
+    {
+      "key": "period",
+      "label": "Period",
+      "type": "string"
+    },
+    {
+      "key": "andel_procent_totalt",
+      "label": "Andel Procent Totalt",
+      "type": "number"
+    },
+    {
+      "key": "andel_procent_kvinnor",
+      "label": "Andel Procent Kvinnor",
+      "type": "number"
+    },
+    {
+      "key": "andel_procent_man",
+      "label": "Andel Procent Man",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "indikator": "Bra hälsa (2022–)",
+      "period": "2022-2022",
+      "andel_procent_totalt": 66.7,
+      "andel_procent_kvinnor": 64.4,
+      "andel_procent_man": 68.9
+    },
+    {
+      "indikator": "Bra hälsa (2022–)",
+      "period": "2023-2023",
+      "andel_procent_totalt": 67.3,
+      "andel_procent_kvinnor": 65.3,
+      "andel_procent_man": 69.3
+    },
+    {
+      "indikator": "Bra hälsa (2022–)",
+      "period": "2024-2024",
+      "andel_procent_totalt": 66.6,
+      "andel_procent_kvinnor": 64.4,
+      "andel_procent_man": 68.8
+    },
+    {
+      "indikator": "Bra hälsa (2022–)",
+      "period": "2025-2025",
+      "andel_procent_totalt": 64.3,
+      "andel_procent_kvinnor": 62.3,
+      "andel_procent_man": 66.4
+    },
+    {
+      "indikator": "Bra hälsa (2014–2021)",
+      "period": "2014-2015",
+      "andel_procent_totalt": 77.6,
+      "andel_procent_kvinnor": 75.7,
+      "andel_procent_man": 79.6
+    },
+    {
+      "indikator": "Bra hälsa (2014–2021)",
+      "period": "2016-2017",
+      "andel_procent_totalt": 76.8,
+      "andel_procent_kvinnor": 74.9,
+      "andel_procent_man": 78.6
+    },
+    {
+      "indikator": "Bra hälsa (2014–2021)",
+      "period": "2018-2019",
+      "andel_procent_totalt": 76.8,
+      "andel_procent_kvinnor": 75.1,
+      "andel_procent_man": 78.5
+    },
+    {
+      "indikator": "Bra hälsa (2014–2021)",
+      "period": "2020-2020",
+      "andel_procent_totalt": 75.8,
+      "andel_procent_kvinnor": 73.5,
+      "andel_procent_man": 78.1
+    },
+    {
+      "indikator": "Bra hälsa (2014–2021)",
+      "period": "2021-2021",
+      "andel_procent_totalt": 72.4,
+      "andel_procent_kvinnor": 70.6,
+      "andel_procent_man": 74.3
+    },
+    {
+      "indikator": "Bra hälsa (2008–2013)",
+      "period": "2008-2009",
+      "andel_procent_totalt": 78.3,
+      "andel_procent_kvinnor": 75.6,
+      "andel_procent_man": 81
+    },
+    {
+      "indikator": "Bra hälsa (2008–2013)",
+      "period": "2010-2011",
+      "andel_procent_totalt": 78.2,
+      "andel_procent_kvinnor": 76,
+      "andel_procent_man": 80.5
+    },
+    {
+      "indikator": "Bra hälsa (2008–2013)",
+      "period": "2012-2013",
+      "andel_procent_totalt": 80.2,
+      "andel_procent_kvinnor": 77.4,
+      "andel_procent_man": 83
+    },
+    {
+      "indikator": "Dålig hälsa (2014–)",
+      "period": "2014-2015",
+      "andel_procent_totalt": 5.5,
+      "andel_procent_kvinnor": 6,
+      "andel_procent_man": 4.9
+    },
+    {
+      "indikator": "Dålig hälsa (2014–)",
+      "period": "2016-2017",
+      "andel_procent_totalt": 5.8,
+      "andel_procent_kvinnor": 7,
+      "andel_procent_man": 4.7
+    },
+    {
+      "indikator": "Dålig hälsa (2014–)",
+      "period": "2018-2019",
+      "andel_procent_totalt": 5.6,
+      "andel_procent_kvinnor": 6.2,
+      "andel_procent_man": 5
+    },
+    {
+      "indikator": "Dålig hälsa (2014–)",
+      "period": "2020-2020",
+      "andel_procent_totalt": 5.5,
+      "andel_procent_kvinnor": 6.4,
+      "andel_procent_man": 4.7
+    },
+    {
+      "indikator": "Dålig hälsa (2014–)",
+      "period": "2021-2021",
+      "andel_procent_totalt": 6.4,
+      "andel_procent_kvinnor": 7.1,
+      "andel_procent_man": 5.8
+    },
+    {
+      "indikator": "Dålig hälsa (2014–)",
+      "period": "2022-2022",
+      "andel_procent_totalt": 7.8,
+      "andel_procent_kvinnor": 8.5,
+      "andel_procent_man": 7.1
+    },
+    {
+      "indikator": "Dålig hälsa (2014–)",
+      "period": "2023-2023",
+      "andel_procent_totalt": 7.8,
+      "andel_procent_kvinnor": 8.6,
+      "andel_procent_man": 7.1
+    },
+    {
+      "indikator": "Dålig hälsa (2014–)",
+      "period": "2024-2024",
+      "andel_procent_totalt": 8,
+      "andel_procent_kvinnor": 8.4,
+      "andel_procent_man": 7.5
+    },
+    {
+      "indikator": "Dålig hälsa (2014–)",
+      "period": "2025-2025",
+      "andel_procent_totalt": 8,
+      "andel_procent_kvinnor": 8.6,
+      "andel_procent_man": 7.5
+    },
+    {
+      "indikator": "Dålig hälsa (2008–2013)",
+      "period": "2008-2009",
+      "andel_procent_totalt": 5.6,
+      "andel_procent_kvinnor": 6.2,
+      "andel_procent_man": 5
+    },
+    {
+      "indikator": "Dålig hälsa (2008–2013)",
+      "period": "2010-2011",
+      "andel_procent_totalt": 5.5,
+      "andel_procent_kvinnor": 6.2,
+      "andel_procent_man": 4.9
+    },
+    {
+      "indikator": "Dålig hälsa (2008–2013)",
+      "period": "2012-2013",
+      "andel_procent_totalt": 4.7,
+      "andel_procent_kvinnor": 5.5,
+      "andel_procent_man": 3.9
+    },
+    {
+      "indikator": "Har långvarig sjukdom eller hälsoproblem",
+      "period": "2014-2015",
+      "andel_procent_totalt": 36.6,
+      "andel_procent_kvinnor": 39.8,
+      "andel_procent_man": 33.3
+    },
+    {
+      "indikator": "Har långvarig sjukdom eller hälsoproblem",
+      "period": "2016-2017",
+      "andel_procent_totalt": 37.2,
+      "andel_procent_kvinnor": 40.9,
+      "andel_procent_man": 33.4
+    },
+    {
+      "indikator": "Har långvarig sjukdom eller hälsoproblem",
+      "period": "2018-2019",
+      "andel_procent_totalt": 38.2,
+      "andel_procent_kvinnor": 41.7,
+      "andel_procent_man": 34.6
+    },
+    {
+      "indikator": "Har långvarig sjukdom eller hälsoproblem",
+      "period": "2020-2020",
+      "andel_procent_totalt": 39.4,
+      "andel_procent_kvinnor": 41.6,
+      "andel_procent_man": 37.1
+    },
+    {
+      "indikator": "Har långvarig sjukdom eller hälsoproblem",
+      "period": "2021-2021",
+      "andel_procent_totalt": 40.9,
+      "andel_procent_kvinnor": 44.4,
+      "andel_procent_man": 37.3
+    },
+    {
+      "indikator": "Har långvarig sjukdom eller hälsoproblem",
+      "period": "2022-2022",
+      "andel_procent_totalt": 41.8,
+      "andel_procent_kvinnor": 45.2,
+      "andel_procent_man": 38.4
+    },
+    {
+      "indikator": "Har långvarig sjukdom eller hälsoproblem",
+      "period": "2023-2023",
+      "andel_procent_totalt": 41.4,
+      "andel_procent_kvinnor": 45.2,
+      "andel_procent_man": 37.7
+    },
+    {
+      "indikator": "Har långvarig sjukdom eller hälsoproblem",
+      "period": "2024-2024",
+      "andel_procent_totalt": 41.3,
+      "andel_procent_kvinnor": 44.6,
+      "andel_procent_man": 38
+    },
+    {
+      "indikator": "Har långvarig sjukdom eller hälsoproblem",
+      "period": "2025-2025",
+      "andel_procent_totalt": 41.8,
+      "andel_procent_kvinnor": 45.7,
+      "andel_procent_man": 38
+    },
+    {
+      "indikator": "Har svåra besvär av ängslan, oro eller ångest",
+      "period": "2014-2015",
+      "andel_procent_totalt": 6.4,
+      "andel_procent_kvinnor": 7.6,
+      "andel_procent_man": 5.1
+    },
+    {
+      "indikator": "Har svåra besvär av ängslan, oro eller ångest",
+      "period": "2016-2017",
+      "andel_procent_totalt": 7,
+      "andel_procent_kvinnor": 8.5,
+      "andel_procent_man": 5.5
+    },
+    {
+      "indikator": "Har svåra besvär av ängslan, oro eller ångest",
+      "period": "2018-2019",
+      "andel_procent_totalt": 7.1,
+      "andel_procent_kvinnor": 8.9,
+      "andel_procent_man": 5.4
+    },
+    {
+      "indikator": "Har svåra besvär av ängslan, oro eller ångest",
+      "period": "2020-2020",
+      "andel_procent_totalt": 7.6,
+      "andel_procent_kvinnor": 9.2,
+      "andel_procent_man": 5.9
+    },
+    {
+      "indikator": "Har svåra besvär av ängslan, oro eller ångest",
+      "period": "2021-2021",
+      "andel_procent_totalt": 6.5,
+      "andel_procent_kvinnor": 7.9,
+      "andel_procent_man": 5
+    },
+    {
+      "indikator": "Har svåra besvär av ängslan, oro eller ångest",
+      "period": "2022-2022",
+      "andel_procent_totalt": 7.2,
+      "andel_procent_kvinnor": 8.9,
+      "andel_procent_man": 5.4
+    },
+    {
+      "indikator": "Har svåra besvär av ängslan, oro eller ångest",
+      "period": "2023-2023",
+      "andel_procent_totalt": 7,
+      "andel_procent_kvinnor": 8.1,
+      "andel_procent_man": 5.9
+    },
+    {
+      "indikator": "Har svåra besvär av ängslan, oro eller ångest",
+      "period": "2024-2024",
+      "andel_procent_totalt": 7,
+      "andel_procent_kvinnor": 8.3,
+      "andel_procent_man": 5.7
+    },
+    {
+      "indikator": "Har svåra besvär av ängslan, oro eller ångest",
+      "period": "2025-2025",
+      "andel_procent_totalt": 6.9,
+      "andel_procent_kvinnor": 8.8,
+      "andel_procent_man": 5.1
+    },
+    {
+      "indikator": "Har besvär av ängslan, oro eller ångest (2022–)",
+      "period": "2022-2022",
+      "andel_procent_totalt": 43.4,
+      "andel_procent_kvinnor": 50.5,
+      "andel_procent_man": 36.3
+    },
+    {
+      "indikator": "Har besvär av ängslan, oro eller ångest (2022–)",
+      "period": "2023-2023",
+      "andel_procent_totalt": 44,
+      "andel_procent_kvinnor": 50.3,
+      "andel_procent_man": 37.8
+    },
+    {
+      "indikator": "Har besvär av ängslan, oro eller ångest (2022–)",
+      "period": "2024-2024",
+      "andel_procent_totalt": 45.2,
+      "andel_procent_kvinnor": 51.9,
+      "andel_procent_man": 38.6
+    },
+    {
+      "indikator": "Har besvär av ängslan, oro eller ångest (2022–)",
+      "period": "2025-2025",
+      "andel_procent_totalt": 46.1,
+      "andel_procent_kvinnor": 53.3,
+      "andel_procent_man": 38.9
+    },
+    {
+      "indikator": "Har besvär av ängslan, oro eller ångest (2014–2021)",
+      "period": "2014-2015",
+      "andel_procent_totalt": 22.8,
+      "andel_procent_kvinnor": 27.8,
+      "andel_procent_man": 17.7
+    },
+    {
+      "indikator": "Har besvär av ängslan, oro eller ångest (2014–2021)",
+      "period": "2016-2017",
+      "andel_procent_totalt": 25.5,
+      "andel_procent_kvinnor": 30.3,
+      "andel_procent_man": 20.6
+    },
+    {
+      "indikator": "Har besvär av ängslan, oro eller ångest (2014–2021)",
+      "period": "2018-2019",
+      "andel_procent_totalt": 26,
+      "andel_procent_kvinnor": 30.5,
+      "andel_procent_man": 21.5
+    },
+    {
+      "indikator": "Har besvär av ängslan, oro eller ångest (2014–2021)",
+      "period": "2020-2020",
+      "andel_procent_totalt": 27,
+      "andel_procent_kvinnor": 33.2,
+      "andel_procent_man": 20.8
+    },
+    {
+      "indikator": "Har besvär av ängslan, oro eller ångest (2014–2021)",
+      "period": "2021-2021",
+      "andel_procent_totalt": 34,
+      "andel_procent_kvinnor": 40.7,
+      "andel_procent_man": 27.3
+    },
+    {
+      "indikator": "Har svåra besvär av allergi (2014–2020)",
+      "period": "2014-2015",
+      "andel_procent_totalt": 6.5,
+      "andel_procent_kvinnor": 8.2,
+      "andel_procent_man": 4.9
+    },
+    {
+      "indikator": "Har svåra besvär av allergi (2014–2020)",
+      "period": "2016-2017",
+      "andel_procent_totalt": 6,
+      "andel_procent_kvinnor": 7,
+      "andel_procent_man": 4.9
+    },
+    {
+      "indikator": "Har svåra besvär av allergi (2014–2020)",
+      "period": "2018-2019",
+      "andel_procent_totalt": 6.7,
+      "andel_procent_kvinnor": 7.7,
+      "andel_procent_man": 5.7
+    },
+    {
+      "indikator": "Har svåra besvär av allergi (2014–2020)",
+      "period": "2020-2020",
+      "andel_procent_totalt": 6.5,
+      "andel_procent_kvinnor": 7.6,
+      "andel_procent_man": 5.4
+    },
+    {
+      "indikator": "Har allergi (2014–2020)",
+      "period": "2014-2015",
+      "andel_procent_totalt": 30,
+      "andel_procent_kvinnor": 33.3,
+      "andel_procent_man": 26.7
+    },
+    {
+      "indikator": "Har allergi (2014–2020)",
+      "period": "2016-2017",
+      "andel_procent_totalt": 30.1,
+      "andel_procent_kvinnor": 32.5,
+      "andel_procent_man": 27.6
+    },
+    {
+      "indikator": "Har allergi (2014–2020)",
+      "period": "2018-2019",
+      "andel_procent_totalt": 29.7,
+      "andel_procent_kvinnor": 31.4,
+      "andel_procent_man": 28.1
+    },
+    {
+      "indikator": "Har allergi (2014–2020)",
+      "period": "2020-2020",
+      "andel_procent_totalt": 30.2,
+      "andel_procent_kvinnor": 32,
+      "andel_procent_man": 28.4
+    },
+    {
+      "indikator": "Har svåra besvär av astma (2014–2020)",
+      "period": "2014-2015",
+      "andel_procent_totalt": 1.8,
+      "andel_procent_kvinnor": 2.4,
+      "andel_procent_man": 1.3
+    },
+    {
+      "indikator": "Har svåra besvär av astma (2014–2020)",
+      "period": "2016-2017",
+      "andel_procent_totalt": 1.7,
+      "andel_procent_kvinnor": 2.3,
+      "andel_procent_man": 1.1
+    },
+    {
+      "indikator": "Har svåra besvär av astma (2014–2020)",
+      "period": "2018-2019",
+      "andel_procent_totalt": 1.7,
+      "andel_procent_kvinnor": 2.3,
+      "andel_procent_man": 1.1
+    },
+    {
+      "indikator": "Har svåra besvär av astma (2014–2020)",
+      "period": "2020-2020",
+      "andel_procent_totalt": 1.5,
+      "andel_procent_kvinnor": 1.8,
+      "andel_procent_man": 1.2
+    },
+    {
+      "indikator": "Har astma (2014–2020)",
+      "period": "2014-2015",
+      "andel_procent_totalt": 8.8,
+      "andel_procent_kvinnor": 10.6,
+      "andel_procent_man": 7
+    },
+    {
+      "indikator": "Har astma (2014–2020)",
+      "period": "2016-2017",
+      "andel_procent_totalt": 9.3,
+      "andel_procent_kvinnor": 11,
+      "andel_procent_man": 7.5
+    },
+    {
+      "indikator": "Har astma (2014–2020)",
+      "period": "2018-2019",
+      "andel_procent_totalt": 9.4,
+      "andel_procent_kvinnor": 11.2,
+      "andel_procent_man": 7.6
+    },
+    {
+      "indikator": "Har astma (2014–2020)",
+      "period": "2020-2020",
+      "andel_procent_totalt": 9.9,
+      "andel_procent_kvinnor": 10.7,
+      "andel_procent_man": 9.2
+    }
+  ],
+  "meta": {
+    "title": "Hälsotillstånd och besvär i befolkningen 16 år och äldre 2008–2025 - Free Download",
+    "description": "Andel personer 16 år och äldre i Sverige med bra respektive dålig självskattad hälsa, långvarig sjukdom, besvär av ängslan, oro eller ångest samt allergi och astma – totalt och per kön, enligt SCB:s undersökningar av levnadsförhållanden (ULF/SILC). Indikatorernas frågeformulering har ändrats över tid (anges inom parentes). Contains 67 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Hälsotillstånd och besvär i befolkningen 16 år och äldre 2008–2025 | ListBase",
+    "seo_description": "Download Hälsotillstånd och besvär i befolkningen 16 år och äldre 2008–2025 — 67 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 67 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__LE__LE0101__LE0101H/LE01012021H03N/"
+    ]
+  }
+}

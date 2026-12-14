@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-14T02:30:56.190Z",
-  "total_datasets": 622,
-  "total_records": 2287757,
+  "generated": "2026-12-14T02:31:06.068Z",
+  "total_datasets": 623,
+  "total_records": 2287824,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "history",
@@ -5632,6 +5632,32 @@
         "xlsx": {
           "name": "sv-dodsorsaker-per-icd10-kapitel_SV.xlsx",
           "size": 13752
+        }
+      }
+    },
+    {
+      "id": "sv-halsotillstand-och-besvar-16-ar-och-aldre",
+      "name": "Hälsotillstånd och besvär i befolkningen 16 år och äldre 2008–2025",
+      "category": "health",
+      "record_count": 67,
+      "columns": [
+        "indikator",
+        "period",
+        "andel_procent_totalt",
+        "andel_procent_kvinnor",
+        "andel_procent_man"
+      ],
+      "source": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__LE__LE0101__LE0101H/LE01012021H03N/",
+      "updated": "2026-12",
+      "size": 16141,
+      "files": {
+        "csv": {
+          "name": "sv-halsotillstand-och-besvar-16-ar-och-aldre_SV.csv",
+          "size": 4752
+        },
+        "xlsx": {
+          "name": "sv-halsotillstand-och-besvar-16-ar-och-aldre_SV.xlsx",
+          "size": 8649
         }
       }
     },
