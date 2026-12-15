@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-15T02:29:20.956Z",
-  "total_datasets": 624,
-  "total_records": 2287899,
+  "generated": "2026-12-15T02:30:20.441Z",
+  "total_datasets": 625,
+  "total_records": 2288079,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "history",
@@ -5744,6 +5744,33 @@
         "xlsx": {
           "name": "sv-rokning-och-snusning_SV.xlsx",
           "size": 7757
+        }
+      }
+    },
+    {
+      "id": "sv-rokning-och-snusning-efter-alder-och-kon",
+      "name": "Daglig rökning och snusning i Sverige efter ålder och kön 2008–2025",
+      "category": "health",
+      "record_count": 180,
+      "columns": [
+        "indikator",
+        "aldersgrupp",
+        "period",
+        "andel_procent_totalt",
+        "andel_procent_kvinnor",
+        "andel_procent_man"
+      ],
+      "source": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__LE__LE0101__LE0101H/LE01012021H06/",
+      "updated": "2026-12",
+      "size": 42427,
+      "files": {
+        "csv": {
+          "name": "sv-rokning-och-snusning-efter-alder-och-kon_SV.csv",
+          "size": 12067
+        },
+        "xlsx": {
+          "name": "sv-rokning-och-snusning-efter-alder-och-kon_SV.xlsx",
+          "size": 11975
         }
       }
     },

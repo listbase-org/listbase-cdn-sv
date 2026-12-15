@@ -1,0 +1,1496 @@
+{
+  "id": "sv-rokning-och-snusning-efter-alder-och-kon",
+  "name": "Daglig rökning och snusning i Sverige efter ålder och kön 2008–2025",
+  "title": "Daglig rökning och snusning i Sverige efter ålder och kön 2008–2025",
+  "description": "Andel av befolkningen 16 år och äldre i Sverige som röker dagligen, snusar dagligen respektive röker och/eller snusar dagligen – per åldersgrupp och kön, enligt SCB:s undersökningar av levnadsförhållanden (ULF/SILC) 2008–2025.",
+  "category": "health",
+  "source": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__LE__LE0101__LE0101H/LE01012021H06/",
+  "source_url": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__LE__LE0101__LE0101H/LE01012021H06/",
+  "updated": "2026-12",
+  "record_count": 180,
+  "columns": [
+    {
+      "key": "indikator",
+      "label": "Indikator",
+      "type": "string"
+    },
+    {
+      "key": "aldersgrupp",
+      "label": "Aldersgrupp",
+      "type": "string"
+    },
+    {
+      "key": "period",
+      "label": "Period",
+      "type": "string"
+    },
+    {
+      "key": "andel_procent_totalt",
+      "label": "Andel Procent Totalt",
+      "type": "number"
+    },
+    {
+      "key": "andel_procent_kvinnor",
+      "label": "Andel Procent Kvinnor",
+      "type": "number"
+    },
+    {
+      "key": "andel_procent_man",
+      "label": "Andel Procent Man",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "Totalt 16+ år",
+      "period": "2008-2009",
+      "andel_procent_totalt": 14.1,
+      "andel_procent_kvinnor": 15.3,
+      "andel_procent_man": 12.9
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "Totalt 16+ år",
+      "period": "2010-2011",
+      "andel_procent_totalt": 13.3,
+      "andel_procent_kvinnor": 14.2,
+      "andel_procent_man": 12.4
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "Totalt 16+ år",
+      "period": "2012-2013",
+      "andel_procent_totalt": 11.8,
+      "andel_procent_kvinnor": 12.4,
+      "andel_procent_man": 11.2
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "Totalt 16+ år",
+      "period": "2014-2015",
+      "andel_procent_totalt": 11.3,
+      "andel_procent_kvinnor": 11,
+      "andel_procent_man": 11.6
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "Totalt 16+ år",
+      "period": "2016-2017",
+      "andel_procent_totalt": 10.7,
+      "andel_procent_kvinnor": 10.8,
+      "andel_procent_man": 10.6
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "Totalt 16+ år",
+      "period": "2018-2019",
+      "andel_procent_totalt": 10.2,
+      "andel_procent_kvinnor": 9.9,
+      "andel_procent_man": 10.6
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "Totalt 16+ år",
+      "period": "2020",
+      "andel_procent_totalt": 9.5,
+      "andel_procent_kvinnor": 8.7,
+      "andel_procent_man": 10.2
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "Totalt 16+ år",
+      "period": "2021",
+      "andel_procent_totalt": 9.7,
+      "andel_procent_kvinnor": 9.1,
+      "andel_procent_man": 10.2
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "Totalt 16+ år",
+      "period": "2022",
+      "andel_procent_totalt": 8.7,
+      "andel_procent_kvinnor": 8.5,
+      "andel_procent_man": 8.8
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "Totalt 16+ år",
+      "period": "2023",
+      "andel_procent_totalt": 8.5,
+      "andel_procent_kvinnor": 7.8,
+      "andel_procent_man": 9.2
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "Totalt 16+ år",
+      "period": "2024",
+      "andel_procent_totalt": 8.5,
+      "andel_procent_kvinnor": 8,
+      "andel_procent_man": 9.1
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "Totalt 16+ år",
+      "period": "2025",
+      "andel_procent_totalt": 8.4,
+      "andel_procent_kvinnor": 7.9,
+      "andel_procent_man": 8.9
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "30–49 år",
+      "period": "2008-2009",
+      "andel_procent_totalt": 13.8,
+      "andel_procent_kvinnor": 14.9,
+      "andel_procent_man": 12.7
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "30–49 år",
+      "period": "2010-2011",
+      "andel_procent_totalt": 13.2,
+      "andel_procent_kvinnor": 14.6,
+      "andel_procent_man": 11.8
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "30–49 år",
+      "period": "2012-2013",
+      "andel_procent_totalt": 10.6,
+      "andel_procent_kvinnor": 11.5,
+      "andel_procent_man": 9.7
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "30–49 år",
+      "period": "2014-2015",
+      "andel_procent_totalt": 10.2,
+      "andel_procent_kvinnor": 9.4,
+      "andel_procent_man": 11
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "30–49 år",
+      "period": "2016-2017",
+      "andel_procent_totalt": 10,
+      "andel_procent_kvinnor": 9.6,
+      "andel_procent_man": 10.4
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "30–49 år",
+      "period": "2018-2019",
+      "andel_procent_totalt": 9.2,
+      "andel_procent_kvinnor": 7.7,
+      "andel_procent_man": 10.6
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "30–49 år",
+      "period": "2020",
+      "andel_procent_totalt": 8,
+      "andel_procent_kvinnor": 6.7,
+      "andel_procent_man": 9.3
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "30–49 år",
+      "period": "2021",
+      "andel_procent_totalt": 9.3,
+      "andel_procent_kvinnor": 8.1,
+      "andel_procent_man": 10.4
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "30–49 år",
+      "period": "2022",
+      "andel_procent_totalt": 8.7,
+      "andel_procent_kvinnor": 8,
+      "andel_procent_man": 9.4
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "30–49 år",
+      "period": "2023",
+      "andel_procent_totalt": 8.7,
+      "andel_procent_kvinnor": 6.5,
+      "andel_procent_man": 10.7
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "30–49 år",
+      "period": "2024",
+      "andel_procent_totalt": 8.4,
+      "andel_procent_kvinnor": 6.5,
+      "andel_procent_man": 10.2
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "30–49 år",
+      "period": "2025",
+      "andel_procent_totalt": 9.3,
+      "andel_procent_kvinnor": 8,
+      "andel_procent_man": 10.6
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "50–64 år",
+      "period": "2008-2009",
+      "andel_procent_totalt": 18.7,
+      "andel_procent_kvinnor": 20,
+      "andel_procent_man": 17.3
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "50–64 år",
+      "period": "2010-2011",
+      "andel_procent_totalt": 17.6,
+      "andel_procent_kvinnor": 18.3,
+      "andel_procent_man": 17
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "50–64 år",
+      "period": "2012-2013",
+      "andel_procent_totalt": 15.5,
+      "andel_procent_kvinnor": 17,
+      "andel_procent_man": 14
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "50–64 år",
+      "period": "2014-2015",
+      "andel_procent_totalt": 14.7,
+      "andel_procent_kvinnor": 15.3,
+      "andel_procent_man": 14
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "50–64 år",
+      "period": "2016-2017",
+      "andel_procent_totalt": 14.6,
+      "andel_procent_kvinnor": 15.3,
+      "andel_procent_man": 13.9
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "50–64 år",
+      "period": "2018-2019",
+      "andel_procent_totalt": 13.2,
+      "andel_procent_kvinnor": 13.4,
+      "andel_procent_man": 12.9
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "50–64 år",
+      "period": "2020",
+      "andel_procent_totalt": 12.9,
+      "andel_procent_kvinnor": 13,
+      "andel_procent_man": 12.8
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "50–64 år",
+      "period": "2021",
+      "andel_procent_totalt": 12.1,
+      "andel_procent_kvinnor": 11.9,
+      "andel_procent_man": 12.3
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "50–64 år",
+      "period": "2022",
+      "andel_procent_totalt": 10.2,
+      "andel_procent_kvinnor": 10.5,
+      "andel_procent_man": 9.9
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "50–64 år",
+      "period": "2023",
+      "andel_procent_totalt": 9.5,
+      "andel_procent_kvinnor": 9.6,
+      "andel_procent_man": 9.4
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "50–64 år",
+      "period": "2024",
+      "andel_procent_totalt": 10.9,
+      "andel_procent_kvinnor": 10.5,
+      "andel_procent_man": 11.2
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "50–64 år",
+      "period": "2025",
+      "andel_procent_totalt": 10.1,
+      "andel_procent_kvinnor": 10.7,
+      "andel_procent_man": 9.4
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "65+ år",
+      "period": "2008-2009",
+      "andel_procent_totalt": 10.8,
+      "andel_procent_kvinnor": 11.5,
+      "andel_procent_man": 10.1
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "65+ år",
+      "period": "2010-2011",
+      "andel_procent_totalt": 10,
+      "andel_procent_kvinnor": 9.9,
+      "andel_procent_man": 10
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "65+ år",
+      "period": "2012-2013",
+      "andel_procent_totalt": 10,
+      "andel_procent_kvinnor": 10.2,
+      "andel_procent_man": 9.8
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "65+ år",
+      "period": "2014-2015",
+      "andel_procent_totalt": 9.6,
+      "andel_procent_kvinnor": 8.9,
+      "andel_procent_man": 10.4
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "65+ år",
+      "period": "2016-2017",
+      "andel_procent_totalt": 8.9,
+      "andel_procent_kvinnor": 10,
+      "andel_procent_man": 7.7
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "65+ år",
+      "period": "2018-2019",
+      "andel_procent_totalt": 8.8,
+      "andel_procent_kvinnor": 9.2,
+      "andel_procent_man": 8.4
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "65+ år",
+      "period": "2020",
+      "andel_procent_totalt": 8.9,
+      "andel_procent_kvinnor": 8.6,
+      "andel_procent_man": 9.3
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "65+ år",
+      "period": "2021",
+      "andel_procent_totalt": 8,
+      "andel_procent_kvinnor": 8.8,
+      "andel_procent_man": 7.1
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "65+ år",
+      "period": "2022",
+      "andel_procent_totalt": 7.5,
+      "andel_procent_kvinnor": 7.9,
+      "andel_procent_man": 7.1
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "65+ år",
+      "period": "2023",
+      "andel_procent_totalt": 8.6,
+      "andel_procent_kvinnor": 9.3,
+      "andel_procent_man": 7.7
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "65+ år",
+      "period": "2024",
+      "andel_procent_totalt": 8.3,
+      "andel_procent_kvinnor": 8.6,
+      "andel_procent_man": 8
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "65+ år",
+      "period": "2025",
+      "andel_procent_totalt": 8,
+      "andel_procent_kvinnor": 7.8,
+      "andel_procent_man": 8.2
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "16–29 år",
+      "period": "2008-2009",
+      "andel_procent_totalt": 12.8,
+      "andel_procent_kvinnor": 14.8,
+      "andel_procent_man": 10.9
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "16–29 år",
+      "period": "2010-2011",
+      "andel_procent_totalt": 12.2,
+      "andel_procent_kvinnor": 13.8,
+      "andel_procent_man": 10.6
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "16–29 år",
+      "period": "2012-2013",
+      "andel_procent_totalt": 11.5,
+      "andel_procent_kvinnor": 11.4,
+      "andel_procent_man": 11.7
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "16–29 år",
+      "period": "2014-2015",
+      "andel_procent_totalt": 11.4,
+      "andel_procent_kvinnor": 11.7,
+      "andel_procent_man": 11.1
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "16–29 år",
+      "period": "2016-2017",
+      "andel_procent_totalt": 9.6,
+      "andel_procent_kvinnor": 8.6,
+      "andel_procent_man": 10.5
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "16–29 år",
+      "period": "2018-2019",
+      "andel_procent_totalt": 10.3,
+      "andel_procent_kvinnor": 10.2,
+      "andel_procent_man": 10.4
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "16–29 år",
+      "period": "2020",
+      "andel_procent_totalt": 8.6,
+      "andel_procent_kvinnor": 7.2,
+      "andel_procent_man": 9.9
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "16–29 år",
+      "period": "2021",
+      "andel_procent_totalt": 9.6,
+      "andel_procent_kvinnor": 7.9,
+      "andel_procent_man": 11.2
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "16–29 år",
+      "period": "2022",
+      "andel_procent_totalt": 8.1,
+      "andel_procent_kvinnor": 7.8,
+      "andel_procent_man": 8.5
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "16–29 år",
+      "period": "2023",
+      "andel_procent_totalt": 7,
+      "andel_procent_kvinnor": 5.5,
+      "andel_procent_man": 8.3
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "16–29 år",
+      "period": "2024",
+      "andel_procent_totalt": 6.3,
+      "andel_procent_kvinnor": 6.3,
+      "andel_procent_man": 6.3
+    },
+    {
+      "indikator": "Röker dagligen",
+      "aldersgrupp": "16–29 år",
+      "period": "2025",
+      "andel_procent_totalt": 5.5,
+      "andel_procent_kvinnor": 4.8,
+      "andel_procent_man": 6.2
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "Totalt 16+ år",
+      "period": "2008-2009",
+      "andel_procent_totalt": 11.6,
+      "andel_procent_kvinnor": 3.2,
+      "andel_procent_man": 20.1
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "Totalt 16+ år",
+      "period": "2010-2011",
+      "andel_procent_totalt": 11.2,
+      "andel_procent_kvinnor": 3,
+      "andel_procent_man": 19.5
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "Totalt 16+ år",
+      "period": "2012-2013",
+      "andel_procent_totalt": 12.1,
+      "andel_procent_kvinnor": 3.6,
+      "andel_procent_man": 20.7
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "Totalt 16+ år",
+      "period": "2014-2015",
+      "andel_procent_totalt": 12.2,
+      "andel_procent_kvinnor": 3.9,
+      "andel_procent_man": 20.7
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "Totalt 16+ år",
+      "period": "2016-2017",
+      "andel_procent_totalt": 12.9,
+      "andel_procent_kvinnor": 4.3,
+      "andel_procent_man": 21.6
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "Totalt 16+ år",
+      "period": "2018-2019",
+      "andel_procent_totalt": 13.2,
+      "andel_procent_kvinnor": 4.6,
+      "andel_procent_man": 21.7
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "Totalt 16+ år",
+      "period": "2020",
+      "andel_procent_totalt": 13.9,
+      "andel_procent_kvinnor": 5.6,
+      "andel_procent_man": 22.2
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "Totalt 16+ år",
+      "period": "2021",
+      "andel_procent_totalt": 14.3,
+      "andel_procent_kvinnor": 5.5,
+      "andel_procent_man": 23.1
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "Totalt 16+ år",
+      "period": "2022",
+      "andel_procent_totalt": 15,
+      "andel_procent_kvinnor": 7.1,
+      "andel_procent_man": 22.9
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "Totalt 16+ år",
+      "period": "2023",
+      "andel_procent_totalt": 15.1,
+      "andel_procent_kvinnor": 7.8,
+      "andel_procent_man": 22.4
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "Totalt 16+ år",
+      "period": "2024",
+      "andel_procent_totalt": 16.1,
+      "andel_procent_kvinnor": 8.6,
+      "andel_procent_man": 23.6
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "Totalt 16+ år",
+      "period": "2025",
+      "andel_procent_totalt": 16.2,
+      "andel_procent_kvinnor": 8.6,
+      "andel_procent_man": 23.7
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "30–49 år",
+      "period": "2008-2009",
+      "andel_procent_totalt": 15.6,
+      "andel_procent_kvinnor": 4.8,
+      "andel_procent_man": 25.8
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "30–49 år",
+      "period": "2010-2011",
+      "andel_procent_totalt": 13.8,
+      "andel_procent_kvinnor": 3.7,
+      "andel_procent_man": 24
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "30–49 år",
+      "period": "2012-2013",
+      "andel_procent_totalt": 15.2,
+      "andel_procent_kvinnor": 4.2,
+      "andel_procent_man": 25.9
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "30–49 år",
+      "period": "2014-2015",
+      "andel_procent_totalt": 16.6,
+      "andel_procent_kvinnor": 5.2,
+      "andel_procent_man": 27.5
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "30–49 år",
+      "period": "2016-2017",
+      "andel_procent_totalt": 16.9,
+      "andel_procent_kvinnor": 5.8,
+      "andel_procent_man": 27.8
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "30–49 år",
+      "period": "2018-2019",
+      "andel_procent_totalt": 17.1,
+      "andel_procent_kvinnor": 6.6,
+      "andel_procent_man": 27.1
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "30–49 år",
+      "period": "2020",
+      "andel_procent_totalt": 17.8,
+      "andel_procent_kvinnor": 6.9,
+      "andel_procent_man": 28.3
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "30–49 år",
+      "period": "2021",
+      "andel_procent_totalt": 17.8,
+      "andel_procent_kvinnor": 6.6,
+      "andel_procent_man": 28.3
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "30–49 år",
+      "period": "2022",
+      "andel_procent_totalt": 17.4,
+      "andel_procent_kvinnor": 8.1,
+      "andel_procent_man": 26.4
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "30–49 år",
+      "period": "2023",
+      "andel_procent_totalt": 17.5,
+      "andel_procent_kvinnor": 9,
+      "andel_procent_man": 25.4
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "30–49 år",
+      "period": "2024",
+      "andel_procent_totalt": 19.3,
+      "andel_procent_kvinnor": 10.3,
+      "andel_procent_man": 27.8
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "30–49 år",
+      "period": "2025",
+      "andel_procent_totalt": 18.7,
+      "andel_procent_kvinnor": 9.6,
+      "andel_procent_man": 27.2
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "50–64 år",
+      "period": "2008-2009",
+      "andel_procent_totalt": 11.3,
+      "andel_procent_kvinnor": 2.8,
+      "andel_procent_man": 19.9
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "50–64 år",
+      "period": "2010-2011",
+      "andel_procent_totalt": 11.3,
+      "andel_procent_kvinnor": 2.4,
+      "andel_procent_man": 20
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "50–64 år",
+      "period": "2012-2013",
+      "andel_procent_totalt": 13.7,
+      "andel_procent_kvinnor": 4.3,
+      "andel_procent_man": 23.1
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "50–64 år",
+      "period": "2014-2015",
+      "andel_procent_totalt": 12.7,
+      "andel_procent_kvinnor": 4.8,
+      "andel_procent_man": 20.6
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "50–64 år",
+      "period": "2016-2017",
+      "andel_procent_totalt": 15,
+      "andel_procent_kvinnor": 5.4,
+      "andel_procent_man": 24.5
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "50–64 år",
+      "period": "2018-2019",
+      "andel_procent_totalt": 15.1,
+      "andel_procent_kvinnor": 5.2,
+      "andel_procent_man": 25
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "50–64 år",
+      "period": "2020",
+      "andel_procent_totalt": 14.8,
+      "andel_procent_kvinnor": 6.8,
+      "andel_procent_man": 22.6
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "50–64 år",
+      "period": "2021",
+      "andel_procent_totalt": 15.8,
+      "andel_procent_kvinnor": 6.5,
+      "andel_procent_man": 25
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "50–64 år",
+      "period": "2022",
+      "andel_procent_totalt": 16.8,
+      "andel_procent_kvinnor": 7.7,
+      "andel_procent_man": 26
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "50–64 år",
+      "period": "2023",
+      "andel_procent_totalt": 16.3,
+      "andel_procent_kvinnor": 6.4,
+      "andel_procent_man": 26.4
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "50–64 år",
+      "period": "2024",
+      "andel_procent_totalt": 17,
+      "andel_procent_kvinnor": 7.3,
+      "andel_procent_man": 26.6
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "50–64 år",
+      "period": "2025",
+      "andel_procent_totalt": 17.3,
+      "andel_procent_kvinnor": 8.6,
+      "andel_procent_man": 26
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "65+ år",
+      "period": "2008-2009",
+      "andel_procent_totalt": 4.4,
+      "andel_procent_kvinnor": 0.6,
+      "andel_procent_man": 9
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "65+ år",
+      "period": "2010-2011",
+      "andel_procent_totalt": 4.9,
+      "andel_procent_kvinnor": 0.7,
+      "andel_procent_man": 9.9
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "65+ år",
+      "period": "2012-2013",
+      "andel_procent_totalt": 4.8,
+      "andel_procent_kvinnor": 0.8,
+      "andel_procent_man": 9.7
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "65+ år",
+      "period": "2014-2015",
+      "andel_procent_totalt": 5.4,
+      "andel_procent_kvinnor": 1.2,
+      "andel_procent_man": 10.4
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "65+ år",
+      "period": "2016-2017",
+      "andel_procent_totalt": 5.8,
+      "andel_procent_kvinnor": 1.5,
+      "andel_procent_man": 10.8
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "65+ år",
+      "period": "2018-2019",
+      "andel_procent_totalt": 6.9,
+      "andel_procent_kvinnor": 1.5,
+      "andel_procent_man": 13.2
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "65+ år",
+      "period": "2020",
+      "andel_procent_totalt": 6.8,
+      "andel_procent_kvinnor": 1.1,
+      "andel_procent_man": 13.3
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "65+ år",
+      "period": "2021",
+      "andel_procent_totalt": 7,
+      "andel_procent_kvinnor": 2.2,
+      "andel_procent_man": 12.6
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "65+ år",
+      "period": "2022",
+      "andel_procent_totalt": 7.8,
+      "andel_procent_kvinnor": 2.5,
+      "andel_procent_man": 13.9
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "65+ år",
+      "period": "2023",
+      "andel_procent_totalt": 7.4,
+      "andel_procent_kvinnor": 2.9,
+      "andel_procent_man": 12.4
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "65+ år",
+      "period": "2024",
+      "andel_procent_totalt": 7.2,
+      "andel_procent_kvinnor": 2.3,
+      "andel_procent_man": 12.8
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "65+ år",
+      "period": "2025",
+      "andel_procent_totalt": 8.1,
+      "andel_procent_kvinnor": 2.1,
+      "andel_procent_man": 14.9
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "16–29 år",
+      "period": "2008-2009",
+      "andel_procent_totalt": 13.1,
+      "andel_procent_kvinnor": 4.2,
+      "andel_procent_man": 21.7
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "16–29 år",
+      "period": "2010-2011",
+      "andel_procent_totalt": 13.7,
+      "andel_procent_kvinnor": 5.4,
+      "andel_procent_man": 21.5
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "16–29 år",
+      "period": "2012-2013",
+      "andel_procent_totalt": 13.5,
+      "andel_procent_kvinnor": 5.1,
+      "andel_procent_man": 21.5
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "16–29 år",
+      "period": "2014-2015",
+      "andel_procent_totalt": 13,
+      "andel_procent_kvinnor": 4.2,
+      "andel_procent_man": 21.4
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "16–29 år",
+      "period": "2016-2017",
+      "andel_procent_totalt": 13.3,
+      "andel_procent_kvinnor": 4.7,
+      "andel_procent_man": 20.9
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "16–29 år",
+      "period": "2018-2019",
+      "andel_procent_totalt": 12.6,
+      "andel_procent_kvinnor": 5.1,
+      "andel_procent_man": 19.4
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "16–29 år",
+      "period": "2020",
+      "andel_procent_totalt": 15.6,
+      "andel_procent_kvinnor": 8.2,
+      "andel_procent_man": 22.3
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "16–29 år",
+      "period": "2021",
+      "andel_procent_totalt": 15.9,
+      "andel_procent_kvinnor": 6.8,
+      "andel_procent_man": 24.4
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "16–29 år",
+      "period": "2022",
+      "andel_procent_totalt": 18,
+      "andel_procent_kvinnor": 11.3,
+      "andel_procent_man": 24
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "16–29 år",
+      "period": "2023",
+      "andel_procent_totalt": 19.7,
+      "andel_procent_kvinnor": 14.3,
+      "andel_procent_man": 24.8
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "16–29 år",
+      "period": "2024",
+      "andel_procent_totalt": 21,
+      "andel_procent_kvinnor": 16,
+      "andel_procent_man": 25.8
+    },
+    {
+      "indikator": "Snusar dagligen",
+      "aldersgrupp": "16–29 år",
+      "period": "2025",
+      "andel_procent_totalt": 21.1,
+      "andel_procent_kvinnor": 16.1,
+      "andel_procent_man": 25.8
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "Totalt 16+ år",
+      "period": "2008-2009",
+      "andel_procent_totalt": 24.4,
+      "andel_procent_kvinnor": 18.1,
+      "andel_procent_man": 30.9
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "Totalt 16+ år",
+      "period": "2010-2011",
+      "andel_procent_totalt": 23.3,
+      "andel_procent_kvinnor": 16.9,
+      "andel_procent_man": 29.9
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "Totalt 16+ år",
+      "period": "2012-2013",
+      "andel_procent_totalt": 22.7,
+      "andel_procent_kvinnor": 15.6,
+      "andel_procent_man": 30
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "Totalt 16+ år",
+      "period": "2014-2015",
+      "andel_procent_totalt": 22.2,
+      "andel_procent_kvinnor": 14.5,
+      "andel_procent_man": 30.1
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "Totalt 16+ år",
+      "period": "2016-2017",
+      "andel_procent_totalt": 22.5,
+      "andel_procent_kvinnor": 14.7,
+      "andel_procent_man": 30.3
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "Totalt 16+ år",
+      "period": "2018-2019",
+      "andel_procent_totalt": 22,
+      "andel_procent_kvinnor": 14,
+      "andel_procent_man": 30.1
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "Totalt 16+ år",
+      "period": "2020",
+      "andel_procent_totalt": 22.1,
+      "andel_procent_kvinnor": 13.9,
+      "andel_procent_man": 30.3
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "Totalt 16+ år",
+      "period": "2021",
+      "andel_procent_totalt": 22.6,
+      "andel_procent_kvinnor": 13.8,
+      "andel_procent_man": 31.4
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "Totalt 16+ år",
+      "period": "2022",
+      "andel_procent_totalt": 22.5,
+      "andel_procent_kvinnor": 15,
+      "andel_procent_man": 30.1
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "Totalt 16+ år",
+      "period": "2023",
+      "andel_procent_totalt": 22.6,
+      "andel_procent_kvinnor": 15,
+      "andel_procent_man": 30.2
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "Totalt 16+ år",
+      "period": "2024",
+      "andel_procent_totalt": 23.3,
+      "andel_procent_kvinnor": 15.9,
+      "andel_procent_man": 30.7
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "Totalt 16+ år",
+      "period": "2025",
+      "andel_procent_totalt": 23.6,
+      "andel_procent_kvinnor": 16,
+      "andel_procent_man": 31.2
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "30–49 år",
+      "period": "2008-2009",
+      "andel_procent_totalt": 27.7,
+      "andel_procent_kvinnor": 19.5,
+      "andel_procent_man": 35.6
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "30–49 år",
+      "period": "2010-2011",
+      "andel_procent_totalt": 25.5,
+      "andel_procent_kvinnor": 17.9,
+      "andel_procent_man": 33.2
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "30–49 år",
+      "period": "2012-2013",
+      "andel_procent_totalt": 24.6,
+      "andel_procent_kvinnor": 15.3,
+      "andel_procent_man": 33.6
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "30–49 år",
+      "period": "2014-2015",
+      "andel_procent_totalt": 25.3,
+      "andel_procent_kvinnor": 14.2,
+      "andel_procent_man": 35.8
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "30–49 år",
+      "period": "2016-2017",
+      "andel_procent_totalt": 25.6,
+      "andel_procent_kvinnor": 14.9,
+      "andel_procent_man": 36
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "30–49 år",
+      "period": "2018-2019",
+      "andel_procent_totalt": 25.1,
+      "andel_procent_kvinnor": 13.9,
+      "andel_procent_man": 35.7
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "30–49 år",
+      "period": "2020",
+      "andel_procent_totalt": 24.7,
+      "andel_procent_kvinnor": 13.2,
+      "andel_procent_man": 35.6
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "30–49 år",
+      "period": "2021",
+      "andel_procent_totalt": 25.8,
+      "andel_procent_kvinnor": 13.7,
+      "andel_procent_man": 37.2
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "30–49 år",
+      "period": "2022",
+      "andel_procent_totalt": 25.1,
+      "andel_procent_kvinnor": 15.6,
+      "andel_procent_man": 34.2
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "30–49 år",
+      "period": "2023",
+      "andel_procent_totalt": 25.3,
+      "andel_procent_kvinnor": 15.1,
+      "andel_procent_man": 34.9
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "30–49 år",
+      "period": "2024",
+      "andel_procent_totalt": 26.7,
+      "andel_procent_kvinnor": 16.4,
+      "andel_procent_man": 36.2
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "30–49 år",
+      "period": "2025",
+      "andel_procent_totalt": 27.2,
+      "andel_procent_kvinnor": 17.4,
+      "andel_procent_man": 36.4
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "50–64 år",
+      "period": "2008-2009",
+      "andel_procent_totalt": 28.9,
+      "andel_procent_kvinnor": 22.4,
+      "andel_procent_man": 35.5
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "50–64 år",
+      "period": "2010-2011",
+      "andel_procent_totalt": 27.9,
+      "andel_procent_kvinnor": 20.6,
+      "andel_procent_man": 35.1
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "50–64 år",
+      "period": "2012-2013",
+      "andel_procent_totalt": 27.8,
+      "andel_procent_kvinnor": 20.6,
+      "andel_procent_man": 34.8
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "50–64 år",
+      "period": "2014-2015",
+      "andel_procent_totalt": 26,
+      "andel_procent_kvinnor": 19.5,
+      "andel_procent_man": 32.4
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "50–64 år",
+      "period": "2016-2017",
+      "andel_procent_totalt": 28.1,
+      "andel_procent_kvinnor": 20.1,
+      "andel_procent_man": 36
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "50–64 år",
+      "period": "2018-2019",
+      "andel_procent_totalt": 26.1,
+      "andel_procent_kvinnor": 17.9,
+      "andel_procent_man": 34.4
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "50–64 år",
+      "period": "2020",
+      "andel_procent_totalt": 26.3,
+      "andel_procent_kvinnor": 19.1,
+      "andel_procent_man": 33.4
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "50–64 år",
+      "period": "2021",
+      "andel_procent_totalt": 26.2,
+      "andel_procent_kvinnor": 17.6,
+      "andel_procent_man": 34.6
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "50–64 år",
+      "period": "2022",
+      "andel_procent_totalt": 25.6,
+      "andel_procent_kvinnor": 17.4,
+      "andel_procent_man": 33.7
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "50–64 år",
+      "period": "2023",
+      "andel_procent_totalt": 24.4,
+      "andel_procent_kvinnor": 15.4,
+      "andel_procent_man": 33.4
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "50–64 år",
+      "period": "2024",
+      "andel_procent_totalt": 25.7,
+      "andel_procent_kvinnor": 16.8,
+      "andel_procent_man": 34.5
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "50–64 år",
+      "period": "2025",
+      "andel_procent_totalt": 25.9,
+      "andel_procent_kvinnor": 18.2,
+      "andel_procent_man": 33.7
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "65+ år",
+      "period": "2008-2009",
+      "andel_procent_totalt": 14.9,
+      "andel_procent_kvinnor": 12,
+      "andel_procent_man": 18.4
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "65+ år",
+      "period": "2010-2011",
+      "andel_procent_totalt": 14.5,
+      "andel_procent_kvinnor": 10.6,
+      "andel_procent_man": 19.1
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "65+ år",
+      "period": "2012-2013",
+      "andel_procent_totalt": 14.4,
+      "andel_procent_kvinnor": 11,
+      "andel_procent_man": 18.4
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "65+ år",
+      "period": "2014-2015",
+      "andel_procent_totalt": 14.3,
+      "andel_procent_kvinnor": 9.7,
+      "andel_procent_man": 19.7
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "65+ år",
+      "period": "2016-2017",
+      "andel_procent_totalt": 14.3,
+      "andel_procent_kvinnor": 11.3,
+      "andel_procent_man": 17.8
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "65+ år",
+      "period": "2018-2019",
+      "andel_procent_totalt": 15,
+      "andel_procent_kvinnor": 10.4,
+      "andel_procent_man": 20.4
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "65+ år",
+      "period": "2020",
+      "andel_procent_totalt": 15.3,
+      "andel_procent_kvinnor": 9.6,
+      "andel_procent_man": 21.8
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "65+ år",
+      "period": "2021",
+      "andel_procent_totalt": 14.2,
+      "andel_procent_kvinnor": 10.5,
+      "andel_procent_man": 18.3
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "65+ år",
+      "period": "2022",
+      "andel_procent_totalt": 14.5,
+      "andel_procent_kvinnor": 9.8,
+      "andel_procent_man": 19.8
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "65+ år",
+      "period": "2023",
+      "andel_procent_totalt": 15.1,
+      "andel_procent_kvinnor": 11.5,
+      "andel_procent_man": 19.3
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "65+ år",
+      "period": "2024",
+      "andel_procent_totalt": 14.8,
+      "andel_procent_kvinnor": 10.4,
+      "andel_procent_man": 19.9
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "65+ år",
+      "period": "2025",
+      "andel_procent_totalt": 15.4,
+      "andel_procent_kvinnor": 9.6,
+      "andel_procent_man": 21.9
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "16–29 år",
+      "period": "2008-2009",
+      "andel_procent_totalt": 24.3,
+      "andel_procent_kvinnor": 18.4,
+      "andel_procent_man": 30.1
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "16–29 år",
+      "period": "2010-2011",
+      "andel_procent_totalt": 24.5,
+      "andel_procent_kvinnor": 18.9,
+      "andel_procent_man": 29.8
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "16–29 år",
+      "period": "2012-2013",
+      "andel_procent_totalt": 23.7,
+      "andel_procent_kvinnor": 16.1,
+      "andel_procent_man": 30.8
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "16–29 år",
+      "period": "2014-2015",
+      "andel_procent_totalt": 23,
+      "andel_procent_kvinnor": 15.7,
+      "andel_procent_man": 29.9
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "16–29 år",
+      "period": "2016-2017",
+      "andel_procent_totalt": 21.6,
+      "andel_procent_kvinnor": 12.8,
+      "andel_procent_man": 29.4
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "16–29 år",
+      "period": "2018-2019",
+      "andel_procent_totalt": 21.5,
+      "andel_procent_kvinnor": 14.6,
+      "andel_procent_man": 27.8
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "16–29 år",
+      "period": "2020",
+      "andel_procent_totalt": 21.9,
+      "andel_procent_kvinnor": 14.8,
+      "andel_procent_man": 28.5
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "16–29 år",
+      "period": "2021",
+      "andel_procent_totalt": 23.9,
+      "andel_procent_kvinnor": 13.9,
+      "andel_procent_man": 33.3
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "16–29 år",
+      "period": "2022",
+      "andel_procent_totalt": 25,
+      "andel_procent_kvinnor": 18.2,
+      "andel_procent_man": 30.9
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "16–29 år",
+      "period": "2023",
+      "andel_procent_totalt": 25.5,
+      "andel_procent_kvinnor": 19.2,
+      "andel_procent_man": 31.3
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "16–29 år",
+      "period": "2024",
+      "andel_procent_totalt": 26.2,
+      "andel_procent_kvinnor": 22,
+      "andel_procent_man": 30.1
+    },
+    {
+      "indikator": "Röker och/eller snusar dagligen",
+      "aldersgrupp": "16–29 år",
+      "period": "2025",
+      "andel_procent_totalt": 25.5,
+      "andel_procent_kvinnor": 20,
+      "andel_procent_man": 30.6
+    }
+  ],
+  "meta": {
+    "title": "Daglig rökning och snusning i Sverige efter ålder och kön 2008–2025 - Free Download",
+    "description": "Andel av befolkningen 16 år och äldre i Sverige som röker dagligen, snusar dagligen respektive röker och/eller snusar dagligen – per åldersgrupp och kön, enligt SCB:s undersökningar av levnadsförhållanden (ULF/SILC) 2008–2025. Contains 180 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Daglig rökning och snusning i Sverige efter ålder och kön 2008–2025 | ListBase",
+    "seo_description": "Download Daglig rökning och snusning i Sverige efter ålder och kön 2008–2025 — 180 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 180 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__LE__LE0101__LE0101H/LE01012021H06/"
+    ]
+  }
+}
