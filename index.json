@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-14T02:31:06.068Z",
-  "total_datasets": 623,
-  "total_records": 2287824,
+  "generated": "2026-12-15T02:29:20.956Z",
+  "total_datasets": 624,
+  "total_records": 2287899,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "education",
@@ -886,6 +886,39 @@
         "xlsx": {
           "name": "sv-banker-nyckeltal_SV.xlsx",
           "size": 8379
+        }
+      }
+    },
+    {
+      "id": "sv-bnp-forsorjningsbalans-1950-2024",
+      "name": "BNP och försörjningsbalans i Sverige 1950–2024",
+      "category": "economy",
+      "record_count": 75,
+      "columns": [
+        "ar",
+        "bnp_mnkr_lopande_priser",
+        "bnp_volymforandring_procent",
+        "import_mnkr_lopande_priser",
+        "import_volymforandring_procent",
+        "hushallens_konsumtion_mnkr_lopande_priser",
+        "hushallens_konsumtion_volymforandring_procent",
+        "offentlig_konsumtion_mnkr_lopande_priser",
+        "fasta_bruttoinvesteringar_mnkr_lopande_priser",
+        "lagerinvesteringar_mnkr_lopande_priser",
+        "export_mnkr_lopande_priser",
+        "export_volymforandring_procent"
+      ],
+      "source": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__NR__NR0103__NR0103E/NR0103T01BNAr/",
+      "updated": "2026-12",
+      "size": 47326,
+      "files": {
+        "csv": {
+          "name": "sv-bnp-forsorjningsbalans-1950-2024_SV.csv",
+          "size": 7318
+        },
+        "xlsx": {
+          "name": "sv-bnp-forsorjningsbalans-1950-2024_SV.xlsx",
+          "size": 12480
         }
       }
     },
