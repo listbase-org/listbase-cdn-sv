@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-16T02:18:31.329Z",
-  "total_datasets": 626,
-  "total_records": 2288126,
+  "generated": "2026-12-16T02:22:13.445Z",
+  "total_datasets": 627,
+  "total_records": 2288224,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "law",
@@ -6310,6 +6310,32 @@
         "xlsx": {
           "name": "sv-franska-uttryck_SV.xlsx",
           "size": 19459
+        }
+      }
+    },
+    {
+      "id": "sv-homografer-uttal",
+      "name": "Svenska homografer med olika uttal",
+      "category": "language",
+      "record_count": 98,
+      "columns": [
+        "ord",
+        "uttal_1",
+        "uttal_2",
+        "betydelse_1",
+        "betydelse_2"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Lista_över_svenska_homografer",
+      "updated": "2026-12",
+      "size": 18909,
+      "files": {
+        "csv": {
+          "name": "sv-homografer-uttal_SV.csv",
+          "size": 6781
+        },
+        "xlsx": {
+          "name": "sv-homografer-uttal_SV.xlsx",
+          "size": 12065
         }
       }
     },

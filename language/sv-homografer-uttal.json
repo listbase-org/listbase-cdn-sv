@@ -1,0 +1,737 @@
+{
+  "id": "sv-homografer-uttal",
+  "name": "Svenska homografer med olika uttal",
+  "title": "Svenska homografer med olika uttal",
+  "description": "Svenska ord som stavas likadant men uttalas olika (t.ex. med olika betoning eller ordaccent) beroende på betydelse, med de två uttalen och förklaring/exempel för varje betydelse.",
+  "category": "language",
+  "source": "https://sv.wikipedia.org/wiki/Lista_över_svenska_homografer",
+  "source_url": "https://sv.wikipedia.org/wiki/Lista_över_svenska_homografer",
+  "updated": "2026-12",
+  "record_count": 98,
+  "columns": [
+    {
+      "key": "ord",
+      "label": "Ord",
+      "type": "string"
+    },
+    {
+      "key": "uttal_1",
+      "label": "Uttal 1",
+      "type": "string"
+    },
+    {
+      "key": "uttal_2",
+      "label": "Uttal 2",
+      "type": "string"
+    },
+    {
+      "key": "betydelse_1",
+      "label": "Betydelse 1",
+      "type": "string"
+    },
+    {
+      "key": "betydelse_2",
+      "label": "Betydelse 2",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "ord": "anden",
+      "uttal_1": "ánden",
+      "uttal_2": "ànden",
+      "betydelse_1": "bestämd form av and",
+      "betydelse_2": "bestämd form av ande"
+    },
+    {
+      "ord": "avlade",
+      "uttal_1": "avlàde",
+      "uttal_2": "ávlade",
+      "betydelse_1": "böjning av verbet avlägga",
+      "betydelse_2": "böjning av verbet avla"
+    },
+    {
+      "ord": "banan",
+      "uttal_1": "bànan",
+      "uttal_2": "banán",
+      "betydelse_1": "t.ex. skridskobana",
+      "betydelse_2": "en frukt"
+    },
+    {
+      "ord": "bete",
+      "uttal_1": "bète",
+      "uttal_2": "beté",
+      "betydelse_1": "agn; bete (tand); betande",
+      "betydelse_2": "uppföra sig"
+    },
+    {
+      "ord": "blockad",
+      "uttal_1": "blòckad",
+      "uttal_2": "blockád",
+      "betydelse_1": "hindrad",
+      "betydelse_2": "hinder"
+    },
+    {
+      "ord": "bor",
+      "uttal_1": "bòr",
+      "uttal_2": "bår",
+      "betydelse_1": "börjning av verbet bo",
+      "betydelse_2": "ett grundämne"
+    },
+    {
+      "ord": "borden",
+      "uttal_1": "bórden",
+      "uttal_2": "bòrden",
+      "betydelse_1": "böjning av bör",
+      "betydelse_2": "plural av bord"
+    },
+    {
+      "ord": "brister",
+      "uttal_1": "brístér",
+      "uttal_2": "bríster",
+      "betydelse_1": "imperfektioner, en saknad egenskap",
+      "betydelse_2": "går av, går sönder"
+    },
+    {
+      "ord": "brunnen",
+      "uttal_1": "brùnnen",
+      "uttal_2": "brúnnén",
+      "betydelse_1": "böjning av brinna",
+      "betydelse_2": "bestämd form av brunn, t.ex. avloppsbrunn"
+    },
+    {
+      "ord": "buren",
+      "uttal_1": "bùren",
+      "uttal_2": "búren",
+      "betydelse_1": "inhägnad gjord av nät, galler etc",
+      "betydelse_2": "bära"
+    },
+    {
+      "ord": "bärs",
+      "uttal_1": "bέʂ",
+      "uttal_2": "bε̂ʂ",
+      "betydelse_1": "passiv presens av bära",
+      "betydelse_2": "öl"
+    },
+    {
+      "ord": "cykel",
+      "uttal_1": "sýkel",
+      "uttal_2": "sŷkel",
+      "betydelse_1": "regelbundet händelseförlopp; cykel (litteratur)",
+      "betydelse_2": "fordon"
+    },
+    {
+      "ord": "delta",
+      "uttal_1": "dèltá",
+      "uttal_2": "dělta",
+      "betydelse_1": "närvara",
+      "betydelse_2": "grekiskt delta; floddelta"
+    },
+    {
+      "ord": "demon",
+      "uttal_1": "démon",
+      "uttal_2": "demón",
+      "betydelse_1": "plural av demo",
+      "betydelse_2": "andeväsen"
+    },
+    {
+      "ord": "dom",
+      "uttal_1": "do:m",
+      "uttal_2": "domm",
+      "betydelse_1": "ett tak i formen av en halvsfär",
+      "betydelse_2": "beslut i en domstol"
+    },
+    {
+      "ord": "dom",
+      "uttal_1": "dåmm",
+      "uttal_2": "",
+      "betydelse_1": "alternativ stavning till de och dem",
+      "betydelse_2": ""
+    },
+    {
+      "ord": "drog",
+      "uttal_1": "dróg",
+      "uttal_2": "dråg",
+      "betydelse_1": "Böjning av verbet dra",
+      "betydelse_2": "narkotiskt preparat"
+    },
+    {
+      "ord": "dukat",
+      "uttal_1": "dùkat",
+      "uttal_2": "dukát",
+      "betydelse_1": "particip av duka",
+      "betydelse_2": "mynt"
+    },
+    {
+      "ord": "en",
+      "uttal_1": "én",
+      "uttal_2": "ên",
+      "betydelse_1": "trädslag",
+      "betydelse_2": "ett"
+    },
+    {
+      "ord": "essens",
+      "uttal_1": "êsens",
+      "uttal_2": "esêns /esâŋs",
+      "betydelse_1": "böjning av spelkortsvalören \"ess\"",
+      "betydelse_2": "tingens kärna, eller smakkoncentrat"
+    },
+    {
+      "ord": "fars",
+      "uttal_1": "fárs",
+      "uttal_2": "fârs",
+      "betydelse_1": "pappas",
+      "betydelse_2": "lustspel"
+    },
+    {
+      "ord": "fasen",
+      "uttal_1": "fásen",
+      "uttal_2": "fàsen",
+      "betydelse_1": "börjning av fas (ett skede i ett händelseförlopp)",
+      "betydelse_2": "förmildrad svordom"
+    },
+    {
+      "ord": "fasan",
+      "uttal_1": "fàsan",
+      "uttal_2": "fasán",
+      "betydelse_1": "skräcken",
+      "betydelse_2": "fågel"
+    },
+    {
+      "ord": "finskor",
+      "uttal_1": "finnskor",
+      "uttal_2": "fìnskor",
+      "betydelse_1": "finländska kvinnor",
+      "betydelse_2": "plural av finsko; finare sko för formella tillfällen"
+    },
+    {
+      "ord": "fint",
+      "uttal_1": "fínt",
+      "uttal_2": "fînt",
+      "betydelse_1": "vackert",
+      "betydelse_2": "bortkollring"
+    },
+    {
+      "ord": "fläkt",
+      "uttal_1": "flὲkt",
+      "uttal_2": "flε̂kt",
+      "betydelse_1": "klyvt",
+      "betydelse_2": "konstruktion för gasförflyttning"
+    },
+    {
+      "ord": "Fresta",
+      "uttal_1": "frésta",
+      "uttal_2": "frêsta",
+      "betydelse_1": "ort",
+      "betydelse_2": "locka"
+    },
+    {
+      "ord": "förslag",
+      "uttal_1": "fø̀ʂlág",
+      "uttal_2": "føʂlág",
+      "betydelse_1": "mycket kort not som spelas precis innan en annan",
+      "betydelse_2": "angivande av möjlighet"
+    },
+    {
+      "ord": "förslagen",
+      "uttal_1": "fø̀ʂlágen",
+      "uttal_2": "føʂlágen",
+      "betydelse_1": "slug",
+      "betydelse_2": "böjning av förslag"
+    },
+    {
+      "ord": "förstås",
+      "uttal_1": "förståss",
+      "uttal_2": "förståås",
+      "betydelse_1": "naturligtvis",
+      "betydelse_2": "böjning av verbet förstå"
+    },
+    {
+      "ord": "galt",
+      "uttal_1": "gàlt",
+      "uttal_2": "gált",
+      "betydelse_1": "hanen hos svin",
+      "betydelse_2": "böjning av gala"
+    },
+    {
+      "ord": "genom",
+      "uttal_1": "génom",
+      "uttal_2": "genòm",
+      "betydelse_1": "Igenom",
+      "betydelse_2": "den sammantagna arvsmassan hos en levande organism"
+    },
+    {
+      "ord": "halt",
+      "uttal_1": "hált",
+      "uttal_2": "hâlt",
+      "betydelse_1": "halkig",
+      "betydelse_2": "linkande; stopp!"
+    },
+    {
+      "ord": "hon",
+      "uttal_1": "hòn",
+      "uttal_2": "hón",
+      "betydelse_1": "kvinna",
+      "betydelse_2": "vask"
+    },
+    {
+      "ord": "hov",
+      "uttal_1": "hóv",
+      "uttal_2": "hòv",
+      "betydelse_1": "en furstlig persons uppvaktning och betjäning",
+      "betydelse_2": "en del av foten på t.ex. hästar"
+    },
+    {
+      "ord": "hugget",
+      "uttal_1": "hùggèt",
+      "uttal_2": "húgget",
+      "betydelse_1": "något som fått ett hugg",
+      "betydelse_2": "något som har huggits"
+    },
+    {
+      "ord": "hänger",
+      "uttal_1": "hε̂ŋer",
+      "uttal_2": "hέnger",
+      "betydelse_1": "den hänger på sin spik",
+      "betydelse_2": "Att hänge sig åt drömmar och illusioner"
+    },
+    {
+      "ord": "hävd",
+      "uttal_1": "hέvd",
+      "uttal_2": "hε̂vd",
+      "betydelse_1": "böjning av verbet \"häva\"",
+      "betydelse_2": "av gammal hävd"
+    },
+    {
+      "ord": "inger",
+      "uttal_1": "Inger",
+      "uttal_2": "ìnger",
+      "betydelse_1": "Svenskt kvinnonamn",
+      "betydelse_2": "framkallar, t ex hans ord inger hopp"
+    },
+    {
+      "ord": "karl",
+      "uttal_1": "Kárl",
+      "uttal_2": "kár",
+      "betydelse_1": "Svenskt namn",
+      "betydelse_2": "man"
+    },
+    {
+      "ord": "Kista",
+      "uttal_1": "ɕísta",
+      "uttal_2": "ɕǐsta",
+      "betydelse_1": "ort",
+      "betydelse_2": "likkista"
+    },
+    {
+      "ord": "kliniker",
+      "uttal_1": "klíniker",
+      "uttal_2": "kliníker",
+      "betydelse_1": "kliniskt verksam läkare",
+      "betydelse_2": "plural av klinik"
+    },
+    {
+      "ord": "knallen",
+      "uttal_1": "knâllen",
+      "uttal_2": "knǎllen",
+      "betydelse_1": "smällen",
+      "betydelse_2": "försäljaren"
+    },
+    {
+      "ord": "kola",
+      "uttal_1": "kòla",
+      "uttal_2": "kåla",
+      "betydelse_1": "dö",
+      "betydelse_2": "seg godissort"
+    },
+    {
+      "ord": "kolugn",
+      "uttal_1": "kólugn",
+      "uttal_2": "kålugn",
+      "betydelse_1": "lugn som en ko",
+      "betydelse_2": "ugn som eldas med kol"
+    },
+    {
+      "ord": "kort",
+      "uttal_1": "kôrt",
+      "uttal_2": "kɔ̂rt",
+      "betydelse_1": "fotografi, plånbokskort",
+      "betydelse_2": "inte lång"
+    },
+    {
+      "ord": "kredit",
+      "uttal_1": "krédit",
+      "uttal_2": "kredít",
+      "betydelse_1": "term inom dubbel bokföring",
+      "betydelse_2": "kreditkort"
+    },
+    {
+      "ord": "kön",
+      "uttal_1": "kǿn",
+      "uttal_2": "ɕǿn",
+      "betydelse_1": "kö att vänta på sin tur i",
+      "betydelse_2": "biologiskt kön"
+    },
+    {
+      "ord": "kör",
+      "uttal_1": "kǿr",
+      "uttal_2": "ɕǿr",
+      "betydelse_1": "ensemble av sångare",
+      "betydelse_2": "framför fordon"
+    },
+    {
+      "ord": "loge",
+      "uttal_1": "lòge",
+      "uttal_2": "lɔ́ʂ",
+      "betydelse_1": "i en lada",
+      "betydelse_2": "artistrum; ordensavdelning"
+    },
+    {
+      "ord": "läst",
+      "uttal_1": "lέst",
+      "uttal_2": "lε̂st",
+      "betydelse_1": "läst en bok",
+      "betydelse_2": "en form av en sko"
+    },
+    {
+      "ord": "malt",
+      "uttal_1": "mált",
+      "uttal_2": "mâlt",
+      "betydelse_1": "finfördelat",
+      "betydelse_2": "sädesslag"
+    },
+    {
+      "ord": "man",
+      "uttal_1": "mán",
+      "uttal_2": "mân",
+      "betydelse_1": "en man",
+      "betydelse_2": "hästman"
+    },
+    {
+      "ord": "matris",
+      "uttal_1": "màtrís",
+      "uttal_2": "matrís",
+      "betydelse_1": "ris för mat",
+      "betydelse_2": "ett rektangulärt schema av tal (matte)"
+    },
+    {
+      "ord": "men",
+      "uttal_1": "mén",
+      "uttal_2": "mên",
+      "betydelse_1": "skada/skador",
+      "betydelse_2": "konjunktion"
+    },
+    {
+      "ord": "min",
+      "uttal_1": "mín",
+      "uttal_2": "mîn",
+      "betydelse_1": "ansiktsuttryck",
+      "betydelse_2": "possessivt pronomen"
+    },
+    {
+      "ord": "modellera",
+      "uttal_1": "moděléra",
+      "uttal_2": "modeléra",
+      "betydelse_1": "lera",
+      "betydelse_2": "göra modell"
+    },
+    {
+      "ord": "modern",
+      "uttal_1": "módern",
+      "uttal_2": "modérn",
+      "betydelse_1": "mamman",
+      "betydelse_2": "trendig"
+    },
+    {
+      "ord": "modet",
+      "uttal_1": "mòdet",
+      "uttal_2": "módet",
+      "betydelse_1": "mod (kurage) i bestämd form singular",
+      "betydelse_2": "det som är modernt"
+    },
+    {
+      "ord": "molar",
+      "uttal_1": "mòlar",
+      "uttal_2": "molár",
+      "betydelse_1": "böjning av verbet \"mola\"; ihärdig men lågmäld känsla",
+      "betydelse_2": "kindtand"
+    },
+    {
+      "ord": "mört",
+      "uttal_1": "môrt",
+      "uttal_2": "mórt",
+      "betydelse_1": "fisk",
+      "betydelse_2": "motsats till segt"
+    },
+    {
+      "ord": "Oliver",
+      "uttal_1": "ålliver",
+      "uttal_2": "olíver",
+      "betydelse_1": "ett namn",
+      "betydelse_2": "plural av oliv; en frukt"
+    },
+    {
+      "ord": "orden",
+      "uttal_1": "ården",
+      "uttal_2": "òrden",
+      "betydelse_1": "ett sorts sällskap",
+      "betydelse_2": "bestämd form plural av ord"
+    },
+    {
+      "ord": "ovan",
+      "uttal_1": "òván",
+      "uttal_2": "ɔ̀van",
+      "betydelse_1": "jag är inte van",
+      "betydelse_2": "ovan molnen"
+    },
+    {
+      "ord": "parad",
+      "uttal_1": "pàrad",
+      "uttal_2": "parád",
+      "betydelse_1": "satts ihop med",
+      "betydelse_2": "festtåg"
+    },
+    {
+      "ord": "perfekt",
+      "uttal_1": "perfêkt",
+      "uttal_2": "pὲrfekt",
+      "betydelse_1": "perfekt så att ingen ändring behövs",
+      "betydelse_2": "verbtempus förfluten tid"
+    },
+    {
+      "ord": "planet",
+      "uttal_1": "plánet",
+      "uttal_2": "planét",
+      "betydelse_1": "flygplan",
+      "betydelse_2": "en himlakropp"
+    },
+    {
+      "ord": "Polen",
+      "uttal_1": "pålen",
+      "uttal_2": "pólen",
+      "betydelse_1": "land i Europa",
+      "betydelse_2": "böjning av pol (som i nordpol)"
+    },
+    {
+      "ord": "raster",
+      "uttal_1": "rástér",
+      "uttal_2": "ráster",
+      "betydelse_1": "pauser, avbrott",
+      "betydelse_2": "nätmönster"
+    },
+    {
+      "ord": "regel",
+      "uttal_1": "règel",
+      "uttal_2": "régel",
+      "betydelse_1": "en sorts balk",
+      "betydelse_2": "bestämmelse"
+    },
+    {
+      "ord": "rest",
+      "uttal_1": "rést",
+      "uttal_2": "rêst",
+      "betydelse_1": "han har varit ute och rest",
+      "betydelse_2": "kvarbliva"
+    },
+    {
+      "ord": "Rom",
+      "uttal_1": "rôm",
+      "uttal_2": "rɔ̂m",
+      "betydelse_1": "staden Rom",
+      "betydelse_2": "drycken rom"
+    },
+    {
+      "ord": "rom",
+      "uttal_1": "råm",
+      "uttal_2": "",
+      "betydelse_1": "ett folkslag",
+      "betydelse_2": ""
+    },
+    {
+      "ord": "Rosa",
+      "uttal_1": "Rǒsa",
+      "uttal_2": "ro:sa",
+      "betydelse_1": "kvinnonamn",
+      "betydelse_2": "en färg"
+    },
+    {
+      "ord": "rutten",
+      "uttal_1": "rùtten",
+      "uttal_2": "rútten",
+      "betydelse_1": "skämd på grund av bakterieangrepp (matvara), se Förruttnelse",
+      "betydelse_2": "färdvägen"
+    },
+    {
+      "ord": "rykte",
+      "uttal_1": "rỳkte",
+      "uttal_2": "ry̌kte",
+      "betydelse_1": "preteritum av ryka",
+      "betydelse_2": "anseende, hörsägen"
+    },
+    {
+      "ord": "sedan",
+      "uttal_1": "sèdan",
+      "uttal_2": "sedán",
+      "betydelse_1": "därefter",
+      "betydelse_2": "en karossform för bilar"
+    },
+    {
+      "ord": "selen",
+      "uttal_1": "sélen",
+      "uttal_2": "selén",
+      "betydelse_1": "kopplet",
+      "betydelse_2": "grundämnet"
+    },
+    {
+      "ord": "sen",
+      "uttal_1": "sén",
+      "uttal_2": "sên",
+      "betydelse_1": "försenad",
+      "betydelse_2": "därefter"
+    },
+    {
+      "ord": "skott",
+      "uttal_1": "skôt",
+      "uttal_2": "skɔ̂t",
+      "betydelse_1": "supinum av sko (verb); skott sig",
+      "betydelse_2": "ett skott som går av"
+    },
+    {
+      "ord": "slagen",
+      "uttal_1": "slágen",
+      "uttal_2": "slàgen",
+      "betydelse_1": "plural av slag; kamp",
+      "betydelse_2": "förlorat en tävling"
+    },
+    {
+      "ord": "slits",
+      "uttal_1": "slíts",
+      "uttal_2": "slîts",
+      "betydelse_1": "presens, passiv form av slita (verb)",
+      "betydelse_2": "utskärning i kjol"
+    },
+    {
+      "ord": "smalt",
+      "uttal_1": "smált",
+      "uttal_2": "smâlt",
+      "betydelse_1": "tunt",
+      "betydelse_2": "glassen smalt"
+    },
+    {
+      "ord": "stegen",
+      "uttal_1": "stègen",
+      "uttal_2": "stégen",
+      "betydelse_1": "ett enklare slag av trappa",
+      "betydelse_2": "gångstegen"
+    },
+    {
+      "ord": "svalt",
+      "uttal_1": "svált",
+      "uttal_2": "svâlt",
+      "betydelse_1": "kyligt",
+      "betydelse_2": "led matbrist"
+    },
+    {
+      "ord": "syns",
+      "uttal_1": "sýns",
+      "uttal_2": "sŷns",
+      "betydelse_1": "genitiv av syn: för syns skull",
+      "betydelse_2": "presens / imperativ av synas"
+    },
+    {
+      "ord": "taktiker",
+      "uttal_1": "tàktiker",
+      "uttal_2": "taktíker",
+      "betydelse_1": "en person som behärskar taktik",
+      "betydelse_2": "plural av taktik"
+    },
+    {
+      "ord": "tanken",
+      "uttal_1": "tànken",
+      "uttal_2": "tánken",
+      "betydelse_1": "behållare",
+      "betydelse_2": "något som tänkts"
+    },
+    {
+      "ord": "Tom",
+      "uttal_1": "tɔ̂m",
+      "uttal_2": "tôm",
+      "betydelse_1": "svenskt namn",
+      "betydelse_2": "innehållslös"
+    },
+    {
+      "ord": "tomten",
+      "uttal_1": "tómten",
+      "uttal_2": "tòmtèn",
+      "betydelse_1": "glad rödklädd man",
+      "betydelse_2": "område som hör till en eller flera byggnader"
+    },
+    {
+      "ord": "trumpet",
+      "uttal_1": "trǔmpet",
+      "uttal_2": "trumpét",
+      "betydelse_1": "buttert",
+      "betydelse_2": "musikinstrument"
+    },
+    {
+      "ord": "vaken",
+      "uttal_1": "váken",
+      "uttal_2": "vàken",
+      "betydelse_1": "hål(et) i isen",
+      "betydelse_2": "sover inte"
+    },
+    {
+      "ord": "varan",
+      "uttal_1": "vàran",
+      "uttal_2": "varán",
+      "betydelse_1": "produkt",
+      "betydelse_2": "Ett sorts kräldjur"
+    },
+    {
+      "ord": "vinglas",
+      "uttal_1": "vínglas",
+      "uttal_2": "vìnglas",
+      "betydelse_1": "glas att dricka vin ur",
+      "betydelse_2": "börjning av vingla, som i \"här vinglas det\""
+    },
+    {
+      "ord": "vreden",
+      "uttal_1": "vrèdèn",
+      "uttal_2": "vréden",
+      "betydelse_1": "ilskan",
+      "betydelse_2": "bestämd form plural av vred (en mekanisk komponent)"
+    },
+    {
+      "ord": "väl",
+      "uttal_1": "vέl",
+      "uttal_2": "vε̂l",
+      "betydelse_1": "du talar väl",
+      "betydelse_2": "det blev väl bra"
+    },
+    {
+      "ord": "vän",
+      "uttal_1": "vέn",
+      "uttal_2": "vε̂n",
+      "betydelse_1": "mild och vacker",
+      "betydelse_2": "kamrat"
+    },
+    {
+      "ord": "Ystad",
+      "uttal_1": "ýstad",
+      "uttal_2": "`Ystad",
+      "betydelse_1": "stad i söder",
+      "betydelse_2": "böjning av ysta (verb); tillverka ost"
+    }
+  ],
+  "meta": {
+    "title": "Svenska homografer med olika uttal - Free Download",
+    "description": "Svenska ord som stavas likadant men uttalas olika (t.ex. med olika betoning eller ordaccent) beroende på betydelse, med de två uttalen och förklaring/exempel för varje betydelse. Contains 98 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Svenska homografer med olika uttal | ListBase",
+    "seo_description": "Download Svenska homografer med olika uttal — 98 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 98 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sv.wikipedia.org/wiki/Lista_över_svenska_homografer"
+    ]
+  }
+}
