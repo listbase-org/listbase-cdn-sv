@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-15T02:30:20.441Z",
-  "total_datasets": 625,
-  "total_records": 2288079,
+  "generated": "2026-12-16T02:18:31.329Z",
+  "total_datasets": 626,
+  "total_records": 2288126,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "tech",
@@ -14441,6 +14441,30 @@
         "xlsx": {
           "name": "sv-ishockey-sm-medaljer_SV.xlsx",
           "size": 8101
+        }
+      }
+    },
+    {
+      "id": "sv-jerringpriset-pristagare",
+      "name": "Jerringpriset – pristagare 1979–2025",
+      "category": "sports",
+      "record_count": 47,
+      "columns": [
+        "ar",
+        "pristagare",
+        "idrott"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Jerringpriset",
+      "updated": "2026-12",
+      "size": 6276,
+      "files": {
+        "csv": {
+          "name": "sv-jerringpriset-pristagare_SV.csv",
+          "size": 1915
+        },
+        "xlsx": {
+          "name": "sv-jerringpriset-pristagare_SV.xlsx",
+          "size": 8131
         }
       }
     },
