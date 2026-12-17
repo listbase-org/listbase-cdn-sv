@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-16T02:22:13.445Z",
-  "total_datasets": 627,
-  "total_records": 2288224,
+  "generated": "2026-12-17T02:18:52.707Z",
+  "total_datasets": 628,
+  "total_records": 2289284,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "politics",
@@ -7009,6 +7009,30 @@
         "xlsx": {
           "name": "sv-melodifestivalen-flest-deltaganden_SV.xlsx",
           "size": 8312
+        }
+      }
+    },
+    {
+      "id": "sv-musikaliska-akademiens-svenska-ledamoter",
+      "name": "Kungliga Musikaliska Akademiens svenska ledamöter",
+      "category": "music",
+      "record_count": 1060,
+      "columns": [
+        "matrikelnummer",
+        "namn",
+        "invald_ar"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Lista_över_Musikaliska_Akademiens_ledamöter",
+      "updated": "2026-12",
+      "size": 107983,
+      "files": {
+        "csv": {
+          "name": "sv-musikaliska-akademiens-svenska-ledamoter_SV.csv",
+          "size": 34317
+        },
+        "xlsx": {
+          "name": "sv-musikaliska-akademiens-svenska-ledamoter_SV.xlsx",
+          "size": 34085
         }
       }
     },
