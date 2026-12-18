@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-18T02:20:50.506Z",
-  "total_datasets": 629,
-  "total_records": 2289366,
+  "generated": "2026-12-18T02:21:07.374Z",
+  "total_datasets": 630,
+  "total_records": 2289496,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "time",
@@ -14785,6 +14785,31 @@
         "xlsx": {
           "name": "sv-generativ-ai-anvandning_SV.xlsx",
           "size": 17801
+        }
+      }
+    },
+    {
+      "id": "sv-paradox-interactive-spel",
+      "name": "Datorspel utgivna av Paradox Interactive",
+      "category": "tech",
+      "record_count": 130,
+      "columns": [
+        "title",
+        "year",
+        "developer",
+        "platforms"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 20309,
+      "files": {
+        "csv": {
+          "name": "sv-paradox-interactive-spel_SV.csv",
+          "size": 8335
+        },
+        "xlsx": {
+          "name": "sv-paradox-interactive-spel_SV.xlsx",
+          "size": 11569
         }
       }
     },

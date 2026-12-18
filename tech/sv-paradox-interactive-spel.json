@@ -1,0 +1,826 @@
+{
+  "id": "sv-paradox-interactive-spel",
+  "name": "Datorspel utgivna av Paradox Interactive",
+  "title": "Datorspel utgivna av Paradox Interactive",
+  "description": "Lista över datorspel utvecklade och utgivna av det svenska spelföretaget Paradox Interactive med utgivningsår, utvecklare och plattformar.",
+  "category": "tech",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 130,
+  "columns": [
+    {
+      "key": "title",
+      "label": "Title",
+      "type": "string"
+    },
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "developer",
+      "label": "Developer",
+      "type": "string"
+    },
+    {
+      "key": "platforms",
+      "label": "Platforms",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "title": "Achtung Panzer: Kharkov 1943",
+      "year": 2010,
+      "developer": "Graviteam",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Age of Wonders: Planetfall",
+      "year": 2019,
+      "developer": "Triumph Studios",
+      "platforms": "Windows , Linux"
+    },
+    {
+      "title": "Airfix Dogfighter",
+      "year": 2000,
+      "developer": "Unique Development Studios , Paradox Entertainment",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Ageod's American Civil War",
+      "year": 2007,
+      "developer": "AGEOD",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Ancient Space",
+      "year": 2014,
+      "developer": "CreativeForge Games",
+      "platforms": "Windows , OS X"
+    },
+    {
+      "title": "Arsenal of Democracy",
+      "year": 2010,
+      "developer": "BL-Logic",
+      "platforms": "Windows"
+    },
+    {
+      "title": "BattleTech",
+      "year": 2018,
+      "developer": "Harebrained Schemes",
+      "platforms": "Windows , OS X , Linux"
+    },
+    {
+      "title": "Birth of America",
+      "year": 2006,
+      "developer": "AGEOD , SEP BOA",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Birth of America II: Wars in America",
+      "year": 2007,
+      "developer": "AGEOD , SEP BOA",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Chariots of War",
+      "year": 2003,
+      "developer": "Slitherine Software , Paradox Development Studio",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Cities in Motion",
+      "year": 2011,
+      "developer": "Colossal Order",
+      "platforms": "Windows , OS X , Linux"
+    },
+    {
+      "title": "Cities in Motion 2",
+      "year": 2013,
+      "developer": "Colossal Order",
+      "platforms": "Windows , OS X , Linux"
+    },
+    {
+      "title": "Cities: Skylines",
+      "year": 2015,
+      "developer": "Colossal Order",
+      "platforms": "Windows , OS X , Linux , PlayStation 4 , Xbox One"
+    },
+    {
+      "title": "City Life 2008 Edition",
+      "year": 2008,
+      "developer": "Monte Cristo",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Combat Mission: Shock Force",
+      "year": 2007,
+      "developer": "Battlefront.com",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Commander: Conquest of the Americas",
+      "year": 2010,
+      "developer": "Nitro Games",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Crusader Kings",
+      "year": 2004,
+      "developer": "Paradox Development Studio",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Crusader Kings II",
+      "year": 2012,
+      "developer": "Paradox Development Studio",
+      "platforms": "Windows , OS X , Linux"
+    },
+    {
+      "title": "Crusader Kings III",
+      "year": 2020,
+      "developer": "Paradox Development Studio",
+      "platforms": "Windows , OS X , Linux"
+    },
+    {
+      "title": "Crusaders: Thy Kingdom Come",
+      "year": 2008,
+      "developer": "NeocoreGames",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Dark Horizon",
+      "year": 2008,
+      "developer": "Quazar Studio",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Darkest Hour",
+      "year": 2011,
+      "developer": "Darkest Hour Team",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Defenders of Ardania",
+      "year": 2012,
+      "developer": "Most Wanted Entertainment",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Diplomacy",
+      "year": 2005,
+      "developer": "Allan B. Calhamer",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Dragonfire: The Well of Souls",
+      "year": 2000,
+      "developer": "ComputerHouse GBG AB , Target Games Interactive AB",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Dreamlords",
+      "year": 2011,
+      "developer": "LockPick Entertainment",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Dungeonland",
+      "year": 2013,
+      "developer": "Critical Studio",
+      "platforms": "Windows"
+    },
+    {
+      "title": "East India spelföretag",
+      "year": 2009,
+      "developer": "Nitro Games",
+      "platforms": "Windows"
+    },
+    {
+      "title": "East India spelföretag: Battle of Trafalgar",
+      "year": 2009,
+      "developer": "Nitro Games",
+      "platforms": "Windows"
+    },
+    {
+      "title": "East India spelföretag: Privateer",
+      "year": 2009,
+      "developer": "Nitro Games",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Elven Legacy",
+      "year": 2009,
+      "developer": "1C spelföretag",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Europa Universalis",
+      "year": 2000,
+      "developer": "Paradox Development Studio",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Europa Universalis II",
+      "year": 2001,
+      "developer": "Paradox Development Studio",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Europa Universalis III",
+      "year": 2007,
+      "developer": "Paradox Development Studio",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Europa Universalis IV",
+      "year": 2013,
+      "developer": "Paradox Development Studio",
+      "platforms": "Windows , OS X , Linux"
+    },
+    {
+      "title": "Europa Universalis: Crown of the North",
+      "year": 2003,
+      "developer": "Paradox Development Studio",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Europa Universalis: Rome",
+      "year": 2008,
+      "developer": "Paradox Development Studio",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Europa Universalis: Vae Victis",
+      "year": 2008,
+      "developer": "Paradox Development Studio",
+      "platforms": "Windows"
+    },
+    {
+      "title": "For the Glory",
+      "year": 2009,
+      "developer": "Crystal Empire Games",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Fort Zombie",
+      "year": 2009,
+      "developer": "Kerberos Productions",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Frontline: Fields of Thunder",
+      "year": 2007,
+      "developer": "Nival Interactive",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Galactic Assault: Prisoner of Power",
+      "year": 2007,
+      "developer": "Wargaming.net",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Galactic Civilizations II: Dread Lords",
+      "year": 2006,
+      "developer": "Stardock",
+      "platforms": "Windows"
+    },
+    {
+      "title": "A Game of Dwarves",
+      "year": 2012,
+      "developer": "Zeal Game Studio",
+      "platforms": "Windows , PlayStation 3"
+    },
+    {
+      "title": "Gettysburg: Armored Warfare",
+      "year": 2012,
+      "developer": "Radioactive Software",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Hearts of Iron",
+      "year": 2002,
+      "developer": "Paradox Development Studio",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Hearts of Iron II",
+      "year": 2005,
+      "developer": "Paradox Development Studio",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Hearts of Iron III",
+      "year": 2009,
+      "developer": "Paradox Development Studio",
+      "platforms": "Windows , OS X"
+    },
+    {
+      "title": "Hearts of Iron IV",
+      "year": 2016,
+      "developer": "Paradox Development Studio",
+      "platforms": "Windows , OS X , Linux"
+    },
+    {
+      "title": "Hearts of Iron - The Card Game",
+      "year": 2011,
+      "developer": "Paradox Development Studio",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Imperator: Rome",
+      "year": 2019,
+      "developer": "Paradox Development Studio",
+      "platforms": "Windows , OS X , Linux"
+    },
+    {
+      "title": "Impire",
+      "year": 2013,
+      "developer": "Cyanide Studios",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Infinity Empire",
+      "year": 2006,
+      "developer": "Typhoon Games",
+      "platforms": "Windows"
+    },
+    {
+      "title": "King Arthur: The Role-playing Wargame",
+      "year": 2009,
+      "developer": "NeocoreGames",
+      "platforms": "Windows"
+    },
+    {
+      "title": "King Arthur II: The Role-playing Wargame",
+      "year": 2012,
+      "developer": "NeocoreGames",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Knights of Honor",
+      "year": 2004,
+      "developer": "Black Sea Studios",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Knights of Pen & Paper",
+      "year": 2012,
+      "developer": "Behold Studios",
+      "platforms": "Windows , OS X , Linux , iOS , Android"
+    },
+    {
+      "title": "Knights of Pen & Paper 2",
+      "year": 2015,
+      "developer": "Kyy Games",
+      "platforms": "Windows , OS X , Linux , iOS , Android"
+    },
+    {
+      "title": "Lead and Gold",
+      "year": 2010,
+      "developer": "Fatshark",
+      "platforms": "Windows , PlayStation 3"
+    },
+    {
+      "title": "Legio",
+      "year": 2010,
+      "developer": "Mezmer Games",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Legion",
+      "year": 2002,
+      "developer": "Strategy First, Inc.",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Leviathan: Warships",
+      "year": 2013,
+      "developer": "Pieces Interactive",
+      "platforms": "Windows , OS X , iOS , Android"
+    },
+    {
+      "title": "Lionheart: Kings' Crusade",
+      "year": 2010,
+      "developer": "NeocoreGames",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Lost Empire",
+      "year": 2007,
+      "developer": "Pollux Gamelabs",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Lost Empire: Immortals",
+      "year": 2008,
+      "developer": "Pollux Gamelabs",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Magicka",
+      "year": 2011,
+      "developer": "Arrowhead Game Studios",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Magicka 2",
+      "year": 2015,
+      "developer": "Pieces Interactive",
+      "platforms": "Windows , PlayStation 4 , OS X , Linux"
+    },
+    {
+      "title": "Majesty: The Fantasy Kingdom Sim",
+      "year": 2000,
+      "developer": "Cyberlore Studios",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Majesty 2: The Fantasy Kingdom Sim",
+      "year": 2009,
+      "developer": "1C spelföretag",
+      "platforms": "Windows"
+    },
+    {
+      "title": "March of the Eagles",
+      "year": 2013,
+      "developer": "Paradox Development Studio",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Mount & Blade",
+      "year": 2008,
+      "developer": "TaleWorlds",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Mount & Blade: Warband",
+      "year": 2010,
+      "developer": "TaleWorlds",
+      "platforms": "Windows , OS X , Linux"
+    },
+    {
+      "title": "Mount & Blade: With Fire & Sword",
+      "year": 2011,
+      "developer": "TaleWorlds",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Napoleon's Campaigns",
+      "year": 2007,
+      "developer": "Ageod",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Naval War: Arctic Circle",
+      "year": 2012,
+      "developer": "Turbo Tape Games",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Penumbra: Black Plague",
+      "year": 2008,
+      "developer": "Frictional Games",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Penumbra: Overture",
+      "year": 2007,
+      "developer": "Frictional Games",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Penumbra: Requiem",
+      "year": 2008,
+      "developer": "Frictional Games",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Perimeter: Emperor's Testament",
+      "year": 2005,
+      "developer": "KD Labs",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Pillars of Eternity",
+      "year": 2015,
+      "developer": "Obsidian Entertainment",
+      "platforms": "Windows , OS X , Linux"
+    },
+    {
+      "title": "Pirates of Black Cove",
+      "year": 2011,
+      "developer": "Nitro Games",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Pride of Nations",
+      "year": 2011,
+      "developer": "AGEOD",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Prison Architect: Mobile",
+      "year": 2017,
+      "developer": "Introversion Software",
+      "platforms": "iOS , Android"
+    },
+    {
+      "title": "Restaurant Empire 2",
+      "year": 2009,
+      "developer": "Enlight Software",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Rise of Prussia",
+      "year": 2010,
+      "developer": "Paradox France",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Rush for Berlin",
+      "year": 2006,
+      "developer": "StormRegion",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Salem",
+      "year": 2011,
+      "developer": "Seatribe",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Sengoku",
+      "year": 2011,
+      "developer": "Paradox Development Studio",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Ship Simulator Extremes",
+      "year": 2010,
+      "developer": "VSTEP",
+      "platforms": "Windows"
+    },
+    {
+      "title": "The Showdown Effect",
+      "year": 2013,
+      "developer": "Arrowhead Game Studios",
+      "platforms": "Windows , OS X"
+    },
+    {
+      "title": "Silent Heroes",
+      "year": 2006,
+      "developer": "Dark Fox",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Starvoid",
+      "year": 2012,
+      "developer": "Zeal Game Studios",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Steel Division: Normandy 44",
+      "year": 2017,
+      "developer": "Eugen Systems",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Stellaris",
+      "year": 2016,
+      "developer": "Paradox Development Studio",
+      "platforms": "Windows , OS X , Linux"
+    },
+    {
+      "title": "Supreme Ruler 2020",
+      "year": 2008,
+      "developer": "BattleGoat Studios",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Supreme Ruler Ultimate",
+      "year": 2014,
+      "developer": "BattleGoat Studios",
+      "platforms": "Windows , OS X"
+    },
+    {
+      "title": "Supreme Ruler 1936",
+      "year": 2014,
+      "developer": "BattleGoat Studios",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Supreme Ruler 2020: Global Crisis",
+      "year": 2008,
+      "developer": "BattleGoat Studios",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Supreme Ruler Cold War",
+      "year": 2011,
+      "developer": "BattleGoat Studios",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Surviving Mars",
+      "year": 2018,
+      "developer": "Haemimont Games",
+      "platforms": "Windows , OS X , Linux , PlayStation 4 , Xbox One"
+    },
+    {
+      "title": "Svea Rike",
+      "year": 1997,
+      "developer": "Target Games",
+      "platforms": "Windows , Classic Mac OS"
+    },
+    {
+      "title": "Svea Rike II",
+      "year": 1998,
+      "developer": "Target Games",
+      "platforms": "Windows , Classic Mac OS"
+    },
+    {
+      "title": "Svea Rike III",
+      "year": 2000,
+      "developer": "Paradox Entertainment",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Sword of the Stars: A Murder of Crows",
+      "year": 2008,
+      "developer": "Kerberos Productions",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Sword of the Stars: Argos Naval Yard",
+      "year": 2009,
+      "developer": "Kerberos Productions",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Sword of the Stars II: The Lords of Winter",
+      "year": 2011,
+      "developer": "Kerberos Productions",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Take Command: 2nd Manassas",
+      "year": 2006,
+      "developer": "MadMinute Games",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Tarr Chronicles",
+      "year": 2007,
+      "developer": "Quazar Studio",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Trainz",
+      "year": 2008,
+      "developer": "N3V Games",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Tyranny",
+      "year": 2016,
+      "developer": "Obsidian Entertainment",
+      "platforms": "Windows , OS X , Linux"
+    },
+    {
+      "title": "Two Thrones",
+      "year": 2004,
+      "developer": "Paradox Entertainment",
+      "platforms": "Windows"
+    },
+    {
+      "title": "UFO: Extraterrestrials",
+      "year": 2007,
+      "developer": "Chaos Concept",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Valhalla Chronicles",
+      "year": 2003,
+      "developer": "Big City Games",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Victoria",
+      "year": 2003,
+      "developer": "Paradox Development Studio",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Victoria II",
+      "year": 2010,
+      "developer": "Paradox Development Studio",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Victoria 3",
+      "year": 2022,
+      "developer": "Paradox Development Studio",
+      "platforms": "Windows"
+    },
+    {
+      "title": "War of the Roses",
+      "year": 2012,
+      "developer": "Fatshark",
+      "platforms": "Windows"
+    },
+    {
+      "title": "War of the Vikings",
+      "year": 2014,
+      "developer": "Fatshark",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Warlock: Master of the Arcane",
+      "year": 2012,
+      "developer": "1C spelföretag",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Warlock II: The Exiled",
+      "year": 2014,
+      "developer": "1C spelföretag (Ino-Co Plus)",
+      "platforms": "Windows , OS X , Linux"
+    },
+    {
+      "title": "Woody Two-Legs: Attack of the Zombie Pirates",
+      "year": 2010,
+      "developer": "Nitro Games",
+      "platforms": "Windows"
+    },
+    {
+      "title": "World War One",
+      "year": 2008,
+      "developer": "AGEOD",
+      "platforms": "Windows"
+    },
+    {
+      "title": "Empire of Sin",
+      "year": 2020,
+      "developer": "Romero Games",
+      "platforms": ""
+    },
+    {
+      "title": "Surviving the Aftermath",
+      "year": 2020,
+      "developer": "Iceflake Studios",
+      "platforms": ""
+    },
+    {
+      "title": "The Lamplighters League",
+      "year": 2023,
+      "developer": "Harebrained Schemes",
+      "platforms": ""
+    },
+    {
+      "title": "Age of Wonders 4",
+      "year": 2023,
+      "developer": "Triumph Studios",
+      "platforms": ""
+    },
+    {
+      "title": "Cities Skylines II",
+      "year": 2023,
+      "developer": "Colossal Order",
+      "platforms": ""
+    },
+    {
+      "title": "Star Trek: Infinite",
+      "year": 2023,
+      "developer": "Nimble Giant Entertainment",
+      "platforms": ""
+    },
+    {
+      "title": "Millennia",
+      "year": 2024,
+      "developer": "C Prompt Games",
+      "platforms": ""
+    },
+    {
+      "title": "Vampire: The Masquerade – Bloodlines 2",
+      "year": 2025,
+      "developer": "The Chinese Room",
+      "platforms": ""
+    }
+  ],
+  "meta": {
+    "title": "Datorspel utgivna av Paradox Interactive - Free Download",
+    "description": "Lista över datorspel utvecklade och utgivna av det svenska spelföretaget Paradox Interactive med utgivningsår, utvecklare och plattformar. Contains 130 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Datorspel utgivna av Paradox Interactive | ListBase",
+    "seo_description": "Download Datorspel utgivna av Paradox Interactive — 130 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 130 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
