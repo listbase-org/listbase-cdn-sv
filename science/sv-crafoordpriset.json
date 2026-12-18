@@ -1,0 +1,625 @@
+{
+  "id": "sv-crafoordpriset",
+  "name": "Crafoordpriset – pristagare",
+  "title": "Crafoordpriset – pristagare",
+  "description": "Lista över pristagare av Crafoordpriset som utdelas av Kungliga Vetenskapsakademien i Sverige, med år, kategori, nationalitet och motivering.",
+  "category": "science",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 82,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "category",
+      "label": "Category",
+      "type": "string"
+    },
+    {
+      "key": "laureate",
+      "label": "Laureate",
+      "type": "string"
+    },
+    {
+      "key": "nationality",
+      "label": "Nationality",
+      "type": "string"
+    },
+    {
+      "key": "motivation",
+      "label": "Motivation",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1982,
+      "category": "Matematik",
+      "laureate": "Vladimir Arnold",
+      "nationality": "",
+      "motivation": "”för förtjänstfulla insatser inom icke-lineära differentialekvationer”"
+    },
+    {
+      "year": 1982,
+      "category": "Matematik",
+      "laureate": "Louis Nirenberg",
+      "nationality": "[A]",
+      "motivation": "”för förtjänstfulla insatser inom icke-lineära differentialekvationer”"
+    },
+    {
+      "year": 1983,
+      "category": "Geovetenskaper",
+      "laureate": "Edward Lorenz",
+      "nationality": "",
+      "motivation": "”för att på ett unikt sätt bidragit till en djupare förståelse av atmosfärens respektive havens storskaliga rörelser”"
+    },
+    {
+      "year": 1983,
+      "category": "Geovetenskaper",
+      "laureate": "Henry Stommel",
+      "nationality": "",
+      "motivation": "”för att på ett unikt sätt bidragit till en djupare förståelse av atmosfärens respektive havens storskaliga rörelser”"
+    },
+    {
+      "year": 1984,
+      "category": "Biovetenskaper",
+      "laureate": "Daniel H. Janzen",
+      "nationality": "",
+      "motivation": "”för fantasirik och stimulerande forskning över koevolutionära samband och processer, genom vilka talrika forskare har inspirerats till ytterligare forskningsinsatser inom fältet”"
+    },
+    {
+      "year": 1985,
+      "category": "Astronomi",
+      "laureate": "Lyman Spitzer",
+      "nationality": "",
+      "motivation": "”för grundläggande pionjärundersökningar av praktiskt taget varje aspekt av det interstellära mediet, kulminerande i resultaten från Copernicussatelliten”"
+    },
+    {
+      "year": 1986,
+      "category": "Geovetenskaper",
+      "laureate": "Claude Allègre",
+      "nationality": "",
+      "motivation": "”för banbrytande insatser vid studiet av isotopkemiska förhållanden och de geologiska tolkningsmöjligheter som dessa erbjuder”"
+    },
+    {
+      "year": 1986,
+      "category": "Geovetenskaper",
+      "laureate": "Gerald J. Wasserburg",
+      "nationality": "",
+      "motivation": "”för banbrytande insatser vid studiet av isotopkemiska förhållanden och de geologiska tolkningsmöjligheter som dessa erbjuder”"
+    },
+    {
+      "year": 1987,
+      "category": "Biovetenskaper",
+      "laureate": "Eugene P. Odum",
+      "nationality": "",
+      "motivation": "”för banbrytande , mångformiga och originella studier av naturens byggnad och funktion”"
+    },
+    {
+      "year": 1987,
+      "category": "Biovetenskaper",
+      "laureate": "Howard T. Odum",
+      "nationality": "",
+      "motivation": "”för banbrytande , mångformiga och originella studier av naturens byggnad och funktion”"
+    },
+    {
+      "year": 1988,
+      "category": "Matematik",
+      "laureate": "Pierre Deligne",
+      "nationality": "",
+      "motivation": "”för fundamentala insatser inom algebraisk geometri”"
+    },
+    {
+      "year": 1988,
+      "category": "Matematik",
+      "laureate": "Alexander Grothendieck [B]",
+      "nationality": "None",
+      "motivation": "”för fundamentala insatser inom algebraisk geometri”"
+    },
+    {
+      "year": 1989,
+      "category": "Geovetenskaper",
+      "laureate": "James Van Allen",
+      "nationality": "",
+      "motivation": "”för hans pionjärinsatser i utforskningen av rymden, speciellt hans upptäckt av de energirika laddade partiklar som är infångade i jordens magnetfält och som bildar strålningsbälten - ofta kallade Van Allen-bältena-omkring jorden”"
+    },
+    {
+      "year": 1990,
+      "category": "Biovetenskaper",
+      "laureate": "Paul R. Ehrlich",
+      "nationality": "",
+      "motivation": "”för forskning om fragmenterande populationers dynamik och genetik och om betydelsen av utbredningsmönstret för deras överlevnadssannolikhet”"
+    },
+    {
+      "year": 1990,
+      "category": "Biovetenskaper",
+      "laureate": "Edward Osborne Wilson",
+      "nationality": "",
+      "motivation": "”för den öbiogeografiska teorin om artrikedom och dynamiken i organismsamhällen på öar och i biotopfragment med olika isoleringsgrad”"
+    },
+    {
+      "year": 1991,
+      "category": "Astronomi",
+      "laureate": "Allan Rex Sandage",
+      "nationality": "",
+      "motivation": "”för viktiga åldersbetämningar av stjärnsystem och för noggranna bestämningar av Universums avståndsskala och allmänna utveckling, uttryckt genom Hubble-parametern Ho, samt för upptäckten av radiotysta kvasarer”"
+    },
+    {
+      "year": 1992,
+      "category": "Geovetenskaper",
+      "laureate": "Adolf Seilacher",
+      "nationality": "",
+      "motivation": "”för hans banbrytande forskning förande livets utveckling i samspel med miljön, dokumenterad i geologiska formationer”"
+    },
+    {
+      "year": 1993,
+      "category": "Biovetenskaper",
+      "laureate": "W. D. Hamilton",
+      "nationality": "",
+      "motivation": "”för nydanande teorier rörande den genetiska släktskapens betydelse för utvecklingen av altruistiska beteenden”"
+    },
+    {
+      "year": 1993,
+      "category": "Biovetenskaper",
+      "laureate": "Seymour Benzer",
+      "nationality": "",
+      "motivation": "”för banbrytande genetiska och sinnesfysiologiska studier av beteendemutanter hos bananflugan”"
+    },
+    {
+      "year": 1994,
+      "category": "Matematik",
+      "laureate": "Simon Donaldson",
+      "nationality": "",
+      "motivation": "”för fundamentala undersökningar i fyrdimensionell geometri utnyttjandet av instantoner, speciellt hans upptäckt av nya differential-invarianter”"
+    },
+    {
+      "year": 1994,
+      "category": "Matematik",
+      "laureate": "Shing-Tung Yau",
+      "nationality": "[C]",
+      "motivation": "”för utveckling av icke-lineär teknik i differentialgeometri som lett till lösningen av flera viktiga problem”"
+    },
+    {
+      "year": 1995,
+      "category": "Geovetenskaper",
+      "laureate": "Willi Dansgaard",
+      "nationality": "",
+      "motivation": "”för tidiga grundläggande insatser i utvecklingen av isotopgeologiska analysmetoder för studium av klimatvariationer under kvartärtiden”"
+    },
+    {
+      "year": 1995,
+      "category": "Geovetenskaper",
+      "laureate": "Nicholas Shackleton",
+      "nationality": "",
+      "motivation": "”för tidiga grundläggande insatser i utvecklingen av isotopgeologiska analysmetoder för studium av klimatvariationer under kvartärtiden”"
+    },
+    {
+      "year": 1996,
+      "category": "Biovetenskaper",
+      "laureate": "Robert M. May",
+      "nationality": "",
+      "motivation": "”för sin banbrytande ekologiska forskning rörande teoretisk analys av populationers, samhällens och ekosystems dynamik”"
+    },
+    {
+      "year": 1997,
+      "category": "Astronomi",
+      "laureate": "Fred Hoyle",
+      "nationality": "",
+      "motivation": "”för pionjärinsatser vad gäller studiet av kärnprocessorer i stjärnorna och stjärnornas utveckling”"
+    },
+    {
+      "year": 1997,
+      "category": "Astronomi",
+      "laureate": "Edwin Salpeter",
+      "nationality": "",
+      "motivation": "”för pionjärinsatser vad gäller studiet av kärnprocessorer i stjärnorna och stjärnornas utveckling”"
+    },
+    {
+      "year": 1998,
+      "category": "Geovetenskaper",
+      "laureate": "Don L. Anderson",
+      "nationality": "",
+      "motivation": "”för grundläggande bidrag till kunskapen om strukturer och processer i det inre av Jorden”"
+    },
+    {
+      "year": 1998,
+      "category": "Geovetenskaper",
+      "laureate": "Adam M. Dziewonski",
+      "nationality": "[D]",
+      "motivation": "”för grundläggande bidrag till kunskapen om strukturer och processer i det inre av Jorden”"
+    },
+    {
+      "year": 1999,
+      "category": "Biovetenskaper",
+      "laureate": "Ernst Mayr",
+      "nationality": "",
+      "motivation": "”för grundläggande bidrag till den begreppsmässiga utvecklingen av den evolutionära biologin”"
+    },
+    {
+      "year": 1999,
+      "category": "Biovetenskaper",
+      "laureate": "John Maynard Smith",
+      "nationality": "",
+      "motivation": "”för grundläggande bidrag till den begreppsmässiga utvecklingen av den evolutionära biologin”"
+    },
+    {
+      "year": 1999,
+      "category": "Biovetenskaper",
+      "laureate": "George C. Williams",
+      "nationality": "",
+      "motivation": "”för grundläggande bidrag till den begreppsmässiga utvecklingen av den evolutionära biologin”"
+    },
+    {
+      "year": 2000,
+      "category": "Polyartrit",
+      "laureate": "Marc Feldmann",
+      "nationality": "",
+      "motivation": "”för identifiering av TNF-blockad som en effektiv terapiprincip vid reumatoid artrit”"
+    },
+    {
+      "year": 2000,
+      "category": "Polyartrit",
+      "laureate": "Ravinder N. Maini",
+      "nationality": "",
+      "motivation": "”för identifiering av TNF-blockad som en effektiv terapiprincip vid reumatoid artrit”"
+    },
+    {
+      "year": 2001,
+      "category": "Matematik",
+      "laureate": "Alain Connes",
+      "nationality": "",
+      "motivation": "”för hans inträngande arbete inom teorin för operatoralgebror och för att han varit en av grundarna av den icke-kommutativa geometrin”"
+    },
+    {
+      "year": 2002,
+      "category": "Geovetenskaper",
+      "laureate": "Dan P. McKenzie",
+      "nationality": "",
+      "motivation": "”för hans grundläggande bidrag till förståelsen av litosfärens dynamik, särskilt plattektoniken, bildandet av sedimentationsbassänger och jordmantelns smältning”"
+    },
+    {
+      "year": 2003,
+      "category": "Biovetenskaper",
+      "laureate": "Carl Woese",
+      "nationality": "",
+      "motivation": "”för hans upptäckt av en tredje huvudgrupp livsformer”"
+    },
+    {
+      "year": 2004,
+      "category": "Polyartrit",
+      "laureate": "Eugene C. Butcher",
+      "nationality": "",
+      "motivation": "”för deras studier av de molekylära mekanismerna bakom migrationen av vita blodkroppar vid hälsa och sjukdom”"
+    },
+    {
+      "year": 2004,
+      "category": "Polyartrit",
+      "laureate": "Timothy A. Springer",
+      "nationality": "",
+      "motivation": "”för deras studier av de molekylära mekanismerna bakom migrationen av vita blodkroppar vid hälsa och sjukdom”"
+    },
+    {
+      "year": 2005,
+      "category": "Astronomi",
+      "laureate": "James E. Gunn",
+      "nationality": "",
+      "motivation": "”för deras bidrag till förståelsen av universums storskaliga struktur”"
+    },
+    {
+      "year": 2005,
+      "category": "Astronomi",
+      "laureate": "James Peebles",
+      "nationality": "",
+      "motivation": "”för deras bidrag till förståelsen av universums storskaliga struktur”"
+    },
+    {
+      "year": 2005,
+      "category": "Astronomi",
+      "laureate": "Martin Rees",
+      "nationality": "",
+      "motivation": "”för deras bidrag till förståelsen av universums storskaliga struktur”"
+    },
+    {
+      "year": 2006,
+      "category": "Geovetenskaper",
+      "laureate": "Wallace S. Broecker",
+      "nationality": "",
+      "motivation": "”för hans innovativa och nydanande forskning om den globala kolcykeln i havet – atmosfären – biosfären och dess samspel med klimatet”"
+    },
+    {
+      "year": 2007,
+      "category": "Biovetenskaper",
+      "laureate": "Robert Trivers",
+      "nationality": "",
+      "motivation": "”för hans fundamentala analys av social evolution, konflikt och samarbete”"
+    },
+    {
+      "year": 2008,
+      "category": "Astronomi",
+      "laureate": "Rashid Alievich Sunyaev",
+      "nationality": "",
+      "motivation": "”för hans avgörande insatser inom högenergiastrofysik och kosmologi, speciellt processer och dynamik runt svarta hål och neutronstjärnor samt påvisandet av den diagnostiska kraften hos strukturer i bakgrundsstrålningen”"
+    },
+    {
+      "year": 2008,
+      "category": "Matematik",
+      "laureate": "Maxim Kontsevich",
+      "nationality": "[E]",
+      "motivation": "”för deras viktiga insatser inom matematiken inspirerade av modern teoretisk fysik”"
+    },
+    {
+      "year": 2008,
+      "category": "Matematik",
+      "laureate": "Edward Witten",
+      "nationality": "",
+      "motivation": "”för deras viktiga insatser inom matematiken inspirerade av modern teoretisk fysik”"
+    },
+    {
+      "year": 2009,
+      "category": "Polyartrit",
+      "laureate": "Charles Dinarello",
+      "nationality": "",
+      "motivation": "”för sina pionjärinsatser vid isolering av interleukiner, samt bestämning av deras egenskaper och betydelse vid uppkomst av inflammatoriska sjukdomar”"
+    },
+    {
+      "year": 2009,
+      "category": "Polyartrit",
+      "laureate": "Tadamitsu Kishimoto",
+      "nationality": "",
+      "motivation": "”för sina pionjärinsatser vid isolering av interleukiner, samt bestämning av deras egenskaper och betydelse vid uppkomst av inflammatoriska sjukdomar”"
+    },
+    {
+      "year": 2009,
+      "category": "Polyartrit",
+      "laureate": "Toshio Hirano",
+      "nationality": "",
+      "motivation": "”för sina pionjärinsatser vid isolering av interleukiner, samt bestämning av deras egenskaper och betydelse vid uppkomst av inflammatoriska sjukdomar”"
+    },
+    {
+      "year": 2010,
+      "category": "Geovetenskaper",
+      "laureate": "Walter Munk",
+      "nationality": "",
+      "motivation": "”för hans banbrytande forskning och grundläggande bidrag till förståelsen av oceanernas cirkulation, tidvatten och vågor samt deras roll i jordens dynamik”"
+    },
+    {
+      "year": 2011,
+      "category": "Biovetenskaper",
+      "laureate": "Ilkka Hanski",
+      "nationality": "",
+      "motivation": "”för hans nyskapande studier om hur rumslig variation påverkar dynamiken i djur- och växtpopulationer”"
+    },
+    {
+      "year": 2012,
+      "category": "Astronomi",
+      "laureate": "Reinhard Genzel",
+      "nationality": "",
+      "motivation": "”för deras observationer av stjärnbanor kring Vintergatans centrum, vilka påvisar förekomsten av ett supermassivt svart hål”"
+    },
+    {
+      "year": 2012,
+      "category": "Astronomi",
+      "laureate": "Andrea M. Ghez",
+      "nationality": "",
+      "motivation": "”för deras observationer av stjärnbanor kring Vintergatans centrum, vilka påvisar förekomsten av ett supermassivt svart hål”"
+    },
+    {
+      "year": 2012,
+      "category": "Matematik",
+      "laureate": "Jean Bourgain",
+      "nationality": "",
+      "motivation": "”för deras briljanta och banbrytande arbeten i harmonisk analys, partiella differentialekvationer, ergodteori, talteori, kombinatorik, funktionalanalys och teoretisk datavetenskap”"
+    },
+    {
+      "year": 2012,
+      "category": "Matematik",
+      "laureate": "Terence Tao",
+      "nationality": "",
+      "motivation": "”för deras briljanta och banbrytande arbeten i harmonisk analys, partiella differentialekvationer, ergodteori, talteori, kombinatorik, funktionalanalys och teoretisk datavetenskap”"
+    },
+    {
+      "year": 2013,
+      "category": "Polyartrit",
+      "laureate": "Peter K. Gregersen",
+      "nationality": "",
+      "motivation": "”för deras upptäckter rörande betydelsen av olika ärftliga faktorer och deras samverkan med omgivningsfaktorer för uppkomst, diagnos och klinisk handläggning av reumatoid artrit”"
+    },
+    {
+      "year": 2013,
+      "category": "Polyartrit",
+      "laureate": "Lars Klareskog",
+      "nationality": "",
+      "motivation": "”för deras upptäckter rörande betydelsen av olika ärftliga faktorer och deras samverkan med omgivningsfaktorer för uppkomst, diagnos och klinisk handläggning av reumatoid artrit”"
+    },
+    {
+      "year": 2013,
+      "category": "Polyartrit",
+      "laureate": "Robert J. Winchester",
+      "nationality": "",
+      "motivation": "”för deras upptäckter rörande betydelsen av olika ärftliga faktorer och deras samverkan med omgivningsfaktorer för uppkomst, diagnos och klinisk handläggning av reumatoid artrit”"
+    },
+    {
+      "year": 2014,
+      "category": "Geovetenskaper",
+      "laureate": "Peter Molnar",
+      "nationality": "",
+      "motivation": "”för hans banbrytande bidrag till förståelsen av global tektonik, särskilt kontinenters deformation och bergskedjors struktur och utveckling, samt tektoniska processers inverkan på ocean-atmosfärscirkulation och klimat”"
+    },
+    {
+      "year": 2015,
+      "category": "Biovetenskaper",
+      "laureate": "Richard Lewontin",
+      "nationality": "",
+      "motivation": "”för deras banbrytande analyser och fundamentala bidrag till förståelsen av genetisk variation”"
+    },
+    {
+      "year": 2015,
+      "category": "Biovetenskaper",
+      "laureate": "Tomoko Ohta",
+      "nationality": "",
+      "motivation": "”för deras banbrytande analyser och fundamentala bidrag till förståelsen av genetisk variation”"
+    },
+    {
+      "year": 2016,
+      "category": "Astronomi",
+      "laureate": "Roy Kerr",
+      "nationality": "",
+      "motivation": "”för grundläggande arbeten avseende roterande svarta hål och deras astrofysikaliska konsekvenser”"
+    },
+    {
+      "year": 2016,
+      "category": "Astronomi",
+      "laureate": "Roger Blandford",
+      "nationality": "",
+      "motivation": "”för grundläggande arbeten avseende roterande svarta hål och deras astrofysikaliska konsekvenser”"
+    },
+    {
+      "year": 2016,
+      "category": "Matematik",
+      "laureate": "Yakov Eliashberg",
+      "nationality": "",
+      "motivation": "”för utvecklingen av kontakt- och symplektisk topologi och banbrytande upptäckter av rigiditets- och flexibilitetsfenomen”"
+    },
+    {
+      "year": 2017,
+      "category": "Polyartrit",
+      "laureate": "Shimon Sakaguchi",
+      "nationality": "",
+      "motivation": "“för deras upptäckter rörande regulatoriska T-celler som motverkar skadliga immunreaktioner vid artrit och andra autoimmuna sjukdomar”"
+    },
+    {
+      "year": 2017,
+      "category": "Polyartrit",
+      "laureate": "Fred Ramsdell",
+      "nationality": "",
+      "motivation": "“för deras upptäckter rörande regulatoriska T-celler som motverkar skadliga immunreaktioner vid artrit och andra autoimmuna sjukdomar”"
+    },
+    {
+      "year": 2017,
+      "category": "Polyartrit",
+      "laureate": "Alexander Rudensky",
+      "nationality": "",
+      "motivation": "“för deras upptäckter rörande regulatoriska T-celler som motverkar skadliga immunreaktioner vid artrit och andra autoimmuna sjukdomar”"
+    },
+    {
+      "year": 2018,
+      "category": "Geovetenskaper",
+      "laureate": "Syukuro Manabe",
+      "nationality": "",
+      "motivation": "”för fundamentala bidrag till förståelsen av atmosfäriska spårgasers roll i jordens klimatsystem”"
+    },
+    {
+      "year": 2018,
+      "category": "Geovetenskaper",
+      "laureate": "Susan Solomon",
+      "nationality": "",
+      "motivation": "”för fundamentala bidrag till förståelsen av atmosfäriska spårgasers roll i jordens klimatsystem”"
+    },
+    {
+      "year": 2019,
+      "category": "Biovetenskaper",
+      "laureate": "Sallie W. Chisholm",
+      "nationality": "",
+      "motivation": "\"för upptäckten och banbrytande studier av jordens vanligaste fotosyntetiserande organism, Prochlorococcus ”"
+    },
+    {
+      "year": 2020,
+      "category": "Astronomi",
+      "laureate": "Eugene N. Parker",
+      "nationality": "",
+      "motivation": "\"för banbrytande och fundamentala studier av solvinden samt stjärnors och galaxers magnetfält”"
+    },
+    {
+      "year": 2020,
+      "category": "Matematik",
+      "laureate": "Enrico Bombieri",
+      "nationality": "",
+      "motivation": "”för enastående och inflytelserika bidrag inom alla matematikens huvudområden, framför allt inom talteori, analys och algebraisk geometri”"
+    },
+    {
+      "year": 2021,
+      "category": "Polyartrit",
+      "laureate": "Daniel L. Kastner",
+      "nationality": "",
+      "motivation": "för att ha etablerat konceptet autoinflammatoriska sjukdomar”"
+    },
+    {
+      "year": 2022,
+      "category": "Geovetenskaper",
+      "laureate": "Andrew H. Knoll",
+      "nationality": "",
+      "motivation": "”för grundläggande bidrag till vår förståelse av livets första tre miljarder år på jorden och samspelet mellan liv och den fysiska miljön genom tiderna”"
+    },
+    {
+      "year": 2023,
+      "category": "Biovetenskaper",
+      "laureate": "Dolph Schluter",
+      "nationality": "",
+      "motivation": "”för fundamentala bidrag till förståelsen av adaptiv radiering och ekologisk artbildning\""
+    },
+    {
+      "year": 2024,
+      "category": "Astronomi",
+      "laureate": "Douglas Gough",
+      "nationality": "",
+      "motivation": "”för utvecklingen av metoderna för asteroseismologi och deras tillämpningar för studiet av solens och andra stjärnors uppbyggnad”"
+    },
+    {
+      "year": 2024,
+      "category": "Astronomi",
+      "laureate": "Jørgen Christensen-Dalsgaard",
+      "nationality": "",
+      "motivation": "”för utvecklingen av metoderna för asteroseismologi och deras tillämpningar för studiet av solens och andra stjärnors uppbyggnad”"
+    },
+    {
+      "year": 2024,
+      "category": "Astronomi",
+      "laureate": "Conny Aerts",
+      "nationality": "",
+      "motivation": "”för utvecklingen av metoderna för asteroseismologi och deras tillämpningar för studiet av solens och andra stjärnors uppbyggnad”"
+    },
+    {
+      "year": 2024,
+      "category": "Matematik",
+      "laureate": "Claire Voisin",
+      "nationality": "",
+      "motivation": "”för enastående bidrag till komplex och algebraisk geometri, däribland Hodge-teori, algebraiska cykler och hyperkähler-geometri”"
+    },
+    {
+      "year": 2025,
+      "category": "Polyartrit",
+      "laureate": "Christopher Goodnow",
+      "nationality": "",
+      "motivation": "”för upptäckten av grundläggande mekanismer för B-cellstolerans”"
+    },
+    {
+      "year": 2025,
+      "category": "Polyartrit",
+      "laureate": "David Nemazee",
+      "nationality": "",
+      "motivation": "”för upptäckten av grundläggande mekanismer för B-cellstolerans”"
+    },
+    {
+      "year": 2026,
+      "category": "Geovetenskaper",
+      "laureate": "Veerabhadran Ramanathan",
+      "nationality": "",
+      "motivation": "”för grundläggande bidrag till förståelsen av hur aerosolpartiklar och andra klimatpåverkande ämnen inverkar på atmosfärens energibalans och Jordsystemet.”"
+    }
+  ],
+  "meta": {
+    "title": "Crafoordpriset – pristagare - Free Download",
+    "description": "Lista över pristagare av Crafoordpriset som utdelas av Kungliga Vetenskapsakademien i Sverige, med år, kategori, nationalitet och motivering. Contains 82 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Crafoordpriset – pristagare | ListBase",
+    "seo_description": "Download Crafoordpriset – pristagare — 82 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 82 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-17T02:18:52.707Z",
-  "total_datasets": 628,
-  "total_records": 2289284,
+  "generated": "2026-12-18T02:20:50.506Z",
+  "total_datasets": 629,
+  "total_records": 2289366,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "society",
@@ -13719,6 +13719,32 @@
         "xlsx": {
           "name": "sv-ystad-swift-koder_SV.xlsx",
           "size": 6806
+        }
+      }
+    },
+    {
+      "id": "sv-crafoordpriset",
+      "name": "Crafoordpriset – pristagare",
+      "category": "science",
+      "record_count": 82,
+      "columns": [
+        "year",
+        "category",
+        "laureate",
+        "nationality",
+        "motivation"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 24339,
+      "files": {
+        "csv": {
+          "name": "sv-crafoordpriset_SV.csv",
+          "size": 14182
+        },
+        "xlsx": {
+          "name": "sv-crafoordpriset_SV.xlsx",
+          "size": 12349
         }
       }
     },
