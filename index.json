@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-19T02:14:36.397Z",
-  "total_datasets": 631,
-  "total_records": 2289538,
+  "generated": "2026-12-19T02:14:45.391Z",
+  "total_datasets": 632,
+  "total_records": 2289564,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "geography",
@@ -3314,6 +3314,28 @@
         "xlsx": {
           "name": "sv-svenska-matratter_SV.xlsx",
           "size": 8498
+        }
+      }
+    },
+    {
+      "id": "sv-svenska-ostar",
+      "name": "Svenska ostar",
+      "category": "food",
+      "record_count": 26,
+      "columns": [
+        "ost"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Kategori:Svenska_ostar",
+      "updated": "2026-12",
+      "size": 2096,
+      "files": {
+        "csv": {
+          "name": "sv-svenska-ostar_SV.csv",
+          "size": 330
+        },
+        "xlsx": {
+          "name": "sv-svenska-ostar_SV.xlsx",
+          "size": 7047
         }
       }
     },
