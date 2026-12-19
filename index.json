@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-19T02:14:45.391Z",
-  "total_datasets": 632,
-  "total_records": 2289564,
+  "generated": "2026-12-19T02:14:53.642Z",
+  "total_datasets": 633,
+  "total_records": 2289576,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "music",
@@ -6601,6 +6601,28 @@
         "xlsx": {
           "name": "sv-teleskopord_SV.xlsx",
           "size": 7832
+        }
+      }
+    },
+    {
+      "id": "sv-forvaltningsratter",
+      "name": "Förvaltningsrätter i Sverige",
+      "category": "law",
+      "record_count": 12,
+      "columns": [
+        "domstol"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Kategori:Förvaltningsrätter_i_Sverige",
+      "updated": "2026-12",
+      "size": 2024,
+      "files": {
+        "csv": {
+          "name": "sv-forvaltningsratter_SV.csv",
+          "size": 418
+        },
+        "xlsx": {
+          "name": "sv-forvaltningsratter_SV.xlsx",
+          "size": 6848
         }
       }
     },
