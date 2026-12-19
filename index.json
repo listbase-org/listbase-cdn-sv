@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-18T02:21:07.374Z",
-  "total_datasets": 630,
-  "total_records": 2289496,
+  "generated": "2026-12-19T02:14:36.397Z",
+  "total_datasets": 631,
+  "total_records": 2289538,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "geography",
@@ -3291,6 +3291,29 @@
         "xlsx": {
           "name": "sv-svenska-drycker_SV.xlsx",
           "size": 9423
+        }
+      }
+    },
+    {
+      "id": "sv-svenska-matratter",
+      "name": "Urval av svenska maträtter",
+      "category": "food",
+      "record_count": 42,
+      "columns": [
+        "ratt",
+        "beskrivning"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Svenska_köket",
+      "updated": "2026-12",
+      "size": 5924,
+      "files": {
+        "csv": {
+          "name": "sv-svenska-matratter_SV.csv",
+          "size": 2649
+        },
+        "xlsx": {
+          "name": "sv-svenska-matratter_SV.xlsx",
+          "size": 8498
         }
       }
     },
