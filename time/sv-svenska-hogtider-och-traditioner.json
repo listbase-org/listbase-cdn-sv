@@ -1,0 +1,180 @@
+{
+  "id": "sv-svenska-hogtider-och-traditioner",
+  "name": "Svenska högtider och traditioner",
+  "title": "Svenska högtider och traditioner",
+  "description": "Årets högtider, regionala högtider, livets högtider och andra festdagar i Sverige, med tidpunkt eller beskrivning.",
+  "category": "time",
+  "source": "https://sv.wikipedia.org/wiki/Svenska_högtider_och_traditioner",
+  "source_url": "https://sv.wikipedia.org/wiki/Svenska_högtider_och_traditioner",
+  "updated": "2026-12",
+  "record_count": 36,
+  "columns": [
+    {
+      "key": "holiday",
+      "label": "Holiday",
+      "type": "string"
+    },
+    {
+      "key": "group",
+      "label": "Group",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "holiday": "Trettondedag jul",
+      "group": "Årets högtider"
+    },
+    {
+      "holiday": "Tjugondedag jul",
+      "group": "Årets högtider"
+    },
+    {
+      "holiday": "Fettisdagen (tisdagen efter fastlagssöndagen )",
+      "group": "Årets högtider"
+    },
+    {
+      "holiday": "Våffeldagen ( 25 mars )",
+      "group": "Årets högtider"
+    },
+    {
+      "holiday": "Påsk ( mars - april )",
+      "group": "Årets högtider"
+    },
+    {
+      "holiday": "Valborgsmässoafton ( 30 april ) och första maj ( Första maj allmän helgdag sedan 1939 )",
+      "group": "Årets högtider"
+    },
+    {
+      "holiday": "Kristi himmelsfärdsdag (40 dagar efter påsk)",
+      "group": "Årets högtider"
+    },
+    {
+      "holiday": "Pingst (10 dagar efter Kristi himmelsfärdsdag )",
+      "group": "Årets högtider"
+    },
+    {
+      "holiday": "Sveriges nationaldag ( 6 juni allmän helgdag sedan 2005 )",
+      "group": "Årets högtider"
+    },
+    {
+      "holiday": "Midsommar ( juni )",
+      "group": "Årets högtider"
+    },
+    {
+      "holiday": "Alla helgons dag - Allhelgonadagen (månadsskiftet oktober - november )",
+      "group": "Årets högtider"
+    },
+    {
+      "holiday": "Advent (slutet av november - december )",
+      "group": "Årets högtider"
+    },
+    {
+      "holiday": "Lucia ( 13 december )",
+      "group": "Årets högtider"
+    },
+    {
+      "holiday": "Jul ( 24 - 26 december )",
+      "group": "Årets högtider"
+    },
+    {
+      "holiday": "Nyårsafton ( 31 december )",
+      "group": "Årets högtider"
+    },
+    {
+      "holiday": "Fössta tossdan i mass , som äger rum den första torsdagen i mars, uppmärksammas i Småland genom att äta prinsesstårta",
+      "group": "Regionala högtider"
+    },
+    {
+      "holiday": "Surströmmingspremiären , som äger rum den tredje torsdagen i augusti, uppmärksammas främst längs Norrlandskusten",
+      "group": "Regionala högtider"
+    },
+    {
+      "holiday": "Ålagillen äger rum under hösten, främst i Skåne",
+      "group": "Regionala högtider"
+    },
+    {
+      "holiday": "Gustav II Adolfs dödsdag ( 6 november ) uppmärksammas främst i Göteborgsområdet , bland annat med Gustav Adolfsbakelser",
+      "group": "Regionala högtider"
+    },
+    {
+      "holiday": "Mårtensafton eller Mårten Gås ( 10 november ) firas numera främst i Skåne",
+      "group": "Regionala högtider"
+    },
+    {
+      "holiday": "Dop ( trossamfund ) (45,6 procent av alla nyfödda i Sverige döptes enligt Svenska kyrkans ordning 2015 )",
+      "group": "Livets högtider"
+    },
+    {
+      "holiday": "Barnvälkomnande-namngivningsceremoni (icke-religiöst alternativ till dop)",
+      "group": "Livets högtider"
+    },
+    {
+      "holiday": "Konfirmation (27,8 procent av alla 15-åringar i Sverige konfirmerades enligt Svenska kyrkans ordning 2015 )",
+      "group": "Livets högtider"
+    },
+    {
+      "holiday": "Realexamen ( juni , avskaffad från 1970-talet )",
+      "group": "Livets högtider"
+    },
+    {
+      "holiday": "Studentexamen ( juni , Studenten efter 1968 )",
+      "group": "Livets högtider"
+    },
+    {
+      "holiday": "Bröllop (kyrkbröllop har många gånger ersatts av rådhusbröllop )",
+      "group": "Livets högtider"
+    },
+    {
+      "holiday": "Begravning (76,5 procent av alla avlidna i Sverige begravdes enligt Svenska kyrkans ordning 2015 , men borgerlig begravning blir allt vanligare )",
+      "group": "Livets högtider"
+    },
+    {
+      "holiday": "Alla hjärtans dag ( 14 februari )",
+      "group": "Andra festdagar"
+    },
+    {
+      "holiday": "Internationella kvinnodagen ( 8 mars )",
+      "group": "Andra festdagar"
+    },
+    {
+      "holiday": "Mors dag (sista söndagen i maj )",
+      "group": "Andra festdagar"
+    },
+    {
+      "holiday": "Skolavslutning (början-mitten av juni )",
+      "group": "Andra festdagar"
+    },
+    {
+      "holiday": "Skolstart (mitten-slutet av augusti )",
+      "group": "Andra festdagar"
+    },
+    {
+      "holiday": "FN-dagen ( 24 oktober )",
+      "group": "Andra festdagar"
+    },
+    {
+      "holiday": "Fars dag (andra söndagen i november )",
+      "group": "Andra festdagar"
+    },
+    {
+      "holiday": "Julavslutning (mitten av december )",
+      "group": "Andra festdagar"
+    },
+    {
+      "holiday": "Akademiska högtider och traditioner under året (promotion, installation med mera)",
+      "group": "Andra festdagar"
+    }
+  ],
+  "meta": {
+    "title": "Svenska högtider och traditioner - Free Download",
+    "description": "Årets högtider, regionala högtider, livets högtider och andra festdagar i Sverige, med tidpunkt eller beskrivning. Contains 36 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Svenska högtider och traditioner | ListBase",
+    "seo_description": "Download Svenska högtider och traditioner — 36 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 36 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sv.wikipedia.org/wiki/Svenska_högtider_och_traditioner"
+    ]
+  }
+}

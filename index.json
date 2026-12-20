@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-20T02:18:37.608Z",
-  "total_datasets": 634,
-  "total_records": 2289796,
+  "generated": "2026-12-20T02:18:46.128Z",
+  "total_datasets": 635,
+  "total_records": 2289832,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "tourism",
@@ -15375,6 +15375,29 @@
         "xlsx": {
           "name": "sv-namnsdagar_SV.xlsx",
           "size": 19753
+        }
+      }
+    },
+    {
+      "id": "sv-svenska-hogtider-och-traditioner",
+      "name": "Svenska högtider och traditioner",
+      "category": "time",
+      "record_count": 36,
+      "columns": [
+        "holiday",
+        "group"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Svenska_högtider_och_traditioner",
+      "updated": "2026-12",
+      "size": 5889,
+      "files": {
+        "csv": {
+          "name": "sv-svenska-hogtider-och-traditioner_SV.csv",
+          "size": 2839
+        },
+        "xlsx": {
+          "name": "sv-svenska-hogtider-och-traditioner_SV.xlsx",
+          "size": 8136
         }
       }
     },
