@@ -1,0 +1,96 @@
+{
+  "id": "sv-trossamfund-efter-antal-anhangare",
+  "name": "Religioner och trossamfund i Sverige efter antal anhängare",
+  "title": "Religioner och trossamfund i Sverige efter antal anhängare",
+  "description": "Religioner och grupper av trossamfund i Sverige rangordnade efter antal deltagare eller medlemmar 2016.",
+  "category": "society",
+  "source": "https://sv.wikipedia.org/wiki/Lista_över_trossamfund_i_Sverige_efter_antal_anhängare",
+  "source_url": "https://sv.wikipedia.org/wiki/Lista_över_trossamfund_i_Sverige_efter_antal_anhängare",
+  "updated": "2026-12",
+  "record_count": 11,
+  "columns": [
+    {
+      "key": "rank",
+      "label": "Rank",
+      "type": "number"
+    },
+    {
+      "key": "religion",
+      "label": "Religion",
+      "type": "string"
+    },
+    {
+      "key": "participants_2016",
+      "label": "Participants 2016",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "rank": 1,
+      "religion": "Svenska kyrkan",
+      "participants_2016": 6008356
+    },
+    {
+      "rank": 2,
+      "religion": "Frikyrkliga samfund (FSR)",
+      "participants_2016": 321793
+    },
+    {
+      "rank": 3,
+      "religion": "Islam ( ISR )",
+      "participants_2016": 154189
+    },
+    {
+      "rank": 4,
+      "religion": "Ortodoxa och österländska kristna samfund ( OÖKER )",
+      "participants_2016": 147347
+    },
+    {
+      "rank": 5,
+      "religion": "Katolicism",
+      "participants_2016": 116031
+    },
+    {
+      "rank": 6,
+      "religion": "Övriga protestantiska samfund",
+      "participants_2016": 13517
+    },
+    {
+      "rank": 7,
+      "religion": "Buddhism ( SBS )",
+      "participants_2016": 9055
+    },
+    {
+      "rank": 8,
+      "religion": "Judendom",
+      "participants_2016": 8316
+    },
+    {
+      "rank": 9,
+      "religion": "Mandeism",
+      "participants_2016": 7690
+    },
+    {
+      "rank": 10,
+      "religion": "Alevism",
+      "participants_2016": 4545
+    },
+    {
+      "rank": 11,
+      "religion": "Anglikanism",
+      "participants_2016": 2600
+    }
+  ],
+  "meta": {
+    "title": "Religioner och trossamfund i Sverige efter antal anhängare - Free Download",
+    "description": "Religioner och grupper av trossamfund i Sverige rangordnade efter antal deltagare eller medlemmar 2016. Contains 11 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Religioner och trossamfund i Sverige efter antal anhängare | ListBase",
+    "seo_description": "Download Religioner och trossamfund i Sverige efter antal anhängare — 11 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 11 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sv.wikipedia.org/wiki/Lista_över_trossamfund_i_Sverige_efter_antal_anhängare"
+    ]
+  }
+}
