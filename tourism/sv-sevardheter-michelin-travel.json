@@ -1,0 +1,1141 @@
+{
+  "id": "sv-sevardheter-michelin-travel",
+  "name": "Sevärdheter i Sverige enligt Michelin Travel",
+  "title": "Sevärdheter i Sverige enligt Michelin Travel",
+  "description": "Städer, regioner och turistattraktioner i Sverige med Michelin Travels stjärnklassificering (tre, två, en eller ingen stjärna).",
+  "category": "tourism",
+  "source": "https://sv.wikipedia.org/wiki/Lista_över_sevärdheter_i_Sverige_enligt_Michelin_Travel",
+  "source_url": "https://sv.wikipedia.org/wiki/Lista_över_sevärdheter_i_Sverige_enligt_Michelin_Travel",
+  "updated": "2026-12",
+  "record_count": 220,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "string"
+    },
+    {
+      "key": "michelin_stars",
+      "label": "Michelin Stars",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Stockholm",
+      "type": "stad eller region",
+      "michelin_stars": 3
+    },
+    {
+      "name": "Lovön",
+      "type": "stad eller region",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Göteborg",
+      "type": "stad eller region",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Lund",
+      "type": "stad eller region",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Rättvik",
+      "type": "stad eller region",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Leksand",
+      "type": "stad eller region",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Mora",
+      "type": "stad eller region",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Tällberg",
+      "type": "stad eller region",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Uppsala",
+      "type": "stad eller region",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Visby",
+      "type": "stad eller region",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Åfors",
+      "type": "stad eller region",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Fjällbacka",
+      "type": "stad eller region",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Jukkasjärvi",
+      "type": "stad eller region",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Marstrand",
+      "type": "stad eller region",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Sigtuna",
+      "type": "stad eller region",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Skärhamn",
+      "type": "stad eller region",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Malmö",
+      "type": "stad eller region",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Bjursås",
+      "type": "stad eller region",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Falun",
+      "type": "stad eller region",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Gnisvärd, Gotland",
+      "type": "stad eller region",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Gustafsberg, Uddevalla kommun",
+      "type": "stad eller region",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Halmstad",
+      "type": "stad eller region",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Lycksele",
+      "type": "stad eller region",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Simrishamn",
+      "type": "stad eller region",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Strängnäs",
+      "type": "stad eller region",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Strömstad",
+      "type": "stad eller region",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Arvidsjaur",
+      "type": "stad eller region",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Arjeplog",
+      "type": "stad eller region",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Kungälv",
+      "type": "stad eller region",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Mariefred",
+      "type": "stad eller region",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Dalarna",
+      "type": "turistattraktion",
+      "michelin_stars": 3
+    },
+    {
+      "name": "Mälaren",
+      "type": "turistattraktion",
+      "michelin_stars": 3
+    },
+    {
+      "name": "Stockholms skärgård",
+      "type": "turistattraktion",
+      "michelin_stars": 3
+    },
+    {
+      "name": "Nordanå kulturcentrum",
+      "type": "turistattraktion",
+      "michelin_stars": 3
+    },
+    {
+      "name": "Göteborgs konstmuseum",
+      "type": "turistattraktion",
+      "michelin_stars": 3
+    },
+    {
+      "name": "Vasamuseet, Stockholm",
+      "type": "turistattraktion",
+      "michelin_stars": 3
+    },
+    {
+      "name": "Lycksele djurpark",
+      "type": "turistattraktion",
+      "michelin_stars": 3
+    },
+    {
+      "name": "Lappstan, Arvidsjaur",
+      "type": "turistattraktion",
+      "michelin_stars": 3
+    },
+    {
+      "name": "Lunds domkyrka",
+      "type": "turistattraktion",
+      "michelin_stars": 3
+    },
+    {
+      "name": "Vidablick, Rättvik",
+      "type": "turistattraktion",
+      "michelin_stars": 3
+    },
+    {
+      "name": "Hällristningsområdet i Tanum",
+      "type": "turistattraktion",
+      "michelin_stars": 3
+    },
+    {
+      "name": "Ájtte, Svenskt fjäll- och samemuseum",
+      "type": "turistattraktion",
+      "michelin_stars": 3
+    },
+    {
+      "name": "Kalmar slott",
+      "type": "turistattraktion",
+      "michelin_stars": 3
+    },
+    {
+      "name": "Gammelstaden, Luleå kommun",
+      "type": "turistattraktion",
+      "michelin_stars": 3
+    },
+    {
+      "name": "Vadstena klosterkyrka",
+      "type": "turistattraktion",
+      "michelin_stars": 3
+    },
+    {
+      "name": "Kungliga gemaken, Drottningholms slott",
+      "type": "turistattraktion",
+      "michelin_stars": 3
+    },
+    {
+      "name": "Kukkolaforsen",
+      "type": "turistattraktion",
+      "michelin_stars": 3
+    },
+    {
+      "name": "Kullaberg, Skåne",
+      "type": "turistattraktion",
+      "michelin_stars": 3
+    },
+    {
+      "name": "Skansen, Stockholm",
+      "type": "turistattraktion",
+      "michelin_stars": 3
+    },
+    {
+      "name": "Visby ringmur",
+      "type": "turistattraktion",
+      "michelin_stars": 3
+    },
+    {
+      "name": "Västerås domkyrka",
+      "type": "turistattraktion",
+      "michelin_stars": 3
+    },
+    {
+      "name": "Gamla stan, Stockholm",
+      "type": "turistattraktion",
+      "michelin_stars": 3
+    },
+    {
+      "name": "Bohusläns museum, Uddevalla",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Dalhalla",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Njupeskär vattenfall, Dalarna",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Gunnebo slott, Mölndal",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Gotland",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Ölandsbron",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Ismantorps fornborg, Öland",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Gråborg, Öland",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Eketorps borg, Öland",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Orrefors",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Anundshög, Västmanland",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Grönsö slott, Enköpings kommun",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Pildammsparken, Malmö",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Jamtli, Jämtlands länsmuseum",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Frösön",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Strandvägen, Stockholm",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Roslagen",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Skinnarviksberget, Stockholm",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Steninge slott, Sigtuna kommun",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Alfvéngården, Tibble by, Leksand",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Städjan-Nipfjället naturreservat",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Bungemuseet, Gotland",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Öja kyrka, Gotland",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Heliga Kors kyrka, Ronneby",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Ales stenar, Kåseberga, Skåne",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Trädgårdsföreningen, Göteborg",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Nordiska museet, Stockholm",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Stockholms slott",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Storkyrkan, Stockholm",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Stockholms stadshus",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Nationalmuseum",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Slottsparken, Drottningholms slott",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Gammplatsen, Lycksele",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Silvermuseet, Arjeplog",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Millesgården, Lindingö",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Uppsala domkyrka",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Gamla Uppsala",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Julita gård, Södermanland",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Kulturen, Lund",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Skissernas museum, Lund",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Zorngården, Mora",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Zornmuseet, Mora",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Zorns gammelgård och textilkammare, Mora",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Rättviks gammelgård",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Lövstabruk",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Österbybruk",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Nordingrå",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Visby domkyrka",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Gotlands museum",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Bohus fästning",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Tjörn",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Lysekil",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Falu koppargruva",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Gruvmuseet, Falu koppargruva",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Dalarnas museum",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Kristine kyrka, Falun",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Gripsholms slott",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Lilla torg, Malmö",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Malmö konstmuseum",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Skoklosters slott",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Strängnäs domkyrka",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Ystad",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Järnåldersfornborgar på Öland, Ismantorp, Eketorp, Gråborg (se ovan)",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Drottningholms slottsteater",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Nordiska akvarellmuseet, Skärhamn",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Carl Larsson-gården, Sundborn",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Universeum, Göteborg",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Brunnby kyrka, Kullen, Skåne",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Sigurdsristningen, Sundbyholms slott",
+      "type": "turistattraktion",
+      "michelin_stars": 2
+    },
+    {
+      "name": "Göteborgs Naturhistoriska museum",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Tantolundens kolonistuguområde, Stockholm",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Ängsö slott, Västerås kommun",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Ramsvikslandet, Sotenäs kommun",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Sollerön, Dalarna",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Orsa Rovdjurspark",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Öckerö-öarna, Göteborgs skärgård",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Krusmyntagården, Väskinde socken",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Dalhems kyrka, Gotland",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Garde kyrka, Gotland",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Lau kyrka, Gotland",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Borgholms slott, Öland",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Rademachersmedjorna, Eskilstuna",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Svaneholms slott, Skåne",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Sofiero slott, Helsingborg",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Fotevikens Museum, Skåne",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Nyköpingshus",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Sandhammaren, Skåne",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Rackstadmuseet, Arvika",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Kungsparken, Malmö",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Fredriksdal museer och trädgårdar, Helsingborg",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Linköpings domkyrka",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Riddarholmskyrkan, Stockholm",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Kungsportsavenyen, Göteborg",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Haga, Göteborg",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Nya Älvsborgs fästning",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Sjöfartsmuseet Akvariet, Göteborg",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Riddarholmen, Stockholm",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Strindbergsmuseet, Stockholm",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Skeppsholmen, Stockholm",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Österlånggatan, Stockholm",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Östasiatiska museet, Stockholm",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Junibacken, Stockholm",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Hallwylska museet, Stockholm",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Stortorget, Stockholm",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Riddarhuspalatset, Stockholm",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Tyska kyrkan, Stockholm",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Kina slott, Drottningholm",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Universitetshuset, Uppsala",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Uppsala slott",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Linnéträdgården, Uppsala",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Rättviks kyrka",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Leksands kyrka",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Edebo kyrka",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Forsmarks bruk",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Högakustenbron",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Karlstens fästning, Marstrand",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Backa hällristningsområde, Lysekils kommun",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Stortorget, Malmö",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Sankt Petri kyrka, Malmö",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Stora gatan, Sigtuna",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Simrishamn, Gamla staden",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Strömsholms slott",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Ulriksdals slott",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Varbergs fästning",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Gränna",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Visingsö",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Rökstenen, Ödeshögs kommun",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Världskulturmuseet, Göteborg",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Kärnan, Helsingborg",
+      "type": "turistattraktion",
+      "michelin_stars": 1
+    },
+    {
+      "name": "Göta kanal",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Slottsbacken, Stockholm",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Skeppsbron, Stockholm",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Nobelmuseet, Stockholm",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Hötorget, Stockholm",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Kungsträdgården, Stockholm",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Fjällgatan, Stockholm",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Danielsgården, Rättvik",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Rörstrandsmuseet, Lidköping",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Läckö slott",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Visby, medeltida stadskärnan",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Fårö",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Lye kyrka, Gotland",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Kalmar domkyrka",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Lilla torget, Kalmar",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Vindelfjällen",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Storknabben, Jokkmokk",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Malmöhus",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Sankta Maria kyrka, Helsingborg",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Fjällbotaniska trädgården, Tärna fjällpark",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Galtispuoda, Arjeplogs kommun",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Gamla Linköping",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Gustaf Adolfs torg, Göteborg",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Götheborgsutkiken, Lilla Bommen, Göteborg",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Sjömanstornet, Göteborg",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Älvsborgsbron, Göteborg",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Göteborgs stadsmuseum",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Masthuggskyrkan, Göteborg",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Helgeandsholmen, Stockholm",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Norrmalm, Stockholm",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Södermalm, Stockholm",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Östermalm, Stockholm",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Kungsholmen, Stockholm",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Gustavianum, Uppsala",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Hallands konstmuseum, Halmstad",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Moderna museet Malmö",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Österlens museum, Simrishamn",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Krapperups slott, Höganäs kommun",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    },
+    {
+      "name": "Hagaparken, Stockholm",
+      "type": "turistattraktion",
+      "michelin_stars": 0
+    }
+  ],
+  "meta": {
+    "title": "Sevärdheter i Sverige enligt Michelin Travel - Free Download",
+    "description": "Städer, regioner och turistattraktioner i Sverige med Michelin Travels stjärnklassificering (tre, två, en eller ingen stjärna). Contains 220 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Sevärdheter i Sverige enligt Michelin Travel | ListBase",
+    "seo_description": "Download Sevärdheter i Sverige enligt Michelin Travel — 220 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 220 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sv.wikipedia.org/wiki/Lista_över_sevärdheter_i_Sverige_enligt_Michelin_Travel"
+    ]
+  }
+}

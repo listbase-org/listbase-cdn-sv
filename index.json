@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-19T02:14:53.642Z",
-  "total_datasets": 633,
-  "total_records": 2289576,
+  "generated": "2026-12-20T02:18:37.608Z",
+  "total_datasets": 634,
+  "total_records": 2289796,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "transport",
@@ -15644,6 +15644,30 @@
         "xlsx": {
           "name": "sv-sevardheter_SV.xlsx",
           "size": 50270
+        }
+      }
+    },
+    {
+      "id": "sv-sevardheter-michelin-travel",
+      "name": "Sevärdheter i Sverige enligt Michelin Travel",
+      "category": "tourism",
+      "record_count": 220,
+      "columns": [
+        "name",
+        "type",
+        "michelin_stars"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Lista_över_sevärdheter_i_Sverige_enligt_Michelin_Travel",
+      "updated": "2026-12",
+      "size": 26234,
+      "files": {
+        "csv": {
+          "name": "sv-sevardheter-michelin-travel_SV.csv",
+          "size": 10301
+        },
+        "xlsx": {
+          "name": "sv-sevardheter-michelin-travel_SV.xlsx",
+          "size": 12063
         }
       }
     },
