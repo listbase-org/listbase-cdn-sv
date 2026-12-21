@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-21T02:28:53.121Z",
-  "total_datasets": 637,
-  "total_records": 2289998,
+  "generated": "2026-12-21T02:29:01.428Z",
+  "total_datasets": 638,
+  "total_records": 2290061,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "language",
@@ -6049,6 +6049,29 @@
         "xlsx": {
           "name": "sv-glasbruk_SV.xlsx",
           "size": 14331
+        }
+      }
+    },
+    {
+      "id": "sv-infanteriregementen",
+      "name": "Svenska infanteriregementen i nummerordning",
+      "category": "history",
+      "record_count": 63,
+      "columns": [
+        "designation",
+        "regiment"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Lista_över_svenska_infanteriregementen",
+      "updated": "2026-12",
+      "size": 9742,
+      "files": {
+        "csv": {
+          "name": "sv-infanteriregementen_SV.csv",
+          "size": 5004
+        },
+        "xlsx": {
+          "name": "sv-infanteriregementen_SV.xlsx",
+          "size": 8519
         }
       }
     },
