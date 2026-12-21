@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-20T02:18:54.933Z",
-  "total_datasets": 636,
-  "total_records": 2289843,
+  "generated": "2026-12-21T02:28:53.121Z",
+  "total_datasets": 637,
+  "total_records": 2289998,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "law",
@@ -6577,6 +6577,29 @@
         "xlsx": {
           "name": "sv-svenska-idiomatiska-uttryck_SV.xlsx",
           "size": 35682
+        }
+      }
+    },
+    {
+      "id": "sv-svenska-liknelser",
+      "name": "Svenska liknelser",
+      "category": "language",
+      "record_count": 155,
+      "columns": [
+        "simile",
+        "meaning"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Lista_över_svenska_liknelser",
+      "updated": "2026-12",
+      "size": 19962,
+      "files": {
+        "csv": {
+          "name": "sv-svenska-liknelser_SV.csv",
+          "size": 11385
+        },
+        "xlsx": {
+          "name": "sv-svenska-liknelser_SV.xlsx",
+          "size": 13600
         }
       }
     },
