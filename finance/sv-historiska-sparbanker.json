@@ -1,0 +1,4923 @@
+{
+  "id": "sv-historiska-sparbanker",
+  "name": "Historiska svenska sparbanker",
+  "title": "Historiska svenska sparbanker",
+  "description": "Sparbanker i Sverige som har upphört eller uppgått i andra sparbanker, med grundandeår, år då de upphörde och noteringar, per län.",
+  "category": "finance",
+  "source": "https://sv.wikipedia.org/wiki/Lista_över_historiska_svenska_sparbanker",
+  "source_url": "https://sv.wikipedia.org/wiki/Lista_över_historiska_svenska_sparbanker",
+  "updated": "2026-12",
+  "record_count": 696,
+  "columns": [
+    {
+      "key": "savings_bank",
+      "label": "Savings Bank",
+      "type": "string"
+    },
+    {
+      "key": "founded",
+      "label": "Founded",
+      "type": "number"
+    },
+    {
+      "key": "ceased",
+      "label": "Ceased",
+      "type": "number"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "savings_bank": "Stockholms stads sparbank",
+      "founded": 1821,
+      "ceased": 1978,
+      "notes": "Uppgick i Sparbanken Stockholm .",
+      "region": "Stockholms län"
+    },
+    {
+      "savings_bank": "Sparbanken i Södertelge",
+      "founded": 1836,
+      "ceased": 1971,
+      "notes": "Uppgick i Östra Sörmlands sparbank .",
+      "region": "Stockholms län"
+    },
+    {
+      "savings_bank": "Tumba bruks sparbank",
+      "founded": 1841,
+      "ceased": 1877,
+      "notes": "",
+      "region": "Stockholms län"
+    },
+    {
+      "savings_bank": "Vermdö sparbank",
+      "founded": 1850,
+      "ceased": 1870,
+      "notes": "",
+      "region": "Stockholms län"
+    },
+    {
+      "savings_bank": "Öster- och Vester-Haninge församlings sparbank",
+      "founded": 1850,
+      "ceased": 1867,
+      "notes": "",
+      "region": "Stockholms län"
+    },
+    {
+      "savings_bank": "Färentuna härads sparbank",
+      "founded": 1854,
+      "ceased": 1871,
+      "notes": "",
+      "region": "Stockholms län"
+    },
+    {
+      "savings_bank": "Norrtelge stads och omgifnings sparbank , senare Roslagens sparbank",
+      "founded": 1859,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Stockholms län"
+    },
+    {
+      "savings_bank": "Stockholms läns sparbank",
+      "founded": 1862,
+      "ceased": 1978,
+      "notes": "Uppgick i Sparbanken Stockholm .",
+      "region": "Stockholms län"
+    },
+    {
+      "savings_bank": "Sigtuna sparbank",
+      "founded": 1904,
+      "ceased": 1908,
+      "notes": "Upphörde, överläts till Uplands enskilda bank",
+      "region": "Stockholms län"
+    },
+    {
+      "savings_bank": "Egnahemssparbanken",
+      "founded": 1908,
+      "ceased": 1914,
+      "notes": "Likviderades.",
+      "region": "Stockholms län"
+    },
+    {
+      "savings_bank": "Allmänna sparbanken i Stockholm",
+      "founded": 1916,
+      "ceased": 1929,
+      "notes": "Försattes i konkurs.",
+      "region": "Stockholms län"
+    },
+    {
+      "savings_bank": "Östra Sörmlands sparbank",
+      "founded": 1971,
+      "ceased": 1988,
+      "notes": "Uppgick i Nya sparbanken .",
+      "region": "Stockholms län"
+    },
+    {
+      "savings_bank": "Sparbanken Stockholm",
+      "founded": 1978,
+      "ceased": 1982,
+      "notes": "Uppgick i Första Sparbanken .",
+      "region": "Stockholms län"
+    },
+    {
+      "savings_bank": "Första Sparbanken",
+      "founded": 1982,
+      "ceased": 1991,
+      "notes": "Uppgick i Sparbanksgruppen",
+      "region": "Stockholms län"
+    },
+    {
+      "savings_bank": "Söderfors församlings sparbank",
+      "founded": 1824,
+      "ceased": 1864,
+      "notes": "Uppgick i Uppsala sparbank",
+      "region": "Uppsala län"
+    },
+    {
+      "savings_bank": "Uppsala stads och läns sparbank",
+      "founded": 1830,
+      "ceased": 1991,
+      "notes": "Uppgick i Sparbanksgruppen .",
+      "region": "Uppsala län"
+    },
+    {
+      "savings_bank": "Sparbanken i Enköping",
+      "founded": 1836,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Uppsala län"
+    },
+    {
+      "savings_bank": "Tierps församlings sparbank",
+      "founded": 1839,
+      "ceased": 1868,
+      "notes": "",
+      "region": "Uppsala län"
+    },
+    {
+      "savings_bank": "Lagunda och Hagunda häraders sparbank",
+      "founded": 1853,
+      "ceased": 1910,
+      "notes": "Upphörde, verksamheten togs över av Uplands enskilda bank .",
+      "region": "Uppsala län"
+    },
+    {
+      "savings_bank": "Trögds sparbank",
+      "founded": 1865,
+      "ceased": 1944,
+      "notes": "Likviderades.",
+      "region": "Uppsala län"
+    },
+    {
+      "savings_bank": "Tegelsmora sparbank",
+      "founded": 1884,
+      "ceased": 1889,
+      "notes": "",
+      "region": "Uppsala län"
+    },
+    {
+      "savings_bank": "Alunda sparbank",
+      "founded": 1886,
+      "ceased": 1974,
+      "notes": "Uppgick i Upsala sparbank .",
+      "region": "Uppsala län"
+    },
+    {
+      "savings_bank": "Stafby sparbank",
+      "founded": 1889,
+      "ceased": 1899,
+      "notes": "Upplöstes.",
+      "region": "Uppsala län"
+    },
+    {
+      "savings_bank": "Eskilstuna stads sparbank",
+      "founded": 1828,
+      "ceased": 1970,
+      "notes": "Uppgick i Sparbanken Södermanland .",
+      "region": "Södermanlands län"
+    },
+    {
+      "savings_bank": "Nyköpings stads och läns sparbank",
+      "founded": 1832,
+      "ceased": 1991,
+      "notes": "Uppgick i Sörmlands sparbank .",
+      "region": "Södermanlands län"
+    },
+    {
+      "savings_bank": "Trosa stads och Hölebo härads sparbank",
+      "founded": 1835,
+      "ceased": 1971,
+      "notes": "Uppgick i Östra Sörmlands sparbank .",
+      "region": "Södermanlands län"
+    },
+    {
+      "savings_bank": "Vestra Vingåkers församlings sparbank",
+      "founded": 1836,
+      "ceased": 1977,
+      "notes": "Uppgick i Oppunda sparbank .",
+      "region": "Södermanlands län"
+    },
+    {
+      "savings_bank": "Forssjö bruks sparbank",
+      "founded": 1839,
+      "ceased": 1890,
+      "notes": "",
+      "region": "Södermanlands län"
+    },
+    {
+      "savings_bank": "Strengnäs sparbank",
+      "founded": 1841,
+      "ceased": 1970,
+      "notes": "Uppgick i Sparbanken Södermanland .",
+      "region": "Södermanlands län"
+    },
+    {
+      "savings_bank": "Oppunda härads sparbank",
+      "founded": 1850,
+      "ceased": 1991,
+      "notes": "Uppgick i Sörmlands sparbank .",
+      "region": "Södermanlands län"
+    },
+    {
+      "savings_bank": "Villåttinge härads sparbank",
+      "founded": 1854,
+      "ceased": 1966,
+      "notes": "Uppgick i Eskilstuna sparbank .",
+      "region": "Södermanlands län"
+    },
+    {
+      "savings_bank": "Mariefreds stads sparbank",
+      "founded": 1863,
+      "ceased": 1970,
+      "notes": "Uppgick i Sparbanken Södermanland .",
+      "region": "Södermanlands län"
+    },
+    {
+      "savings_bank": "Öster- och Vester-Rekarne härads med Torshälla stads sparbank",
+      "founded": 1864,
+      "ceased": 1997,
+      "notes": "Uppgick i Eskilstuna Rekarne Sparbank",
+      "region": "Södermanlands län"
+    },
+    {
+      "savings_bank": "Mörkö sockens sparbank",
+      "founded": 1864,
+      "ceased": 1890,
+      "notes": "Uppgick i Trosa stads och Hölebo härads sparbank",
+      "region": "Södermanlands län"
+    },
+    {
+      "savings_bank": "Daga härads sparbank",
+      "founded": 1869,
+      "ceased": 1972,
+      "notes": "Uppgick i Östra Sörmlands sparbank .",
+      "region": "Södermanlands län"
+    },
+    {
+      "savings_bank": "Torshälla stads sparbank",
+      "founded": 1896,
+      "ceased": 1942,
+      "notes": "Uppgick i Eskilstuna sparbank .",
+      "region": "Södermanlands län"
+    },
+    {
+      "savings_bank": "Lunda sockens sparbank",
+      "founded": 1899,
+      "ceased": 1963,
+      "notes": "Uppgick i Nyköpings sparbank .",
+      "region": "Södermanlands län"
+    },
+    {
+      "savings_bank": "Åkers och Selebo häraders sparbank",
+      "founded": 1899,
+      "ceased": 1917,
+      "notes": "Övertogs av Svenska lantmännens bank .",
+      "region": "Södermanlands län"
+    },
+    {
+      "savings_bank": "Björkviks sockens sparbank",
+      "founded": 1906,
+      "ceased": 1966,
+      "notes": "Uppgick i Oppunda sparbank .",
+      "region": "Södermanlands län"
+    },
+    {
+      "savings_bank": "Sparbanken Södermanland",
+      "founded": 1970,
+      "ceased": 1976,
+      "notes": "Uppgick i Sparbanken Mälardalen (1976–1986) .",
+      "region": "Södermanlands län"
+    },
+    {
+      "savings_bank": "Östra Sörmlands sparbank",
+      "founded": 1971,
+      "ceased": 1988,
+      "notes": "Uppgick i Nya sparbanken .",
+      "region": "Södermanlands län"
+    },
+    {
+      "savings_bank": "Sparbanken Mälardalen (1976–1986)",
+      "founded": 1976,
+      "ceased": 1986,
+      "notes": "Uppgick i Nya Sparbanken",
+      "region": "Södermanlands län"
+    },
+    {
+      "savings_bank": "Nya Sparbanken",
+      "founded": 1986,
+      "ceased": 1991,
+      "notes": "Uppgick i Sparbanksgruppen",
+      "region": "Södermanlands län"
+    },
+    {
+      "savings_bank": "Sörmlands sparbank",
+      "founded": 1991,
+      "ceased": "-",
+      "notes": "Ombildad till bankaktiebolag 2022. Fortfarande fristående.",
+      "region": "Södermanlands län"
+    },
+    {
+      "savings_bank": "Norrköpings stads sparbank",
+      "founded": 1824,
+      "ceased": 1970,
+      "notes": "Uppgick i Sparbanken Östergötland .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Linköpings sparbank",
+      "founded": 1833,
+      "ceased": 1960,
+      "notes": "Uppgick i Linköping-Skänninge sparbank .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Vadstena sparbank",
+      "founded": 1839,
+      "ceased": 1945,
+      "notes": "Uppgick i Vadstenaortens sparbank",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Söderköpings stads och omgifnings sparbank",
+      "founded": 1851,
+      "ceased": 1970,
+      "notes": "Uppgick i Sparbanken Östergötland .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Kimstads församlings sparbank",
+      "founded": 1851,
+      "ceased": 1962,
+      "notes": "Uppgick i Norrköpings sparbank .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Borg och Möts församlings sparbank",
+      "founded": 1852,
+      "ceased": 1936,
+      "notes": "Likviderades, verksamheten fördes över till Jordbrukarbanken .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Ekebyborna och Asks församlingars sparbank",
+      "founded": 1852,
+      "ceased": 1964,
+      "notes": "Uppgick i Aska-Bobergs sparbank .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Qvillinge och Simonstorps församlingars sparbank",
+      "founded": 1852,
+      "ceased": 1968,
+      "notes": "Uppgick i Norrköpings sparbank .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Godegårds församlings sparbank",
+      "founded": 1852,
+      "ceased": 1896,
+      "notes": "Avvecklades.",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Östra Eneby församlings sparbank",
+      "founded": 1853,
+      "ceased": 1943,
+      "notes": "Uppgick i Norrköpings sparbank .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Östra Husby församlings sparbank",
+      "founded": 1853,
+      "ceased": 1893,
+      "notes": "Uppgick i Vikbolands sparbank .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Vikingstads församlings sparbank",
+      "founded": 1853,
+      "ceased": 1864,
+      "notes": "Uppgick i Valkebo härads sparbank .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Dagsbergs församlings sparbank",
+      "founded": 1853,
+      "ceased": 1863,
+      "notes": "Uppgick i Vikbolands pupillkassa med sparbank .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Klockrike och Brunneby sparbank",
+      "founded": 1853,
+      "ceased": 1949,
+      "notes": "Uppgick i Borensbergsortens sparbank .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Vesterlösa församlings sparbank",
+      "founded": 1854,
+      "ceased": 1960,
+      "notes": "Uppgick i Valkebo sparbank .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Häradshammars församlings sparbank",
+      "founded": 1855,
+      "ceased": 1886,
+      "notes": "",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "S.t Johannis församlings sparbank",
+      "founded": 1855,
+      "ceased": 1863,
+      "notes": "Uppgick i Vikbolands pupillkassa med sparbank .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Östra Ny församlings sparbank",
+      "founded": 1856,
+      "ceased": 1890,
+      "notes": "",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Normlösa och Herrberga församlingars sparbank",
+      "founded": 1857,
+      "ceased": 1866,
+      "notes": "Uppgick i Vifolka härads sparbank .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Östra Hargs församlings sparbank",
+      "founded": 1859,
+      "ceased": 1880,
+      "notes": "Upphörde.",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Åtvidabergs egendomars sparbank",
+      "founded": 1859,
+      "ceased": 1875,
+      "notes": "Uppgick i Bankekinds härads sparbank .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Motala sparbank",
+      "founded": 1860,
+      "ceased": 1920,
+      "notes": "Övertogs av Östergötlands enskilda bank .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Tjellmo församlings sparbank",
+      "founded": 1860,
+      "ceased": 1866,
+      "notes": "Uppgick i Linköpings läns sparbank .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Mjölby församlings sparbank",
+      "founded": 1861,
+      "ceased": 1866,
+      "notes": "Uppgick i Vifolka härads sparbank",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Ödeshögs församlings sparbank",
+      "founded": 1862,
+      "ceased": 1865,
+      "notes": "",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Skeninge och kringliggande socknars sparbank",
+      "founded": 1863,
+      "ceased": 1960,
+      "notes": "Uppgick i Linköping-Skänninge sparbank .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Vikbolands pupill- och sparbank",
+      "founded": 1863,
+      "ceased": 1970,
+      "notes": "Uppgick i Sparbanken Östergötland .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Fornåsa och Lönsås församlingars sparbank",
+      "founded": 1862,
+      "ceased": 1958,
+      "notes": "Uppgick i Fornåsa sparbank .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Skärkinds församlings sparbank",
+      "founded": 1864,
+      "ceased": 1970,
+      "notes": "Uppgick i Sparbanken Östergötland .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Risinge församlings sparbank",
+      "founded": 1863,
+      "ceased": 1873,
+      "notes": "Kom att räknas som filial till Linköpings läns sparbank .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Vestra Ny församlings sparbank",
+      "founded": 1846,
+      "ceased": 1970,
+      "notes": "Uppgick i Sparbanken Östergötland .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Valkebo härads sparbank",
+      "founded": 1865,
+      "ceased": 1970,
+      "notes": "Uppgick i Sparbanken Östergötland .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Vifolka härads sparbank",
+      "founded": 1866,
+      "ceased": 1970,
+      "notes": "Uppgick i Sparbanken Östergötland .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Kinda härads sparbank",
+      "founded": 1866,
+      "ceased": 2008,
+      "notes": "Uppgick i Kinda-Ydre sparbank .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Dals härads sparbank",
+      "founded": 1867,
+      "ceased": 1945,
+      "notes": "Uppgick i Vadstenaortens sparbank .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Bankekinds härads sparbank , senare Åtvidabergs sparbank",
+      "founded": 1867,
+      "ceased": 2025,
+      "notes": "Uppgick i Sparbanken Spira .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Ydre distrikts sparbank",
+      "founded": 1867,
+      "ceased": 2008,
+      "notes": "Uppgick i Kinda-Ydre sparbank .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Lysings härads sparbank",
+      "founded": 1867,
+      "ceased": 1893,
+      "notes": "Ombildades till folkbank.",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Regna sockens sparbank",
+      "founded": 1867,
+      "ceased": 1970,
+      "notes": "Uppgick i Sparbanken Östergötland",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Hagebyhöga och Vestra Stenby socknars sparbank",
+      "founded": 1868,
+      "ceased": 1950,
+      "notes": "Uppgick i Aska sparbank .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Arbetares vid Motala verkstads sparbank",
+      "founded": 1869,
+      "ceased": 1879,
+      "notes": "Uppgick i Linköpings läns sparbank .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Hvarfs och Styra socknars sparbank",
+      "founded": 1860,
+      "ceased": 1950,
+      "notes": "Uppgick i Aska sparbank .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Gullbergs härads sparbank",
+      "founded": 1871,
+      "ceased": 1977,
+      "notes": "Uppgick i Sparbanken Östergötland .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Norra Kinda härads sparbank",
+      "founded": 1877,
+      "ceased": 1979,
+      "notes": "Uppgick i Kinda sparbank .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Skeppsås och Älfvestads sparbank",
+      "founded": 1882,
+      "ceased": 1958,
+      "notes": "Uppgick i Fornåsa sparbank .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Östra Ryds sparbank",
+      "founded": 1883,
+      "ceased": 1968,
+      "notes": "Uppgick i Sparbanken i Söderköping .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Torpa husbondeförenings sparbank",
+      "founded": 1883,
+      "ceased": 1968,
+      "notes": "Uppgick i Tranås sparbank .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Nykils sparbank",
+      "founded": 1884,
+      "ceased": 1956,
+      "notes": "",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Asby sparbank",
+      "founded": 1884,
+      "ceased": 1968,
+      "notes": "Uppgick i Ydre sparbank .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Törnevalla sparbank",
+      "founded": 1885,
+      "ceased": 1966,
+      "notes": "Uppgick i Linköping-Skänninge sparbank .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Kristbergs sockens sparbank",
+      "founded": 1899,
+      "ceased": 1949,
+      "notes": "Uppgick i Borensbergsortens sparbank .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Vånga sparbank",
+      "founded": 1902,
+      "ceased": 1983,
+      "notes": "Uppgick i Sparbanken Gothia .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Stora Åby sparbank",
+      "founded": 1902,
+      "ceased": 1985,
+      "notes": "Uppgick i Sparbanken Gothia .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Hällestads sparbank",
+      "founded": 1903,
+      "ceased": 1975,
+      "notes": "Uppgick i Sparbanken Östergötland .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Valdemarsviks sparbank",
+      "founded": 1905,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Skedevi sparbank",
+      "founded": 1905,
+      "ceased": 1967,
+      "notes": "Uppgick i Vingåkers sparbank .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Kullerstads sparbank",
+      "founded": 1909,
+      "ceased": 1962,
+      "notes": "Uppgick i Norrköpings sparbank .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Allmänna sparbanken i Norrköping",
+      "founded": 1916,
+      "ceased": 1925,
+      "notes": "Likviderades.",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Motalaortens sparbank",
+      "founded": 1928,
+      "ceased": 1970,
+      "notes": "Uppgick i Sparbanken Östergötland .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Vadstenaortens sparbank",
+      "founded": 1945,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Aska sparbank",
+      "founded": 1950,
+      "ceased": 1964,
+      "notes": "Uppgick i Aska-Bobergs sparbank .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Borensbergsortens sparbank",
+      "founded": 1950,
+      "ceased": 1964,
+      "notes": "Uppgick i Linköping Skänninge sparbank .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Fornåsa sparbank",
+      "founded": 1958,
+      "ceased": 1968,
+      "notes": "Uppgick i Aska-Bobergs sparbank .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Linköping-Skänninge sparbank",
+      "founded": 1960,
+      "ceased": 1970,
+      "notes": "Uppgick i Sparbanken Östergötland .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Aska-Bobergs sparbank",
+      "founded": 1964,
+      "ceased": 1970,
+      "notes": "Uppgick i Sparbanken Östergötland .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Sparbanken Östergötland",
+      "founded": 1970,
+      "ceased": 1982,
+      "notes": "Uppgick i Sparbanken Gothia .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Sparbanken Gothia",
+      "founded": 1982,
+      "ceased": 1986,
+      "notes": "Uppgick i Sparbanken Alfa .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Sparbanken Alfa",
+      "founded": 1986,
+      "ceased": 1991,
+      "notes": "Uppgick i Sparbanksgruppen .",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Kinda-Ydre sparbank",
+      "founded": 2008,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Östergötlands län"
+    },
+    {
+      "savings_bank": "Jönköpings stads och läns sparbank",
+      "founded": 1831,
+      "ceased": 1986,
+      "notes": "Uppgick i Sparbanken Alfa .",
+      "region": "Jönköpings län"
+    },
+    {
+      "savings_bank": "Eksjö stads sparbank",
+      "founded": 1836,
+      "ceased": 1969,
+      "notes": "Uppgick i Jönköpings läns sparbank .",
+      "region": "Jönköpings län"
+    },
+    {
+      "savings_bank": "Vernamo sparbank",
+      "founded": 1836,
+      "ceased": 1986,
+      "notes": "Uppgick i Sparbanken Alfa .",
+      "region": "Jönköpings län"
+    },
+    {
+      "savings_bank": "Grenna sparbank",
+      "founded": 1852,
+      "ceased": 1964,
+      "notes": "Uppgick i Gränna-Visingsö sparbank .",
+      "region": "Jönköpings län"
+    },
+    {
+      "savings_bank": "Östra härads sparbank",
+      "founded": 1857,
+      "ceased": 1969,
+      "notes": "Uppgick i Jönköpings läns sparbank .",
+      "region": "Jönköpings län"
+    },
+    {
+      "savings_bank": "Vestbo härads sparbank",
+      "founded": 1860,
+      "ceased": 1967,
+      "notes": "Uppgick i Finnvedens sparbank .",
+      "region": "Jönköpings län"
+    },
+    {
+      "savings_bank": "Vestra härads sparbank",
+      "founded": 1867,
+      "ceased": 1969,
+      "notes": "Uppgick i Jönköpings läns sparbank .",
+      "region": "Jönköpings län"
+    },
+    {
+      "savings_bank": "Stengårdshults pastorats sparbank",
+      "founded": 1867,
+      "ceased": 1883,
+      "notes": "Uppgick i Stengårdshults pastorats folkbank",
+      "region": "Jönköpings län"
+    },
+    {
+      "savings_bank": "Rydaholms sparbank",
+      "founded": 1871,
+      "ceased": 1983,
+      "notes": "Uppgick i Finnvedens sparbank .",
+      "region": "Jönköpings län"
+    },
+    {
+      "savings_bank": "Anderstorps sockens sparbank",
+      "founded": 1871,
+      "ceased": 1963,
+      "notes": "Uppgick i Värnamo sparbank .",
+      "region": "Jönköpings län"
+    },
+    {
+      "savings_bank": "Nässjö sparbank",
+      "founded": 1872,
+      "ceased": 1969,
+      "notes": "Uppgick i Jönköpings läns sparbank .",
+      "region": "Jönköpings län"
+    },
+    {
+      "savings_bank": "Unnaryds sparbank",
+      "founded": 1873,
+      "ceased": 1904,
+      "notes": "Togs över av Jönköpings handelsbank .",
+      "region": "Jönköpings län"
+    },
+    {
+      "savings_bank": "Bredaryds sparbank",
+      "founded": 1873,
+      "ceased": 1967,
+      "notes": "Uppgick i Finnvedens sparbank .",
+      "region": "Jönköpings län"
+    },
+    {
+      "savings_bank": "Säfsjö sparbank",
+      "founded": 1874,
+      "ceased": 1969,
+      "notes": "Uppgick i Jönköpings läns sparbank .",
+      "region": "Jönköpings län"
+    },
+    {
+      "savings_bank": "Södra Hestra pastorats sparbank",
+      "founded": 1874,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Jönköpings län"
+    },
+    {
+      "savings_bank": "Tranås sparbank",
+      "founded": 1875,
+      "ceased": 1969,
+      "notes": "Uppgick i Jönköpings läns sparbank .",
+      "region": "Jönköpings län"
+    },
+    {
+      "savings_bank": "Malmbäcks sparbank",
+      "founded": 1875,
+      "ceased": 1969,
+      "notes": "Uppgick i Jönköpings läns sparbank .",
+      "region": "Jönköpings län"
+    },
+    {
+      "savings_bank": "Båraryds sockens sparbank",
+      "founded": 1876,
+      "ceased": 1975,
+      "notes": "Uppgick i Finnvedens sparbank .",
+      "region": "Jönköpings län"
+    },
+    {
+      "savings_bank": "Byarums sockens sparbank",
+      "founded": 1877,
+      "ceased": 1973,
+      "notes": "Uppgick i Jönköpings läns sparbank .",
+      "region": "Jönköpings län"
+    },
+    {
+      "savings_bank": "Visingsö sparbank",
+      "founded": 1877,
+      "ceased": 1964,
+      "notes": "Uppgick i Gränna-Visingsö sparbank .",
+      "region": "Jönköpings län"
+    },
+    {
+      "savings_bank": "Tofteryds sockens sparbank",
+      "founded": 1877,
+      "ceased": 1969,
+      "notes": "Uppgick i Finnvedens sparbank .",
+      "region": "Jönköpings län"
+    },
+    {
+      "savings_bank": "Adelöfs sparbank",
+      "founded": 1879,
+      "ceased": 1963,
+      "notes": "Uppgick i Tranås sparbank .",
+      "region": "Jönköpings län"
+    },
+    {
+      "savings_bank": "Korsberga pastorat sparbank",
+      "founded": 1881,
+      "ceased": "191?",
+      "notes": "Övertogs av Sydsvenska kreditaktiebolaget .",
+      "region": "Jönköpings län"
+    },
+    {
+      "savings_bank": "Sparbanken i Hullaryd",
+      "founded": 1881,
+      "ceased": 1969,
+      "notes": "Uppgick i Jönköpings läns sparbank .",
+      "region": "Jönköpings län"
+    },
+    {
+      "savings_bank": "Marianelunds sparbank",
+      "founded": 1883,
+      "ceased": 1968,
+      "notes": "Uppgick i Östra härads sparbank .",
+      "region": "Jönköpings län"
+    },
+    {
+      "savings_bank": "Forsheda sockens sparbank",
+      "founded": 1886,
+      "ceased": 1961,
+      "notes": "Uppgick i Värnamo sparbank .",
+      "region": "Jönköpings län"
+    },
+    {
+      "savings_bank": "Forserums sparbank",
+      "founded": 1897,
+      "ceased": 1966,
+      "notes": "Uppgick i Nässjö sparbank .",
+      "region": "Jönköpings län"
+    },
+    {
+      "savings_bank": "Södra Unnaryds sparbank",
+      "founded": 1912,
+      "ceased": 1967,
+      "notes": "Uppgick i Finnvedens sparbank .",
+      "region": "Jönköpings län"
+    },
+    {
+      "savings_bank": "Månsarps sparbank",
+      "founded": 1917,
+      "ceased": 1921,
+      "notes": "Uppgick i Jönköpings stads och läns sparbank .",
+      "region": "Jönköpings län"
+    },
+    {
+      "savings_bank": "Allmänna sparbanken för Jönköpings län",
+      "founded": 1919,
+      "ceased": 1966,
+      "notes": "Uppgick i Länssparbanken Jönköping .",
+      "region": "Jönköpings län"
+    },
+    {
+      "savings_bank": "Gällaryds sparbank",
+      "founded": 1922,
+      "ceased": 1965,
+      "notes": "Uppgick i Finnvedens sparbank .",
+      "region": "Jönköpings län"
+    },
+    {
+      "savings_bank": "Norra Vedbo härads sparbank",
+      "founded": 1922,
+      "ceased": 1936,
+      "notes": "Uppgick i Tranås sparbank .",
+      "region": "Jönköpings län"
+    },
+    {
+      "savings_bank": "Norra Sandsjö sockens sparbank",
+      "founded": 1926,
+      "ceased": 1950,
+      "notes": "Uppgick i Nässjö sparbank .",
+      "region": "Jönköpings län"
+    },
+    {
+      "savings_bank": "Gränna-Visingsö sparbank",
+      "founded": 1964,
+      "ceased": 1973,
+      "notes": "Uppgick i Jönköpings läns sparbank .",
+      "region": "Jönköpings län"
+    },
+    {
+      "savings_bank": "Sparbanken Alfa",
+      "founded": 1986,
+      "ceased": 1991,
+      "notes": "Uppgick i Sparbanksgruppen",
+      "region": "Jönköpings län"
+    },
+    {
+      "savings_bank": "Kronobergs läns sparbank",
+      "founded": 1828,
+      "ceased": 1966,
+      "notes": "Uppgick i Sparbanken Kronoberg",
+      "region": "Kronobergs län"
+    },
+    {
+      "savings_bank": "Elmhults sparbank",
+      "founded": 1862,
+      "ceased": 1887,
+      "notes": "",
+      "region": "Kronobergs län"
+    },
+    {
+      "savings_bank": "Sunnerbo härads sparbank",
+      "founded": 1863,
+      "ceased": 1980,
+      "notes": "Uppgick i Sparbanken Kronan",
+      "region": "Kronobergs län"
+    },
+    {
+      "savings_bank": "Lenhofda sparbank",
+      "founded": 1867,
+      "ceased": 1969,
+      "notes": "Uppgick i Sparbanken Kronoberg",
+      "region": "Kronobergs län"
+    },
+    {
+      "savings_bank": "Nottebäcks pastorats sparbank",
+      "founded": 1869,
+      "ceased": 1966,
+      "notes": "Uppgick i Kronobergs läns sparbank",
+      "region": "Kronobergs län"
+    },
+    {
+      "savings_bank": "Skatelöfs pastorats sparbank",
+      "founded": 1871,
+      "ceased": 2008,
+      "notes": "Uppgick i Sparbanken Eken .",
+      "region": "Kronobergs län"
+    },
+    {
+      "savings_bank": "Almundsryds enskilda sparbank",
+      "founded": 1872,
+      "ceased": 2008,
+      "notes": "Uppgick i Sparbanken Eken .",
+      "region": "Kronobergs län"
+    },
+    {
+      "savings_bank": "Urshults sockens sparbank",
+      "founded": 1873,
+      "ceased": 1971,
+      "notes": "Uppgick i Sparbanken i Kronoberg .",
+      "region": "Kronobergs län"
+    },
+    {
+      "savings_bank": "Vislanda pastorats sparbank",
+      "founded": 1873,
+      "ceased": 1966,
+      "notes": "Uppgick i Kronobergs läns sparbank",
+      "region": "Kronobergs län"
+    },
+    {
+      "savings_bank": "Linneryds sockens sparbank",
+      "founded": 1874,
+      "ceased": 1908,
+      "notes": "Togs över av Sydsvenska kreditaktiebolaget .",
+      "region": "Kronobergs län"
+    },
+    {
+      "savings_bank": "Väckelsångs sockens sparbank",
+      "founded": 1874,
+      "ceased": 1969,
+      "notes": "Uppgick i Sparbanken Kronoberg",
+      "region": "Kronobergs län"
+    },
+    {
+      "savings_bank": "Lekaryds pastorats sparbank",
+      "founded": 1874,
+      "ceased": 1966,
+      "notes": "Uppgick i Sparbanken Kronoberg",
+      "region": "Kronobergs län"
+    },
+    {
+      "savings_bank": "Markaryds sparbank",
+      "founded": 1875,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Kronobergs län"
+    },
+    {
+      "savings_bank": "Virestads församlings sparbank",
+      "founded": 1875,
+      "ceased": 1971,
+      "notes": "Uppgick i Sparbanken i Kronoberg .",
+      "region": "Kronobergs län"
+    },
+    {
+      "savings_bank": "Långasjö sockens sparbank",
+      "founded": 1880,
+      "ceased": 2008,
+      "notes": "Uppgick i Sparbanken Eken .",
+      "region": "Kronobergs län"
+    },
+    {
+      "savings_bank": "Göteryds sockens sparbank",
+      "founded": 1883,
+      "ceased": 2008,
+      "notes": "Uppgick i Sparbanken Eken .",
+      "region": "Kronobergs län"
+    },
+    {
+      "savings_bank": "Elmeboda sockens sparbank",
+      "founded": 1884,
+      "ceased": 2008,
+      "notes": "Uppgick i Sparbanken Eken",
+      "region": "Kronobergs län"
+    },
+    {
+      "savings_bank": "Agunnaryds kommuns sparbank",
+      "founded": 1884,
+      "ceased": 1968,
+      "notes": "Uppgick i Sunnerbo härads sparbank .",
+      "region": "Kronobergs län"
+    },
+    {
+      "savings_bank": "Åsheda kommuns sparbank",
+      "founded": 1886,
+      "ceased": 1964,
+      "notes": "Uppgick i Kronobergs läns sparbank",
+      "region": "Kronobergs län"
+    },
+    {
+      "savings_bank": "Älghults sparbank",
+      "founded": 1899,
+      "ceased": 1969,
+      "notes": "Uppgick i Sparbanken Kronoberg",
+      "region": "Kronobergs län"
+    },
+    {
+      "savings_bank": "Algutsboda sparbank",
+      "founded": 1899,
+      "ceased": 1961,
+      "notes": "Uppgick i Kronobergs läns sparbank",
+      "region": "Kronobergs län"
+    },
+    {
+      "savings_bank": "Hallaryds sockens sparbank",
+      "founded": 1907,
+      "ceased": 1963,
+      "notes": "Uppgick i Kronobergs läns sparbank",
+      "region": "Kronobergs län"
+    },
+    {
+      "savings_bank": "Traheryds sparbank",
+      "founded": 1910,
+      "ceased": 1958,
+      "notes": "Uppgick i Kronobergs läns sparbank",
+      "region": "Kronobergs län"
+    },
+    {
+      "savings_bank": "Tingsås sockens sparbank",
+      "founded": 1913,
+      "ceased": 1969,
+      "notes": "Uppgick i Sparbanken Kronoberg .",
+      "region": "Kronobergs län"
+    },
+    {
+      "savings_bank": "Hovmantorp-Lessebo sparbank",
+      "founded": 1916,
+      "ceased": 1966,
+      "notes": "Uppgick i Sparbanken Kronoberg",
+      "region": "Kronobergs län"
+    },
+    {
+      "savings_bank": "Älmhults med omnejds sparbank",
+      "founded": 1916,
+      "ceased": 1971,
+      "notes": "Uppgick i Sparbanken i Kronoberg .",
+      "region": "Kronobergs län"
+    },
+    {
+      "savings_bank": "Södra Sandsjö sparbank",
+      "founded": 1917,
+      "ceased": 1964,
+      "notes": "Uppgick i Kronobergs läns sparbank",
+      "region": "Kronobergs län"
+    },
+    {
+      "savings_bank": "Allmänna sparbanken för Kronobergs län",
+      "founded": 1919,
+      "ceased": 1930,
+      "notes": "Övertogs av Kronobergs läns sparbank .",
+      "region": "Kronobergs län"
+    },
+    {
+      "savings_bank": "Hälleberga sparbank",
+      "founded": 1920,
+      "ceased": 1961,
+      "notes": "Uppgick i Madesjö-Nybro sparbank .",
+      "region": "Kronobergs län"
+    },
+    {
+      "savings_bank": "Ljuders sparbank",
+      "founded": 1924,
+      "ceased": 1969,
+      "notes": "Uppgick i Sparbanken Kronoberg",
+      "region": "Kronobergs län"
+    },
+    {
+      "savings_bank": "Ryssby sparbank",
+      "founded": 1925,
+      "ceased": 1968,
+      "notes": "Uppgick i Sunnerbo härads sparbank .",
+      "region": "Kronobergs län"
+    },
+    {
+      "savings_bank": "Sparbanken Kronoberg",
+      "founded": 1966,
+      "ceased": 1979,
+      "notes": "Uppgick i Sparbanken Kronan",
+      "region": "Kronobergs län"
+    },
+    {
+      "savings_bank": "Sparbanken Kronan",
+      "founded": 1979,
+      "ceased": 1991,
+      "notes": "Uppgick i Sparbanksgruppen",
+      "region": "Kronobergs län"
+    },
+    {
+      "savings_bank": "Kalmar stads sparbank",
+      "founded": 1831,
+      "ceased": 1986,
+      "notes": "Uppgick i Sparbanken Kronan",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Borgholms sparbank",
+      "founded": 1832,
+      "ceased": 1977,
+      "notes": "Uppgick i Ölands sparbank .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Vesterviks sparbank",
+      "founded": 1835,
+      "ceased": 1895,
+      "notes": "Ombildad.",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Högsby och Långemåla sparbank",
+      "founded": 1838,
+      "ceased": 1882,
+      "notes": "",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Oskarshamns sparbank",
+      "founded": 1839,
+      "ceased": 1893,
+      "notes": "Ombildades till folkbank.",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Vimmerby sparbank",
+      "founded": 1847,
+      "ceased": 1932,
+      "notes": "Övertogs av Göteborgs bank .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Söderåkra sparbank",
+      "founded": 1851,
+      "ceased": 1985,
+      "notes": "Uppgick i Sparbanken Kronan",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Vissefjerda sparbank",
+      "founded": 1852,
+      "ceased": 1866,
+      "notes": "",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Ålems sparbank",
+      "founded": 1854,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Mönsterås sparbank",
+      "founded": 1856,
+      "ceased": "191?",
+      "notes": "",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Kalmar läns lifränte-anstalts sparkasseafdelning",
+      "founded": 1856,
+      "ceased": "",
+      "notes": "Ansågs inte vara sparbank efter 1893.",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Fliseryds församlings sparbank",
+      "founded": 1862,
+      "ceased": 1960,
+      "notes": "Uppgick i Oskarshamns sparbank .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Misterhults sockens sparbank",
+      "founded": 1867,
+      "ceased": 1881,
+      "notes": "Uppgick i Misterhults sparbank",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Hjorteds sockens sparbank",
+      "founded": 1869,
+      "ceased": 1969,
+      "notes": "Uppgick i Tjustbygdens sparbank .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Öfverums bruks sparbank",
+      "founded": 1862,
+      "ceased": "",
+      "notes": "Ansågs inte vara sparbank efter 1894.",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Ås och Ventlinge socknars sparbank",
+      "founded": 1870,
+      "ceased": 1971,
+      "notes": "Uppgick i Mörbylånga sparbank .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Aspelands härads sparbank",
+      "founded": 1871,
+      "ceased": 1893,
+      "notes": "Ombildades till folkbank.",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Södra Vi sockens sparbank",
+      "founded": 1870,
+      "ceased": 1890,
+      "notes": "",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Blackstads distrikts sparbank",
+      "founded": 1872,
+      "ceased": 1969,
+      "notes": "Uppgick i Tjustbygdens sparbank .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Madesjö och Örsjö kommuners sparbank",
+      "founded": 1871,
+      "ceased": 1953,
+      "notes": "Uppgick i Madesjö-Nybro sparbank .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Lofta sparbank",
+      "founded": 1874,
+      "ceased": 1969,
+      "notes": "Uppgick i Tjustbygdens sparbank .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Kristdala kommuns sparbank",
+      "founded": 1874,
+      "ceased": 1906,
+      "notes": "Togs över av Kristdala folkbank .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Ukna-Hannäs distrikts sparbank",
+      "founded": 1874,
+      "ceased": 1963,
+      "notes": "Uppgick i Valdemarsviks sparbank .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Gamleby sparbank",
+      "founded": 1875,
+      "ceased": 1969,
+      "notes": "Uppgick i Tjustbygdens sparbank .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Tuna sparbank",
+      "founded": 1877,
+      "ceased": 1979,
+      "notes": "Uppgick i Tuna-Vena Sparbank .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Figeholms sparbank",
+      "founded": 1878,
+      "ceased": 1963,
+      "notes": "Uppgick i Misterhults sparbank .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Misterhults sparbank",
+      "founded": 1881,
+      "ceased": 1965,
+      "notes": "Uppgick i Oskarshamns sparbank .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Hvena sparbank",
+      "founded": 1882,
+      "ceased": 1979,
+      "notes": "Uppgick i Tuna-Vena Sparbank .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Runstens sparbank",
+      "founded": 1883,
+      "ceased": 1895,
+      "notes": "Upphörde.",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Mörlunda sparbank",
+      "founded": 1884,
+      "ceased": 1979,
+      "notes": "Uppgick i Oskarshamns sparbank .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Virserums sparbank",
+      "founded": 1884,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Loftahammars sparbank",
+      "founded": 1884,
+      "ceased": 1969,
+      "notes": "Uppgick i Tjustbygdens sparbank .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Oskarshamns sparbank",
+      "founded": 1894,
+      "ceased": 1983,
+      "notes": "Uppgick i Sparbanken Kronan",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Högsby sparbank",
+      "founded": 1895,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Torsås sparbank",
+      "founded": 1896,
+      "ceased": 1985,
+      "notes": "Uppgick i Sparbanken Kronan",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Långemåla sparbank",
+      "founded": 1896,
+      "ceased": 1963,
+      "notes": "Uppgick i Högsby sparbank .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Rockneby sparbank",
+      "founded": 1898,
+      "ceased": 1967,
+      "notes": "Uppgick i Sparbanken i Kalmar .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Västerviks sparbank",
+      "founded": 1903,
+      "ceased": 1969,
+      "notes": "Uppgick i Tjustbygdens sparbank .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Fagerhults sparbank",
+      "founded": 1903,
+      "ceased": 1968,
+      "notes": "Uppgick i Högsby sparbank .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Lönneberga sparbank",
+      "founded": 1905,
+      "ceased": 2006,
+      "notes": "Uppgick i Lönneberga-Tuna-Vena sparbank .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Målilla sparbank",
+      "founded": 1905,
+      "ceased": 1966,
+      "notes": "Uppgick i Oskarshamns sparbank .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Mönsterås sockens sparbank",
+      "founded": 1908,
+      "ceased": 1960,
+      "notes": "Uppgick i Häradssparbanken Mönsterås .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Stranda härads sparbank",
+      "founded": 1910,
+      "ceased": 1960,
+      "notes": "Uppgick i Häradssparbanken Mönsterås .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Mörbylånga sparbank",
+      "founded": 1914,
+      "ceased": 1977,
+      "notes": "Uppgick i Ölands sparbank .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Kråksmåla sparbank",
+      "founded": 1916,
+      "ceased": 1963,
+      "notes": "Uppgick i Madesjö Nybro sparbank",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Karlslunda sparbank",
+      "founded": 1916,
+      "ceased": 1968,
+      "notes": "Uppgick i Sparbanken i Kalmar .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Visselfjärda sparbank",
+      "founded": 1916,
+      "ceased": 1975,
+      "notes": "Uppgick i Sparbanken i Kalmar .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Nybro sparbank",
+      "founded": 1916,
+      "ceased": 1953,
+      "notes": "Uppgick i Madesjö-Nybro sparbank .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Allmänna sparbanken i Kalmar län",
+      "founded": 1919,
+      "ceased": 1921,
+      "notes": "Upplöstes, övertogs av Mälareprovinsernas bank och Sevede härads sparbank .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Östra Eds sparbank",
+      "founded": 1920,
+      "ceased": 1949,
+      "notes": "Uppgick i Östra-Västra Eds sparbank .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Sparbanken i Oskar",
+      "founded": 1922,
+      "ceased": 1961,
+      "notes": "Uppgick i Madesjö-Nybro sparbank .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Allmänna sparbanken i Oskarshamn",
+      "founded": "",
+      "ceased": 1930,
+      "notes": "Övertogs av Svenska handelsbanken .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Sevede härads sparbank",
+      "founded": 1920,
+      "ceased": 1925,
+      "notes": "Likviderades.",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Kalmar läns enskilda sparbank",
+      "founded": 1922,
+      "ceased": 1941,
+      "notes": "Uppgick i Västerviks sparbank .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Västra Eds sparbank",
+      "founded": "",
+      "ceased": 1949,
+      "notes": "Uppgick i Östra-Västra Eds sparbank .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Södra Vi-Djursdala sparbank",
+      "founded": 1933,
+      "ceased": 1968,
+      "notes": "Uppgick i Oskarshamns sparbank .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Vimmerby sparbank",
+      "founded": 1941,
+      "ceased": "-",
+      "notes": "Fortfarande fristående, ombildades till bankaktiebolag 2001.",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Östra-Västra Eds sparbank",
+      "founded": 1949,
+      "ceased": 1955,
+      "notes": "Uppgick i Valdemarsviks sparbank .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Kalmarbygdens sparbank",
+      "founded": 1950,
+      "ceased": 1961,
+      "notes": "Uppgick i Sparbanken i Kalmar .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Madesjö-Nybro sparbank",
+      "founded": 1953,
+      "ceased": 1985,
+      "notes": "Uppgick i Sparbanken Kronan .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Häradssparbanken Mönsterås",
+      "founded": 1960,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Tjustbygdens sparbank",
+      "founded": 1969,
+      "ceased": 2025,
+      "notes": "Ombildad till bankaktiebolag 2001. Uppgick i Sparbanken Spira .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Ölands sparbank",
+      "founded": 1977,
+      "ceased": "-",
+      "notes": "Ombildad till bankaktiebolag 1998, till 60 procent ägd av Swedbank .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Tuna-Vena Sparbank",
+      "founded": 1979,
+      "ceased": 2006,
+      "notes": "Uppgick i Lönneberga-Tuna-Vena sparbank .",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Lönneberga-Tuna-Vena sparbank",
+      "founded": 2006,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Kalmar län"
+    },
+    {
+      "savings_bank": "Sällskapet DBW:s sparbank",
+      "founded": 1830,
+      "ceased": 1982,
+      "notes": "Uppgick i Sparbanken Gothia .",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Hoburgs tings sparbank",
+      "founded": 1855,
+      "ceased": 1866,
+      "notes": "",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Klinte församlings sparbank",
+      "founded": 1863,
+      "ceased": 1967,
+      "notes": "Uppgick i DBV:s sparbank .",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Bunge församlings sparbank",
+      "founded": 1864,
+      "ceased": 1968,
+      "notes": "Uppgick i DBV:s sparbank .",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Burs pastorats sparbank",
+      "founded": 1867,
+      "ceased": 2005,
+      "notes": "Uppgick i Sparbanken Gotland .",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Vänge sockens sparbank",
+      "founded": 1868,
+      "ceased": 1886,
+      "notes": "Upphörde.",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Martebo sockens sparbank",
+      "founded": 1868,
+      "ceased": 1880,
+      "notes": "",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Mästerby sockens sparbank",
+      "founded": 1868,
+      "ceased": 1896,
+      "notes": "Avvecklades.",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Stenkumla och Träkumla socknars sparbank",
+      "founded": 1868,
+      "ceased": 1896,
+      "notes": "Avvecklades.",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Alfva pastorats sparbank",
+      "founded": 1868,
+      "ceased": 1886,
+      "notes": "",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Sanda sparbank",
+      "founded": 1869,
+      "ceased": 1964,
+      "notes": "Uppgick i DBV:s sparbank .",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Kräklingbo sockens sparbank",
+      "founded": 1869,
+      "ceased": 2005,
+      "notes": "Uppgick i Sparbanken Gute .",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Hogräns sockens sparbank",
+      "founded": 1870,
+      "ceased": 1948,
+      "notes": "Uppgick i DBV:s sparbank .",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Hejde pastorats sparbank",
+      "founded": 1870,
+      "ceased": 1885,
+      "notes": "",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Lärbro sockens sparbank",
+      "founded": 1870,
+      "ceased": 1967,
+      "notes": "Uppgick i DBV:s sparbank .",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Tingstäde sockens sparbank",
+      "founded": 1871,
+      "ceased": 1946,
+      "notes": "Likviderades , uppgick i DBW:s sparbank .",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Garde sockens sparbank",
+      "founded": 1871,
+      "ceased": "189?",
+      "notes": "",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Hangvar och Halls socknars sparbank",
+      "founded": 1871,
+      "ceased": 1966,
+      "notes": "Uppgick i DBV:s sparbank .",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Atlingbo sockens sparbank",
+      "founded": 1871,
+      "ceased": 1889,
+      "notes": "",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Hellvi sockens sparbank",
+      "founded": 1871,
+      "ceased": 1895,
+      "notes": "Upphörde.",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Eskelhems sockens sparbank",
+      "founded": 1872,
+      "ceased": 2005,
+      "notes": "Uppgick i Sparbanken Gotland .",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Ala sockens sparbank",
+      "founded": 1873,
+      "ceased": 1895,
+      "notes": "Upphörde.",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Othems sockens sparbank",
+      "founded": 1874,
+      "ceased": 1904,
+      "notes": "Avvecklades.",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Ardre sockens sparbank",
+      "founded": 1876,
+      "ceased": 1967,
+      "notes": "Uppgick i DBV:s sparbank .",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Alskogs sockens sparbank",
+      "founded": 1878,
+      "ceased": 2005,
+      "notes": "Uppgick i Sparbanken Gute .",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Östergarns sockens sparbank",
+      "founded": 1878,
+      "ceased": 1967,
+      "notes": "Uppgick i DBV:s sparbank .",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Vamlingbo pastorats sparbank",
+      "founded": 1878,
+      "ceased": 1970,
+      "notes": "Uppgick i DBV:s sparbank .",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Lau sparbank",
+      "founded": 1878,
+      "ceased": 1981,
+      "notes": "Uppgick i Garda-Lau sparbank .",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Närs sparbank",
+      "founded": 1878,
+      "ceased": 2019,
+      "notes": "Uppgick i Sparbanken Gotland .",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Hejnums pastorats sparbank",
+      "founded": 1879,
+      "ceased": 1949,
+      "notes": "Uppgick i DBV:s sparbank .",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Fardhems pastorats sparbank",
+      "founded": 1882,
+      "ceased": 2005,
+      "notes": "Uppgick i Sparbanken Gotland .",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Garda sparbank",
+      "founded": 1895,
+      "ceased": 1981,
+      "notes": "Uppgick i Garda-Lau sparbank .",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Hemse sparbank",
+      "founded": 1902,
+      "ceased": 1960,
+      "notes": "Uppgick i DBV:s sparbank .",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Hafdhems sockens sparbank",
+      "founded": 1905,
+      "ceased": 1987,
+      "notes": "Togs över av Föreningsbanken .",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Dalhems sockens sparbank",
+      "founded": 1905,
+      "ceased": 2005,
+      "notes": "Uppgick i Sparbanken Gute .",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Roma sparbank",
+      "founded": 1907,
+      "ceased": 1957,
+      "notes": "",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Fardhems sockens sparbank",
+      "founded": 1912,
+      "ceased": 1965,
+      "notes": "Uppgick i Fardhems pastorats sparbank .",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Allmänna sparbanken på Gotland",
+      "founded": 1919,
+      "ceased": 1934,
+      "notes": "Likviderades, verksamheten överläts till Centralkassan för jordbrukskredit i Visby.",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Gotlands sparbank",
+      "founded": 1919,
+      "ceased": 1930,
+      "notes": "Försattes i konkurs.",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Rone sparbank",
+      "founded": 1922,
+      "ceased": 1966,
+      "notes": "Uppgick i DBV:s sparbank .",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Garda-Lau sparbank",
+      "founded": 1981,
+      "ceased": 2005,
+      "notes": "Uppgick i Sparbanken Gute .",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Sparbanken Gothia",
+      "founded": 1982,
+      "ceased": 1986,
+      "notes": "Uppgick i Sparbanken Alfa .",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Sparbanken Alfa",
+      "founded": 1986,
+      "ceased": 1991,
+      "notes": "Uppgick i Sparbanksgruppen",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Sparbanken Gotland",
+      "founded": 2005,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Sparbanken Gute",
+      "founded": 2005,
+      "ceased": 2010,
+      "notes": "Uppgick i Sparbanken Gotland .",
+      "region": "Gotlands län"
+    },
+    {
+      "savings_bank": "Blekinge läns sparbank",
+      "founded": 1827,
+      "ceased": 1979,
+      "notes": "Uppgick i Sparbanken Kronan",
+      "region": "Blekinge län"
+    },
+    {
+      "savings_bank": "Karlshamns stads sparbank",
+      "founded": 1829,
+      "ceased": "-",
+      "notes": "Bytte 2026 namn till Sparbanken Blekinge och ombildades till bankaktiebolag. Fortfarande fristående.",
+      "region": "Blekinge län"
+    },
+    {
+      "savings_bank": "Sölvesborgs stads sparbank , senare Sölvesborg-Mjällby sparbank",
+      "founded": 1839,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Blekinge län"
+    },
+    {
+      "savings_bank": "Jemshögs, Kyrkhults och Näsums församlingar sparbank",
+      "founded": 1839,
+      "ceased": 1976,
+      "notes": "Uppgick i Sparbanken Kronoberg",
+      "region": "Blekinge län"
+    },
+    {
+      "savings_bank": "Ronneby distrikts sparbank",
+      "founded": 1839,
+      "ceased": 1987,
+      "notes": "Uppgick i Sparbanken Kronan",
+      "region": "Blekinge län"
+    },
+    {
+      "savings_bank": "Fridlefstads och Rödeby församlingars sparbank",
+      "founded": 1865,
+      "ceased": 1971,
+      "notes": "Uppgick i Sparbanken i Karlskrona .",
+      "region": "Blekinge län"
+    },
+    {
+      "savings_bank": "Tvings sockens sparbank",
+      "founded": 1865,
+      "ceased": 1985,
+      "notes": "Uppgick i Sparbanken Kronan",
+      "region": "Blekinge län"
+    },
+    {
+      "savings_bank": "Asarums församlings sparbank",
+      "founded": 1865,
+      "ceased": 1966,
+      "notes": "Uppgick i Karlshamns Sparbank",
+      "region": "Blekinge län"
+    },
+    {
+      "savings_bank": "Östra härads sparbank",
+      "founded": 1866,
+      "ceased": 1961,
+      "notes": "Uppgick i Sparbanken i Karlskrona .",
+      "region": "Blekinge län"
+    },
+    {
+      "savings_bank": "Hjortsberga med flera socknars sparbank",
+      "founded": 1866,
+      "ceased": 1979,
+      "notes": "Uppgick i Ronneby sparbank .",
+      "region": "Blekinge län"
+    },
+    {
+      "savings_bank": "Hoby sockens sparbank",
+      "founded": 1869,
+      "ceased": 1979,
+      "notes": "Uppgick i Ronneby sparbank .",
+      "region": "Blekinge län"
+    },
+    {
+      "savings_bank": "Mörrums sparbank",
+      "founded": 1870,
+      "ceased": 1966,
+      "notes": "Uppgick i Karlshamns Sparbank",
+      "region": "Blekinge län"
+    },
+    {
+      "savings_bank": "Eringsboda sockens sparbank",
+      "founded": 1871,
+      "ceased": 1979,
+      "notes": "Uppgick i Ronneby sparbank .",
+      "region": "Blekinge län"
+    },
+    {
+      "savings_bank": "Mjellby sockens sparbank",
+      "founded": 1872,
+      "ceased": 1884,
+      "notes": "Upphörde.",
+      "region": "Blekinge län"
+    },
+    {
+      "savings_bank": "Sillhöfda sparbank",
+      "founded": 1878,
+      "ceased": 1977,
+      "notes": "Uppgick i Sparbanken Karlskrona .",
+      "region": "Blekinge län"
+    },
+    {
+      "savings_bank": "Åryds sparbank",
+      "founded": 1881,
+      "ceased": 2007,
+      "notes": "Uppgick i Sparbanken Eken .",
+      "region": "Blekinge län"
+    },
+    {
+      "savings_bank": "Mjällby nya sparbank",
+      "founded": 1885,
+      "ceased": 1977,
+      "notes": "Uppgick i Sparbanken Sölvesborg .",
+      "region": "Blekinge län"
+    },
+    {
+      "savings_bank": "Kyrkhults sparbank",
+      "founded": 1901,
+      "ceased": 2008,
+      "notes": "Uppgick i Sparbanken i Karlshamn",
+      "region": "Blekinge län"
+    },
+    {
+      "savings_bank": "Hällaryds sparbank",
+      "founded": 1910,
+      "ceased": 1963,
+      "notes": "Uppgick i Karlshamns sparbank .",
+      "region": "Blekinge län"
+    },
+    {
+      "savings_bank": "Jämjö sparbank",
+      "founded": 1917,
+      "ceased": 1960,
+      "notes": "Uppgick i Sparbanken i Karlskrona .",
+      "region": "Blekinge län"
+    },
+    {
+      "savings_bank": "Allmänna sparbanken för Blekinge län",
+      "founded": 1919,
+      "ceased": 1940,
+      "notes": "Uppgick i Sparbanken i Karlskrona",
+      "region": "Blekinge län"
+    },
+    {
+      "savings_bank": "Kallinge sparbank",
+      "founded": 1921,
+      "ceased": 1968,
+      "notes": "Uppgick i Ronneby sparbank .",
+      "region": "Blekinge län"
+    },
+    {
+      "savings_bank": "Värperyds sparbank",
+      "founded": 1921,
+      "ceased": 1968,
+      "notes": "Uppgick i Ronneby sparbank .",
+      "region": "Blekinge län"
+    },
+    {
+      "savings_bank": "Listerby, Hasslö och Aspö sparbank",
+      "founded": 1922,
+      "ceased": 1962,
+      "notes": "Uppgick i Ronneby sparbank .",
+      "region": "Blekinge län"
+    },
+    {
+      "savings_bank": "Öljehults sparbank",
+      "founded": 1923,
+      "ceased": 1977,
+      "notes": "Uppgick i Sparbanken Kronoberg",
+      "region": "Blekinge län"
+    },
+    {
+      "savings_bank": "Gammalstorp-Ysane sparbank",
+      "founded": 1925,
+      "ceased": 1968,
+      "notes": "Uppgick i Sparbanken i Sölvesborg .",
+      "region": "Blekinge län"
+    },
+    {
+      "savings_bank": "Sparbanken Kronan",
+      "founded": 1979,
+      "ceased": 1991,
+      "notes": "Uppgick i Sparbanksgruppen",
+      "region": "Blekinge län"
+    },
+    {
+      "savings_bank": "Sparbanken i Kristianstad",
+      "founded": 1826,
+      "ceased": 1966,
+      "notes": "Uppgick i Kristianstads Sparbank",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Vestra Göinge sparbank",
+      "founded": 1841,
+      "ceased": 1977,
+      "notes": "Uppgick i Sparbanken Göinge (1977–1984) .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Ströfvelstorps sparbank",
+      "founded": 1853,
+      "ceased": 1965,
+      "notes": "Uppgick i Ausås-Strövelstorps sparbank",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Simrishamns sparbank",
+      "founded": 1853,
+      "ceased": 1968,
+      "notes": "Uppgick i Österlens sparbank",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Östra Göinge härads sparbank",
+      "founded": 1854,
+      "ceased": 1960,
+      "notes": "Uppgick i Göinge-Broby sparbank",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Båstads sparbank",
+      "founded": 1859,
+      "ceased": 1972,
+      "notes": "Uppgick i Bjäre sparbank",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Gärds och Albo härads sparbank",
+      "founded": 1860,
+      "ceased": 1972,
+      "notes": "Uppgick i Kristianstads Sparbank",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Norra och Södra Åsbo härads sparbank",
+      "founded": 1860,
+      "ceased": 1980,
+      "notes": "Uppgick i Sparbanken Västra Skåne .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Gärds härads sparbank",
+      "founded": 1862,
+      "ceased": 1966,
+      "notes": "Uppgick i Sparbanken i Christianstad",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Villands härads sparbank",
+      "founded": 1862,
+      "ceased": 1970,
+      "notes": "Uppgick i Kristianstads Sparbank",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Engelholms sparbank",
+      "founded": 1865,
+      "ceased": 1969,
+      "notes": "Uppgick i Nya sparbanken Ängelholm .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Glimåkra sparbank",
+      "founded": 1867,
+      "ceased": 2008,
+      "notes": "Uppgick i Sparbanken Göinge (2008–)",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Örkeneds sparbank",
+      "founded": 1867,
+      "ceased": 1886,
+      "notes": "Upphörde",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Ingelstads och Jerrestads härads sparbank",
+      "founded": 1868,
+      "ceased": 1987,
+      "notes": "Uppgick i Sparbanken Syd .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Borrby sparbank",
+      "founded": 1866,
+      "ceased": 1986,
+      "notes": "Uppgick i Sparbanken Syd",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Vittsjö sockens sparbank",
+      "founded": 1867,
+      "ceased": 1990,
+      "notes": "Uppgick i Sparbanken Skåne (1984–1992)",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Norra Åkarps sockens sparbank",
+      "founded": 1868,
+      "ceased": 1983,
+      "notes": "Uppgick i Snapphanebygdens sparbank .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Åhus sockens sparbank",
+      "founded": 1869,
+      "ceased": 1972,
+      "notes": "Uppgick i Kristianstads Sparbank",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Björnekulla och Broby pastorats sparbank",
+      "founded": 1862,
+      "ceased": 1895,
+      "notes": "Upphörde.",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Oppmanna och Vånga socknars sparbank",
+      "founded": 1870,
+      "ceased": 1976,
+      "notes": "Uppgick i Kristianstads Sparbank .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Esphults och Linderöds socknars sparbank",
+      "founded": 1871,
+      "ceased": 1972,
+      "notes": "Uppgick i Frosta sparbank .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Osby sockens sparbank",
+      "founded": 1871,
+      "ceased": 1977,
+      "notes": "Uppgick i Sparbanken Göinge (1977–1984) .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Röke sockens sparbank",
+      "founded": 1871,
+      "ceased": 2008,
+      "notes": "Uppgick i Sparbanken Göinge (2008–)",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Ausås sockens sparbank",
+      "founded": 1872,
+      "ceased": 1965,
+      "notes": "Uppgick i Ausås-Strövelstorps sparbank",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Verums sockens sparbank",
+      "founded": 1872,
+      "ceased": 1977,
+      "notes": "Uppgick i Sparbanken Göinge (1977–1984) .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Visseltofta sparbank",
+      "founded": 1872,
+      "ceased": 1983,
+      "notes": "Uppgick i Snapphanebygdens sparbank .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Hjärnarps sockens sparbank",
+      "founded": 1872,
+      "ceased": 1972,
+      "notes": "Uppgick i Nordvästra Skånes Sparbank",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Finja sockens sparbank",
+      "founded": 1873,
+      "ceased": 1971,
+      "notes": "Uppgick i Tyringe sparbank .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Kviinge sockens sparbank",
+      "founded": 1873,
+      "ceased": 1964,
+      "notes": "Uppgick i Knislinge-Kviinge Sparbank",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Vinslöfs och Näflinge sparbank",
+      "founded": 1873,
+      "ceased": "",
+      "notes": "Uppgick i Sparbanken Göinge (2008–)",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Perstorps sockens sparbank",
+      "founded": 1873,
+      "ceased": 1971,
+      "notes": "Uppgick i Åsbo sparbank .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Torups sockens sparbank",
+      "founded": 1873,
+      "ceased": 1979,
+      "notes": "Uppgick i Göinge sparbank .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Matteröds sockens sparbank",
+      "founded": 1874,
+      "ceased": 1971,
+      "notes": "Uppgick i Tyringe sparbank .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Hörja sockens sparbank",
+      "founded": 1874,
+      "ceased": 1977,
+      "notes": "Uppgick i Sparbanken Göinge (1977–1984) .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Sparbanken i Örkelljunga",
+      "founded": 1874,
+      "ceased": 1972,
+      "notes": "Uppgick i Nordvästra Skånes Sparbank",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Broby och Emislöfs socknars sparbank",
+      "founded": 1874,
+      "ceased": 1960,
+      "notes": "Uppgick i Göinge-Broby sparbank",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Hjärsås sockens sparbank",
+      "founded": 1875,
+      "ceased": 1979,
+      "notes": "Uppgick i Kristianstads sparbank",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Östra Ljungby och Källna socknars sparbank",
+      "founded": 1875,
+      "ceased": 1971,
+      "notes": "Uppgick i Åsbo sparbank .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Grefvie sparbank",
+      "founded": 1875,
+      "ceased": 1978,
+      "notes": "Uppgick i Bjäre sparbank .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Mellby, Tjörnarps och Häglinge socknars sparbank",
+      "founded": 1875,
+      "ceased": 1977,
+      "notes": "Uppgick i Sparbanken Göinge (1977–1984)",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Albo härads sparbank",
+      "founded": 1875,
+      "ceased": 1971,
+      "notes": "Uppgick i Tomelilla sparbank .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Östra Tommarps sparbank",
+      "founded": 1875,
+      "ceased": 1966,
+      "notes": "Uppgick i Simrishamns sparbank .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Loshults sockens sparbank",
+      "founded": 1875,
+      "ceased": 1977,
+      "notes": "Uppgick i Sparbanken Göinge (1977–1984) .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Västra Karups sparbank",
+      "founded": 1876,
+      "ceased": 1972,
+      "notes": "Uppgick i Bjäre sparbank .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Vallby arbetareförenings sparbank",
+      "founded": 1876,
+      "ceased": 2006,
+      "notes": "Uppgick i Sparbanken Syd .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Sparbanken i Oderljunga",
+      "founded": 1876,
+      "ceased": 1971,
+      "notes": "Uppgick i Åsbo sparbank .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Sparbanken i Vallby",
+      "founded": 1877,
+      "ceased": 1896,
+      "notes": "Uppgick i Vallby arbetareförenings sparbank .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Önnestads sockens sparbank",
+      "founded": 1879,
+      "ceased": 1963,
+      "notes": "Uppgick i Sparbanken i Christianstad",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Östra Karups sparbank",
+      "founded": 1879,
+      "ceased": 1990,
+      "notes": "Uppgick i Sparbanken Gripen (ursprungligen i Hallands län )",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Tostarps sparbank",
+      "founded": 1880,
+      "ceased": 1972,
+      "notes": "Uppgick i Nordvästra Skånes Sparbank",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Förslöfs sparbank",
+      "founded": 1881,
+      "ceased": 1972,
+      "notes": "Uppgick i Bjäre sparbank",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Munka-Ljungby sparbank",
+      "founded": 1881,
+      "ceased": 1972,
+      "notes": "Uppgick i Nordvästra Skånes Sparbank",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Norra Strö sockens sparbank",
+      "founded": 1881,
+      "ceased": 1980,
+      "notes": "Uppgick i Kristianstads sparbank .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Tomelilla sparbank",
+      "founded": 1882,
+      "ceased": 1991,
+      "notes": "Uppgick i Sparbanken Skåne (1984–1992)",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Knislinge sockens sparbank",
+      "founded": 1883,
+      "ceased": 1964,
+      "notes": "Uppgick i Knislinge-Kviinge Sparbank",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Farstorps sockens sparbank",
+      "founded": 1884,
+      "ceased": 2008,
+      "notes": "Uppgick i Sparbanken Göinge (2008–)",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Kvidinge pastorats sparbank",
+      "founded": 1884,
+      "ceased": 1971,
+      "notes": "Uppgick i Åsbo sparbank .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Hästveda sockens sparbank",
+      "founded": 1885,
+      "ceased": 1977,
+      "notes": "Uppgick i Sparbanken Göinge (1977–1984) .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Riseberga sparbank",
+      "founded": 1886,
+      "ceased": 1965,
+      "notes": "Uppgick i Riseberga-Färingtofta sparbank .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Höja och Starby sparbank",
+      "founded": 1886,
+      "ceased": 1972,
+      "notes": "Uppgick i Nordvästra Skånes Sparbank",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Gladsax sparbank",
+      "founded": 1890,
+      "ceased": 1950,
+      "notes": "Uppgick i Simrishamns sparbank .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Hessleholms sparbank",
+      "founded": 1891,
+      "ceased": 1977,
+      "notes": "Uppgick i Sparbanken Göinge (1977–1984) .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Skillinge sparbank",
+      "founded": 1891,
+      "ceased": 1987,
+      "notes": "Uppgick i Sparbanken Syd .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Åstorps sparbank",
+      "founded": 1893,
+      "ceased": 1971,
+      "notes": "Uppgick i Åsbo sparbank .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Nya sparbanken i Kristianstad",
+      "founded": 1897,
+      "ceased": 1966,
+      "notes": "Uppgick i Kristianstads sparbank",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Rebbelberga sparbank",
+      "founded": 1899,
+      "ceased": 1969,
+      "notes": "Uppgick i Nya sparbanken Ängelholm",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Örkeneds sparbank",
+      "founded": 1900,
+      "ceased": 1977,
+      "notes": "Uppgick i Sparbanken Göinge (1977–1984) .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Barkåkra sparbank",
+      "founded": 1900,
+      "ceased": 1969,
+      "notes": "Uppgick i Nya sparbanken Ängelholm",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Sparbanken i Tollarp",
+      "founded": 1900,
+      "ceased": 1988,
+      "notes": "Uppgick i Kristianstads sparbank .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Rya sparbank",
+      "founded": 1902,
+      "ceased": 1972,
+      "notes": "Uppgick i Nordvästra Skånes Sparbank",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Sparbanken i Ingelstorp",
+      "founded": 1903,
+      "ceased": 2007,
+      "notes": "Uppgick i Sparbanken Syd",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Sparbanken Klippan",
+      "founded": 1903,
+      "ceased": 1971,
+      "notes": "Uppgick i Åsbo sparbank .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Smedstorps sparbank",
+      "founded": 1903,
+      "ceased": 1976,
+      "notes": "Uppgick i Tomelilla sparbank .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Onslunda sparbank",
+      "founded": 1904,
+      "ceased": 1988,
+      "notes": "Uppgick i Tomelilla sparbank .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Skånes-Fagerhults sparbank",
+      "founded": 1904,
+      "ceased": 2006,
+      "notes": "Uppgick i Sparbanken Boken .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Ivetofta sockens sparbank",
+      "founded": 1905,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Össjö sparbank",
+      "founded": 1905,
+      "ceased": 1972,
+      "notes": "Uppgick i Nordvästra Skånes Sparbank",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Söderåsens sparbank",
+      "founded": 1906,
+      "ceased": 1923,
+      "notes": "Uppgick i Svalövs med flera socknars sparbank",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Hovs sparbank",
+      "founded": 1908,
+      "ceased": 1990,
+      "notes": "Uppgick i Sparbanken Gripen",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Södra Mellby, Vitaby och Sankt Olofs sparbank",
+      "founded": 1910,
+      "ceased": 1968,
+      "notes": "Uppgick i Österlens sparbank .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Frenninge sparbank",
+      "founded": 1913,
+      "ceased": 2015,
+      "notes": "Uppgick i Sparbanken Syd .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Lantmannasparbanken i Tomelilla",
+      "founded": 1915,
+      "ceased": 1965,
+      "notes": "Uppgick i Tomelilla sparbank .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Brönnestads sockens sparbank",
+      "founded": 1918,
+      "ceased": 1971,
+      "notes": "Uppgick i Västra Göinge Sparbank .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Tåssjö sparbank",
+      "founded": 1919,
+      "ceased": 1966,
+      "notes": "Uppgick i Munka-Ljungby sparbank",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Färingtofta sparbank",
+      "founded": 1920,
+      "ceased": 1965,
+      "notes": "Uppgick i Riseberga-Färingtofta sparbank .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Göinge-Broby sparbank",
+      "founded": 1960,
+      "ceased": 1988,
+      "notes": "Uppgick i Kristianstads sparbank",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Knislinge-Kviinge Sparbank",
+      "founded": 1964,
+      "ceased": 1970,
+      "notes": "Uppgick i Kristianstads Sparbank",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Ausås-Strövelstorps sparbank",
+      "founded": 1965,
+      "ceased": 1972,
+      "notes": "Uppgick i Nordvästra Skånes Sparbank",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Riseberga-Färingtofta sparbank",
+      "founded": 1965,
+      "ceased": 1971,
+      "notes": "Uppgick i Åsbo sparbank .",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Kristianstads Sparbank",
+      "founded": 1966,
+      "ceased": 2014,
+      "notes": "Uppgick i Sparbanken Skåne",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Nya sparbanken Ängelholm",
+      "founded": 1968,
+      "ceased": 1972,
+      "notes": "Uppgick i Nordvästra Skånes Sparbank",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Österlens sparbank",
+      "founded": 1968,
+      "ceased": 1984,
+      "notes": "Uppgick i Sparbanken Syd",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Nordvästra Skånes Sparbank",
+      "founded": 1972,
+      "ceased": 1990,
+      "notes": "Uppgick i Sparbanken Gripen",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Bjäre sparbank",
+      "founded": 1972,
+      "ceased": 1990,
+      "notes": "Uppgick i Sparbanken Gripen",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Sparbanken Göinge (1977-1984)",
+      "founded": 1977,
+      "ceased": 1984,
+      "notes": "Uppgick i Sparbanken Skåne (1984–1992)",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Snapphanebygdens sparbank",
+      "founded": 1983,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Sparbanken Syd",
+      "founded": 1984,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Sparbanken Skåne",
+      "founded": 1984,
+      "ceased": 1991,
+      "notes": "Uppgick i Sparbanksgruppen",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Sparbanken Gripen",
+      "founded": 1990,
+      "ceased": 2010,
+      "notes": "Uppgick i Sparbanken Öresund",
+      "region": "Kristianstads län"
+    },
+    {
+      "savings_bank": "Malmö sparbank",
+      "founded": 1824,
+      "ceased": 1962,
+      "notes": "Uppgick i Malmö sparbank Bikupan",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Ystads sparbank",
+      "founded": 1827,
+      "ceased": 1984,
+      "notes": "Uppgick i Sparbanken Syd",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Sparbanken i Lund",
+      "founded": 1833,
+      "ceased": 1971,
+      "notes": "Uppgick i Lundabygdens sparbank",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Landskrona stads sparbank",
+      "founded": 1836,
+      "ceased": 1980,
+      "notes": "Uppgick i Sparbanken Västra Skåne .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Sparbanken i Helsingborg",
+      "founded": 1836,
+      "ceased": 1980,
+      "notes": "Uppgick i Sparbanken Västra Skåne",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Färs härads sparbank",
+      "founded": 1839,
+      "ceased": 1989,
+      "notes": "Uppgick i Färs och Frosta sparbank .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Höganäs stenkolsverks sparbank",
+      "founded": 1839,
+      "ceased": 1891,
+      "notes": "",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Oxie härads sparbank",
+      "founded": 1848,
+      "ceased": 1977,
+      "notes": "Uppgick i Sparbanken Malmöhus .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Skytts härads sparbank",
+      "founded": 1848,
+      "ceased": 1965,
+      "notes": "Uppgick i Söderslätts sparbank .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Luggude härads sparbank",
+      "founded": 1848,
+      "ceased": 1978,
+      "notes": "Uppgick i Sparbanken i Helsingborg .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Frosta härads sparbank",
+      "founded": 1848,
+      "ceased": 1989,
+      "notes": "Uppgick i Färs och Frosta sparbank .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Torna, Bara och Harjagers härads sparbank",
+      "founded": 1848,
+      "ceased": 1971,
+      "notes": "Uppgick i Lundabygdens sparbank .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Vemmenhögs härads sparbank",
+      "founded": 1849,
+      "ceased": 1970,
+      "notes": "Uppgick i Malmö sparbank Bikupan .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Kullens sparbank",
+      "founded": 1849,
+      "ceased": 1969,
+      "notes": "Uppgick i Kullabygdens sparbank .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Rönnebergs och Onsjö häraders sparbank",
+      "founded": 1860,
+      "ceased": 1863,
+      "notes": "",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Lunds stads och kringliggande lands sparbank",
+      "founded": 1861,
+      "ceased": 1962,
+      "notes": "Uppgick i Sparbanken i Lund .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Onsjö härads sparbank",
+      "founded": 1861,
+      "ceased": 1965,
+      "notes": "Uppgick i Eslöv-Onsjö sparbank",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Sparbanken för Eslöf med kringliggande ort",
+      "founded": 1866,
+      "ceased": 1965,
+      "notes": "Uppgick i Eslöv-Onsjö sparbank",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Kattarps sockens sparbank",
+      "founded": 1866,
+      "ceased": 1945,
+      "notes": "Uppgick i Välinge-Kattarps sparbank",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Allerums, Flenninge och Välinge sparbank",
+      "founded": 1866,
+      "ceased": 1964,
+      "notes": "Uppgick i Hälsingborgs Nya sparbank .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Svalöfs med flera socknars sparbank",
+      "founded": 1867,
+      "ceased": 1980,
+      "notes": "Uppgick i Sparbanken Västra Skåne .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Trelleborgs stads sparbank",
+      "founded": 1868,
+      "ceased": 1965,
+      "notes": "Uppgick i Söderslätts sparbank .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Sparbanken i Klörup",
+      "founded": 1863,
+      "ceased": 1957,
+      "notes": "",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Jonstorps och Farhults sparbank",
+      "founded": 1870,
+      "ceased": 1969,
+      "notes": "Uppgick i Kullabygdens sparbank .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Herslöfs sockens sparbank",
+      "founded": 1871,
+      "ceased": 1971,
+      "notes": "Uppgick i Rönnebergs sparbank .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Vällufs och Helsingborgs landsförsamlings sparbank",
+      "founded": 1871,
+      "ceased": 1965,
+      "notes": "Uppgick i Nya sparbanken Hälsingborg .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Tågarps och kringliggande orts sparbank",
+      "founded": 1871,
+      "ceased": 1969,
+      "notes": "Uppgick i Tågarps-Billeberga sparbank .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Röstånga med kringliggande orts sparbank",
+      "founded": 1872,
+      "ceased": 1980,
+      "notes": "Uppgick i Sparbanken Västra Skåne .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Sparbanken Bikupan i Malmö",
+      "founded": 1873,
+      "ceased": 1962,
+      "notes": "Uppgick i Malmö sparbank Bikupan",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Höörs sparbank",
+      "founded": 1874,
+      "ceased": 1968,
+      "notes": "Uppgick i Frosta sparbank .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Billeberga med flera socknars sparbank",
+      "founded": 1874,
+      "ceased": 1969,
+      "notes": "Uppgick i Tågarps-Billeberga sparbank .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Löddeköpinge med flera socknars sparbank",
+      "founded": 1874,
+      "ceased": 1986,
+      "notes": "Uppgick i Sparbanken Skåne .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Kvistofta sockens sparbank",
+      "founded": 1874,
+      "ceased": 1965,
+      "notes": "Uppgick i Nya sparbanken Hälsingborg .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Västra Karleby sockens sparbank",
+      "founded": 1874,
+      "ceased": 1976,
+      "notes": "Uppgick i Landskrona sparbank .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Norra Rörums sockens sparbank",
+      "founded": 1876,
+      "ceased": 1968,
+      "notes": "Uppgick i Frosta sparbank .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Norrhvidinge, Söderhvidinge och Dagstorps socknars sparbank",
+      "founded": 1876,
+      "ceased": 1968,
+      "notes": "Uppgick i Landskrona sparbank .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Svedala sparbank",
+      "founded": 1879,
+      "ceased": 1969,
+      "notes": "Uppgick i Malmö sparbank Bikupan .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Högs och Kjäflinge socknas sparbank",
+      "founded": 1881,
+      "ceased": 1970,
+      "notes": "Uppgick i Sparbanken i Lund",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Välinge sparbank",
+      "founded": 1881,
+      "ceased": 1945,
+      "notes": "Uppgick i Välinge-Kattarps sparbank",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Skurups sparbank",
+      "founded": 1881,
+      "ceased": "-",
+      "notes": "Fortfarande fristående",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Rönnebergs sparbank",
+      "founded": 1882,
+      "ceased": 1974,
+      "notes": "Uppgick i Landskrona sparbank .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Brunnby sparbank",
+      "founded": 1883,
+      "ceased": 1976,
+      "notes": "Uppgick i Sparbanken i Höganäs .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Lomma sparbank",
+      "founded": 1883,
+      "ceased": 1942,
+      "notes": "Uppgick i Sparbanken i Lund .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Allerums sparbank",
+      "founded": 1883,
+      "ceased": 1971,
+      "notes": "Uppgick i Sparbanken i Helsingborg .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Bjufs sparbank",
+      "founded": 1884,
+      "ceased": 1980,
+      "notes": "Uppgick i Sparbanken Västra Skåne .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Sparbanken i Löfvestad",
+      "founded": 1884,
+      "ceased": 1980,
+      "notes": "Uppgick i Färs härads sparbank .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Sparbanken för Löberöd och kringliggande ort",
+      "founded": 1884,
+      "ceased": 1945,
+      "notes": "Uppgick i Frosta härads sparbank",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Hälsingborgs landsförsamlings nya sparbank",
+      "founded": 1887,
+      "ceased": 1965,
+      "notes": "Uppgick i Nya sparbanken Hälsingborg .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Teckomatorps sparbank",
+      "founded": 1891,
+      "ceased": 1980,
+      "notes": "Uppgick i Sparbanken Västra Skåne .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Ekeby sockens sparbank",
+      "founded": 1892,
+      "ceased": "-",
+      "notes": "Fortfarande fristående",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Dalby sparbank",
+      "founded": 1894,
+      "ceased": 1945,
+      "notes": "Uppgick i Sparbanken i Lund",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Ljunits och Herrestrads häraders sparbank",
+      "founded": 1894,
+      "ceased": 1975,
+      "notes": "Uppgick i Sparbanken i Ystad .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Hvellinge sparbank",
+      "founded": 1897,
+      "ceased": 1966,
+      "notes": "Uppgick i Oxie härads sparbank .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Höganäs sparbank",
+      "founded": 1899,
+      "ceased": 1980,
+      "notes": "Uppgick i Sparbanken Västra Skåne .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Raus sparbank",
+      "founded": 1901,
+      "ceased": 1965,
+      "notes": "Uppgick i Nya sparbanken Hälsingborg .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Billesholms sparbank",
+      "founded": 1904,
+      "ceased": 1935,
+      "notes": "Likviderades.",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Genarps sparbank",
+      "founded": 1906,
+      "ceased": 1936,
+      "notes": "Uppgick i Torna, Bara och Harjagers härads sparbank .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Esperöds sparbank",
+      "founded": 1907,
+      "ceased": 1979,
+      "notes": "Uppgick i Färs härads sparbank .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Föreningarnas sparbank i Malmö",
+      "founded": 1907,
+      "ceased": 1943,
+      "notes": "Uppgick i Sparbanken Bikupan .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Limhamns sparbank",
+      "founded": 1916,
+      "ceased": 1943,
+      "notes": "Uppgick i Malmö sparbank .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Allmänna sparbanken för Södra Sverige (Landskrona)",
+      "founded": 1918,
+      "ceased": 1929,
+      "notes": "Likviderades.",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Södra Sandby sparbank",
+      "founded": 1919,
+      "ceased": 1941,
+      "notes": "Uppgick i Torna, Bara och Harjagers härads sparbank .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Glumslövs sparbank",
+      "founded": 1919,
+      "ceased": 1974,
+      "notes": "Uppgick i Landskrona sparbank .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Allmänna sparbanken i Hälsingborg",
+      "founded": 1922,
+      "ceased": 1934,
+      "notes": "Uppgick i Sparbanken i Hälsingborg",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Välinge-Kattarps sparbank",
+      "founded": 1945,
+      "ceased": 1964,
+      "notes": "Uppgick i Sparbanken i Helsingborg .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Malmö sparbank Bikupan",
+      "founded": 1962,
+      "ceased": 1977,
+      "notes": "Uppgick i Sparbanken Malmöhus .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Söderslätts sparbank",
+      "founded": 1965,
+      "ceased": 1984,
+      "notes": "Uppgick i Sparbanken Skåne (1984–1992)",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Nya sparbanken Hälsingborg",
+      "founded": 1965,
+      "ceased": 1971,
+      "notes": "Uppgick i Sparbanken i Helsingborg .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Eslöv-Onsjö sparbank",
+      "founded": 1965,
+      "ceased": 1990,
+      "notes": "Uppgick i Sparbanken Finn",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Tågarps-Billeberga sparbank",
+      "founded": 1969,
+      "ceased": 1980,
+      "notes": "Uppgick i Sparbanken Västra Skåne .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Kullabygdens sparbank",
+      "founded": 1969,
+      "ceased": 1976,
+      "notes": "Uppgick i Sparbanken i Höganäs .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Lundabygdens sparbank",
+      "founded": 1971,
+      "ceased": 1990,
+      "notes": "Uppgick i Sparbanken Finn",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Sparbanken Malmöhus",
+      "founded": 1977,
+      "ceased": 1984,
+      "notes": "Uppgick i Sparbanken Skåne",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Sparbanken Västra Skåne",
+      "founded": 1980,
+      "ceased": 1984,
+      "notes": "Uppgick i Sparbanken Skåne",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Sparbanken Skåne",
+      "founded": 1984,
+      "ceased": 1991,
+      "notes": "Uppgick i Sparbanksgruppen",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Färs & Frosta Sparbank",
+      "founded": 1989,
+      "ceased": 2014,
+      "notes": "Ombildad till bankbolag 1999, uppgick i Sparbanken Skåne .",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Sparbanken Finn",
+      "founded": 1990,
+      "ceased": 2010,
+      "notes": "Uppgick i Sparbanken Öresund",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Sparbanken Öresund",
+      "founded": 2010,
+      "ceased": 2014,
+      "notes": "Bankaktiebolag, uppgick i Swedbank och Sparbanken Skåne",
+      "region": "Malmöhus län"
+    },
+    {
+      "savings_bank": "Halmstads sparbank",
+      "founded": 1835,
+      "ceased": 1985,
+      "notes": "Uppgick i Sparbanken Kronan",
+      "region": "Hallands län"
+    },
+    {
+      "savings_bank": "Varbergs sparbank",
+      "founded": 1836,
+      "ceased": "-",
+      "notes": "Fortfarande fristående, drivs som aktiebolag.",
+      "region": "Hallands län"
+    },
+    {
+      "savings_bank": "Laholms sparbank",
+      "founded": 1857,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Hallands län"
+    },
+    {
+      "savings_bank": "Falkenbergs sparbank",
+      "founded": 1866,
+      "ceased": "-",
+      "notes": "Ombildad till bankaktiebolag 2025. Fortfarande fristående.",
+      "region": "Hallands län"
+    },
+    {
+      "savings_bank": "Eftra sockens sparbank",
+      "founded": 1867,
+      "ceased": 1956,
+      "notes": "Uppgick i Falkenbergs sparbank .",
+      "region": "Hallands län"
+    },
+    {
+      "savings_bank": "Fjäre härads sparbank",
+      "founded": 1867,
+      "ceased": 1971,
+      "notes": "Uppgick i Länssparbanken i Göteborg .",
+      "region": "Hallands län"
+    },
+    {
+      "savings_bank": "Östra Karups sparbank",
+      "founded": 1879,
+      "ceased": 1990,
+      "notes": "Uppgick i Sparbanken Gripen .",
+      "region": "Hallands län"
+    },
+    {
+      "savings_bank": "Hishults sparbank",
+      "founded": 1884,
+      "ceased": 2006,
+      "notes": "Uppgick i Sparbanken Boken .",
+      "region": "Hallands län"
+    },
+    {
+      "savings_bank": "Gunnarps sparbank",
+      "founded": 1896,
+      "ceased": 1985,
+      "notes": "Uppgick i Falkenbergs sparbank .",
+      "region": "Hallands län"
+    },
+    {
+      "savings_bank": "Våxtorps sparbank",
+      "founded": 1903,
+      "ceased": 1985,
+      "notes": "Uppgick i Laholms sparbank .",
+      "region": "Hallands län"
+    },
+    {
+      "savings_bank": "Veinge sparbank",
+      "founded": 1903,
+      "ceased": 1971,
+      "notes": "Uppgick i Laholms sparbank .",
+      "region": "Hallands län"
+    },
+    {
+      "savings_bank": "Oskarsströms sparbank",
+      "founded": 1908,
+      "ceased": 1918,
+      "notes": "Övertogs av Hallands lantmannabank .",
+      "region": "Hallands län"
+    },
+    {
+      "savings_bank": "Ränneslövs sparbank",
+      "founded": 1909,
+      "ceased": 1985,
+      "notes": "Uppgick i Laholms sparbank .",
+      "region": "Hallands län"
+    },
+    {
+      "savings_bank": "Knäreds sparbank",
+      "founded": 1910,
+      "ceased": 1985,
+      "notes": "Uppgick i Laholms sparbank .",
+      "region": "Hallands län"
+    },
+    {
+      "savings_bank": "Getinge sparbank",
+      "founded": 1911,
+      "ceased": 1917,
+      "notes": "Överläts till Göteborgs handelssbank .",
+      "region": "Hallands län"
+    },
+    {
+      "savings_bank": "Göteborgs sparbank",
+      "founded": 1820,
+      "ceased": 1968,
+      "notes": "Uppgick i Länssparbanken Göteborg .",
+      "region": "Göteborgs och Bohus län"
+    },
+    {
+      "savings_bank": "Uddevalla sparbank",
+      "founded": 1836,
+      "ceased": 1986,
+      "notes": "Uppgick i Sparbanken Väst .",
+      "region": "Göteborgs och Bohus län"
+    },
+    {
+      "savings_bank": "Marstrands och omgifnings sparbank",
+      "founded": 1843,
+      "ceased": 1922,
+      "notes": "Övertogs av Göteborgs bank .",
+      "region": "Göteborgs och Bohus län"
+    },
+    {
+      "savings_bank": "Strömstads sparbank",
+      "founded": 1851,
+      "ceased": 1991,
+      "notes": "Uppgick i Sparbanksgruppen Väst.",
+      "region": "Göteborgs och Bohus län"
+    },
+    {
+      "savings_bank": "Morlanda pastorats sparbank",
+      "founded": 1856,
+      "ceased": 1866,
+      "notes": "Uppgick i Göteborgs och Bohus läns sparbank .",
+      "region": "Göteborgs och Bohus län"
+    },
+    {
+      "savings_bank": "Lysekils sparbank",
+      "founded": 1857,
+      "ceased": 1986,
+      "notes": "Uppgick i Sparbanken Väst .",
+      "region": "Göteborgs och Bohus län"
+    },
+    {
+      "savings_bank": "Karl Johans församlings sparbank",
+      "founded": 1863,
+      "ceased": 1872,
+      "notes": "",
+      "region": "Göteborgs och Bohus län"
+    },
+    {
+      "savings_bank": "Göteborgs och Bohus läns sparbank",
+      "founded": 1864,
+      "ceased": 1968,
+      "notes": "Uppgick i Länssparbanken Göteborg .",
+      "region": "Göteborgs och Bohus län"
+    },
+    {
+      "savings_bank": "Tanums sparbank , senare Sparbanken Tanum .",
+      "founded": 1879,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Göteborgs och Bohus län"
+    },
+    {
+      "savings_bank": "Kville sockens sparbank",
+      "founded": 1883,
+      "ceased": 1984,
+      "notes": "Uppgick i Sparbanken Tanum .",
+      "region": "Göteborgs och Bohus län"
+    },
+    {
+      "savings_bank": "Tegneby sparbank , från 1956 Orusts sparbank",
+      "founded": 1887,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Göteborgs och Bohus län"
+    },
+    {
+      "savings_bank": "Vette sparbank",
+      "founded": 1897,
+      "ceased": 1983,
+      "notes": "Uppgick i Strömstads sparbank .",
+      "region": "Göteborgs och Bohus län"
+    },
+    {
+      "savings_bank": "Bullarens sparbank",
+      "founded": 1899,
+      "ceased": 1974,
+      "notes": "Uppgick i Tanum-Bullarens sparbank .",
+      "region": "Göteborgs och Bohus län"
+    },
+    {
+      "savings_bank": "Tjörns härads sparbank , senare Tjörns sparbank",
+      "founded": 1907,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Göteborgs och Bohus län"
+    },
+    {
+      "savings_bank": "Bikupan i Göteborg",
+      "founded": 1913,
+      "ceased": 1943,
+      "notes": "Uppgick i Göteborgs sparbank .",
+      "region": "Göteborgs och Bohus län"
+    },
+    {
+      "savings_bank": "Allmänna sparbanken i Göteborg",
+      "founded": 1917,
+      "ceased": 1929,
+      "notes": "Försattes i konkurs.",
+      "region": "Göteborgs och Bohus län"
+    },
+    {
+      "savings_bank": "Fastighetsägarnas sparbank i Göteborg , från 1951 Sparbanken Kronan i Göteborg",
+      "founded": 1922,
+      "ceased": 1963,
+      "notes": "Uppgick i Göteborgs sparbank .",
+      "region": "Göteborgs och Bohus län"
+    },
+    {
+      "savings_bank": "Länssparbanken Göteborg",
+      "founded": 1968,
+      "ceased": 1982,
+      "notes": "Uppgick i Första Sparbanken .",
+      "region": "Göteborgs och Bohus län"
+    },
+    {
+      "savings_bank": "Första Sparbanken",
+      "founded": 1982,
+      "ceased": 1991,
+      "notes": "Uppgick i Sparbanksgruppen",
+      "region": "Göteborgs och Bohus län"
+    },
+    {
+      "savings_bank": "Sparbanken Väst",
+      "founded": 1986,
+      "ceased": 1991,
+      "notes": "Uppgick i Sparbanksgruppen",
+      "region": "Göteborgs och Bohus län"
+    },
+    {
+      "savings_bank": "Sparbanken i Venersborg",
+      "founded": 1822,
+      "ceased": 1986,
+      "notes": "Uppgick i Sparbanken Väst .",
+      "region": "Älvsborgs län"
+    },
+    {
+      "savings_bank": "Borås sparbank , senare Sparbanken Sjuhärad",
+      "founded": 1831,
+      "ceased": "-",
+      "notes": "Ombildad till bankaktiebolag 1995. Fortfarande fristående.",
+      "region": "Älvsborgs län"
+    },
+    {
+      "savings_bank": "Alingsås sparbank",
+      "founded": 1833,
+      "ceased": "-",
+      "notes": "Ombildad till bankaktiebolag. Fortfarande fristående.",
+      "region": "Älvsborgs län"
+    },
+    {
+      "savings_bank": "Åmåls sparbank",
+      "founded": 1837,
+      "ceased": 1986,
+      "notes": "Uppgick i Sparbanken Väst .",
+      "region": "Älvsborgs län"
+    },
+    {
+      "savings_bank": "Ulricehamns sparbank",
+      "founded": 1853,
+      "ceased": 1879,
+      "notes": "Ombildades till folkbank.",
+      "region": "Älvsborgs län"
+    },
+    {
+      "savings_bank": "Lilla Edets sparbank",
+      "founded": 1854,
+      "ceased": 1977,
+      "notes": "Uppgick i Länssparbanken Göteborg .",
+      "region": "Älvsborgs län"
+    },
+    {
+      "savings_bank": "Svenljunga församlings sparbank",
+      "founded": 1862,
+      "ceased": 1893,
+      "notes": "Ombildades till folkbank .",
+      "region": "Älvsborgs län"
+    },
+    {
+      "savings_bank": "Norra Kinds sparbank",
+      "founded": 1871,
+      "ceased": 1878,
+      "notes": "Uppgick i Norra Kinds folkbank",
+      "region": "Älvsborgs län"
+    },
+    {
+      "savings_bank": "Nordals härads sparbank , senare Dalslands Sparbank",
+      "founded": 1870,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Älvsborgs län"
+    },
+    {
+      "savings_bank": "Trollhättans sparbank",
+      "founded": 1875,
+      "ceased": 1986,
+      "notes": "Uppgick i Sparbanken Väst .",
+      "region": "Älvsborgs län"
+    },
+    {
+      "savings_bank": "Ulricehamns stads och Redvägs härads sparbank",
+      "founded": 1890,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Älvsborgs län"
+    },
+    {
+      "savings_bank": "Mjöbäcks pastorats sparbank",
+      "founded": 1904,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Älvsborgs län"
+    },
+    {
+      "savings_bank": "Östra Kinds sparbank , senare Sparbanken Tranemo",
+      "founded": 1905,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Älvsborgs län"
+    },
+    {
+      "savings_bank": "Sätila sparbank",
+      "founded": 1906,
+      "ceased": 1986,
+      "notes": "Uppgick i Borås sparbank .",
+      "region": "Älvsborgs län"
+    },
+    {
+      "savings_bank": "Svenljunga sparbank",
+      "founded": 1906,
+      "ceased": 1917,
+      "notes": "Övertogs av Bankaktiebolaget Södra Sverige .",
+      "region": "Älvsborgs län"
+    },
+    {
+      "savings_bank": "Svenljunga pastorats sparbank",
+      "founded": 1917,
+      "ceased": 1954,
+      "notes": "Uppgick i Borås sparbank .",
+      "region": "Älvsborgs län"
+    },
+    {
+      "savings_bank": "Marks härads sparbank",
+      "founded": 1925,
+      "ceased": 1942,
+      "notes": "Uppgick i Borås sparbank .",
+      "region": "Älvsborgs län"
+    },
+    {
+      "savings_bank": "Sparbanken i Herrljunga",
+      "founded": 1935,
+      "ceased": 1940,
+      "notes": "Uppgick i Sparbanken i Alingsås",
+      "region": "Älvsborgs län"
+    },
+    {
+      "savings_bank": "Sparbanken Väst",
+      "founded": 1986,
+      "ceased": 1991,
+      "notes": "Uppgick i Sparbanksgruppen",
+      "region": "Älvsborgs län"
+    },
+    {
+      "savings_bank": "Bromö glasbruksarbetares sparbank",
+      "founded": 1813,
+      "ceased": 1879,
+      "notes": "Upphörde",
+      "region": "Skaraborgs län"
+    },
+    {
+      "savings_bank": "Mariestads sparbank",
+      "founded": 1822,
+      "ceased": 1971,
+      "notes": "Uppgick i Sparbanken Norra Skaraborg .",
+      "region": "Skaraborgs län"
+    },
+    {
+      "savings_bank": "Lidköpings sparbank",
+      "founded": 1834,
+      "ceased": "-",
+      "notes": "Ombildad till bankaktiebolag 2000. Fortfarande fristående",
+      "region": "Skaraborgs län"
+    },
+    {
+      "savings_bank": "Skaraborgs läns allmänna sparbank",
+      "founded": 1847,
+      "ceased": "-",
+      "notes": "Ombildad till bankaktiebolag 2000. Fortfarande fristående",
+      "region": "Skaraborgs län"
+    },
+    {
+      "savings_bank": "Karlsborgs sparbank",
+      "founded": 1847,
+      "ceased": 1871,
+      "notes": "",
+      "region": "Skaraborgs län"
+    },
+    {
+      "savings_bank": "Falköpings sparbank",
+      "founded": 1860,
+      "ceased": 1977,
+      "notes": "Uppgick i Sparbanken Skaraborg (1977–1986) .",
+      "region": "Skaraborgs län"
+    },
+    {
+      "savings_bank": "Sköfde sparbank",
+      "founded": 1861,
+      "ceased": 1966,
+      "notes": "Uppgick i Skövde-Hjo sparbank .",
+      "region": "Skaraborgs län"
+    },
+    {
+      "savings_bank": "Hjo sparbank",
+      "founded": 1862,
+      "ceased": 1966,
+      "notes": "Uppgick i Skövde-Hjo sparbank .",
+      "region": "Skaraborgs län"
+    },
+    {
+      "savings_bank": "Åse och Viste häraders sparbank",
+      "founded": 1876,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Skaraborgs län"
+    },
+    {
+      "savings_bank": "Töreboda allmänna sparbank",
+      "founded": 1877,
+      "ceased": 1971,
+      "notes": "Uppgick i Sparbanken Norra Skaraborg .",
+      "region": "Skaraborgs län"
+    },
+    {
+      "savings_bank": "Tidaholms sparbank",
+      "founded": 1903,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Skaraborgs län"
+    },
+    {
+      "savings_bank": "Allmänna sparbanken för Lidköping",
+      "founded": 1919,
+      "ceased": 1940,
+      "notes": "Uppgick i Sparbanken i Lidköping",
+      "region": "Skaraborgs län"
+    },
+    {
+      "savings_bank": "Allmänna sparbanken för Vadsbo härad",
+      "founded": 1919,
+      "ceased": 1929,
+      "notes": "Övertogs av Skaraborgs enskilda bank .",
+      "region": "Skaraborgs län"
+    },
+    {
+      "savings_bank": "Allmänna sparbanken i Skövde",
+      "founded": 1919,
+      "ceased": 1930,
+      "notes": "Övertogs av Skaraborgs enskilda bank .",
+      "region": "Skaraborgs län"
+    },
+    {
+      "savings_bank": "Allmänna sparbanken för Vara",
+      "founded": 1919,
+      "ceased": 1940,
+      "notes": "Uppgick i Skaraborgs läns sparbank",
+      "region": "Skaraborgs län"
+    },
+    {
+      "savings_bank": "Skövde-Hjo sparbank",
+      "founded": 1966,
+      "ceased": 1971,
+      "notes": "Uppgick i Sparbanken Norra Skaraborg .",
+      "region": "Skaraborgs län"
+    },
+    {
+      "savings_bank": "Sparbanken Norra Skaraborg",
+      "founded": 1971,
+      "ceased": 1977,
+      "notes": "Uppgick i Sparbanken Skaraborg (1977–1986) .",
+      "region": "Skaraborgs län"
+    },
+    {
+      "savings_bank": "Sparbanken Skaraborg (1977–1986)",
+      "founded": 1977,
+      "ceased": 1986,
+      "notes": "Uppgick i Sparbanken Alfa .",
+      "region": "Skaraborgs län"
+    },
+    {
+      "savings_bank": "Sparbanken Alfa",
+      "founded": 1986,
+      "ceased": 1991,
+      "notes": "Uppgick i Sparbanksgruppen",
+      "region": "Skaraborgs län"
+    },
+    {
+      "savings_bank": "Karlstads sparbank",
+      "founded": 1822,
+      "ceased": 1969,
+      "notes": "Uppgick i Länssparbanken Värmland .",
+      "region": "Värmlands län"
+    },
+    {
+      "savings_bank": "Filipstads bergslags sparbank",
+      "founded": 1825,
+      "ceased": 1976,
+      "notes": "Uppgick i Länssparbanken Värmland .",
+      "region": "Värmlands län"
+    },
+    {
+      "savings_bank": "Kristinehamns sparbank",
+      "founded": 1843,
+      "ceased": 1975,
+      "notes": "Uppgick i Länssparbanken Värmland .",
+      "region": "Värmlands län"
+    },
+    {
+      "savings_bank": "Vestra Vermlands sparbank",
+      "founded": 1856,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Värmlands län"
+    },
+    {
+      "savings_bank": "Sunne sparbank",
+      "founded": 1856,
+      "ceased": 1968,
+      "notes": "Uppgick i Fryksdalens sparbank .",
+      "region": "Värmlands län"
+    },
+    {
+      "savings_bank": "Nedre Ulleruds sparbank",
+      "founded": 1864,
+      "ceased": 1884,
+      "notes": "",
+      "region": "Värmlands län"
+    },
+    {
+      "savings_bank": "Gillberga pastorats sparbank",
+      "founded": 1886,
+      "ceased": 1956,
+      "notes": "",
+      "region": "Värmlands län"
+    },
+    {
+      "savings_bank": "Östra Emterviks sparbank",
+      "founded": 1889,
+      "ceased": 1996,
+      "notes": "Uppgick i Fryksdalens sparbank .",
+      "region": "Värmlands län"
+    },
+    {
+      "savings_bank": "Västra Emterviks sparbank",
+      "founded": 1898,
+      "ceased": 1968,
+      "notes": "Uppgick i Fryksdalens sparbank .",
+      "region": "Värmlands län"
+    },
+    {
+      "savings_bank": "Ransäters sparbank",
+      "founded": 1902,
+      "ceased": 1969,
+      "notes": "Uppgick i Länssparbanken Värmland .",
+      "region": "Värmlands län"
+    },
+    {
+      "savings_bank": "Lysviks sparbank",
+      "founded": 1904,
+      "ceased": 1968,
+      "notes": "Uppgick i Fryksdalens sparbank .",
+      "region": "Värmlands län"
+    },
+    {
+      "savings_bank": "Fryksände sparbank",
+      "founded": 1913,
+      "ceased": 1970,
+      "notes": "Uppgick i Länssparbanken Värmland .",
+      "region": "Värmlands län"
+    },
+    {
+      "savings_bank": "Ekshärads sparbank",
+      "founded": 1919,
+      "ceased": 1931,
+      "notes": "Överläts till Karlstads sparbank .",
+      "region": "Värmlands län"
+    },
+    {
+      "savings_bank": "Allmänna sparbanken i Värmland",
+      "founded": 1919,
+      "ceased": 1930,
+      "notes": "Övertogs av Karlstads sparbank .",
+      "region": "Värmlands län"
+    },
+    {
+      "savings_bank": "Fryksdalens sparbank",
+      "founded": 1968,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Värmlands län"
+    },
+    {
+      "savings_bank": "Länssparbanken Värmland",
+      "founded": 1969,
+      "ceased": 1986,
+      "notes": "Uppgick i Sparbanken Alfa .",
+      "region": "Värmlands län"
+    },
+    {
+      "savings_bank": "Sparbanken Alfa",
+      "founded": 1986,
+      "ceased": 1991,
+      "notes": "Uppgick i Sparbanksgruppen",
+      "region": "Värmlands län"
+    },
+    {
+      "savings_bank": "Örebro sparbank",
+      "founded": 1826,
+      "ceased": 1986,
+      "notes": "Uppgick i Nya Sparbanken .",
+      "region": "Örebro län"
+    },
+    {
+      "savings_bank": "Viby församlings sparbank",
+      "founded": 1834,
+      "ceased": 1967,
+      "notes": "Uppgick i Länssparbanken Örebro .",
+      "region": "Örebro län"
+    },
+    {
+      "savings_bank": "Nora sparbank",
+      "founded": 1835,
+      "ceased": 1986,
+      "notes": "Uppgick i Nya Sparbanken .",
+      "region": "Örebro län"
+    },
+    {
+      "savings_bank": "Askersunds sparbank",
+      "founded": 1841,
+      "ceased": 1981,
+      "notes": "Uppgick i Örebro läns sparbank .",
+      "region": "Örebro län"
+    },
+    {
+      "savings_bank": "Kumla sparbank",
+      "founded": 1848,
+      "ceased": 1977,
+      "notes": "Uppgick i Örebro läns sparbank .",
+      "region": "Örebro län"
+    },
+    {
+      "savings_bank": "Lännäs församlings sparbank",
+      "founded": 1848,
+      "ceased": 1948,
+      "notes": "Uppgick i Örebro sparbank .",
+      "region": "Örebro län"
+    },
+    {
+      "savings_bank": "Sköllersta församlings sparbank",
+      "founded": 1850,
+      "ceased": "",
+      "notes": "",
+      "region": "Örebro län"
+    },
+    {
+      "savings_bank": "Karlskoga härads sparbank",
+      "founded": 1854,
+      "ceased": 1972,
+      "notes": "Uppgick i Örebro läns sparbank .",
+      "region": "Örebro län"
+    },
+    {
+      "savings_bank": "Stora Mellösa församlings sparbank",
+      "founded": 1854,
+      "ceased": 1985,
+      "notes": "Uppgick i Örebro läns sparbank .",
+      "region": "Örebro län"
+    },
+    {
+      "savings_bank": "Fellingsbro församlings sparbank",
+      "founded": 1855,
+      "ceased": 1970,
+      "notes": "Uppgick i Bergslagens sparbank .",
+      "region": "Örebro län"
+    },
+    {
+      "savings_bank": "Nya Kopparbergs församling sparbank",
+      "founded": 1858,
+      "ceased": 1967,
+      "notes": "Uppgick i Bergslagens sparbank .",
+      "region": "Örebro län"
+    },
+    {
+      "savings_bank": "Lindesbergs sparbank",
+      "founded": 1859,
+      "ceased": 1967,
+      "notes": "Uppgick i Bergslagens sparbank .",
+      "region": "Örebro län"
+    },
+    {
+      "savings_bank": "Ramsbergs församlings sparbank",
+      "founded": 1859,
+      "ceased": 1896,
+      "notes": "Avvecklades.",
+      "region": "Örebro län"
+    },
+    {
+      "savings_bank": "Kräklinge församlings sparbank",
+      "founded": 1861,
+      "ceased": 1944,
+      "notes": "Uppgick i Örebro sparbank .",
+      "region": "Örebro län"
+    },
+    {
+      "savings_bank": "Hjulsjö sockens sparbank",
+      "founded": 1866,
+      "ceased": 1952,
+      "notes": "Uppgick i Örebro sparbank .",
+      "region": "Örebro län"
+    },
+    {
+      "savings_bank": "Lerbäcks sockens sparbank",
+      "founded": 1867,
+      "ceased": 1900,
+      "notes": "Avvecklades.",
+      "region": "Örebro län"
+    },
+    {
+      "savings_bank": "Grythytte sockens sparbank",
+      "founded": 1868,
+      "ceased": 1968,
+      "notes": "Uppgick i Länssparbanken Örebro .",
+      "region": "Örebro län"
+    },
+    {
+      "savings_bank": "Askers sparbank",
+      "founded": 1874,
+      "ceased": 1985,
+      "notes": "Uppgick i Örebro läns sparbank .",
+      "region": "Örebro län"
+    },
+    {
+      "savings_bank": "Norrbyås sparbank",
+      "founded": 1887,
+      "ceased": 1888,
+      "notes": "",
+      "region": "Örebro län"
+    },
+    {
+      "savings_bank": "Knista sparbank , senare Lekebergs sparbank",
+      "founded": 1903,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Örebro län"
+    },
+    {
+      "savings_bank": "Glanshammar och Rinkarleby socknars sparbank",
+      "founded": 1912,
+      "ceased": 1972,
+      "notes": "Uppgick i Länssparbanken i Örebro .",
+      "region": "Örebro län"
+    },
+    {
+      "savings_bank": "Allmänna sparbanken i Örebro",
+      "founded": 1916,
+      "ceased": 1929,
+      "notes": "Försattes i konkurs.",
+      "region": "Örebro län"
+    },
+    {
+      "savings_bank": "Bergslagens sparbank",
+      "founded": 1967,
+      "ceased": 2024,
+      "notes": "Ombildad till bankbolag 2000. Uppgick i Sparbanken Bergslagen .",
+      "region": "Örebro län"
+    },
+    {
+      "savings_bank": "Nya Sparbanken",
+      "founded": 1986,
+      "ceased": 1991,
+      "notes": "Uppgick i Sparbanksgruppen .",
+      "region": "Örebro län"
+    },
+    {
+      "savings_bank": "Vesterås sparbank",
+      "founded": 1826,
+      "ceased": 1976,
+      "notes": "Uppgick i Sparbanken Mälardalen (1976–1986) .",
+      "region": "Västmanlands län"
+    },
+    {
+      "savings_bank": "Sala sparbank",
+      "founded": 1828,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Västmanlands län"
+    },
+    {
+      "savings_bank": "Köpings sparbank",
+      "founded": 1841,
+      "ceased": 1985,
+      "notes": "Uppgick i Köping-Arboga sparbank .",
+      "region": "Västmanlands län"
+    },
+    {
+      "savings_bank": "Heds församlings sparbank",
+      "founded": 1852,
+      "ceased": 1883,
+      "notes": "",
+      "region": "Västmanlands län"
+    },
+    {
+      "savings_bank": "Vester-Löfsta sockens sparbank",
+      "founded": 1854,
+      "ceased": 1893,
+      "notes": "Avvecklades.",
+      "region": "Västmanlands län"
+    },
+    {
+      "savings_bank": "Arboga sparbank",
+      "founded": 1859,
+      "ceased": 1985,
+      "notes": "Uppgick i Köping-Arboga sparbank .",
+      "region": "Västmanlands län"
+    },
+    {
+      "savings_bank": "Simtuna församlings sparbank",
+      "founded": 1860,
+      "ceased": 1874,
+      "notes": "",
+      "region": "Västmanlands län"
+    },
+    {
+      "savings_bank": "Vestmanlands läns sparbank",
+      "founded": 1864,
+      "ceased": 1976,
+      "notes": "Uppgick i Sparbanken Mälardalen (1976–1986) .",
+      "region": "Västmanlands län"
+    },
+    {
+      "savings_bank": "Norbergs sparbank",
+      "founded": 1917,
+      "ceased": 1969,
+      "notes": "Uppgick i Westmanlands läns sparbank .",
+      "region": "Västmanlands län"
+    },
+    {
+      "savings_bank": "Möklinta sparbank",
+      "founded": 1919,
+      "ceased": 1943,
+      "notes": "Uppgick i Sala sparbank .",
+      "region": "Västmanlands län"
+    },
+    {
+      "savings_bank": "Allmänna sparbanken för Västmanland",
+      "founded": 1919,
+      "ceased": 1929,
+      "notes": "Likviderades.",
+      "region": "Västmanlands län"
+    },
+    {
+      "savings_bank": "Sparbanken Mälardalen (1976–1986)",
+      "founded": 1976,
+      "ceased": 1986,
+      "notes": "Uppgick i Nya Sparbanken .",
+      "region": "Västmanlands län"
+    },
+    {
+      "savings_bank": "Köping-Arboga sparbank , senare Sparbanken Västra Mälardalen",
+      "founded": 1985,
+      "ceased": 2025,
+      "notes": "Uppgick i bankaktiebolaget Sparbanken Mälardalen , till 30 procent ägd av Swedbank .",
+      "region": "Västmanlands län"
+    },
+    {
+      "savings_bank": "Nya Sparbanken",
+      "founded": 1986,
+      "ceased": 1991,
+      "notes": "Uppgick i Sparbanksgruppen .",
+      "region": "Västmanlands län"
+    },
+    {
+      "savings_bank": "Falu stads sparbank",
+      "founded": 1825,
+      "ceased": 1969,
+      "notes": "Uppgick i Länssparbanken Dalarna .",
+      "region": "Kopparbergs län"
+    },
+    {
+      "savings_bank": "Husby sockens sparbank",
+      "founded": 1837,
+      "ceased": 1970,
+      "notes": "Uppgick i Sparbanken HHS .",
+      "region": "Kopparbergs län"
+    },
+    {
+      "savings_bank": "Kopparbergs läns sparbank",
+      "founded": 1851,
+      "ceased": 1969,
+      "notes": "Uppgick i Länssparbanken Dalarna .",
+      "region": "Kopparbergs län"
+    },
+    {
+      "savings_bank": "Norrbärke församlings sparbank",
+      "founded": 1859,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Kopparbergs län"
+    },
+    {
+      "savings_bank": "Hedemora sparbank",
+      "founded": 1863,
+      "ceased": 1970,
+      "notes": "Uppgick i Sparbanken HHS .",
+      "region": "Kopparbergs län"
+    },
+    {
+      "savings_bank": "Stora Skedvi sparbank",
+      "founded": 1863,
+      "ceased": 1970,
+      "notes": "Uppgick i Sparbanken HHS .",
+      "region": "Kopparbergs län"
+    },
+    {
+      "savings_bank": "Grangärde sockens sparbank",
+      "founded": 1865,
+      "ceased": 1970,
+      "notes": "Uppgick i Länssparbanken Dalarna .",
+      "region": "Kopparbergs län"
+    },
+    {
+      "savings_bank": "Leksands sockens sparbank",
+      "founded": 1870,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Kopparbergs län"
+    },
+    {
+      "savings_bank": "By sockens sparbank",
+      "founded": 1871,
+      "ceased": 1962,
+      "notes": "Uppgick i Kopparbergs läns sparbank .",
+      "region": "Kopparbergs län"
+    },
+    {
+      "savings_bank": "Ludvika sockens sparbank",
+      "founded": 1871,
+      "ceased": 1970,
+      "notes": "Uppgick i Länssparbanken Dalarna .",
+      "region": "Kopparbergs län"
+    },
+    {
+      "savings_bank": "Bjursås sparbank",
+      "founded": 1910,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Kopparbergs län"
+    },
+    {
+      "savings_bank": "Folkare sparbank",
+      "founded": 1916,
+      "ceased": 1969,
+      "notes": "Uppgick i Länssparbanken Dalarna .",
+      "region": "Kopparbergs län"
+    },
+    {
+      "savings_bank": "Avesta stads sparbank",
+      "founded": 1919,
+      "ceased": 1965,
+      "notes": "Uppgick i Folkare sparbank .",
+      "region": "Kopparbergs län"
+    },
+    {
+      "savings_bank": "Allmänna sparbanken för Dalarne",
+      "founded": 1919,
+      "ceased": 1920,
+      "notes": "Övertogs av Kopparbergs enskilda bank .",
+      "region": "Kopparbergs län"
+    },
+    {
+      "savings_bank": "Bergslagernas sparbank",
+      "founded": 1919,
+      "ceased": 1929,
+      "notes": "Försattes i konkurs.",
+      "region": "Kopparbergs län"
+    },
+    {
+      "savings_bank": "Länssparbanken Dalarna",
+      "founded": 1969,
+      "ceased": 1991,
+      "notes": "Uppgick i Sparbanksgruppen .",
+      "region": "Kopparbergs län"
+    },
+    {
+      "savings_bank": "Sparbanken HHS , senare Södra Dalarnas Sparbank",
+      "founded": 1970,
+      "ceased": 2024,
+      "notes": "Ombildad till bankaktiebolag 2019. Uppgick i Sparbanken Bergslagen .",
+      "region": "Kopparbergs län"
+    },
+    {
+      "savings_bank": "Gefle stads sparbank",
+      "founded": 1824,
+      "ceased": 1961,
+      "notes": "Uppgick i Gävleborgs sparbank .",
+      "region": "Gävleborgs län"
+    },
+    {
+      "savings_bank": "Fernebo församlings sparbank",
+      "founded": 1824,
+      "ceased": 1879,
+      "notes": "Upphörde.",
+      "region": "Gävleborgs län"
+    },
+    {
+      "savings_bank": "Hudiksvalls sparbank",
+      "founded": 1848,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Gävleborgs län"
+    },
+    {
+      "savings_bank": "Söderhamns sparbank",
+      "founded": 1854,
+      "ceased": 2007,
+      "notes": "Uppgick i Swedbank . Ombilades till bankbolag 1998.",
+      "region": "Gävleborgs län"
+    },
+    {
+      "savings_bank": "Hille församlings sparbank",
+      "founded": 1856,
+      "ceased": 1865,
+      "notes": "Uppgick i Gefleborgs läns sparbank",
+      "region": "Gävleborgs län"
+    },
+    {
+      "savings_bank": "Forsbacka bruks sparbank",
+      "founded": 1858,
+      "ceased": 1884,
+      "notes": "",
+      "region": "Gävleborgs län"
+    },
+    {
+      "savings_bank": "Enångers församlings sparbank",
+      "founded": 1861,
+      "ceased": 1966,
+      "notes": "Uppgick i Hudiksvalls sparbank .",
+      "region": "Gävleborgs län"
+    },
+    {
+      "savings_bank": "Ofvansjö församlings sparbank",
+      "founded": 1862,
+      "ceased": 1986,
+      "notes": "Uppgick i Nya Sparbanken .",
+      "region": "Gävleborgs län"
+    },
+    {
+      "savings_bank": "Torsåkers församlings sparbank",
+      "founded": 1863,
+      "ceased": 1881,
+      "notes": "",
+      "region": "Gävleborgs län"
+    },
+    {
+      "savings_bank": "Voxna församlings sparbank",
+      "founded": 1864,
+      "ceased": 1890,
+      "notes": "",
+      "region": "Gävleborgs län"
+    },
+    {
+      "savings_bank": "Gefleborgs läns sparbank",
+      "founded": 1864,
+      "ceased": 1961,
+      "notes": "Uppgick i Gävleborgs sparbank .",
+      "region": "Gävleborgs län"
+    },
+    {
+      "savings_bank": "Bollnäs sockens sparbank",
+      "founded": 1864,
+      "ceased": 1896,
+      "notes": "Avvecklades.",
+      "region": "Gävleborgs län"
+    },
+    {
+      "savings_bank": "Årsunda sockens sparbank",
+      "founded": 1865,
+      "ceased": 1966,
+      "notes": "Uppgick i Ovansjö sparbank .",
+      "region": "Gävleborgs län"
+    },
+    {
+      "savings_bank": "Bergsjö sockens sparbank",
+      "founded": 1871,
+      "ceased": 1892,
+      "notes": "Ombildades till folkbank.",
+      "region": "Gävleborgs län"
+    },
+    {
+      "savings_bank": "Ljusne sågverks sparbank",
+      "founded": 1878,
+      "ceased": 1882,
+      "notes": "",
+      "region": "Gävleborgs län"
+    },
+    {
+      "savings_bank": "Bollnäs sparbank",
+      "founded": 1896,
+      "ceased": 1966,
+      "notes": "Uppgick i Gävleborgs sparbank .",
+      "region": "Gävleborgs län"
+    },
+    {
+      "savings_bank": "Allmänna sparbanken i Gävle",
+      "founded": 1916,
+      "ceased": 1922,
+      "notes": "",
+      "region": "Gävleborgs län"
+    },
+    {
+      "savings_bank": "Järvsö sparbank",
+      "founded": 1917,
+      "ceased": 2007,
+      "notes": "Uppgick i Hudiksvalls sparbank .",
+      "region": "Gävleborgs län"
+    },
+    {
+      "savings_bank": "Ockelbo sparbank",
+      "founded": 1920,
+      "ceased": 1966,
+      "notes": "Uppgick i Gävleborgs sparbank .",
+      "region": "Gävleborgs län"
+    },
+    {
+      "savings_bank": "Gävleborgs sparbank",
+      "founded": 1961,
+      "ceased": 1986,
+      "notes": "Uppgick i Nya Sparbanken .",
+      "region": "Gävleborgs län"
+    },
+    {
+      "savings_bank": "Nya Sparbanken",
+      "founded": 1986,
+      "ceased": 1991,
+      "notes": "Uppgick i Sparbanksgruppen .",
+      "region": "Gävleborgs län"
+    },
+    {
+      "savings_bank": "Hernösands sparbank",
+      "founded": 1827,
+      "ceased": 1961,
+      "notes": "Uppgick i Länssparbanken Västernorrland .",
+      "region": "Västernorrlands län"
+    },
+    {
+      "savings_bank": "Sundsvalls sparbank",
+      "founded": 1851,
+      "ceased": 1961,
+      "notes": "Uppgick i Länssparbanken Västernorrland .",
+      "region": "Västernorrlands län"
+    },
+    {
+      "savings_bank": "Örnsköldsviks sparbank",
+      "founded": 1865,
+      "ceased": 1986,
+      "notes": "Uppgick i Sparbanken Norrland .",
+      "region": "Västernorrlands län"
+    },
+    {
+      "savings_bank": "Attmars sparbank",
+      "founded": 1867,
+      "ceased": 2011,
+      "notes": "Uppgick i Hälsinglands sparbank .",
+      "region": "Västernorrlands län"
+    },
+    {
+      "savings_bank": "Sidensjö sparbank",
+      "founded": 1900,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Västernorrlands län"
+    },
+    {
+      "savings_bank": "Allmänna sparbanken i Sundsvall",
+      "founded": 1916,
+      "ceased": 1929,
+      "notes": "Likviderades.",
+      "region": "Västernorrlands län"
+    },
+    {
+      "savings_bank": "Länssparbanken Västernorrland",
+      "founded": 1961,
+      "ceased": 1984,
+      "notes": "Uppgick i Sparbanken Norrland .",
+      "region": "Västernorrlands län"
+    },
+    {
+      "savings_bank": "Sparbanken Norrland",
+      "founded": 1984,
+      "ceased": 1991,
+      "notes": "Uppgick i Sparbanksgruppen",
+      "region": "Västernorrlands län"
+    },
+    {
+      "savings_bank": "Jemtlands läns sparbank",
+      "founded": 1847,
+      "ceased": 1991,
+      "notes": "Uppgick i Sparbanksgruppen .",
+      "region": "Jämtlands län"
+    },
+    {
+      "savings_bank": "Ragunda härads sparbank",
+      "founded": 1870,
+      "ceased": 1968,
+      "notes": "Uppgick i Jämtlands läns sparbank .",
+      "region": "Jämtlands län"
+    },
+    {
+      "savings_bank": "Skellefteå församlings sparbank",
+      "founded": 1853,
+      "ceased": 1969,
+      "notes": "Uppgick i Västerbottens sparbank .",
+      "region": "Västerbottens län"
+    },
+    {
+      "savings_bank": "Vesterbottens läns sparbank",
+      "founded": 1854,
+      "ceased": 1969,
+      "notes": "Uppgick i Västerbottens sparbank .",
+      "region": "Västerbottens län"
+    },
+    {
+      "savings_bank": "Allmänna sparbanken för Norra Västerbotten",
+      "founded": 1919,
+      "ceased": 1929,
+      "notes": "Övertogs av Sundsvalls enskilda bank .",
+      "region": "Västerbottens län"
+    },
+    {
+      "savings_bank": "Västerbottens sparbank",
+      "founded": 1969,
+      "ceased": 1984,
+      "notes": "Uppgick i Sparbanken Norrland .",
+      "region": "Västerbottens län"
+    },
+    {
+      "savings_bank": "Sparbanken Norrland",
+      "founded": 1984,
+      "ceased": 1991,
+      "notes": "Uppgick i Sparbanksgruppen",
+      "region": "Västerbottens län"
+    },
+    {
+      "savings_bank": "Norrbottens läns sparbank",
+      "founded": 1852,
+      "ceased": 1975,
+      "notes": "Uppgick i Pitedalens sparbank",
+      "region": "Norrbottens län"
+    },
+    {
+      "savings_bank": "Nederkalix sockens sparbank",
+      "founded": 1864,
+      "ceased": 1975,
+      "notes": "Uppgick i Länssparbanken Norrbotten .",
+      "region": "Norrbottens län"
+    },
+    {
+      "savings_bank": "Haparanda sparbank",
+      "founded": 1864,
+      "ceased": 1975,
+      "notes": "Uppgick i Länssparbanken Norrbotten .",
+      "region": "Norrbottens län"
+    },
+    {
+      "savings_bank": "Luleå stads sparbank",
+      "founded": 1864,
+      "ceased": 1964,
+      "notes": "Uppgick i Luleå-Malmbergets sparbank .",
+      "region": "Norrbottens län"
+    },
+    {
+      "savings_bank": "Öfver Torneå sockens sparbank",
+      "founded": 1868,
+      "ceased": 1975,
+      "notes": "Uppgick i Länssparbanken Norrbotten .",
+      "region": "Norrbottens län"
+    },
+    {
+      "savings_bank": "Råneå sockens sparbank",
+      "founded": 1873,
+      "ceased": 1968,
+      "notes": "Uppgick i Luleå-Malmbergets sparbank .",
+      "region": "Norrbottens län"
+    },
+    {
+      "savings_bank": "Bodens sparbank",
+      "founded": 1874,
+      "ceased": 1908,
+      "notes": "Upphörde.",
+      "region": "Norrbottens län"
+    },
+    {
+      "savings_bank": "Pajala sockens sparbank",
+      "founded": 1875,
+      "ceased": 1975,
+      "notes": "Uppgick i Länssparbanken Norrbotten .",
+      "region": "Norrbottens län"
+    },
+    {
+      "savings_bank": "Arvidsjaurs sparbank",
+      "founded": 1888,
+      "ceased": 1976,
+      "notes": "Uppgick i Pitedalens sparbank",
+      "region": "Norrbottens län"
+    },
+    {
+      "savings_bank": "Gellivare sockens sparbank",
+      "founded": 1889,
+      "ceased": 1904,
+      "notes": "Upphörde.",
+      "region": "Norrbottens län"
+    },
+    {
+      "savings_bank": "Älfsby sparbank",
+      "founded": 1897,
+      "ceased": 1975,
+      "notes": "Uppgick i Pitedalens sparbank",
+      "region": "Norrbottens län"
+    },
+    {
+      "savings_bank": "Jockmocks sparbank",
+      "founded": 1900,
+      "ceased": 2000,
+      "notes": "Uppgick i Sparbanken Nord",
+      "region": "Norrbottens län"
+    },
+    {
+      "savings_bank": "Öfverluleå sparbank",
+      "founded": 1910,
+      "ceased": 1974,
+      "notes": "Uppgick i Länssparbanken Norrbotten .",
+      "region": "Norrbottens län"
+    },
+    {
+      "savings_bank": "Allmänna sparbanken i Luleå",
+      "founded": 1916,
+      "ceased": 1929,
+      "notes": "Försattes i konkurs.",
+      "region": "Norrbottens län"
+    },
+    {
+      "savings_bank": "Malmbergets sparbank",
+      "founded": 1944,
+      "ceased": 1964,
+      "notes": "Uppgick i Luleå-Malmbergets sparbank .",
+      "region": "Norrbottens län"
+    },
+    {
+      "savings_bank": "Kiruna sparbank",
+      "founded": 1945,
+      "ceased": 1969,
+      "notes": "Uppgick i Länssparbanken Norrbotten .",
+      "region": "Norrbottens län"
+    },
+    {
+      "savings_bank": "Luleå-Malmbergets sparbank",
+      "founded": 1964,
+      "ceased": 1969,
+      "notes": "Uppgick i Länssparbanken Norrbotten .",
+      "region": "Norrbottens län"
+    },
+    {
+      "savings_bank": "Pitedalens sparbank",
+      "founded": 1975,
+      "ceased": 2000,
+      "notes": "Uppgick i Sparbanken Nord",
+      "region": "Norrbottens län"
+    },
+    {
+      "savings_bank": "Länssparbanken Norrbotten",
+      "founded": 1969,
+      "ceased": 1991,
+      "notes": "Uppgick i Sparbanksgruppen .",
+      "region": "Norrbottens län"
+    },
+    {
+      "savings_bank": "Sparbanken Nord",
+      "founded": 2000,
+      "ceased": "-",
+      "notes": "Fortfarande fristående.",
+      "region": "Norrbottens län"
+    }
+  ],
+  "meta": {
+    "title": "Historiska svenska sparbanker - Free Download",
+    "description": "Sparbanker i Sverige som har upphört eller uppgått i andra sparbanker, med grundandeår, år då de upphörde och noteringar, per län. Contains 696 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Historiska svenska sparbanker | ListBase",
+    "seo_description": "Download Historiska svenska sparbanker — 696 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 696 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sv.wikipedia.org/wiki/Lista_över_historiska_svenska_sparbanker"
+    ]
+  }
+}
