@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-21T02:29:09.755Z",
-  "total_datasets": 639,
-  "total_records": 2290757,
+  "generated": "2026-12-22T02:14:32.064Z",
+  "total_datasets": 640,
+  "total_records": 2291054,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "music",
@@ -6673,6 +6673,31 @@
         "xlsx": {
           "name": "sv-teleskopord_SV.xlsx",
           "size": 7832
+        }
+      }
+    },
+    {
+      "id": "sv-brott-enligt-brottsbalken",
+      "name": "Brott enligt brottsbalken",
+      "category": "law",
+      "record_count": 297,
+      "columns": [
+        "chapter",
+        "section",
+        "offence",
+        "repealed"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Lista_över_svenska_brott",
+      "updated": "2026-12",
+      "size": 50931,
+      "files": {
+        "csv": {
+          "name": "sv-brott-enligt-brottsbalken_SV.csv",
+          "size": 24786
+        },
+        "xlsx": {
+          "name": "sv-brott-enligt-brottsbalken_SV.xlsx",
+          "size": 15360
         }
       }
     },
