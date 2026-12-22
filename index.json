@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-22T02:14:34.928Z",
-  "total_datasets": 641,
-  "total_records": 2291192,
+  "generated": "2026-12-22T02:14:37.737Z",
+  "total_datasets": 642,
+  "total_records": 2291233,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "time",
@@ -14944,6 +14944,29 @@
         "xlsx": {
           "name": "sv-vasaloppet-segrare-herrar_SV.xlsx",
           "size": 11947
+        }
+      }
+    },
+    {
+      "id": "sv-datortidningar",
+      "name": "Svenska datortidningar",
+      "category": "tech",
+      "record_count": 41,
+      "columns": [
+        "magazine",
+        "status"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Lista_över_svenska_datortidningar",
+      "updated": "2026-12",
+      "size": 4677,
+      "files": {
+        "csv": {
+          "name": "sv-datortidningar_SV.csv",
+          "size": 1457
+        },
+        "xlsx": {
+          "name": "sv-datortidningar_SV.xlsx",
+          "size": 7695
         }
       }
     },
