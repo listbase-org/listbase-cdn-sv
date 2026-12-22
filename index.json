@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-22T02:14:32.064Z",
-  "total_datasets": 640,
-  "total_records": 2291054,
+  "generated": "2026-12-22T02:14:34.928Z",
+  "total_datasets": 641,
+  "total_records": 2291192,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "politics",
@@ -7043,6 +7043,28 @@
         "xlsx": {
           "name": "sv-akademiska-korer_SV.xlsx",
           "size": 9582
+        }
+      }
+    },
+    {
+      "id": "sv-death-metal-band",
+      "name": "Svenska death metal-band",
+      "category": "music",
+      "record_count": 138,
+      "columns": [
+        "band"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Lista_över_svenska_death_metal-band",
+      "updated": "2026-12",
+      "size": 6694,
+      "files": {
+        "csv": {
+          "name": "sv-death-metal-band_SV.csv",
+          "size": 1812
+        },
+        "xlsx": {
+          "name": "sv-death-metal-band_SV.xlsx",
+          "size": 8850
         }
       }
     },
