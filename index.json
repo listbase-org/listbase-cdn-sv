@@ -1,12 +1,12 @@
 {
   "lang": "sv",
-  "generated": "2026-12-22T02:14:37.737Z",
-  "total_datasets": 642,
-  "total_records": 2291233,
+  "generated": "2026-12-23T02:26:13.559Z",
+  "total_datasets": 643,
+  "total_records": 2291422,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "culture",
@@ -322,6 +322,31 @@
         "xlsx": {
           "name": "sv-landskapsapplen_SV.xlsx",
           "size": 7346
+        }
+      }
+    },
+    {
+      "id": "sv-lantbruksmoten",
+      "name": "Lantbruksmöten i Sverige",
+      "category": "agriculture",
+      "record_count": 189,
+      "columns": [
+        "lantbruksmöte",
+        "år",
+        "nivå",
+        "notering"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 36303,
+      "files": {
+        "csv": {
+          "name": "sv-lantbruksmoten_SV.csv",
+          "size": 18778
+        },
+        "xlsx": {
+          "name": "sv-lantbruksmoten_SV.xlsx",
+          "size": 12717
         }
       }
     },

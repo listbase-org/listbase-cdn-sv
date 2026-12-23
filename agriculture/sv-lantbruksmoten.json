@@ -1,0 +1,1180 @@
+{
+  "id": "sv-lantbruksmoten",
+  "name": "Lantbruksmöten i Sverige",
+  "title": "Lantbruksmöten i Sverige",
+  "description": "Nationella och regionala lantbruksmöten i Sverige med år, nivå eller län och noteringar.",
+  "category": "agriculture",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 189,
+  "columns": [
+    {
+      "key": "lantbruksmöte",
+      "label": "LantbruksmöTe",
+      "type": "string"
+    },
+    {
+      "key": "år",
+      "label": "åR",
+      "type": "number"
+    },
+    {
+      "key": "nivå",
+      "label": "Nivå",
+      "type": "string"
+    },
+    {
+      "key": "notering",
+      "label": "Notering",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "lantbruksmöte": "1:a allmänna svenska lantbruksmötet i Stockholm 1846",
+      "år": "1846",
+      "nivå": "Allmänna svenska lantbruksmöten",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "2:a allmänna svenska lantbruksmötet i Stockholm 1847",
+      "år": "1847",
+      "nivå": "Allmänna svenska lantbruksmöten",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "3:e allmänna svenska lantbruksmötet i Norrköping 1848",
+      "år": "1848",
+      "nivå": "Allmänna svenska lantbruksmöten",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "4:e allmänna svenska lantbruksmötet i Malmö 1849",
+      "år": "1849",
+      "nivå": "Allmänna svenska lantbruksmöten",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "5:e allmänna svenska lantbruksmötet i Örebro 1850",
+      "år": "1850",
+      "nivå": "Allmänna svenska lantbruksmöten",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "6:e allmänna svenska lantbruksmötet i Lidköping 1853",
+      "år": "1853",
+      "nivå": "Allmänna svenska lantbruksmöten",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "7:e allmänna svenska lantbruksmötet i Uppsala 1855",
+      "år": "1855",
+      "nivå": "Allmänna svenska lantbruksmöten",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "8:e allmänna svenska lantbruksmötet i Jönköping 1858",
+      "år": "1858",
+      "nivå": "Allmänna svenska lantbruksmöten",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "9:e allmänna svenska lantbruksmötet i Göteborg 1860",
+      "år": "1860",
+      "nivå": "Allmänna svenska lantbruksmöten",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "10:e allmänna svenska lantbruksmötet i Karlstad 1862",
+      "år": "1862",
+      "nivå": "Allmänna svenska lantbruksmöten",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "11:e allmänna svenska lantbruksmötet i Malmö 1865",
+      "år": "1865",
+      "nivå": "Allmänna svenska lantbruksmöten",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "12:e allmänna svenska lantbruksmötet i Stockholm 1868",
+      "år": "1868",
+      "nivå": "Allmänna svenska lantbruksmöten",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "13:e allmänna svenska lantbruksmötet i Göteborg 1871",
+      "år": "1871",
+      "nivå": "Allmänna svenska lantbruksmöten",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "14:e allmänna svenska lantbruksmötet i Norrköping 1876",
+      "år": "1876",
+      "nivå": "Allmänna svenska lantbruksmöten",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "15:e allmänna svenska lantbruksmötet i Malmö 1881",
+      "år": "1881",
+      "nivå": "Allmänna svenska lantbruksmöten",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "16:e allmänna svenska lantbruksmötet i Stockholm 1886",
+      "år": "1886",
+      "nivå": "Allmänna svenska lantbruksmöten",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "17:e allmänna svenska lantbruksmötet i Göteborg 1891",
+      "år": "1891",
+      "nivå": "Allmänna svenska lantbruksmöten",
+      "notering": "i anslutning till lantbruksmötet hölls Industriutställningen i Göteborg 1891"
+    },
+    {
+      "lantbruksmöte": "18:e allmänna svenska lantbruksmötet i Malmö 1896",
+      "år": "1896",
+      "nivå": "Allmänna svenska lantbruksmöten",
+      "notering": "i anslutning till lantbruksmötet hölls Industri- och slöjdutställningen i Malmö 1896"
+    },
+    {
+      "lantbruksmöte": "19:e allmänna svenska lantbruksmötet i Gävle 1901",
+      "år": "1901",
+      "nivå": "Allmänna svenska lantbruksmöten",
+      "notering": "i anslutning till lantbruksmötet hölls Industri- och slöjdutställningen i Gävle 1901"
+    },
+    {
+      "lantbruksmöte": "20:e allmänna svenska lantbruksmötet i Norrköping 1906",
+      "år": "1906",
+      "nivå": "Allmänna svenska lantbruksmöten",
+      "notering": "i anslutning till lantbruksmötet hölls Konst- och industriutställningen i Norrköping 1906"
+    },
+    {
+      "lantbruksmöte": "21:a allmänna svenska lantbruksmötet i Örebro 1911",
+      "år": "1911",
+      "nivå": "Allmänna svenska lantbruksmöten",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "22:a allmänna svenska lantbruksmötet i Göteborg 1923",
+      "år": "1923",
+      "nivå": "Allmänna svenska lantbruksmöten",
+      "notering": "i anslutning till lantbruksmötet hölls Jubileumsutställningen i Göteborg 1923"
+    },
+    {
+      "lantbruksmöte": "23:e allmänna svenska lantbruksmötet i Stockholm 1930",
+      "år": "1930",
+      "nivå": "Allmänna svenska lantbruksmöten",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "24:e rikslantbruksmötet i Stockholm-Solvalla 1946",
+      "år": "1946",
+      "nivå": "Allmänna svenska lantbruksmöten",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "25:e rikslantbruksmötet i Jönköping 1959",
+      "år": "1959",
+      "nivå": "Allmänna svenska lantbruksmöten",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "1:e allmänna svenska distriktslantbruksmötet i Axvall 1935",
+      "år": "1935",
+      "nivå": "Allmänna svenska distriktslantbruksmöten",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "2:e allmänna svenska distriktslantbruksmötet i Malmö 1937",
+      "år": "1937",
+      "nivå": "Allmänna svenska distriktslantbruksmöten",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "3:e allmänna svenska distriktslantbruksmötet i Rommehed 1939",
+      "år": "1939",
+      "nivå": "Allmänna svenska distriktslantbruksmöten",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "4:e allmänna svenska distriktslantbruksmötet i Norrköping 1942",
+      "år": "1942",
+      "nivå": "Allmänna svenska distriktslantbruksmöten",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "5:e allmänna svenska distriktslantbruksmötet i Umeå 1944",
+      "år": "1944",
+      "nivå": "Allmänna svenska distriktslantbruksmöten",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Blekinge läns lantbruksmöte i Ronneby 1862",
+      "år": "1862",
+      "nivå": "Lantbruksmöten i Blekinge län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Blekinge läns andra Lantbruksmöte i Karlshamn 1865",
+      "år": "1865",
+      "nivå": "Lantbruksmöten i Blekinge län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet i Lyckeby 1878",
+      "år": "1878",
+      "nivå": "Lantbruksmöten i Blekinge län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Blekinge läns lantbruksmöte i Ronneby 1883",
+      "år": "1883",
+      "nivå": "Lantbruksmöten i Blekinge län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Blekinge läns lantbruksmöte i Karlskrona 1902",
+      "år": "1902",
+      "nivå": "Lantbruksmöten i Blekinge län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Blekinge läns lantbruksmöte i Karlskrona 1922",
+      "år": "1922",
+      "nivå": "Lantbruksmöten i Blekinge län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet i Sölvesborg 1945",
+      "år": "1945",
+      "nivå": "Lantbruksmöten i Blekinge län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet i Karlshamn 1954",
+      "år": "1954",
+      "nivå": "Lantbruksmöten i Blekinge län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet i Visby 1904",
+      "år": "1904",
+      "nivå": "Lantbruksmöten i Gotlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Gotlands läns lantbruksmöte i Visby 1928",
+      "år": "1928",
+      "nivå": "Lantbruksmöten i Gotlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Gotlands läns lantbruksmöte i Visby 1955",
+      "år": "1955",
+      "nivå": "Lantbruksmöten i Gotlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Gävleborgs läns lantbruksmöte i Järvsö 1865",
+      "år": "1865",
+      "nivå": "Lantbruksmöten i Gävleborgs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Gävleborgs läns lantbruksmöte i Gävle 1882",
+      "år": "1882",
+      "nivå": "Lantbruksmöten i Gävleborgs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet i Gävle 1894",
+      "år": "1894",
+      "nivå": "Lantbruksmöten i Gävleborgs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet i Gävle 1946",
+      "år": "1946",
+      "nivå": "Lantbruksmöten i Gävleborgs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Hallands läns lantbruksmöte i Halmstad 1886",
+      "år": "1886",
+      "nivå": "Lantbruksmöten i Hallands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Hallands läns lantbruksmöte i Varberg 1893",
+      "år": "1893",
+      "nivå": "Lantbruksmöten i Hallands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Hallands läns lantbruksmöte i Halmstad 1898",
+      "år": "1898",
+      "nivå": "Lantbruksmöten i Hallands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Hallands läns 30:e lantbruksmöte i Varberg 1904",
+      "år": "1904",
+      "nivå": "Lantbruksmöten i Hallands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Hallands läns lantbruksmöte i Halmstad 1912",
+      "år": "1912",
+      "nivå": "Lantbruksmöten i Hallands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Hallands läns jubileumslantbruksmöte i Varberg 1945",
+      "år": "1945",
+      "nivå": "Lantbruksmöten i Hallands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Hallands läns lantbruksmöte å Rossared 1950",
+      "år": "1950",
+      "nivå": "Lantbruksmöten i Hallands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Hallands läns lantbruksmöte å Tönnersa försöksgård 1955",
+      "år": "1955",
+      "nivå": "Lantbruksmöten i Hallands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Jämtlands läns 23:e lantbruksmöte i Hallen 1889",
+      "år": "1889",
+      "nivå": "Lantbruksmöten i Jämtlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Jämtlands läns 27:e lantbruksmöte i Mörsil 1897",
+      "år": "1897",
+      "nivå": "Lantbruksmöten i Jämtlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Jämtlands läns 29:e lantbruksmöte i Östersund 1905",
+      "år": "1905",
+      "nivå": "Lantbruksmöten i Jämtlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Jönköpings läns lantbruksmöte i Säby 1860",
+      "år": "1860",
+      "nivå": "Lantbruksmöten i Jönköpings län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet i Nässjö 1922",
+      "år": "1922",
+      "nivå": "Lantbruksmöten i Jönköpings län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet på Staby 1852",
+      "år": "1852",
+      "nivå": "Lantbruksmöten i Kalmar län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet på Ottenby 1855",
+      "år": "1855",
+      "nivå": "Lantbruksmöten i Kalmar län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet i Oskarshamn 1856",
+      "år": "1856",
+      "nivå": "Lantbruksmöten i Kalmar län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet i Vimmerby 1857",
+      "år": "1857",
+      "nivå": "Lantbruksmöten i Kalmar län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet på Ryssbylund 1858",
+      "år": "1858",
+      "nivå": "Lantbruksmöten i Kalmar län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet i Färjestaden 1859",
+      "år": "1859",
+      "nivå": "Lantbruksmöten i Kalmar län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet på Ishult 1859",
+      "år": "1859",
+      "nivå": "Lantbruksmöten i Kalmar län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet på Vinäs 1860",
+      "år": "1860",
+      "nivå": "Lantbruksmöten i Kalmar län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet på Åserum 1860",
+      "år": "1860",
+      "nivå": "Lantbruksmöten i Kalmar län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet på Vassmolösa 1861",
+      "år": "1861",
+      "nivå": "Lantbruksmöten i Kalmar län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet på Stävlö 1865",
+      "år": "1865",
+      "nivå": "Lantbruksmöten i Kalmar län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet i Västervik 1866",
+      "år": "1866",
+      "nivå": "Lantbruksmöten i Kalmar län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet i Lilla Åby 1869",
+      "år": "1869",
+      "nivå": "Lantbruksmöten i Kalmar län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Kalmar läns lantbruksmöte i Hultsfred 1877",
+      "år": "1877",
+      "nivå": "Lantbruksmöten i Kalmar län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Kalmar läns norra hushållningssällskaps lantbruksmöte i Västervik 1880",
+      "år": "1880",
+      "nivå": "Lantbruksmöten i Kalmar läns norra del",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet i Gamleby 1954",
+      "år": "1954",
+      "nivå": "Lantbruksmöten i Kalmar läns norra del",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Kalmar läns södra hushållningssällskaps lantbruksmöte i Kalmar 1879",
+      "år": "1879",
+      "nivå": "Lantbruksmöten i Kalmar läns södra del",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Kalmar läns södra hushållningssällskaps lantbruksmöte i Ebbetorp 1884",
+      "år": "1884",
+      "nivå": "Lantbruksmöten i Kalmar läns södra del",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Kalmar läns södra hushållningssällskaps lantbruksmöte i Kalmar 1889",
+      "år": "1889",
+      "nivå": "Lantbruksmöten i Kalmar läns södra del",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Kalmar läns södra hushållningssällskaps lantbruksmöte i Kalmar 1913",
+      "år": "1913",
+      "nivå": "Lantbruksmöten i Kalmar läns södra del",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet i Hedemora 1853",
+      "år": "1853",
+      "nivå": "Lantbruksmöten i Kopparbergs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet i Vassbo 1854",
+      "år": "1854",
+      "nivå": "Lantbruksmöten i Kopparbergs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet i Falun 1859",
+      "år": "1859",
+      "nivå": "Lantbruksmöten i Kopparbergs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet på Näsgård 1861",
+      "år": "1861",
+      "nivå": "Lantbruksmöten i Kopparbergs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet i Falun 1867",
+      "år": "1867",
+      "nivå": "Lantbruksmöten i Kopparbergs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet i Vassbo 1872",
+      "år": "1872",
+      "nivå": "Lantbruksmöten i Kopparbergs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet i Mora 1883",
+      "år": "1883",
+      "nivå": "Lantbruksmöten i Kopparbergs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet i Lima 1885",
+      "år": "1885",
+      "nivå": "Lantbruksmöten i Kopparbergs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet på Vittskövle 1847",
+      "år": "1847",
+      "nivå": "Lantbruksmöten i Kristianstads län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Kronobergs läns lantbruksmöte i Växjö 1860",
+      "år": "1860",
+      "nivå": "Lantbruksmöten i Kronobergs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Kronobergs läns lantbruksmöte i Växjö 1916",
+      "år": "1916",
+      "nivå": "Lantbruksmöten i Kronobergs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet i Växjö 1942",
+      "år": "1942",
+      "nivå": "Lantbruksmöten i Kronobergs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Skaraborgs läns 1:a lantbruksmöte på Stora Halla 1850",
+      "år": "1850",
+      "nivå": "Lantbruksmöten i Skaraborgs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Skaraborgs läns lantbruksmöte i Mariestad 1858",
+      "år": "1858",
+      "nivå": "Lantbruksmöten i Skaraborgs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Skaraborgs läns lantbruksmöte i Falköping 1860",
+      "år": "1860",
+      "nivå": "Lantbruksmöten i Skaraborgs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Skaraborgs läns lantbruksmöte i Hjo 1861",
+      "år": "1861",
+      "nivå": "Lantbruksmöten i Skaraborgs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Skaraborgs läns lantbruksmöte i Skara 1862",
+      "år": "1862",
+      "nivå": "Lantbruksmöten i Skaraborgs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Skaraborgs läns lantbruksmöte i Mariestad 1864",
+      "år": "1864",
+      "nivå": "Lantbruksmöten i Skaraborgs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Skaraborgs läns lantbruksmöte i Lidköping 1865",
+      "år": "1865",
+      "nivå": "Lantbruksmöten i Skaraborgs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Skaraborgs läns lantbruksmöte i Falköping 1867",
+      "år": "1867",
+      "nivå": "Lantbruksmöten i Skaraborgs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Skaraborgs läns 14:e lantbruksmöte i Lidköping 1883",
+      "år": "1883",
+      "nivå": "Lantbruksmöten i Skaraborgs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Skaraborgs läns 15:e lantbruksmöte i Skövde 1885",
+      "år": "1885",
+      "nivå": "Lantbruksmöten i Skaraborgs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Skaraborgs läns 16:e lantbruksmöte i Skara 1888",
+      "år": "1888",
+      "nivå": "Lantbruksmöten i Skaraborgs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Skaraborgs läns 17:e lantbruksmöte i Falköping 1890",
+      "år": "1890",
+      "nivå": "Lantbruksmöten i Skaraborgs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Skaraborgs läns 18:e lantbruksmöte i Mariestad 1893",
+      "år": "1893",
+      "nivå": "Lantbruksmöten i Skaraborgs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Skaraborgs läns 19:e lantbruksmöte i Lidköping 1895",
+      "år": "1895",
+      "nivå": "Lantbruksmöten i Skaraborgs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Skaraborgs läns 20:e lantbruksmöte i Skövde 1901",
+      "år": "1901",
+      "nivå": "Lantbruksmöten i Skaraborgs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Skaraborgs läns 21:a lantbruksmöte i Skara 1905",
+      "år": "1905",
+      "nivå": "Lantbruksmöten i Skaraborgs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Skaraborgs läns 22:a lantbruksmöte i Falköping 1910",
+      "år": "1910",
+      "nivå": "Lantbruksmöten i Skaraborgs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet i Tidaholm 1945",
+      "år": "1945",
+      "nivå": "Lantbruksmöten i Skaraborgs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "allmänna skånska lantbruksmötet i Ystad 1852",
+      "år": "1852",
+      "nivå": "Lantbruksmöten i Skåne",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "3:e allmänna skånska lantbruksmötet i Ängelholm 1855",
+      "år": "1855",
+      "nivå": "Lantbruksmöten i Skåne",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "4:e allmänna skånska lantbruksmötet",
+      "år": "",
+      "nivå": "Lantbruksmöten i Skåne",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "5:e allmänna skånska lantbruksmötet i Simrishamn 1858",
+      "år": "1858",
+      "nivå": "Lantbruksmöten i Skåne",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "6:e allmänna skånska lantbruksmötet i Lund 1859",
+      "år": "1859",
+      "nivå": "Lantbruksmöten i Skåne",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "7:e allmänna skånska lantbruksmötet",
+      "år": "",
+      "nivå": "Lantbruksmöten i Skåne",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "8:e allmänna skånska lantbruksmötet i Malmö 1861",
+      "år": "1861",
+      "nivå": "Lantbruksmöten i Skåne",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "9:e allmänna skånska lantbruksmötet i Kristianstad 1862",
+      "år": "1862",
+      "nivå": "Lantbruksmöten i Skåne",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "10:e allmänna skånska lantbruksmötet",
+      "år": "",
+      "nivå": "Lantbruksmöten i Skåne",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "11:e allmänna skånska lantbruksmötet 1866",
+      "år": "1866",
+      "nivå": "Lantbruksmöten i Skåne",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "12:e allmänna skånska lantbruksmötet i Ystad 1867",
+      "år": "1867",
+      "nivå": "Lantbruksmöten i Skåne",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "13:e allmänna skånska lantbruksmötet i Kristianstad 1870",
+      "år": "1870",
+      "nivå": "Lantbruksmöten i Skåne",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "14:e allmänna skånska lantbruksmötet i Malmö 1872",
+      "år": "1872",
+      "nivå": "Lantbruksmöten i Skåne",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "15:e allmänna skånska lantbruksmötet i Malmö 1875",
+      "år": "1875",
+      "nivå": "Lantbruksmöten i Skåne",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "16:e allmänna skånska lantbruksmötet i Kristianstad 1879",
+      "år": "1879",
+      "nivå": "Lantbruksmöten i Skåne",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "17:e allmänna skånska lantbruksmötet i Landskrona 1883",
+      "år": "1883",
+      "nivå": "Lantbruksmöten i Skåne",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "18:e allmänna skånska lantbruksmötet i Kristianstad 1889",
+      "år": "1889",
+      "nivå": "Lantbruksmöten i Skåne",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "19:e allmänna skånska lantbruksmötet i Ystad 1893",
+      "år": "1893",
+      "nivå": "Lantbruksmöten i Skåne",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "20:e allmänna skånska lantbruksmötet i Kristianstad 1899",
+      "år": "1899",
+      "nivå": "Lantbruksmöten i Skåne",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "21:a allmänna skånska lantbruksmötet i Helsingborg 1903",
+      "år": "1903",
+      "nivå": "Lantbruksmöten i Skåne",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "22:a allmänna skånska lantbruksmötet i Eslöv 1908",
+      "år": "1908",
+      "nivå": "Lantbruksmöten i Skåne",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Skånska hushållningssällskapens jubileumslantbruksmöte i Malmö 1914",
+      "år": "1914",
+      "nivå": "Lantbruksmöten i Skåne",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "24:e allmänna skånska lantbruksmötet i Lund 1945",
+      "år": "1945",
+      "nivå": "Lantbruksmöten i Skåne",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Södermanlands läns lantbruksmöte i Nyköping 1894",
+      "år": "1894",
+      "nivå": "Lantbruksmöten i Södermanlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Södermanlands läns lantbruksmöte i Eskilstuna 1899",
+      "år": "1899",
+      "nivå": "Lantbruksmöten i Södermanlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Södermanlands läns 24:e lantbruksmöte i Katrineholm 1904",
+      "år": "1904",
+      "nivå": "Lantbruksmöten i Södermanlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Södermanlands läns jubileumslantbruksmöte i Nyköping 1914",
+      "år": "1914",
+      "nivå": "Lantbruksmöten i Södermanlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Södermanlands läns lantbruksmöte i Eskilstuna 1939",
+      "år": "1939",
+      "nivå": "Lantbruksmöten i Södermanlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Södermanlands, Västmanlands och Örebro läns 1:a gemensamma lantbruksmöte i Eskilstuna 1878",
+      "år": "1878",
+      "nivå": "Lantbruksmöten i Södermanlands, Västmanlands och Örebro län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Södermanlands, Västmanlands och Örebro läns 2:a gemensamma lantbruksmöte i Örebro 1883",
+      "år": "1883",
+      "nivå": "Lantbruksmöten i Södermanlands, Västmanlands och Örebro län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Södermanlands, Västmanlands och Örebro läns 3:3 gemensamma lantbruksmöte i Västerås 1889",
+      "år": "1889",
+      "nivå": "Lantbruksmöten i Södermanlands, Västmanlands och Örebro län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Uppsala läns lantbruksmöte på Sätuna 1844",
+      "år": "1844",
+      "nivå": "Lantbruksmöten i Uppsala län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Uppsala läns lantbruksmöte på Aske 1845",
+      "år": "1845",
+      "nivå": "Lantbruksmöten i Uppsala län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Uppsala läns lantbruksmöte på Salsta 1858",
+      "år": "1858",
+      "nivå": "Lantbruksmöten i Uppsala län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Uppsala läns lantbruksmöte i Enköping 1897",
+      "år": "1897",
+      "nivå": "Lantbruksmöten i Uppsala län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Uppsala läns lantbruksmöte i Enköping 1903",
+      "år": "1903",
+      "nivå": "Lantbruksmöten i Uppsala län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Uppsala läns lantbruksmöte i Tierp 1905",
+      "år": "1905",
+      "nivå": "Lantbruksmöten i Uppsala län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Uppsala läns lantbruksmöte i Uppsala 1915",
+      "år": "1915",
+      "nivå": "Lantbruksmöten i Uppsala län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet i Karlstad 1859",
+      "år": "1859",
+      "nivå": "Lantbruksmöten i Värmlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet i Karlstad 1903",
+      "år": "1903",
+      "nivå": "Lantbruksmöten i Värmlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet i Karlstad 1929",
+      "år": "1929",
+      "nivå": "Lantbruksmöten i Värmlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet i Själevad 1861",
+      "år": "1861",
+      "nivå": "Lantbruksmöten i Västernorrlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet i Vivstavarv 1878",
+      "år": "1878",
+      "nivå": "Lantbruksmöten i Västernorrlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet i Härnösand 1879",
+      "år": "1879",
+      "nivå": "Lantbruksmöten i Västernorrlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Västmanlands läns 29:e lantbruksmöte i Köping 1885",
+      "år": "1885",
+      "nivå": "Lantbruksmöten i Västmanlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Västmanlands läns 30:e lantbruksmöte i Västerås 1894",
+      "år": "1894",
+      "nivå": "Lantbruksmöten i Västmanlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Västmanlands läns 31:a lantbruksmöte i Västerås 1908",
+      "år": "1908",
+      "nivå": "Lantbruksmöten i Västmanlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Västmanlands läns 32:a lantbruksmöte i Sala 1924",
+      "år": "1924",
+      "nivå": "Lantbruksmöten i Västmanlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet å Osdahl 1854",
+      "år": "1854",
+      "nivå": "Lantbruksmöten i Älvsborgs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet i Alingsås 1856",
+      "år": "1856",
+      "nivå": "Lantbruksmöten i Älvsborgs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet i Alingsås 1865",
+      "år": "1865",
+      "nivå": "Lantbruksmöten i Älvsborgs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet i Borås 1880",
+      "år": "1880",
+      "nivå": "Lantbruksmöten i Älvsborgs län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Älvsborgs läns norra hushållningssällskaps lantbruksmöte i Vänersborg 1895",
+      "år": "1895",
+      "nivå": "Lantbruksmöten i Älvsborgs läns norra del",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Örebro läns 1:a lantbruksmöte vid Hjälmarsnäs 1847",
+      "år": "1847",
+      "nivå": "Lantbruksmöten i Örebro län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Örebro läns 2:a lantbruksmöte vid Riseberga 1849",
+      "år": "1849",
+      "nivå": "Lantbruksmöten i Örebro län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Örebro läns 3:e lantbruksmöte vid Breven 1851",
+      "år": "1851",
+      "nivå": "Lantbruksmöten i Örebro län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Örebro läns 4:e lantbruksmöte vid Frövisdal 1853",
+      "år": "1853",
+      "nivå": "Lantbruksmöten i Örebro län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Örebro läns 5:e lantbruksmöte vid Yxe 1854",
+      "år": "1854",
+      "nivå": "Lantbruksmöten i Örebro län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet vid Margretelund 1855",
+      "år": "1855",
+      "nivå": "Lantbruksmöten i Örebro län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Örebro läns lantbruksmöte i Askersund 1858",
+      "år": "1858",
+      "nivå": "Lantbruksmöten i Örebro län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Örebro läns lantbruksmöte i Örebro 1899",
+      "år": "1899",
+      "nivå": "Lantbruksmöten i Örebro län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Örebro läns lantbruksmöte i Örebro 1928",
+      "år": "1928",
+      "nivå": "Lantbruksmöten i Örebro län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Örebro läns lantbruksmöte i Örebro 1953",
+      "år": "1953",
+      "nivå": "Lantbruksmöten i Örebro län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Östergötlands läns lantbruksmöte vid Mariehov 1851",
+      "år": "1851",
+      "nivå": "Lantbruksmöten i Östergötlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Östergötlands läns lantbruksmöte vid Finspång 1852",
+      "år": "1852",
+      "nivå": "Lantbruksmöten i Östergötlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Östergötlands läns lantbruksmöte vid Norsholm 1859",
+      "år": "1859",
+      "nivå": "Lantbruksmöten i Östergötlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Östergötlands läns lantbruksmöte i Norrköping 1863",
+      "år": "1863",
+      "nivå": "Lantbruksmöten i Östergötlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Östergötlands läns lantbruksmöte i Vadstena 1865",
+      "år": "1865",
+      "nivå": "Lantbruksmöten i Östergötlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Östergötlands läns lantbruksmöte i Linköping 1867",
+      "år": "1867",
+      "nivå": "Lantbruksmöten i Östergötlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Östergötlands läns lantbruksmöte i Norrköping 1869",
+      "år": "1869",
+      "nivå": "Lantbruksmöten i Östergötlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Östergötlands läns lantbruksmöte i Vadstena 1871",
+      "år": "1871",
+      "nivå": "Lantbruksmöten i Östergötlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Östergötlands läns lantbruksmöte i Linköping 1873",
+      "år": "1873",
+      "nivå": "Lantbruksmöten i Östergötlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Östergötlands läns lantbruksmöte i Vadstena 1879",
+      "år": "1879",
+      "nivå": "Lantbruksmöten i Östergötlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Östergötlands läns lantbruksmöte i Linköping 1883",
+      "år": "1883",
+      "nivå": "Lantbruksmöten i Östergötlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Östergötlands läns lantbruksmöte i Norrköping 1889",
+      "år": "1889",
+      "nivå": "Lantbruksmöten i Östergötlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Östergötlands läns lantbruksmöte i Vadstena 1893",
+      "år": "1893",
+      "nivå": "Lantbruksmöten i Östergötlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Östergötlands läns lantbruksmöte i Linköping 1898",
+      "år": "1898",
+      "nivå": "Lantbruksmöten i Östergötlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Östergötlands läns lantbruksmöte i Skänninge 1929",
+      "år": "1929",
+      "nivå": "Lantbruksmöten i Östergötlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet i Norrköping 1942",
+      "år": "1942",
+      "nivå": "Lantbruksmöten i Östergötlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet i Motala 1945",
+      "år": "1945",
+      "nivå": "Lantbruksmöten i Östergötlands län",
+      "notering": ""
+    },
+    {
+      "lantbruksmöte": "Lantbruksmötet i Motala 1957",
+      "år": "1957",
+      "nivå": "Lantbruksmöten i Östergötlands län",
+      "notering": ""
+    }
+  ],
+  "meta": {
+    "title": "Lantbruksmöten i Sverige - Free Download",
+    "description": "Nationella och regionala lantbruksmöten i Sverige med år, nivå eller län och noteringar. Contains 189 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Lantbruksmöten i Sverige | ListBase",
+    "seo_description": "Download Lantbruksmöten i Sverige — 189 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 189 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
