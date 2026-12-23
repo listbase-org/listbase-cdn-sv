@@ -1,0 +1,586 @@
+{
+  "id": "sv-konstutbildningar",
+  "name": "Konstutbildningar i Sverige",
+  "title": "Konstutbildningar i Sverige",
+  "description": "Konsthögskolor, yrkeshögskolor och förberedande konstskolor i Sverige, inklusive nedlagda skolor och tidigare namn.",
+  "category": "education",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 109,
+  "columns": [
+    {
+      "key": "skola",
+      "label": "Skola",
+      "type": "string"
+    },
+    {
+      "key": "ort_och_beskrivning",
+      "label": "Ort Och Beskrivning",
+      "type": "string"
+    },
+    {
+      "key": "kategori",
+      "label": "Kategori",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "skola": "Konstfack",
+      "ort_och_beskrivning": "Stockholm, självständig högskola för konst, konsthantverk och formgivning",
+      "kategori": "Konsthögskolor"
+    },
+    {
+      "skola": "Kungliga Konsthögskolan",
+      "ort_och_beskrivning": "Stockholm, självständig högskola för konst och arkitektur",
+      "kategori": "Konsthögskolor"
+    },
+    {
+      "skola": "Konsthögskolan i Malmö",
+      "ort_och_beskrivning": "institution inom Lunds universitet",
+      "kategori": "Konsthögskolor"
+    },
+    {
+      "skola": "HDK-Valand",
+      "ort_och_beskrivning": "institution för konst, foto och film inom Konstnärliga fakulteten vid Göteborgs universitet",
+      "kategori": "Konsthögskolor"
+    },
+    {
+      "skola": "Högskolan för design och konsthantverk",
+      "ort_och_beskrivning": "Göteborg, institution för konsthantverk och formgivning inom Konstnärliga fakulteten vid Göteborgs universitet,",
+      "kategori": "Konsthögskolor"
+    },
+    {
+      "skola": "HDK Steneby",
+      "ort_och_beskrivning": "Dals-Långed, utbildningar knutna till Högskolan för design och konsthantverk",
+      "kategori": "Konsthögskolor"
+    },
+    {
+      "skola": "Konsthögskolan i Umeå",
+      "ort_och_beskrivning": "enhet inom Umeå universitet",
+      "kategori": "Konsthögskolor"
+    },
+    {
+      "skola": "Designhögskolan i Umeå",
+      "ort_och_beskrivning": "enhet inom Umeå universitet",
+      "kategori": "Konsthögskolor"
+    },
+    {
+      "skola": "Beckmans Designhögskola",
+      "ort_och_beskrivning": "Stockholm, privat högskola",
+      "kategori": "Konsthögskolor"
+    },
+    {
+      "skola": "Stockholms konstnärliga högskola",
+      "ort_och_beskrivning": "",
+      "kategori": "Konsthögskolor"
+    },
+    {
+      "skola": "Formakademin i Lidköping",
+      "ort_och_beskrivning": "privat, branschägd yrkeshögskola för formgivning",
+      "kategori": "Yrkeshögskolor"
+    },
+    {
+      "skola": "The Swedish Academy of Realist Art",
+      "ort_och_beskrivning": "Simrishamn",
+      "kategori": "Yrkeshögskolor"
+    },
+    {
+      "skola": "Dômen konstskola",
+      "ort_och_beskrivning": "Göteborg, privat, stiftelseägd skola för måleri, skulptur och grafik",
+      "kategori": "Förberedande konstskolor med statlig finansiering 2015"
+    },
+    {
+      "skola": "Falkenbergs konstskola",
+      "ort_och_beskrivning": "",
+      "kategori": "Förberedande konstskolor med statlig finansiering 2015"
+    },
+    {
+      "skola": "Gerlesborgsskolan",
+      "ort_och_beskrivning": "Tanum och Stockholm",
+      "kategori": "Förberedande konstskolor med statlig finansiering 2015"
+    },
+    {
+      "skola": "Gotlands konstskola",
+      "ort_och_beskrivning": "Visby",
+      "kategori": "Förberedande konstskolor med statlig finansiering 2015"
+    },
+    {
+      "skola": "Grafikskolan i Stockholm",
+      "ort_och_beskrivning": "",
+      "kategori": "Förberedande konstskolor med statlig finansiering 2015"
+    },
+    {
+      "skola": "Göteborgs konstskola",
+      "ort_och_beskrivning": "",
+      "kategori": "Förberedande konstskolor med statlig finansiering 2015"
+    },
+    {
+      "skola": "Konstskolan Idun Lovén",
+      "ort_och_beskrivning": "Stockholm, privat målarskola",
+      "kategori": "Förberedande konstskolor med statlig finansiering 2015"
+    },
+    {
+      "skola": "Konstskolan Linnea",
+      "ort_och_beskrivning": "Skarpnäcks folkhögskola, Stockholm",
+      "kategori": "Förberedande konstskolor med statlig finansiering 2015"
+    },
+    {
+      "skola": "KV konstskola",
+      "ort_och_beskrivning": "Göteborg",
+      "kategori": "Förberedande konstskolor med statlig finansiering 2015"
+    },
+    {
+      "skola": "Lunds konst- och designskola",
+      "ort_och_beskrivning": "",
+      "kategori": "Förberedande konstskolor med statlig finansiering 2015"
+    },
+    {
+      "skola": "Nyckelviksskolan",
+      "ort_och_beskrivning": "Lidingö, privat skola för konst, konsthantverk, arkitektur och formgivning",
+      "kategori": "Förberedande konstskolor med statlig finansiering 2015"
+    },
+    {
+      "skola": "Pernbys målarskola",
+      "ort_och_beskrivning": "Stockholm",
+      "kategori": "Förberedande konstskolor med statlig finansiering 2015"
+    },
+    {
+      "skola": "Stenebyskolan",
+      "ort_och_beskrivning": "Dals Långed",
+      "kategori": "Förberedande konstskolor med statlig finansiering 2015"
+    },
+    {
+      "skola": "Sundsvalls konstskola",
+      "ort_och_beskrivning": "",
+      "kategori": "Förberedande konstskolor med statlig finansiering 2015"
+    },
+    {
+      "skola": "Umeå konstskola",
+      "ort_och_beskrivning": "",
+      "kategori": "Förberedande konstskolor med statlig finansiering 2015"
+    },
+    {
+      "skola": "Västerås konstskola",
+      "ort_och_beskrivning": "",
+      "kategori": "Förberedande konstskolor med statlig finansiering 2015"
+    },
+    {
+      "skola": "Örebro konstskola",
+      "ort_och_beskrivning": "Örebro",
+      "kategori": "Förberedande konstskolor med statlig finansiering 2015"
+    },
+    {
+      "skola": "Österlenskolan för konst och design",
+      "ort_och_beskrivning": "Simrishamn",
+      "kategori": "Förberedande konstskolor med statlig finansiering 2015"
+    },
+    {
+      "skola": "Basis Konstskola",
+      "ort_och_beskrivning": "Stockholm",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "Geijerskolan",
+      "ort_och_beskrivning": "Ransäter",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "Capellagården",
+      "ort_och_beskrivning": "Mörbylånga",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "Edsvik konstskola",
+      "ort_och_beskrivning": "Sollentuna",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "Eskilstuna folkhögskola",
+      "ort_och_beskrivning": "",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "Forsbergs skola",
+      "ort_och_beskrivning": "Stockholm",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "The Florence Academy of Art",
+      "ort_och_beskrivning": "svensk filial, Mölndal, måleri- och skulpturskola",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "Gamleby Fotoskola",
+      "ort_och_beskrivning": "Gamleby",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "Grimslövs folkhögskola",
+      "ort_och_beskrivning": "Grimslöv",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "Gustavus Primus målarskola",
+      "ort_och_beskrivning": "Göteborg",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "Hjo folkhögskola",
+      "ort_och_beskrivning": "",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "HV Skola",
+      "ort_och_beskrivning": "Stockholm",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "Katrinebergs folkhögskola",
+      "ort_och_beskrivning": "Hallands konstskola, Halmstad",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "Konstskolan i Kristianstad",
+      "ort_och_beskrivning": "",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "Kulturama",
+      "ort_och_beskrivning": "Stockholm",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "Kyrkeruds folkhögskola",
+      "ort_och_beskrivning": "Årjäng",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "Liljeholmens folkhögskola",
+      "ort_och_beskrivning": "Rimforsa",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "Kävesta folkhögskola",
+      "ort_och_beskrivning": "Örebro",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "Lunnevads folkhögskola",
+      "ort_och_beskrivning": "Linköping",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "Mullsjö folkhögskola",
+      "ort_och_beskrivning": "Mullsjö",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "Munka folkhögskola",
+      "ort_och_beskrivning": "Munka-Ljungby",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "Norrköpings konstskola",
+      "ort_och_beskrivning": "",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "Konstskolan Paletten",
+      "ort_och_beskrivning": "Göteborg",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "S:t Sigfrids folkhögskola",
+      "ort_och_beskrivning": "Växjö",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "Sigtuna folkhögskola",
+      "ort_och_beskrivning": "",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "Solviks folkhögskola",
+      "ort_och_beskrivning": "Frostkåge",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "Konstskolan i Stockholm",
+      "ort_och_beskrivning": "",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "Sunderby folkhögskola",
+      "ort_och_beskrivning": "Södra Sunderbyn",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "Sundsvalls konstskola",
+      "ort_och_beskrivning": "",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "Sätergläntan",
+      "ort_och_beskrivning": "Insjön, skola för konsthantverk och hemslöjd",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "Sörängens folkhögskola",
+      "ort_och_beskrivning": "Nässjö",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "Vårdinge by folkhögskola",
+      "ort_och_beskrivning": "Mölnbo",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "Väsby konstskola",
+      "ort_och_beskrivning": "Upplands Väsby",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "Växiö design- och konstskola",
+      "ort_och_beskrivning": "",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "Ågesta folkhögskola",
+      "ort_och_beskrivning": "Stockholm",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "Åredalens Folkhögskola",
+      "ort_och_beskrivning": "Undersåker. Konstutbildningar i Åredalen och i Frankrike",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "Ölands folkhögskola",
+      "ort_och_beskrivning": "Färjestaden",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "Önnestads Konstskola",
+      "ort_och_beskrivning": "Kristianstads kommun",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "Östra Grevie folkhögskola",
+      "ort_och_beskrivning": "Vellinge kommun",
+      "kategori": "Övriga förberedande konstskolor"
+    },
+    {
+      "skola": "Académie Libre",
+      "ort_och_beskrivning": "Stockholm",
+      "kategori": "Nedlagda konstskolor"
+    },
+    {
+      "skola": "Geijerskolan",
+      "ort_och_beskrivning": "Ransäter",
+      "kategori": "Nedlagda konstskolor"
+    },
+    {
+      "skola": "Althins målarskola",
+      "ort_och_beskrivning": "Stockholm",
+      "kategori": "Nedlagda konstskolor"
+    },
+    {
+      "skola": "Signe Barths målarskola",
+      "ort_och_beskrivning": "Stockholm",
+      "kategori": "Nedlagda konstskolor"
+    },
+    {
+      "skola": "Maj Brings målarskola",
+      "ort_och_beskrivning": "Stockholm",
+      "kategori": "Nedlagda konstskolor"
+    },
+    {
+      "skola": "Lena Börjesons skulpturskola",
+      "ort_och_beskrivning": "Stockholm",
+      "kategori": "Nedlagda konstskolor"
+    },
+    {
+      "skola": "Essem-skolan",
+      "ort_och_beskrivning": "Malmö",
+      "kategori": "Nedlagda konstskolor"
+    },
+    {
+      "skola": "FIDU Förberedande industridesignutbildning",
+      "ort_och_beskrivning": "Hällefors",
+      "kategori": "Nedlagda konstskolor"
+    },
+    {
+      "skola": "Grundskolan för konstnärlig utbildning",
+      "ort_och_beskrivning": "Stockholm",
+      "kategori": "Nedlagda konstskolor"
+    },
+    {
+      "skola": "Isaac Grünewalds målarskola",
+      "ort_och_beskrivning": "Stockholm",
+      "kategori": "Nedlagda konstskolor"
+    },
+    {
+      "skola": "Hjorths och Möllerbergs skulpturskola (1930-1934)",
+      "ort_och_beskrivning": "",
+      "kategori": "Nedlagda konstskolor"
+    },
+    {
+      "skola": "Konstnärsförbundets skola",
+      "ort_och_beskrivning": "Stockholm",
+      "kategori": "Nedlagda konstskolor"
+    },
+    {
+      "skola": "Axel Kulles målarskola",
+      "ort_och_beskrivning": "Stockholm",
+      "kategori": "Nedlagda konstskolor"
+    },
+    {
+      "skola": "Edvin Ollers målarskola",
+      "ort_och_beskrivning": "Stockholm",
+      "kategori": "Nedlagda konstskolor"
+    },
+    {
+      "skola": "Skånska målarskolan",
+      "ort_och_beskrivning": "Malmö",
+      "kategori": "Nedlagda konstskolor"
+    },
+    {
+      "skola": "Carl Wilhelmsons målarskola",
+      "ort_och_beskrivning": "Stockholm",
+      "kategori": "Nedlagda konstskolor"
+    },
+    {
+      "skola": "William Zadigs skulpturskola",
+      "ort_och_beskrivning": "Malmö",
+      "kategori": "Nedlagda konstskolor"
+    },
+    {
+      "skola": "Anders Beckmans Reklamskola",
+      "ort_och_beskrivning": "nuvarande Beckmans Designhögskola",
+      "kategori": "Tidigare namn på existerande institutioner"
+    },
+    {
+      "skola": "Atelier Stockholm",
+      "ort_och_beskrivning": "",
+      "kategori": "Tidigare namn på existerande institutioner"
+    },
+    {
+      "skola": "Edvard Berggrens Målarskola",
+      "ort_och_beskrivning": "nuvarande Konstskolan Idun Lovén",
+      "kategori": "Tidigare namn på existerande institutioner"
+    },
+    {
+      "skola": "Berggrens och Larssons Konstskola",
+      "ort_och_beskrivning": "nuvarande Konstskolan Idun Lovén",
+      "kategori": "Tidigare namn på existerande institutioner"
+    },
+    {
+      "skola": "Konstskolan Brage",
+      "ort_och_beskrivning": "Umeå (1977-79, föregångare till Konsthögskolan i Umeå, 1987 -)",
+      "kategori": "Tidigare namn på existerande institutioner"
+    },
+    {
+      "skola": "Fetcos skola för bildande konst",
+      "ort_och_beskrivning": "tidigare namn på Konstskolan i Stockholm",
+      "kategori": "Tidigare namn på existerande institutioner"
+    },
+    {
+      "skola": "Konstskolan Forum",
+      "ort_och_beskrivning": "Malmö, föregångare till Konsthögskolan i Malmö",
+      "kategori": "Tidigare namn på existerande institutioner"
+    },
+    {
+      "skola": "Hovedskous målarskola i Göteborg",
+      "ort_och_beskrivning": "nuvarande Göteborgs Konstskola",
+      "kategori": "Tidigare namn på existerande institutioner"
+    },
+    {
+      "skola": "Göteborgs Musei Ritskola",
+      "ort_och_beskrivning": "nuvarande Konsthögskolan Valand",
+      "kategori": "Tidigare namn på existerande institutioner"
+    },
+    {
+      "skola": "Göteborgs Musei Rit- och Målarskola",
+      "ort_och_beskrivning": "nuvarande Konsthögskolan Valand",
+      "kategori": "Tidigare namn på existerande institutioner"
+    },
+    {
+      "skola": "Högre konstindustriella skolan i Stockholm",
+      "ort_och_beskrivning": "del av dåvarande Tekniska skolan, nuvarande Konstfack",
+      "kategori": "Tidigare namn på existerande institutioner"
+    },
+    {
+      "skola": "Konstakademien i Stockholm. (1735-1978). Utbildningsdelen avskild 1978 till den nybildade Kungliga Konsthögskolan",
+      "ort_och_beskrivning": "",
+      "kategori": "Tidigare namn på existerande institutioner"
+    },
+    {
+      "skola": "Konstfackskolan i Stockholm",
+      "ort_och_beskrivning": "nuvarande Konstfack (1945-93)",
+      "kategori": "Tidigare namn på existerande institutioner"
+    },
+    {
+      "skola": "Konsthögskolan i Stockholm",
+      "ort_och_beskrivning": "nuvarande Kungliga Konsthögskolan",
+      "kategori": "Tidigare namn på existerande institutioner"
+    },
+    {
+      "skola": "Konstskolan Forum i Malmö",
+      "ort_och_beskrivning": "nuvarande Konsthögskolan i Malmö",
+      "kategori": "Tidigare namn på existerande institutioner"
+    },
+    {
+      "skola": "Otte Skölds målarskola",
+      "ort_och_beskrivning": "nuvarande Pernbys målarskola",
+      "kategori": "Tidigare namn på existerande institutioner"
+    },
+    {
+      "skola": "Slöjdföreningens skola i Göteborg",
+      "ort_och_beskrivning": "nuvarande Högskolan för Design och Konsthantverk vid Göteborgs Universitet",
+      "kategori": "Tidigare namn på existerande institutioner"
+    },
+    {
+      "skola": "Svenska Slöjdföreningens skola i Stockholm",
+      "ort_och_beskrivning": "nuvarande Konstfack (1845- )",
+      "kategori": "Tidigare namn på existerande institutioner"
+    },
+    {
+      "skola": "Slöjdskolan i Stockholm",
+      "ort_och_beskrivning": "nuvarande Konstfack (1860-79)",
+      "kategori": "Tidigare namn på existerande institutioner"
+    },
+    {
+      "skola": "Tekniska skolan i Stockholm",
+      "ort_och_beskrivning": "nuvarande Konstfack (1869-1945)",
+      "kategori": "Tidigare namn på existerande institutioner"
+    },
+    {
+      "skola": "Tekniska söndags- och aftonskolan i Stockholm",
+      "ort_och_beskrivning": "nuvarande Konstfack ( - 1860)",
+      "kategori": "Tidigare namn på existerande institutioner"
+    },
+    {
+      "skola": "Valands konstskola",
+      "ort_och_beskrivning": "nuvarande Konsthögskolan Valand",
+      "kategori": "Tidigare namn på existerande institutioner"
+    },
+    {
+      "skola": "Tekniska skolan i Lund",
+      "ort_och_beskrivning": "nuvarande Polhemsskolan i Lund",
+      "kategori": "Tidigare namn på existerande institutioner"
+    }
+  ],
+  "meta": {
+    "title": "Konstutbildningar i Sverige - Free Download",
+    "description": "Konsthögskolor, yrkeshögskolor och förberedande konstskolor i Sverige, inklusive nedlagda skolor och tidigare namn. Contains 109 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Konstutbildningar i Sverige | ListBase",
+    "seo_description": "Download Konstutbildningar i Sverige — 109 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 109 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

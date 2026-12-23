@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-23T02:26:23.850Z",
-  "total_datasets": 644,
-  "total_records": 2291867,
+  "generated": "2026-12-23T02:26:32.886Z",
+  "total_datasets": 645,
+  "total_records": 2291976,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "entertainment",
@@ -1343,6 +1343,30 @@
         "xlsx": {
           "name": "sv-gymnasieelever-per-program-2025-26_SV.xlsx",
           "size": 8308
+        }
+      }
+    },
+    {
+      "id": "sv-konstutbildningar",
+      "name": "Konstutbildningar i Sverige",
+      "category": "education",
+      "record_count": 109,
+      "columns": [
+        "skola",
+        "ort_och_beskrivning",
+        "kategori"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 19396,
+      "files": {
+        "csv": {
+          "name": "sv-konstutbildningar_SV.csv",
+          "size": 9736
+        },
+        "xlsx": {
+          "name": "sv-konstutbildningar_SV.xlsx",
+          "size": 10272
         }
       }
     },
