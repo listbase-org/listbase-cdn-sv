@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-23T02:26:13.559Z",
-  "total_datasets": 643,
-  "total_records": 2291422,
+  "generated": "2026-12-23T02:26:23.850Z",
+  "total_datasets": 644,
+  "total_records": 2291867,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "education",
@@ -1113,6 +1113,34 @@
         "xlsx": {
           "name": "sv-hovleverantorer_SV.xlsx",
           "size": 10008
+        }
+      }
+    },
+    {
+      "id": "sv-jarnbruk",
+      "name": "Järnbruk i Sverige",
+      "category": "economy",
+      "record_count": 445,
+      "columns": [
+        "namn",
+        "landskap",
+        "etableringsår",
+        "nedlagt_eller_övergång_år",
+        "socken",
+        "nuvarande_kommun",
+        "noteringar"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 116909,
+      "files": {
+        "csv": {
+          "name": "sv-jarnbruk_SV.csv",
+          "size": 37442
+        },
+        "xlsx": {
+          "name": "sv-jarnbruk_SV.xlsx",
+          "size": 27743
         }
       }
     },

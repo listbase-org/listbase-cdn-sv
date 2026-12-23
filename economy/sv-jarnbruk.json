@@ -1,0 +1,4066 @@
+{
+  "id": "sv-jarnbruk",
+  "name": "Järnbruk i Sverige",
+  "title": "Järnbruk i Sverige",
+  "description": "Järnbruk och hyttor i Sverige efter landskap. För vissa landskap anges även etableringsår, nedläggningsår, socken och nuvarande kommun.",
+  "category": "economy",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 445,
+  "columns": [
+    {
+      "key": "namn",
+      "label": "Namn",
+      "type": "string"
+    },
+    {
+      "key": "landskap",
+      "label": "Landskap",
+      "type": "string"
+    },
+    {
+      "key": "etableringsår",
+      "label": "EtableringsåR",
+      "type": "number"
+    },
+    {
+      "key": "nedlagt_eller_övergång_år",
+      "label": "Nedlagt Eller öVergåNg åR",
+      "type": "number"
+    },
+    {
+      "key": "socken",
+      "label": "Socken",
+      "type": "string"
+    },
+    {
+      "key": "nuvarande_kommun",
+      "label": "Nuvarande Kommun",
+      "type": "string"
+    },
+    {
+      "key": "noteringar",
+      "label": "Noteringar",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "namn": "Kockums jernverk i Kallinge",
+      "landskap": "Blekinge",
+      "etableringsår": "1849",
+      "nedlagt_eller_övergång_år": "1991",
+      "socken": "Ronneby",
+      "nuvarande_kommun": "Ronneby",
+      "noteringar": "Tillverkning av bland annat stålgjutgods och tunnplåt. Även mekanisk verkstad. Ägt av familjen Kockum fram till och med 1976. Gjuteriet nedlagt 1991."
+    },
+    {
+      "namn": "Olofström",
+      "landskap": "Blekinge",
+      "etableringsår": "1735",
+      "nedlagt_eller_övergång_år": "I drift",
+      "socken": "Jämshög",
+      "nuvarande_kommun": "Olofström",
+      "noteringar": "Järnbruk, som blev modern järn- och stålindustri under Svenska Stålpressnings AB:s ägo 1887-1969, därefter i Volvo Personvagnars ägo. Verkstadsindustri."
+    },
+    {
+      "namn": "Kollerö",
+      "landskap": "Bohuslän",
+      "etableringsår": "1725",
+      "nedlagt_eller_övergång_år": "1893 c:a",
+      "socken": "Södra Ryr",
+      "nuvarande_kommun": "Uddevalla",
+      "noteringar": "Manufakturverk med tillverkning av brännstål."
+    },
+    {
+      "namn": "Annefors",
+      "landskap": "Dalarna",
+      "etableringsår": "1736",
+      "nedlagt_eller_övergång_år": "1896",
+      "socken": "Säfsnäs",
+      "nuvarande_kommun": "Ludvika",
+      "noteringar": "Ingick i Gravendalsverken, en samling järnbruk i Säfsnäs socken. Stångjärnssmide, och från 1876 hytta. På platsen för det nedlagda bruket byggdes Fredriksbergs sulfitfabrik 1898 (senare även pappersbruk) (nedlagt 1971)."
+    },
+    {
+      "namn": "Avesta",
+      "landskap": "Dalarna",
+      "etableringsår": "1636",
+      "nedlagt_eller_övergång_år": "I drift",
+      "socken": "Avesta",
+      "nuvarande_kommun": "Avesta",
+      "noteringar": "En hytta fanns i Avesta på medeltiden. Från 1600-talet till och med mitten av 1800-talet var Avesta främst kopparverk, med mindre ståltillverkning. Modern stålindustri från och med 1874. Den sista hyttan lades ned 1938. Avesta främsta produkt är numera av rostfritt stål. Ägare är finska Outukumpu."
+    },
+    {
+      "namn": "Billsjön",
+      "landskap": "Dalarna",
+      "etableringsår": "1644",
+      "nedlagt_eller_övergång_år": "1908/1909",
+      "socken": "Söderbärke",
+      "nuvarande_kommun": "Smedjebacken",
+      "noteringar": "Billsjö hytta ägdes sista åren innan nedläggningen av Skinnskattebergs bruksegare"
+    },
+    {
+      "namn": "Björnhyttan",
+      "landskap": "Dalarna",
+      "etableringsår": "1654",
+      "nedlagt_eller_övergång_år": "1865",
+      "socken": "Grangärde",
+      "nuvarande_kommun": "Ludvika",
+      "noteringar": "Björnhytte masugn kallades ursprungligen Rävåla masugn. Under 1800-talet ingick hyttan i Färna- och Bockhammars fideikommiss, men frånsåldes på 1890-talet. Hyttan blåstes ned 1865."
+    },
+    {
+      "namn": "Björsjö",
+      "landskap": "Dalarna",
+      "etableringsår": "1656",
+      "nedlagt_eller_övergång_år": "1931",
+      "socken": "Norrbärke",
+      "nuvarande_kommun": "Smedjebacken",
+      "noteringar": "Den första Billsjö hytta byggdes upp av bergsmän, ytterligare en byggdes av Malingsbo brukägare 1658. I Malingsbo, och senare Klotens ägo var Björsjö tills staten löste in egendomen vid sekelskiftet 1900. Hyttan var därefter utarrenderad."
+    },
+    {
+      "namn": "Bommarsbo",
+      "landskap": "Dalarna",
+      "etableringsår": "1600-tal",
+      "nedlagt_eller_övergång_år": "1870",
+      "socken": "Norrbärke",
+      "nuvarande_kommun": "Smedjebacken",
+      "noteringar": "Bommarsbo hytta, även stavat Bomarsbo."
+    },
+    {
+      "namn": "Brattfors",
+      "landskap": "Dalarna",
+      "etableringsår": "1500-tal, före",
+      "nedlagt_eller_övergång_år": "1905 c:a",
+      "socken": "Garpenberg",
+      "nuvarande_kommun": "Hedemora",
+      "noteringar": "Bruket är troligen av medeltida ursprung. Hyttan nedlades på 1600-talet. Stångjärnstillverkningen, som fanns kvar in på början av 1900-talet, bedrevs på slutet med lancashiresmide."
+    },
+    {
+      "namn": "Bredsjö",
+      "landskap": "Dalarna",
+      "etableringsår": "1678 c:a",
+      "nedlagt_eller_övergång_år": "1875",
+      "socken": "Norrbärke",
+      "nuvarande_kommun": "Smedjebacken",
+      "noteringar": "Bredsjö hytta"
+    },
+    {
+      "namn": "Bråfall",
+      "landskap": "Dalarna",
+      "etableringsår": "1400 c:a",
+      "nedlagt_eller_övergång_år": "1792",
+      "socken": "Silvberg",
+      "nuvarande_kommun": "Säter",
+      "noteringar": "Den sista hyttan exploderade 1792. Därefter flyttades verksamheten till närbelägna Ulfshyttan."
+    },
+    {
+      "namn": "Dormsjö",
+      "landskap": "Dalarna",
+      "etableringsår": "1400-tal",
+      "nedlagt_eller_övergång_år": "1900",
+      "socken": "Garpenberg",
+      "nuvarande_kommun": "Hedemora",
+      "noteringar": "Järnhantering finns dokumenterad sedan 1477. På 1600-talet fanns hammare och hytta, senare även en kopparhytta. 1782 fick Garpenbergs bruk privilegium för Dormsjö bruk, och en mekanisk verkstad anlades som var i drift till år 1900. Hyttan lades ned 1893"
+    },
+    {
+      "namn": "Dalfors",
+      "landskap": "Dalarna",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "nedlagt",
+      "socken": "Ore",
+      "nuvarande_kommun": "Rättvik",
+      "noteringar": ""
+    },
+    {
+      "namn": "Davidshyttan",
+      "landskap": "Dalarna",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "nedlagt",
+      "socken": "Hedemora",
+      "nuvarande_kommun": "Hedemora",
+      "noteringar": ""
+    },
+    {
+      "namn": "Dräcke",
+      "landskap": "Dalarna",
+      "etableringsår": "1538",
+      "nedlagt_eller_övergång_år": "1860",
+      "socken": "Hedemora",
+      "nuvarande_kommun": "Hedemora",
+      "noteringar": "Dräcke ingick i Prästhytte bruk. Hyttan finns nämnd 1538, en hammare 1640. Både hammarsmidet och hyttan lades ned 1860."
+    },
+    {
+      "namn": "Dådran",
+      "landskap": "Dalarna",
+      "etableringsår": "1804",
+      "nedlagt_eller_övergång_år": "1915",
+      "socken": "Rättvik",
+      "nuvarande_kommun": "Rättvik",
+      "noteringar": "Bruket har haft både hytta och hammare. Köptes upp 1878 och ingick i den samling järnbruk som kallades Ockelboverken. Verksamheten vid bruket avtog senare, för att helt avstanna då spiksmedjan lades ned 1915."
+    },
+    {
+      "namn": "Finnbo",
+      "landskap": "Dalarna",
+      "etableringsår": "1630",
+      "nedlagt_eller_övergång_år": "1907",
+      "socken": "Norrbärke",
+      "nuvarande_kommun": "Smedjebacken",
+      "noteringar": "Finnbo hytta ingick i Ferna och Bockhammars fideikommiss in på 1910-talet då egendomen frånsåldes."
+    },
+    {
+      "namn": "Flatenberg",
+      "landskap": "Dalarna",
+      "etableringsår": "1600 c:a",
+      "nedlagt_eller_övergång_år": "1918",
+      "socken": "Norrbärke",
+      "nuvarande_kommun": "Smedjebacken",
+      "noteringar": "Flatenbergs hytta ägdes av bergsmän. Nedlagd 1918, och senare restaurerad."
+    },
+    {
+      "namn": "Fors",
+      "landskap": "Dalarna",
+      "etableringsår": "1689",
+      "nedlagt_eller_övergång_år": "1925",
+      "socken": "Folkärna",
+      "nuvarande_kommun": "Avesta",
+      "noteringar": "En hammare anlades av bergsmän 1689. Bruket var i Garpenbergs AB ägo från 1868, och 1882 byggs en ny hytta. Ståltillverkning enligt martinmetoden inleddes 1896. Driften vid bruken lades ned 1925, bortsett från den 1895 anlagda sulfitfabriken vilken är ursprunget till dagens kartongindustri i Stora Enso:s ägo."
+    },
+    {
+      "namn": "Fredriksberg",
+      "landskap": "Dalarna",
+      "etableringsår": "1729",
+      "nedlagt_eller_övergång_år": "1898",
+      "socken": "Säfsnäs",
+      "nuvarande_kommun": "Ludvika",
+      "noteringar": "Ingick i Säfsnäsbruken. En hammarsmedja tillkom 1729, plåthammare och stålsmedja 1769, spiksmedja 1835. Ombyggd för lancashiresmide 1848-49."
+    },
+    {
+      "namn": "Furudal",
+      "landskap": "Dalarna",
+      "etableringsår": "1709",
+      "nedlagt_eller_övergång_år": "1884",
+      "socken": "Ore",
+      "nuvarande_kommun": "Rättvik",
+      "noteringar": "Bruket var ursprungligen tänkt som styckebruk. Större tillverkning kom igång på 1770-talet, och bruket blev känt för sin kättingtillverkning och mekaniska verkstad. Kättingsmidet flyttades 1884 till Ljusne bruk i Hälsingland."
+    },
+    {
+      "namn": "Gessberg",
+      "landskap": "Dalarna",
+      "etableringsår": "1663",
+      "nedlagt_eller_övergång_år": "1873",
+      "socken": "Norrbärke",
+      "nuvarande_kommun": "Smedjebacken",
+      "noteringar": "Gessbergs (eller Gesberg) hytta var underordnad Skinnskattebergs bruk."
+    },
+    {
+      "namn": "Gonäs",
+      "landskap": "Dalarna",
+      "etableringsår": "1602",
+      "nedlagt_eller_övergång_år": "1926",
+      "socken": "Grangärde",
+      "nuvarande_kommun": "Ludvika",
+      "noteringar": "Gonäs var vid nedläggningen en av de sista bergsmanshyttorn i landet."
+    },
+    {
+      "namn": "Gravendal",
+      "landskap": "Dalarna",
+      "etableringsår": "1721",
+      "nedlagt_eller_övergång_år": "1916",
+      "socken": "Säfsnäs",
+      "nuvarande_kommun": "Ludvika",
+      "noteringar": "Ett av Säfsnäsbruken. Bruket hade ursprungligen räckhammare för stångjärnssmide, spik- och plåtsmedja. I slutet av 1800-talet byggdes även ett valsverk. Till bruket hörde Strömsdals hytta. Efter nedläggningen revs hammarsmedjan 1930. En rekonstruktion av smedjan har senare gjorts på plats."
+    },
+    {
+      "namn": "Grängshammar",
+      "landskap": "Dalarna",
+      "etableringsår": "1400-talets senare del",
+      "nedlagt_eller_övergång_år": "1877",
+      "socken": "Silvberg",
+      "nuvarande_kommun": "Säter",
+      "noteringar": "Grängshyttan finns dokumenterad sedan senare delen av 1400-talet. Från 1624 fanns en hammarsmedja på platsen. Bruket i Grängshammar lades ned på 1870-talet på grund av att smideshammare utkonkurrerades av mer effektiva metoder."
+    },
+    {
+      "namn": "Hagge bruk",
+      "landskap": "Dalarna",
+      "etableringsår": "1629",
+      "nedlagt_eller_övergång_år": "1910",
+      "socken": "Norrbärke",
+      "nuvarande_kommun": "Smedjebacken",
+      "noteringar": "Bruket ska ha grundats 1629 av Johan Brusenhagen, men redan på 1500-talet fanns smedjor och hamrar i området. På senare år har även lämningar efter en hytta från så tidigt som 1100-talet hittats. Hagge var ett av de bruk som startade det vid den tiden moderna Smedjebackens Walsverk 1856. Driften vid bruket, som på slutet begagnade sig av lancashiresmide, upphörde 1910. Sistnämnda år såldes egendomen till Grängesbergs grufaktiebolag"
+    },
+    {
+      "namn": "Horndal",
+      "landskap": "Dalarna",
+      "etableringsår": "1650",
+      "nedlagt_eller_övergång_år": "1979",
+      "socken": "By",
+      "nuvarande_kommun": "Avesta",
+      "noteringar": "Järnbrukets anlades officiellt år 1650 av Isak Kock/Cronström, men både en hammare och hytta fanns där sedan tidigare (minst 1500-talet) ägda av bergsmän. Under 1800- och 1900-talen blev Horndal en modern stålindustri, men lancashiresmide fanns kvar parallellt till 1942. Den sista hyttan lades ned 1945. Bruket producerade främst handelsstål, och ägdes av Fagersta Bruks AB. Sista tiden bestod bruket av martinstålverk, götvalsverk och finvalsverk. 1972-79 utarrenderat till Boxholms AB, därefter nedlades driften."
+    },
+    {
+      "namn": "Hällsjön",
+      "landskap": "Dalarna",
+      "etableringsår": "1639",
+      "nedlagt_eller_övergång_år": "1889",
+      "socken": "Norrbärke",
+      "nuvarande_kommun": "Smedjebacken",
+      "noteringar": "1893 byggdes en kraftstation vid Hellsjö hytta av Grängesbergs konst- och jernvägsbolag.. Hyttan revs 1910."
+    },
+    {
+      "namn": "Klenshyttan",
+      "landskap": "Dalarna",
+      "etableringsår": "1605",
+      "nedlagt_eller_övergång_år": "1920",
+      "socken": "Ludvika",
+      "nuvarande_kommun": "Ludvika",
+      "noteringar": "Klenshyttan är en gammal bergsmanhytta, som på 1840-talet delvis hamnade i Hagge bruks ägo. Masugnen, som nybyggdes 1882, är bevarad."
+    },
+    {
+      "namn": "Kloster",
+      "landskap": "Dalarna",
+      "etableringsår": "1400-tal",
+      "nedlagt_eller_övergång_år": "1888",
+      "socken": "Husby",
+      "nuvarande_kommun": "Hedemora",
+      "noteringar": "En hytta fanns redan under 1400-talet - \"Riddarhyttan\" kallad. Namnet Kloster kommer ett kloster som fanns på platsen 1477-1527. Kruttillverkning 1741-1870-tal. Plåtvalsverk från 1801. Bruket nedlades 1888, och driften flyttades till den moderna stålindustrin Klosterverken i Långshyttan."
+    },
+    {
+      "namn": "Korsån",
+      "landskap": "Dalarna",
+      "etableringsår": "1841",
+      "nedlagt_eller_övergång_år": "1930",
+      "socken": "Sundborn",
+      "nuvarande_kommun": "Falun",
+      "noteringar": "Korsån eller Korså bruk var Bergslagets/Stora Kopparbergs Bergslags stångjärnssmedja, med lancashiresmide som smidesmetod. Vid bruket tillverkades ett välkänt ämnesjärn till fjäderstål, sålt under namnet \"Diamond Brand\" i Storbritannien. Efter nedläggningen revs smedjan, men de stora vattenhjulen bevarades liksom de vattendrivna hamrarna."
+    },
+    {
+      "namn": "Larsbo",
+      "landskap": "Dalarna",
+      "etableringsår": "1500-tal",
+      "nedlagt_eller_övergång_år": "1907",
+      "socken": "Söderbärke",
+      "nuvarande_kommun": "Smedjebacken",
+      "noteringar": "Bruket hade ursprung i en av bergsmän ägda hytta (känd sedan 1539) och hammare, men kom att vara i brukspatroners ägo från och med 1640-talet. Till följd av uppbyggnaden av ett modernt järnverk i Vikmanshyttan lade ägarna ned bruket 1907."
+    },
+    {
+      "namn": "Laxsjön",
+      "landskap": "Dalarna",
+      "etableringsår": "1500-tal",
+      "nedlagt_eller_övergång_år": "1877",
+      "socken": "Grangärde",
+      "nuvarande_kommun": "Ludvika",
+      "noteringar": "Laxsjö hytta finns skriftligt belagd 1579. 1626 anlades en ny bergsbergsmanshytta, vilken på 1800-talet kom i Forsbacka och Limå bruksägares ägo."
+    },
+    {
+      "namn": "Lexsjöbo",
+      "landskap": "Dalarna",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "nedlagt",
+      "socken": "Söderbärke",
+      "nuvarande_kommun": "Smedjebacken",
+      "noteringar": ""
+    },
+    {
+      "namn": "Limå",
+      "landskap": "Dalarna",
+      "etableringsår": "1804",
+      "nedlagt_eller_övergång_år": "1878",
+      "socken": "Siljansnäs",
+      "nuvarande_kommun": "Leksand",
+      "noteringar": "Hyttan nedlades 1872, och 1878 smidet."
+    },
+    {
+      "namn": "Ludvika",
+      "landskap": "Dalarna",
+      "etableringsår": "1550 c:a",
+      "nedlagt_eller_övergång_år": "1920",
+      "socken": "Ludvika",
+      "nuvarande_kommun": "Ludvika",
+      "noteringar": "Bruket anlades som kronobruk av Gustav Vasa."
+    },
+    {
+      "namn": "Lågfors",
+      "landskap": "Dalarna",
+      "etableringsår": "1500-tal",
+      "nedlagt_eller_övergång_år": "1860",
+      "socken": "Hedemora",
+      "nuvarande_kommun": "Hedemora",
+      "noteringar": "Hyttan försvann redan på 1650-talet. Den sista hammarsmedjan lades ned 1860."
+    },
+    {
+      "namn": "Långshyttan",
+      "landskap": "Dalarna",
+      "etableringsår": "1400-tal",
+      "nedlagt_eller_övergång_år": "I drift",
+      "socken": "Husby",
+      "nuvarande_kommun": "Hedemora",
+      "noteringar": "En hytta ägda av bergsmän fanns troligen redan på 1400-talet. Senare tillkom även flera hammarsmedjor, och på 1850-talet kom Långshyttan i Klosters bruk ägo. Därefter byggdes en modern stålindustri upp; Klosterverken - från 1927 i Fagersta Bruks AB:s ägo. Den sista hyttan lades ned 1948, och ståltillverkningen upphörde 1971. Den kvarvarande verksamheten, kallvalsade rostfria band samt valstråd och band i snabbstål, tillverkas av Outokumpu Stainless respektive Erasteel Kloster."
+    },
+    {
+      "namn": "Malingsbo",
+      "landskap": "Dalarna",
+      "etableringsår": "1624 c:a",
+      "nedlagt_eller_övergång_år": "1891",
+      "socken": "Malingsbo",
+      "nuvarande_kommun": "Smedjebacken",
+      "noteringar": "En hytta och hammare anlades av bergsmän. Något senare anlades även en hammare av bruksägare Marcus Kocks, och hela bruket kom i hans ägo senare. Bruket var sedan i olika bruksägares ägo, och blev ståndsmässigt bebyggt med den herrgård som ännu finns kvar. Sista delen av bruket som lades ned var spiksmedjan 1891."
+    },
+    {
+      "namn": "Matsbo",
+      "landskap": "Dalarna",
+      "etableringsår": "1644",
+      "nedlagt_eller_övergång_år": "1907",
+      "socken": "Norrbärke",
+      "nuvarande_kommun": "Smedjebacken",
+      "noteringar": "Matsbo hytta, en mulltimmerhytta, är bevarad som ruin."
+    },
+    {
+      "namn": "Noraå",
+      "landskap": "Dalarna",
+      "etableringsår": "1803",
+      "nedlagt_eller_övergång_år": "1869",
+      "socken": "Stora Tuna",
+      "nuvarande_kommun": "Borlänge",
+      "noteringar": "Lämningar efter stångjärnbruket, som anlades av landshövdingen John Magnus af Nordin, finns ännu"
+    },
+    {
+      "namn": "Norhyttan",
+      "landskap": "Dalarna",
+      "etableringsår": "1642",
+      "nedlagt_eller_övergång_år": "1909",
+      "socken": "Grangärde",
+      "nuvarande_kommun": "Ludvika",
+      "noteringar": "Norhyttan anlades av bergsmän. Senare köpte Ludvika och Säfsnäsbrukens ägare andelar av hyttan."
+    },
+    {
+      "namn": "Norn",
+      "landskap": "Dalarna",
+      "etableringsår": "1628",
+      "nedlagt_eller_övergång_år": "1916",
+      "socken": "Hedemora",
+      "nuvarande_kommun": "Hedemora",
+      "noteringar": "Bruket kom på 1700-talet i familjen Söderhielms ägo. Det bestod då av hytta samt tre hammare. 1874 såldes Norn till nybildades Larsbo-Norns AB. Smidet nedlades 1899, och hyttan 1916, då hyttdriften koncentrerades till järnverket i Vikmanshyttan. Hammarsmedja och hytta finns kvar, och vårdas som industriminnen."
+    },
+    {
+      "namn": "Nyfors",
+      "landskap": "Dalarna",
+      "etableringsår": "1600-tal",
+      "nedlagt_eller_övergång_år": "1899",
+      "socken": "Malingsbo",
+      "nuvarande_kommun": "Smedjebacken",
+      "noteringar": "Nyfors smedja ägdes av Malingsbo bruksägare, senare Klotens AB. Smedjan nedlagd samma år staten köpte egendomen."
+    },
+    {
+      "namn": "Nyhammar",
+      "landskap": "Dalarna",
+      "etableringsår": "1600-tal",
+      "nedlagt_eller_övergång_år": "I drift",
+      "socken": "Grangärde",
+      "nuvarande_kommun": "Ludvika",
+      "noteringar": "En hytta, \"Abäckshyttan\", och en hammare ägdes av ett antal bergsmän på 1680-talet. Dessa hade olika ägare, men förenades i början av 1800-talet under en ägare. Vid mitten av 1850-talet var Nyhammars ägare en av stiftarna till den moderna stålindustrin Smedjebackens Walsverk. Även Nyhammar rustades till ett för tiden modernt järnbruk med valsverk och ståltillverkning enligt bessemerprocessen. Smedjan lades ned 1916, och hyttan 1927. Därefter har företaget övergått till verkstadsindustriell karaktär och tillverkar numera kvarnar och anrikningsmaskiner för stål- och metallindustrin."
+    },
+    {
+      "namn": "Näs",
+      "landskap": "Dalarna",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "1953",
+      "socken": "By",
+      "nuvarande_kommun": "Avesta",
+      "noteringar": "Näs bruk ägdes av närliggande Horndals järnverk, och de båda ingick från 1920-talet i Fagersta Bruks AB. Vid Näs fanns en hytta, och på 1880-tal tillkom även tråd- och finvalsverk på 1880-talet. Verksamheten nedlades 1953, då driften koncentrerades till Horndal."
+    },
+    {
+      "namn": "Prästhyttan",
+      "landskap": "Dalarna",
+      "etableringsår": "1400-tal",
+      "nedlagt_eller_övergång_år": "1800-tal",
+      "socken": "Hedemora",
+      "nuvarande_kommun": "Hedemora",
+      "noteringar": "En hytta fanns redan 1461, då platsen benämns praestahytthone. Hyttan försvann dock i slutet av 1500-talet eller början av 1600-talet. Därefter fanns en hammarsmedja på platsen som försvann under 1800-talet (före 1890)."
+    },
+    {
+      "namn": "Risshyttan",
+      "landskap": "Dalarna",
+      "etableringsår": "1590 c:a",
+      "nedlagt_eller_övergång_år": "nedlagt",
+      "socken": "Silvberg",
+      "nuvarande_kommun": "Säter",
+      "noteringar": "Benämns även \"Rishyttan\"."
+    },
+    {
+      "namn": "Rämshyttan",
+      "landskap": "Dalarna",
+      "etableringsår": "1600-tal",
+      "nedlagt_eller_övergång_år": "1903",
+      "socken": "Stora Tuna",
+      "nuvarande_kommun": "Borlänge",
+      "noteringar": "Hytta och hammare finns omnämnda sedan 1640-talet. Hyttan nedlades 1903."
+    },
+    {
+      "namn": "Rävåla",
+      "landskap": "Dalarna",
+      "etableringsår": "1634",
+      "nedlagt_eller_övergång_år": "1865",
+      "socken": "Grangärde",
+      "nuvarande_kommun": "Ludvika",
+      "noteringar": "Rävåla hytta."
+    },
+    {
+      "namn": "Rörshyttan",
+      "landskap": "Dalarna",
+      "etableringsår": "1500-tal",
+      "nedlagt_eller_övergång_år": "1800-tal, mitten",
+      "socken": "Husby",
+      "nuvarande_kommun": "Hedemora",
+      "noteringar": "Hyttan lades ned 1818, medan hammaren ska ha varit i drift in till mitten av 1800-talet. Ruiner efter dessa finns kvar."
+    },
+    {
+      "namn": "Saxehammar",
+      "landskap": "Dalarna",
+      "etableringsår": "1500-tal, början",
+      "nedlagt_eller_övergång_år": "1907",
+      "socken": "Söderbärke",
+      "nuvarande_kommun": "Smedjebacken",
+      "noteringar": "\"Saxe hytta\" finns skriftligt belagd 1540, och 1562 anlades även en hammare. Från 1600-talet i bruksägaren Marcus Kocks ägo, och därefter bland annat familjen Tersmeden. Hyttan lades ned på 1870-talet, då driften koncentrerades till ägarbolagets Larsbo-Norns AB:s andra hyttor i Norn och Vikmanshyttan. Hammarsmedjan, som hade lancashiresmide den sista tiden, lades ned 1907."
+    },
+    {
+      "namn": "Saxhyttan",
+      "landskap": "Dalarna",
+      "etableringsår": "1633",
+      "nedlagt_eller_övergång_år": "1856",
+      "socken": "Grangärde",
+      "nuvarande_kommun": "Ludvika",
+      "noteringar": "Hyttan finns kvar som ruin."
+    },
+    {
+      "namn": "Siljansfors",
+      "landskap": "Dalarna",
+      "etableringsår": "1740",
+      "nedlagt_eller_övergång_år": "1876",
+      "socken": "Mora",
+      "nuvarande_kommun": "Mora",
+      "noteringar": "Bruket fick privilegier redan 1738, men hyttan togs inte i drift förrän två år senare, samtidigt som stångjärnshammaren. Senare tillkom två hammare vardera för knippsmide och plåtsmide. I följande ordning bedrevs franche-comté-smide, lancashiresmide och slutligen tillverkades stål enligt bessemerprocessen innan bruket nedlades 1878 efter en konkurs två år tidigare."
+    },
+    {
+      "namn": "Silvhytteå",
+      "landskap": "Dalarna",
+      "etableringsår": "1787/1600-tal",
+      "nedlagt_eller_övergång_år": "1875 c:a",
+      "socken": "Husby",
+      "nuvarande_kommun": "Hedemora",
+      "noteringar": "På 1600-talet fanns både krutbruk och silverhytta, därav namnet. Hytta för järnmalm tillkom 1787 då Stjärnsunds hytta flyttades till platsen. Hyttan lades ned 1875, men en hammarsmedja kan ha varit i drift ytterligare några år."
+    },
+    {
+      "namn": "Skisshyttan",
+      "landskap": "Dalarna",
+      "etableringsår": "1600-tal, början",
+      "nedlagt_eller_övergång_år": "1922",
+      "socken": "Norrbärke",
+      "nuvarande_kommun": "Smedjebacken",
+      "noteringar": ""
+    },
+    {
+      "namn": "Smedjebackens valsverk i Smedjebacken",
+      "landskap": "Dalarna",
+      "etableringsår": "1856",
+      "nedlagt_eller_övergång_år": "I drift",
+      "socken": "Norrbärke",
+      "nuvarande_kommun": "Smedjebacken",
+      "noteringar": "Smedjebackens Walsverk anlades gemensamt av bruksägarna vid Hagge, Grängshammar och Nyhammar, vilka inte hade råd att själva investera i egna valsverk. På platsen fanns då sedan tidigare Västansjö hytta och By smedja, vilka ägdes av bergsmän. 1897 tillkom ett första stålverk, enligt martinmetiden. Smedjebackens valsverk producerar numera handelsstål av mindre dimensioner, ägare Ovako."
+    },
+    {
+      "namn": "Snöån",
+      "landskap": "Dalarna",
+      "etableringsår": "1598",
+      "nedlagt_eller_övergång_år": "1886",
+      "socken": "Norrbärke",
+      "nuvarande_kommun": "Smedjebacken",
+      "noteringar": "Även kallad Snöå hytta"
+    },
+    {
+      "namn": "Starbo",
+      "landskap": "Dalarna",
+      "etableringsår": "1600-tal, början",
+      "nedlagt_eller_övergång_år": "1918",
+      "socken": "Norrbärke",
+      "nuvarande_kommun": "Smedjebacken",
+      "noteringar": "Ägare till hyttan var vid 1900-talets början samma som till Skisshyttan."
+    },
+    {
+      "namn": "Stimmerbo",
+      "landskap": "Dalarna",
+      "etableringsår": "1500-tal",
+      "nedlagt_eller_övergång_år": "1873",
+      "socken": "Norrbärke",
+      "nuvarande_kommun": "Smedjebacken",
+      "noteringar": "Stimmerbo bergsmanshytta ombyggdes efter nedläggningen till kalkugn, och finns ännu bevarad."
+    },
+    {
+      "namn": "Stjärnsund",
+      "landskap": "Dalarna",
+      "etableringsår": "1500-tal, mitten",
+      "nedlagt_eller_övergång_år": "1942",
+      "socken": "Husby",
+      "nuvarande_kommun": "Hedemora",
+      "noteringar": "Sunds hytta anlades i mitten av 1500-talet, och hammaren vid 1500-talets slut. Hyttan flyttades på 1790-talet till Silvhytteå. Bruket blev känt genom det år 1700 inrättade manufakturverket där Christopher Polhem konstruerade för sin tid avancerade tekniska konstruktioner. Senare under 1800-talet i Klosters bruk ägo tillsammans med järnverket Klosterverken, och därigenom i Fagersta Bruks AB 1927. Driften nedlades då valsverken flyttades till Långshyttan 1942."
+    },
+    {
+      "namn": "Strömsdal",
+      "landskap": "Dalarna",
+      "etableringsår": "1727",
+      "nedlagt_eller_övergång_år": "1909/1920",
+      "socken": "Säfsnäs",
+      "nuvarande_kommun": "Ludvika",
+      "noteringar": "Hyttan tillhörde Gravendals bruk, och Gravendalsverken, och lades ned 1909. En verkstad och ett gjuteri fanns kvar fram till 1920, då verksamheten flyttades till Gravendal."
+    },
+    {
+      "namn": "Sunnansjö bruk",
+      "landskap": "Dalarna",
+      "etableringsår": "1500-tal",
+      "nedlagt_eller_övergång_år": "1884",
+      "socken": "Grangärde",
+      "nuvarande_kommun": "Ludvika",
+      "noteringar": "En hytta finns omnämnd 1562, och 1624 nämns även en stångjärnshammare. Driften vid hyttan, och smedjorna som då begagnade sig av franche-comté-smide och lancashiresmide upphörde 1882-1884."
+    },
+    {
+      "namn": "Svartnäs",
+      "landskap": "Dalarna",
+      "etableringsår": "1735",
+      "nedlagt_eller_övergång_år": "1889",
+      "socken": "Svärdsjö",
+      "nuvarande_kommun": "Falun",
+      "noteringar": "Bruket anlades som Bergslagets/Stora Kopparbergs Bergslags AB:s första järnbruk, med privilegier för masugn, stångjärns- och knipphammare. Lancashiresmide infördes 1849, bessemerprocessen 1871 men nedlades 1877. Hyttan lades ned 1889."
+    },
+    {
+      "namn": "Turbo",
+      "landskap": "Dalarna",
+      "etableringsår": "1600-tal, början av",
+      "nedlagt_eller_övergång_år": "1889",
+      "socken": "Hedemora",
+      "nuvarande_kommun": "Hedemora",
+      "noteringar": "En hytta fanns 1612, men lades ned redan omkring 1666. En stångjärnshammare tillkom 1629 som ersättning för en tidigare kopparhammare. Smidet nedlades 1889, och ersattes av sulfitfabrik i Larsbo-Norns AB:s regi. Sulfitfabriken nedlades 1971"
+    },
+    {
+      "namn": "Tyfors",
+      "landskap": "Dalarna",
+      "etableringsår": "1790",
+      "nedlagt_eller_övergång_år": "1882",
+      "socken": "Säfsnäs",
+      "nuvarande_kommun": "Ludvika",
+      "noteringar": "Efter att smidet lagts ned byggdes en trämassefabrik 1888, vilken lades ned ca 1917."
+    },
+    {
+      "namn": "Ulriksberg",
+      "landskap": "Dalarna",
+      "etableringsår": "1735",
+      "nedlagt_eller_övergång_år": "1876",
+      "socken": "Säfsnäs",
+      "nuvarande_kommun": "Ludvika",
+      "noteringar": "Ingick i Gravendalsverken. Hyttan i Ulriksberg flyttades 1876 till Annefors."
+    },
+    {
+      "namn": "Ulvshyttan",
+      "landskap": "Dalarna",
+      "etableringsår": "1600-tal",
+      "nedlagt_eller_övergång_år": "1937",
+      "socken": "Silvberg",
+      "nuvarande_kommun": "Säter",
+      "noteringar": "Enligt en ej källbelagd sägen ska den första hyttan byggts på 1500-talet av finnen Oluf. Hammarsmedja har funnits fram till 1720-talet. En ny hytta byggdes vid Ulvshyttan efter att den vid Bråfall exploderat 1792. Fram till slutet av 1800-talet ägdes Ulvshyttan av Grängshammars bruk, men bildade 1887 eget bolag. Masugnen, som ett tag även hade bessemerverk, nybyggdes 1889 och nedlades 1937 sedan Wikmanshytte Bruks AB köpt bolaget. Ett sintringsverk var i drift ytterligare ett par år. Mellan 1956 och 1968 fanns en mindre del av stålverket i Vikmanshyttans verksamhet utlokaliserat till Ulvshyttan. Hyttan finns kvar, sedan 1970-talet dock som ruin."
+    },
+    {
+      "namn": "Vad",
+      "landskap": "Dalarna",
+      "etableringsår": "1500-tal, eller tidigare",
+      "nedlagt_eller_övergång_år": "1875/1886",
+      "socken": "Söderbärke",
+      "nuvarande_kommun": "Smedjebacken",
+      "noteringar": "En hytta omnämns 1539, men nedlades i början av 1700-talet. En hammarsmedja, som anlades på 1620-talet, fanns kvar till och med 1875 eller 1886."
+    },
+    {
+      "namn": "Vikmanshyttan",
+      "landskap": "Dalarna",
+      "etableringsår": "1500-tal, eller tidigare",
+      "nedlagt_eller_övergång_år": "I drift",
+      "socken": "Hedemora",
+      "nuvarande_kommun": "Hedemora",
+      "noteringar": "En hytta omnämns 1538. Tre stycken hammarsmedjor anlades 1593. Bruket kom i familjen Angersteins ägo 1675, familjen Ulff från 1828. En framgångsrik specialprodukt i form av degelstål inleddes 1860. Bruket övertogs av Larsbo Norns AB 1875 och 1922 av Wikmanshytte Bruks AB. Vid den tiden var Vikmanshyttan en modern stålindustri, som inriktade sig på specialstål. Sista hyttan lades ned 1954. 1966 övertogs ägandet av Stora Kopparbergs Bergslags AB, som började göra vissa nedskärningar. 1977 lades större delen av verksamheten. Kallvalsverket är dock fortfarande i drift, numera i Erasteel Klosters ägo."
+    },
+    {
+      "namn": "Västansjö",
+      "landskap": "Dalarna",
+      "etableringsår": "1631",
+      "nedlagt_eller_övergång_år": "1885",
+      "socken": "Grangärde",
+      "nuvarande_kommun": "Ludvika",
+      "noteringar": "Hyttan (som är ruin) anses av Länsstyrelsen i Dalarnas län vara den äldsta bevarade mulltimmerhyttan i Västerbergslagen."
+    },
+    {
+      "namn": "Västerby",
+      "landskap": "Dalarna",
+      "etableringsår": "1625",
+      "nedlagt_eller_övergång_år": "1938",
+      "socken": "Söderbärke",
+      "nuvarande_kommun": "Smedjebacken",
+      "noteringar": "En första hytta uppfördes 1625. Den brann sedan flera gånger, och återuppbyggdes inte efter sista branden 1938."
+    },
+    {
+      "namn": "Åg",
+      "landskap": "Dalarna",
+      "etableringsår": "1827",
+      "nedlagt_eller_övergång_år": "1927",
+      "socken": "Svärdsjö",
+      "nuvarande_kommun": "Falun",
+      "noteringar": "Ågs hytta anlades av Bergslaget/Stora Kopparbergs Bergslags AB, i vars ägo den var tills den lades ned. Hyttan är bevarad som industrihistoriskt minnesmärke."
+    },
+    {
+      "namn": "Billingsfors",
+      "landskap": "Dalsland",
+      "etableringsår": "1738",
+      "nedlagt_eller_övergång_år": "1882",
+      "socken": "Steneby",
+      "nuvarande_kommun": "Bengtsfors",
+      "noteringar": "Bruksförvaltere Nils Koch fick privilegier på smedja och manufakturverk. En masugn tillkom 1832. Järnbruket nedlades 1882, och 1884 startades istället den pappersmasseindustri som numera drivs i Munksjö AB:s regi.[bättre källa behövs]"
+    },
+    {
+      "namn": "Bäckefors",
+      "landskap": "Dalsland",
+      "etableringsår": "1767",
+      "nedlagt_eller_övergång_år": "nedlagt",
+      "socken": "Bäcke",
+      "nuvarande_kommun": "Bengtsfors",
+      "noteringar": "Leonard Magnus Uggla fick privilegier för hammarsmide 1767. Bäckefors är känt för att som första järnbruk i Sverige 1829 introducerat den nya lancashiremetoden för framställning av stål."
+    },
+    {
+      "namn": "Lisefors",
+      "landskap": "Dalsland",
+      "etableringsår": "1795",
+      "nedlagt_eller_övergång_år": "1880 c:a",
+      "socken": "Fröskog",
+      "nuvarande_kommun": "Åmål",
+      "noteringar": "Bruksägaren Christoffer Sahlin anlade bruket som manufakturverk med knipphammare, spikhammare och valsverk. 1848 tillkom en stångjärnshammare, och 1863 en masugn. Efter brukets nedläggning etablerades ett trämasse- och pappersbruk, som sedan var i drift till 1960-talets slut. Viss tillverkning i mindre skala skedde emellertid fram till 1978."
+    },
+    {
+      "namn": "Gustavsfors bruk",
+      "landskap": "Dalsland",
+      "etableringsår": "1747",
+      "nedlagt_eller_övergång_år": "1872 c:a",
+      "socken": "Torrskog",
+      "nuvarande_kommun": "Bengtsfors",
+      "noteringar": "Bruket anlades av bruksägaren Nils Koch som manufakturverk, och kallades då Hallefors. Efter att järnbruket lades ned startades en trämassefabrik i dess ställe, senare även pappersbruk. Bruket nedlades 1946."
+    },
+    {
+      "namn": "Håvreström",
+      "landskap": "Dalsland",
+      "etableringsår": "1830 c:a",
+      "nedlagt_eller_övergång_år": "1800-tal, slutet av",
+      "socken": "Skållerud",
+      "nuvarande_kommun": "Mellerud",
+      "noteringar": "Håfvreströms bruk i Håverud anlades som manufakturverk 1830 eller 1832. På platsen för det tidigare järnbruket byggdes 1880 en trämassefabrik, och senare pappersbruk. Håfvreströms pappersbruk i Åsensbruk lades ned 2009."
+    },
+    {
+      "namn": "Liljenbergsfors",
+      "landskap": "Dalsland",
+      "etableringsår": "1764",
+      "nedlagt_eller_övergång_år": "1800-talet, slutet av",
+      "socken": "Valbo-Ryr",
+      "nuvarande_kommun": "Munkedal",
+      "noteringar": "Liljenbergsfors manufakturverk vid Vågsäter anlades av Arvid Bernhard Virgin. Även stångjärnssmide. Bruket i familjen Kochs ägo 1782 - c:a 1880, därefter i Munkedals bruks ägo."
+    },
+    {
+      "namn": "Rådanefors",
+      "landskap": "Dalsland",
+      "etableringsår": "1732",
+      "nedlagt_eller_övergång_år": "1895",
+      "socken": "Ödeborg",
+      "nuvarande_kommun": "Färgelanda",
+      "noteringar": "Anlades av bruksägare Jöns Koch för stångjärnssmide Verksamheten kom sedan fram till nedläggningen 1895 att omfatta bland annat lancashiresmide, gjuteri, hästskosöm och tillverkning av järnvägsvagnar.."
+    },
+    {
+      "namn": "Upperud",
+      "landskap": "Dalsland",
+      "etableringsår": "1674",
+      "nedlagt_eller_övergång_år": "1871",
+      "socken": "Skållerud",
+      "nuvarande_kommun": "Mellerud",
+      "noteringar": "Bruket anlades av rådmannen Paul Rokes för stångjärntillverkning, från 1812 manufakturverk. Lancashiresmide från 1830. Efter nedläggningen fanns en trämassefabrik från 1885 till och med 1959."
+    },
+    {
+      "namn": "Öxnäs",
+      "landskap": "Dalsland",
+      "etableringsår": "1730 c:a",
+      "nedlagt_eller_övergång_år": "1867",
+      "socken": "Ödeborg",
+      "nuvarande_kommun": "Färgelanda",
+      "noteringar": "Var det första dalsländska manufakturverket, smidde bland annat knippjärn, spik och plåt. Sista åren endast stångjärnssmide."
+    },
+    {
+      "namn": "Galtström",
+      "landskap": "Medelpad",
+      "etableringsår": "1673",
+      "nedlagt_eller_övergång_år": "1913",
+      "socken": "Njurunda",
+      "nuvarande_kommun": "Sundsvall",
+      "noteringar": "Bruket anlades 1673 av Magnus Blix och var det första järnbruket i Medelpad. Bruksmiljön är till stora delar bevarad. I slutet av 1800-talet var detta Medelpads största industrianläggning. 333 personer fördelade på 84 hushåll bodde vid bruket 1870. Järnbruket lades ner 17 januari 1916 och sågen stängde 1919."
+    },
+    {
+      "namn": "Gryttjen",
+      "landskap": "Medelpad",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "1880-talet",
+      "socken": "Attmar",
+      "nuvarande_kommun": "Sundsvall",
+      "noteringar": ""
+    },
+    {
+      "namn": "Johannesfors (Johannisfors)",
+      "landskap": "Medelpad",
+      "etableringsår": "1849",
+      "nedlagt_eller_övergång_år": "1877",
+      "socken": "Attmar",
+      "nuvarande_kommun": "Sundsvall",
+      "noteringar": ""
+    },
+    {
+      "namn": "Lagfors",
+      "landskap": "Medelpad",
+      "etableringsår": "1685",
+      "nedlagt_eller_övergång_år": "1878",
+      "socken": "Ljustorp",
+      "nuvarande_kommun": "Timrå",
+      "noteringar": ""
+    },
+    {
+      "namn": "Långskog",
+      "landskap": "Medelpad",
+      "etableringsår": "1780",
+      "nedlagt_eller_övergång_år": "1877",
+      "socken": "Attmar",
+      "nuvarande_kommun": "Sundsvall",
+      "noteringar": ""
+    },
+    {
+      "namn": "Lögdö",
+      "landskap": "Medelpad",
+      "etableringsår": "1685",
+      "nedlagt_eller_övergång_år": "1878",
+      "socken": "Hässjö (masugnar), Timrå (herrgård, kvarnar, hammare)",
+      "nuvarande_kommun": "Timrå",
+      "noteringar": ""
+    },
+    {
+      "namn": "Matfors",
+      "landskap": "Medelpad",
+      "etableringsår": "1833",
+      "nedlagt_eller_övergång_år": "1919",
+      "socken": "Tuna",
+      "nuvarande_kommun": "Sundsvall",
+      "noteringar": ""
+    },
+    {
+      "namn": "Norafors",
+      "landskap": "Medelpad",
+      "etableringsår": "1795",
+      "nedlagt_eller_övergång_år": "1878",
+      "socken": "Sättna",
+      "nuvarande_kommun": "Sundsvall",
+      "noteringar": ""
+    },
+    {
+      "namn": "Nedansjö",
+      "landskap": "Medelpad",
+      "etableringsår": "1873",
+      "nedlagt_eller_övergång_år": "1873",
+      "socken": "Stöde",
+      "nuvarande_kommun": "Sundsvall",
+      "noteringar": "Bruket anlades 1873 som järnbruk men på grund av konjunkturläget och ändrad älvreglering kom verket aldrig i bruk. Järnbruket byggdes istället om till ett träsliperi."
+    },
+    {
+      "namn": "Sulå",
+      "landskap": "Medelpad",
+      "etableringsår": "1795",
+      "nedlagt_eller_övergång_år": "1869",
+      "socken": "Sättna",
+      "nuvarande_kommun": "Sundsvall",
+      "noteringar": ""
+    },
+    {
+      "namn": "Sörfors",
+      "landskap": "Medelpad",
+      "etableringsår": "1767",
+      "nedlagt_eller_övergång_år": "1895",
+      "socken": "Attmar",
+      "nuvarande_kommun": "Sundsvall",
+      "noteringar": ""
+    },
+    {
+      "namn": "Torpshammar",
+      "landskap": "Medelpad",
+      "etableringsår": "1803",
+      "nedlagt_eller_övergång_år": "1883",
+      "socken": "Torpshammar",
+      "nuvarande_kommun": "Ånge",
+      "noteringar": ""
+    },
+    {
+      "namn": "Västanå",
+      "landskap": "Medelpad",
+      "etableringsår": "1744",
+      "nedlagt_eller_övergång_år": "1867",
+      "socken": "Ljustorp",
+      "nuvarande_kommun": "Timrå",
+      "noteringar": ""
+    },
+    {
+      "namn": "Åvike",
+      "landskap": "Medelpad",
+      "etableringsår": "1686",
+      "nedlagt_eller_övergång_år": "1884 (masugn), 1901 (smide)",
+      "socken": "Hässjö",
+      "nuvarande_kommun": "Timrå",
+      "noteringar": ""
+    },
+    {
+      "namn": "Lummelunds bruk",
+      "landskap": "Gotland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Axmar bruk",
+      "landskap": "Gästrikland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Brattfors",
+      "landskap": "Gästrikland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Forsbacka bruk",
+      "landskap": "Gästrikland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Gammelstilla",
+      "landskap": "Gästrikland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Gysinge",
+      "landskap": "Gästrikland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Hammarby",
+      "landskap": "Gästrikland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Hillevik",
+      "landskap": "Gästrikland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Hofors",
+      "landskap": "Gästrikland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Högbo",
+      "landskap": "Gästrikland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Jädraås",
+      "landskap": "Gästrikland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Mackmyra",
+      "landskap": "Gästrikland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Oslättfors",
+      "landskap": "Gästrikland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Tolvfors",
+      "landskap": "Gästrikland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Vi",
+      "landskap": "Gästrikland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Vifors",
+      "landskap": "Gästrikland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Viksjö",
+      "landskap": "Gästrikland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Åbron",
+      "landskap": "Gästrikland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Åmot",
+      "landskap": "Gästrikland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Rydöbruk",
+      "landskap": "Halland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Andersfors",
+      "landskap": "Hälsingland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Annefors",
+      "landskap": "Hälsingland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Franshammar",
+      "landskap": "Hälsingland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Gnarp",
+      "landskap": "Hälsingland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Gullgruva",
+      "landskap": "Hälsingland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Hedvigsfors",
+      "landskap": "Hälsingland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Hällbo",
+      "landskap": "Hälsingland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Iggesund",
+      "landskap": "Hälsingland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Katrineberg",
+      "landskap": "Hälsingland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Kilafors bruk",
+      "landskap": "Hälsingland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Långvind",
+      "landskap": "Hälsingland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Maråkers bruk",
+      "landskap": "Hälsingland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Moviken",
+      "landskap": "Hälsingland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Nianfors",
+      "landskap": "Hälsingland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Sparrefors",
+      "landskap": "Hälsingland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Strömbacka",
+      "landskap": "Hälsingland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Strömsbruk",
+      "landskap": "Hälsingland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Sunnäs",
+      "landskap": "Hälsingland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Svabensverk",
+      "landskap": "Hälsingland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Sörljusne",
+      "landskap": "Hälsingland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Tönshammar",
+      "landskap": "Hälsingland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Voxna bruk",
+      "landskap": "Hälsingland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Österbo",
+      "landskap": "Hälsingland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Ljusnedals bruk",
+      "landskap": "Härjedalen",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Rönnöfors",
+      "landskap": "Jämtland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Åflohammar",
+      "landskap": "Jämtland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Masugnsbyn",
+      "landskap": "Lappland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Alters bruk",
+      "landskap": "Norrbotten",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Avafors",
+      "landskap": "Norrbotten",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Kengis bruk",
+      "landskap": "Norrbotten",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Melderstein",
+      "landskap": "Norrbotten",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Palokorva masugn",
+      "landskap": "Norrbotten",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Rosfors bruk",
+      "landskap": "Norrbotten",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Selets bruk",
+      "landskap": "Norrbotten",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Svanstein",
+      "landskap": "Norrbotten",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Tornefors masugn",
+      "landskap": "Norrbotten",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Törefors bruk",
+      "landskap": "Norrbotten",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Algrena bruk",
+      "landskap": "Närke",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Aspa bruk",
+      "landskap": "Närke",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Axbergshammar",
+      "landskap": "Närke",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Brevens bruk",
+      "landskap": "Närke",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Gammelbo",
+      "landskap": "Närke",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Garphyttan",
+      "landskap": "Närke",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Haddebo",
+      "landskap": "Närke",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Hasselfors",
+      "landskap": "Närke",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Igelbäckens masugn",
+      "landskap": "Närke",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Klunkhyttan",
+      "landskap": "Närke",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Kårberg",
+      "landskap": "Närke",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Laxå",
+      "landskap": "Närke",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Mullhyttan",
+      "landskap": "Närke",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Röfors",
+      "landskap": "Närke",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Rönneshytta",
+      "landskap": "Närke",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Skogaholm",
+      "landskap": "Närke",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Skyllberg",
+      "landskap": "Närke",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Svartå",
+      "landskap": "Närke",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Villingsberg",
+      "landskap": "Närke",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Ölsboda",
+      "landskap": "Närke",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Öskevik",
+      "landskap": "Närke",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Alsterfors",
+      "landskap": "Småland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Ankarsrum",
+      "landskap": "Småland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Braås",
+      "landskap": "Småland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Bruzaholm",
+      "landskap": "Småland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Böksholm",
+      "landskap": "Småland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Delary",
+      "landskap": "Småland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Ed",
+      "landskap": "Småland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Flerohopp",
+      "landskap": "Småland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Flygsfors",
+      "landskap": "Småland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Fågelfors",
+      "landskap": "Småland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Gunnebo",
+      "landskap": "Småland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Hok",
+      "landskap": "Småland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Huseby",
+      "landskap": "Småland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Hörle",
+      "landskap": "Småland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Klavreström",
+      "landskap": "Småland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Lessebo",
+      "landskap": "Småland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Månsarp",
+      "landskap": "Småland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Nissafors",
+      "landskap": "Småland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Ohs bruk",
+      "landskap": "Småland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Orrefors",
+      "landskap": "Småland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Pauliström",
+      "landskap": "Småland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Ryfors bruk",
+      "landskap": "Småland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Storebro",
+      "landskap": "Småland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Sävsjöström",
+      "landskap": "Småland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Timsfors",
+      "landskap": "Småland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Torps bruk",
+      "landskap": "Småland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Toverum",
+      "landskap": "Småland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Åminne",
+      "landskap": "Småland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Örmo Bruk",
+      "landskap": "Småland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Överum",
+      "landskap": "Småland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Björndammens masugn",
+      "landskap": "Södermanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Forssjö bruk",
+      "landskap": "Södermanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Garpströms bruk",
+      "landskap": "Södermanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Hällefors/Hälleforsnäs",
+      "landskap": "Södermanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Högsjö",
+      "landskap": "Södermanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Jäders bruk",
+      "landskap": "Södermanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Länna",
+      "landskap": "Södermanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Nyby bruk",
+      "landskap": "Södermanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Nykvarn",
+      "landskap": "Södermanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Nävekvarns styckebruk",
+      "landskap": "Södermanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Skeppsta",
+      "landskap": "Södermanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Stavsjö",
+      "landskap": "Södermanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Stålboga",
+      "landskap": "Södermanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Åkers Styckebruk",
+      "landskap": "Södermanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Ålberga bruk",
+      "landskap": "Södermanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Öllösa bruk",
+      "landskap": "Södermanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Beateberg",
+      "landskap": "Uppland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Bennebol",
+      "landskap": "Uppland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Berkinge",
+      "landskap": "Uppland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Edsbro",
+      "landskap": "Uppland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Forsmark",
+      "landskap": "Uppland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Gimo",
+      "landskap": "Uppland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Harg",
+      "landskap": "Uppland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Harnäs",
+      "landskap": "Uppland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Herräng",
+      "landskap": "Uppland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Hillebola",
+      "landskap": "Uppland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Johannisfors",
+      "landskap": "Uppland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Karlholm",
+      "landskap": "Uppland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Kung Oscarshyttan",
+      "landskap": "Uppland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Länna",
+      "landskap": "Uppland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Lövsta",
+      "landskap": "Uppland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Molnebo bruk",
+      "landskap": "Uppland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Ortala",
+      "landskap": "Uppland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Ramsjö",
+      "landskap": "Uppland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Ransta",
+      "landskap": "Uppland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Rånäs",
+      "landskap": "Uppland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Skattmansö",
+      "landskap": "Uppland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Skebo",
+      "landskap": "Uppland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Strömsberg",
+      "landskap": "Uppland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Söderfors",
+      "landskap": "Uppland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Tobo",
+      "landskap": "Uppland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Ullfors",
+      "landskap": "Uppland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Vattholma",
+      "landskap": "Uppland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Viby",
+      "landskap": "Uppland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Vira",
+      "landskap": "Uppland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Vällnora",
+      "landskap": "Uppland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Västlands bruk",
+      "landskap": "Uppland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Älvkarleö",
+      "landskap": "Uppland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Åkerby",
+      "landskap": "Uppland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Österby/Österbybruk",
+      "landskap": "Uppland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Överbo",
+      "landskap": "Uppland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Ackkärr",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Adolfsfors",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Alkvettern",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Alstrum",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Asphyttan",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Bada bruk i Bada",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Bergskalhyttan",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Bjurbäcken",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Björneborg",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Bolhyttan",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Borgvik",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Bornshyttan",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Bosjö bruk",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Brattfors",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Bro (Kristinehamn)",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Brunsberg",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Bäckhammar",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Bolhyttan",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Charlottenbergs bruk",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Degerfors järnverk",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Dalkarlssjöhyttan",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Dömle bruk",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Edsvalla",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Emilsdal",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Finshyttan",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Fogdhyttan",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Forshyttan",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Fredros",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Föskefors",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Gammalkroppa",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Geijersholm",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Glasfors",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Granbergsdal",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Gåsborn",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Halgå",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Hedenskog",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Hennickehammar",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Herrhultshyttan",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Horrsjön",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Hättälven",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Jonsbol",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Karlsdal",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Konradsfors",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Kortfors",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Krontorp",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Kytthyttan",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Kålsäter",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Lennartsfors",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Lesjöfors",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Letafors",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Likanå",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Liljendal",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Lillfors",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Lyred",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Långbanshyttan",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Mitandersfors",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Moriansfors",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Motjärnshyttan",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Munkfors",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Mögsjöhyttan",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Mölnbacka",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Nordmarkshyttan",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Nordsjöbruket",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Nyhyttan",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Nykroppa",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Ransäter",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Rexed",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Rämmen",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Saxåhyttan",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Skarphyttan",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Skillingsfors",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Skåltjärn",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Stjälpet",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Stjärnsfors",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Storbrohyttan",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Storfors",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Stömne",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Stöpafors",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Stöpsjöhyttan",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Sunnemohyttan",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Svartå",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Sälboda",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Torsby",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Torskebäckshyttan",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Töcksfors",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Uddeholm",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Vikhyttan",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Vägsjöfors",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Yngshyttan",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Åskaghyttan",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Älvsbro",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Älvsjöhyttan",
+      "landskap": "Värmland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Bygdsiljum",
+      "landskap": "Västerbotten",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Robertsfors",
+      "landskap": "Västerbotten",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Sävar",
+      "landskap": "Västerbotten",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Johannisfors",
+      "landskap": "Västerbotten",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Hörnefors",
+      "landskap": "Västerbotten",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Forsvik",
+      "landskap": "Västergötland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Tidaholm",
+      "landskap": "Västergötland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Andersbenning",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Baggå",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Bernshammar",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Bockhammar",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Bohr",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Borgfors",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Bredsjö",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Bångbro",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Dalkarlshyttan",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Engelsberg",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Fagersta",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Frövifors",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Färna",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Gisslarbo",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Grythyttan",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Guldsmedshyttan",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Gusselhyttan",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Hedhammar",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Hjulsjö",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Hällefors",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Högfors, Ljusnarsbergs kommun",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Högfors, Norbergs kommun",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Hörken",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Jäders bruk",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Jönsarbo",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Karmansbo",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Karmansbo hytta i Köping",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Kedjebo",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Killinghammar",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Kloten",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Kolsva",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Landforsen",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Lapphyttan",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Lienshyttan",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Lindesby",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Löa hytta",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Molnebo",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Pershyttan",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Ramnäs",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Ramsberg",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Riddarhyttan",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Rockhammar",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Rosshyttan",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Seglingsberg",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Semla",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Sikfors",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Skinnskatteberg",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Skrikarhyttan",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Spännarhyttan",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Stjärnfors",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Ställdalen",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Surahammars Bruk",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Svanå",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Trummelsberg",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Trångforsområdet, Hallstahammar",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Uttersberg",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Vedevåg",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Virsbo",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Västanfors",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Örbäck",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Öskeforshyttan",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Östanfors",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Österhammar",
+      "landskap": "Västmanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Björkå",
+      "landskap": "Ångermanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Bollstabruk",
+      "landskap": "Ångermanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Forsse",
+      "landskap": "Ångermanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Gideå bruk",
+      "landskap": "Ångermanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Graninge bruk",
+      "landskap": "Ångermanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Gålsjö",
+      "landskap": "Ångermanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Olofsfors",
+      "landskap": "Ångermanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Sollefteå",
+      "landskap": "Ångermanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Utansjö",
+      "landskap": "Ångermanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Åvike",
+      "landskap": "Ångermanland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Borggård",
+      "landskap": "Östergötland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Boxholm",
+      "landskap": "Östergötland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "De Geersfors",
+      "landskap": "Östergötland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Finspång",
+      "landskap": "Östergötland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Folkström",
+      "landskap": "Östergötland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Godegård",
+      "landskap": "Östergötland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Graversfors",
+      "landskap": "Östergötland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Grytgöl",
+      "landskap": "Östergötland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Hults bruk",
+      "landskap": "Östergötland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Hävla",
+      "landskap": "Östergötland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Hättorp",
+      "landskap": "Östergötland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Karlström",
+      "landskap": "Östergötland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Kvarn",
+      "landskap": "Östergötland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Ljusfallshammar",
+      "landskap": "Östergötland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Lotorp",
+      "landskap": "Östergötland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Sonstorp",
+      "landskap": "Östergötland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    },
+    {
+      "namn": "Ysunda",
+      "landskap": "Östergötland",
+      "etableringsår": "",
+      "nedlagt_eller_övergång_år": "",
+      "socken": "",
+      "nuvarande_kommun": "",
+      "noteringar": ""
+    }
+  ],
+  "meta": {
+    "title": "Järnbruk i Sverige - Free Download",
+    "description": "Järnbruk och hyttor i Sverige efter landskap. För vissa landskap anges även etableringsår, nedläggningsår, socken och nuvarande kommun. Contains 445 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Järnbruk i Sverige | ListBase",
+    "seo_description": "Download Järnbruk i Sverige — 445 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 445 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
