@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-24T02:37:34.798Z",
-  "total_datasets": 646,
-  "total_records": 2292027,
+  "generated": "2026-12-24T02:37:42.983Z",
+  "total_datasets": 647,
+  "total_records": 2292063,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "society",
@@ -14262,6 +14262,30 @@
         "xlsx": {
           "name": "sv-stralningsincidenter_SV.xlsx",
           "size": 8419
+        }
+      }
+    },
+    {
+      "id": "sv-svenska-akademier",
+      "name": "Svenska akademier",
+      "category": "science",
+      "record_count": 36,
+      "columns": [
+        "akademi",
+        "grupp",
+        "beskrivning"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Lista_över_svenska_akademier",
+      "updated": "2026-12",
+      "size": 6896,
+      "files": {
+        "csv": {
+          "name": "sv-svenska-akademier_SV.csv",
+          "size": 3118
+        },
+        "xlsx": {
+          "name": "sv-svenska-akademier_SV.xlsx",
+          "size": 8171
         }
       }
     },

@@ -1,0 +1,221 @@
+{
+  "id": "sv-svenska-akademier",
+  "name": "Svenska akademier",
+  "title": "Svenska akademier",
+  "description": "Kungliga akademier och övriga akademier i Sverige med kort beskrivning, enligt svenska Wikipedia.",
+  "category": "science",
+  "source": "https://sv.wikipedia.org/wiki/Lista_över_svenska_akademier",
+  "source_url": "https://sv.wikipedia.org/wiki/Lista_över_svenska_akademier",
+  "updated": "2026-12",
+  "record_count": 36,
+  "columns": [
+    {
+      "key": "akademi",
+      "label": "Akademi",
+      "type": "string"
+    },
+    {
+      "key": "grupp",
+      "label": "Grupp",
+      "type": "string"
+    },
+    {
+      "key": "beskrivning",
+      "label": "Beskrivning",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "akademi": "Kungl. Akademien för de fria konsterna",
+      "grupp": "Kungliga akademier",
+      "beskrivning": "har till målsättning att främja de fria konstarterna i Sverige"
+    },
+    {
+      "akademi": "Kungl. Vetenskapsakademien",
+      "grupp": "Kungliga akademier",
+      "beskrivning": "fristående, icke-statlig organisation med syfte att främja vetenskaperna, främst matematik och naturvetenskap"
+    },
+    {
+      "akademi": "Kungl.Vitterhets Historie och Antikvitets Akademien",
+      "grupp": "Kungliga akademier",
+      "beskrivning": "skall främja forskning och annan verksamhet inom humanistiska, religionsvetenskapliga, rättsvetenskapliga och samhällsvetenskapliga discipliner samt kulturmiljövård"
+    },
+    {
+      "akademi": "Kungl. Musikaliska Akademien",
+      "grupp": "Kungliga akademier",
+      "beskrivning": "har till uppgift att främja tonkonsten och musiklivet, företrädesvis inom musikutbildning, musikvetenskap och konstnärligt utvecklingsarbete"
+    },
+    {
+      "akademi": "Kungl. Örlogsmannasällskapet",
+      "grupp": "Kungliga akademier",
+      "beskrivning": "Sveriges marina akademi, ska främja sjökrigsvetenskap och kunskap om sjöväsendet i allmänhet"
+    },
+    {
+      "akademi": "Svenska Akademien",
+      "grupp": "Kungliga akademier",
+      "beskrivning": "skall främja svenska språket och litteraturen"
+    },
+    {
+      "akademi": "Kungl. Krigsvetenskapsakademien",
+      "grupp": "Kungliga akademier",
+      "beskrivning": "har som ändamål att främja vetenskaper av betydelse för fäderneslandets försvar."
+    },
+    {
+      "akademi": "Kungl. Skogs- och Lantbruksakademien",
+      "grupp": "Kungliga akademier",
+      "beskrivning": "har till uppgift att med stöd av vetenskap och praktisk erfarenhet till samhällets gagn främja jord- och skogsbruk och därtill knuten verksamhet"
+    },
+    {
+      "akademi": "Kungl. Ingenjörsvetenskapsakademien",
+      "grupp": "Kungliga akademier",
+      "beskrivning": "har till uppgift att främja de tekniska och ekonomiska vetenskaperna"
+    },
+    {
+      "akademi": "Kungl. Gustav Adolfs Akademien för svensk folkkultur",
+      "grupp": "Kungliga akademier",
+      "beskrivning": ""
+    },
+    {
+      "akademi": "Kungliga Fysiografiska Sällskapet i Lund",
+      "grupp": "Kungliga akademier",
+      "beskrivning": ""
+    },
+    {
+      "akademi": "Kungliga Humanistiska Vetenskapssamfundet i Lund",
+      "grupp": "Kungliga akademier",
+      "beskrivning": ""
+    },
+    {
+      "akademi": "Kungliga Humanistiska Vetenskapssamfundet i Uppsala",
+      "grupp": "Kungliga akademier",
+      "beskrivning": ""
+    },
+    {
+      "akademi": "Kungliga Samfundet för utgivande av handskrifter rörande Skandinaviens historia",
+      "grupp": "Kungliga akademier",
+      "beskrivning": ""
+    },
+    {
+      "akademi": "Kungliga Skytteanska Samfundet",
+      "grupp": "Kungliga akademier",
+      "beskrivning": "skall stödja och uppmärksamma Norrlands kulturella och vetenskapliga utveckling"
+    },
+    {
+      "akademi": "Kungliga Vetenskapssamhället i Uppsala",
+      "grupp": "Kungliga akademier",
+      "beskrivning": ""
+    },
+    {
+      "akademi": "Kungliga Vetenskaps- och Vitterhetssamhället i Göteborg",
+      "grupp": "Kungliga akademier",
+      "beskrivning": "KVVS"
+    },
+    {
+      "akademi": "Kungliga Vetenskaps-Societeten i Uppsala",
+      "grupp": "Kungliga akademier",
+      "beskrivning": ""
+    },
+    {
+      "akademi": "Bastuakademien",
+      "grupp": "Övriga akademier",
+      "beskrivning": ""
+    },
+    {
+      "akademi": "Gastronomiska akademien",
+      "grupp": "Övriga akademier",
+      "beskrivning": ""
+    },
+    {
+      "akademi": "Hagdahlsakademien",
+      "grupp": "Övriga akademier",
+      "beskrivning": ""
+    },
+    {
+      "akademi": "Hallands akademi",
+      "grupp": "Övriga akademier",
+      "beskrivning": ""
+    },
+    {
+      "akademi": "Hälsinge akademi",
+      "grupp": "Övriga akademier",
+      "beskrivning": ""
+    },
+    {
+      "akademi": "Sahlgrenska akademin",
+      "grupp": "Övriga akademier",
+      "beskrivning": ""
+    },
+    {
+      "akademi": "Schackakademien",
+      "grupp": "Övriga akademier",
+      "beskrivning": ""
+    },
+    {
+      "akademi": "Skaraborgs Akademi",
+      "grupp": "Övriga akademier",
+      "beskrivning": ""
+    },
+    {
+      "akademi": "Skåneländska Gastronomiska Akademien",
+      "grupp": "Övriga akademier",
+      "beskrivning": ""
+    },
+    {
+      "akademi": "Skånska Akademien",
+      "grupp": "Övriga akademier",
+      "beskrivning": ""
+    },
+    {
+      "akademi": "Smålands akademi",
+      "grupp": "Övriga akademier",
+      "beskrivning": ""
+    },
+    {
+      "akademi": "Strömstad akademi",
+      "grupp": "Övriga akademier",
+      "beskrivning": ""
+    },
+    {
+      "akademi": "Surströmmingsakademien",
+      "grupp": "Övriga akademier",
+      "beskrivning": ""
+    },
+    {
+      "akademi": "Svenska Deckarakademin",
+      "grupp": "Övriga akademier",
+      "beskrivning": ""
+    },
+    {
+      "akademi": "Svenska Projektakademien",
+      "grupp": "Övriga akademier",
+      "beskrivning": ""
+    },
+    {
+      "akademi": "Svenska Serieakademin",
+      "grupp": "Övriga akademier",
+      "beskrivning": ""
+    },
+    {
+      "akademi": "Västra Gastronomiska Akademin",
+      "grupp": "Övriga akademier",
+      "beskrivning": ""
+    },
+    {
+      "akademi": "Värmländska Akademien",
+      "grupp": "Övriga akademier",
+      "beskrivning": ""
+    }
+  ],
+  "meta": {
+    "title": "Svenska akademier - Free Download",
+    "description": "Kungliga akademier och övriga akademier i Sverige med kort beskrivning, enligt svenska Wikipedia. Contains 36 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Svenska akademier | ListBase",
+    "seo_description": "Download Svenska akademier — 36 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 36 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sv.wikipedia.org/wiki/Lista_över_svenska_akademier"
+    ]
+  }
+}
