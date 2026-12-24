@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-23T02:26:32.886Z",
-  "total_datasets": 645,
-  "total_records": 2291976,
+  "generated": "2026-12-24T02:37:34.798Z",
+  "total_datasets": 646,
+  "total_records": 2292027,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "economy",
@@ -602,6 +602,32 @@
         "xlsx": {
           "name": "sv-kulturministrar_SV.xlsx",
           "size": 7779
+        }
+      }
+    },
+    {
+      "id": "sv-kulturreservat",
+      "name": "Kulturreservat i Sverige",
+      "category": "culture",
+      "record_count": 51,
+      "columns": [
+        "kulturreservat",
+        "lan",
+        "kommun",
+        "inrattat",
+        "inrattat_av"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Kulturreservat",
+      "updated": "2026-12",
+      "size": 10983,
+      "files": {
+        "csv": {
+          "name": "sv-kulturreservat_SV.csv",
+          "size": 3850
+        },
+        "xlsx": {
+          "name": "sv-kulturreservat_SV.xlsx",
+          "size": 9017
         }
       }
     },

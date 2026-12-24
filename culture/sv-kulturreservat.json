@@ -1,0 +1,408 @@
+{
+  "id": "sv-kulturreservat",
+  "name": "Kulturreservat i Sverige",
+  "title": "Kulturreservat i Sverige",
+  "description": "Kulturreservat i Sverige per län, med kommun, år för inrättande och om reservatet inrättats statligt eller kommunalt, enligt svenska Wikipedia.",
+  "category": "culture",
+  "source": "https://sv.wikipedia.org/wiki/Kulturreservat",
+  "source_url": "https://sv.wikipedia.org/wiki/Kulturreservat",
+  "updated": "2026-12",
+  "record_count": 51,
+  "columns": [
+    {
+      "key": "kulturreservat",
+      "label": "Kulturreservat",
+      "type": "string"
+    },
+    {
+      "key": "lan",
+      "label": "Lan",
+      "type": "string"
+    },
+    {
+      "key": "kommun",
+      "label": "Kommun",
+      "type": "string"
+    },
+    {
+      "key": "inrattat",
+      "label": "Inrattat",
+      "type": "number"
+    },
+    {
+      "key": "inrattat_av",
+      "label": "Inrattat Av",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "kulturreservat": "Ronneby brunnspark",
+      "lan": "Blekinge län",
+      "kommun": "Ronneby kommun",
+      "inrattat": "2003",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Dysdalen",
+      "lan": "Dalarnas län",
+      "kommun": "Älvdalens kommun",
+      "inrattat": "2008",
+      "inrattat_av": "kommunalt"
+    },
+    {
+      "kulturreservat": "Kvarnstensbrottet i Östra Utsjö",
+      "lan": "Dalarnas län",
+      "kommun": "Malung-Sälens kommun",
+      "inrattat": "2003",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Stabergs bergsmansgård",
+      "lan": "Dalarnas län",
+      "kommun": "",
+      "inrattat": "2013",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Dikarbacken",
+      "lan": "Dalarnas län",
+      "kommun": "Falu kommun",
+      "inrattat": "2021",
+      "inrattat_av": "kommunalt"
+    },
+    {
+      "kulturreservat": "Kvarnarna Jägra",
+      "lan": "Dalarnas län",
+      "kommun": "Malung-Sälens kommun",
+      "inrattat": "2023",
+      "inrattat_av": "kommunalt"
+    },
+    {
+      "kulturreservat": "Norrbys i Väte",
+      "lan": "Gotlands län",
+      "kommun": "Gotlands kommun",
+      "inrattat": "2002",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Västeräng",
+      "lan": "Gävleborgs län",
+      "kommun": "Hudiksvalls kommun",
+      "inrattat": "2002",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Våsbo fäbodar",
+      "lan": "Gävleborgs län",
+      "kommun": "Edsbyn; Ovanåkers kommun",
+      "inrattat": "2008",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Axmar bruk",
+      "lan": "Gävleborgs län",
+      "kommun": "Gävle kommun",
+      "inrattat": "2011",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Mårtagården",
+      "lan": "Hallands län",
+      "kommun": "Kungsbacka kommun",
+      "inrattat": "2003",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Äskhults by",
+      "lan": "Hallands län",
+      "kommun": "Kungsbacka kommun",
+      "inrattat": "2004",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Bollaltebygget",
+      "lan": "Hallands län",
+      "kommun": "Laholms kommun",
+      "inrattat": "2008",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Lilla Äskhult",
+      "lan": "Hallands län",
+      "kommun": "Kungsbacka kommun",
+      "inrattat": "2024",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Lillhärjåbygget",
+      "lan": "Jämtlands län",
+      "kommun": "Härjedalens kommun",
+      "inrattat": "2002",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Åsens by",
+      "lan": "Jönköpings län",
+      "kommun": "Aneby kommun",
+      "inrattat": "2000",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Högarps by",
+      "lan": "Jönköpings län",
+      "kommun": "Vetlanda kommun",
+      "inrattat": "2010",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Stensjö by",
+      "lan": "Kalmar län",
+      "kommun": "Oskarshamns kommun",
+      "inrattat": "2020",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Komministerbostället Råshult",
+      "lan": "Kronobergs län",
+      "kommun": "Älmhults kommun",
+      "inrattat": "2002",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Hanhinvittikko fäbod",
+      "lan": "Norrbottens län",
+      "kommun": "Övertorneå kommun",
+      "inrattat": "2002",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Gallejaur by",
+      "lan": "Norrbottens län",
+      "kommun": "Arvidsjaurs kommun",
+      "inrattat": "2008",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Örnanäs",
+      "lan": "Skåne län",
+      "kommun": "Osby kommun",
+      "inrattat": "2006",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Kulturens Östarp",
+      "lan": "Skåne län",
+      "kommun": "Sjöbo kommun",
+      "inrattat": "2021",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Åsöberget",
+      "lan": "Stockholms län",
+      "kommun": "Stockholms kommun",
+      "inrattat": "1956",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Brottö skärgårdsjordbruk",
+      "lan": "Stockholms län",
+      "kommun": "Österåkers kommun",
+      "inrattat": "2004",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Igelbäcken",
+      "lan": "Stockholms län",
+      "kommun": "Stockholms kommun",
+      "inrattat": "2006",
+      "inrattat_av": "kommunalt"
+    },
+    {
+      "kulturreservat": "Nedre Söderby",
+      "lan": "Stockholms län",
+      "kommun": "Salems kommun",
+      "inrattat": "2010",
+      "inrattat_av": "kommunalt"
+    },
+    {
+      "kulturreservat": "Dalarö skeppsvraksområden",
+      "lan": "Stockholms län",
+      "kommun": "Haninge kommun",
+      "inrattat": "2013",
+      "inrattat_av": "kommunalt"
+    },
+    {
+      "kulturreservat": "Lingnåre",
+      "lan": "Uppsala län",
+      "kommun": "Tierps kommun",
+      "inrattat": "2004",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Linnés Hammarby",
+      "lan": "Uppsala län",
+      "kommun": "Uppsala kommun",
+      "inrattat": "2007",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Juhola finngård",
+      "lan": "Värmlands län",
+      "kommun": "Torsby kommun",
+      "inrattat": "2001",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Krigsflygfält 16 Brattforsheden",
+      "lan": "Värmlands län",
+      "kommun": "Karlstads kommun",
+      "inrattat": "2003",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Rörträsks silängar",
+      "lan": "Västerbottens län",
+      "kommun": "Norsjö kommun",
+      "inrattat": "2002",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Atoklimpen",
+      "lan": "Västerbottens län",
+      "kommun": "Storumans kommun",
+      "inrattat": "2005",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Fatmomakke kyrkstad",
+      "lan": "Västerbottens län",
+      "kommun": "Vilhelmina kommun",
+      "inrattat": "2014",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Mariebergs sågverkssamhälle",
+      "lan": "Västernorrlands län",
+      "kommun": "Kramfors kommun",
+      "inrattat": "2004",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Lögdö bruk",
+      "lan": "Västernorrlands län",
+      "kommun": "Timrå kommun",
+      "inrattat": "2004",
+      "inrattat_av": "kommunalt"
+    },
+    {
+      "kulturreservat": "Sandvikens fiskeläge",
+      "lan": "Västernorrlands län",
+      "kommun": "Örnsköldsviks kommun",
+      "inrattat": "2005",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Bråfors bergsmansby",
+      "lan": "Västmanlands län",
+      "kommun": "Norbergs kommun",
+      "inrattat": "2006",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Gäddeholm",
+      "lan": "Västmanlands län",
+      "kommun": "Västerås kommun",
+      "inrattat": "2008",
+      "inrattat_av": "kommunalt"
+    },
+    {
+      "kulturreservat": "Gunnebo slott",
+      "lan": "Västra Götalands län",
+      "kommun": "Mölndals kommun",
+      "inrattat": "2003",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Ramsholmens odlingslandskap",
+      "lan": "Västra Götalands län",
+      "kommun": "Marks kommun",
+      "inrattat": "2005",
+      "inrattat_av": "kommunalt"
+    },
+    {
+      "kulturreservat": "Åsnebyn",
+      "lan": "Västra Götalands län",
+      "kommun": "Melleruds kommun",
+      "inrattat": "2008",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Vallby Sörgården",
+      "lan": "Västra Götalands län",
+      "kommun": "Skövde kommun",
+      "inrattat": "2008",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Gräfsnäs slottspark",
+      "lan": "Västra Götalands län",
+      "kommun": "",
+      "inrattat": "2010",
+      "inrattat_av": "kommunalt"
+    },
+    {
+      "kulturreservat": "Gamla Pershyttans bergsmansby",
+      "lan": "Örebro län",
+      "kommun": "Nora kommun",
+      "inrattat": "2004",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Karlslunds herrgård",
+      "lan": "Örebro län",
+      "kommun": "",
+      "inrattat": "2010",
+      "inrattat_av": "kommunalt"
+    },
+    {
+      "kulturreservat": "Sommarro",
+      "lan": "Örebro län",
+      "kommun": "",
+      "inrattat": "2010",
+      "inrattat_av": "kommunalt"
+    },
+    {
+      "kulturreservat": "Kilsbergstorpet i Hyltebacken",
+      "lan": "Örebro län",
+      "kommun": "",
+      "inrattat": "2024",
+      "inrattat_av": "kommunalt"
+    },
+    {
+      "kulturreservat": "Smedstorps dubbelgård",
+      "lan": "Östergötlands län",
+      "kommun": "Ydre kommun",
+      "inrattat": "2001",
+      "inrattat_av": "statligt"
+    },
+    {
+      "kulturreservat": "Öna kulturreservat",
+      "lan": "Östergötlands län",
+      "kommun": "Linköpings kommun",
+      "inrattat": "2002",
+      "inrattat_av": "statligt"
+    }
+  ],
+  "meta": {
+    "title": "Kulturreservat i Sverige - Free Download",
+    "description": "Kulturreservat i Sverige per län, med kommun, år för inrättande och om reservatet inrättats statligt eller kommunalt, enligt svenska Wikipedia. Contains 51 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Kulturreservat i Sverige | ListBase",
+    "seo_description": "Download Kulturreservat i Sverige — 51 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 51 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sv.wikipedia.org/wiki/Kulturreservat"
+    ]
+  }
+}
