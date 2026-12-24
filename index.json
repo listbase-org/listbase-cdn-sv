@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-24T02:37:42.983Z",
-  "total_datasets": 647,
-  "total_records": 2292063,
+  "generated": "2026-12-24T02:37:51.521Z",
+  "total_datasets": 648,
+  "total_records": 2292123,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "sports",
@@ -14572,6 +14572,28 @@
         "xlsx": {
           "name": "sv-superhundraaringar_SV.xlsx",
           "size": 9163
+        }
+      }
+    },
+    {
+      "id": "sv-svenska-bistandsorganisationer",
+      "name": "Svenska biståndsorganisationer",
+      "category": "society",
+      "record_count": 60,
+      "columns": [
+        "organisation"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Lista_över_svenska_biståndsorganisationer",
+      "updated": "2026-12",
+      "size": 4974,
+      "files": {
+        "csv": {
+          "name": "sv-svenska-bistandsorganisationer_SV.csv",
+          "size": 1486
+        },
+        "xlsx": {
+          "name": "sv-svenska-bistandsorganisationer_SV.xlsx",
+          "size": 7879
         }
       }
     },
