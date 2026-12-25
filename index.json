@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-24T02:37:51.521Z",
-  "total_datasets": 648,
-  "total_records": 2292123,
+  "generated": "2026-12-25T02:48:50.192Z",
+  "total_datasets": 649,
+  "total_records": 2292253,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "transport",
@@ -16039,6 +16039,30 @@
         "xlsx": {
           "name": "sv-skidanlaggningar_SV.xlsx",
           "size": 37254
+        }
+      }
+    },
+    {
+      "id": "sv-svenska-turistforeningens-arsskrift",
+      "name": "Svenska Turistföreningens årsskrift – tema och redaktör per år",
+      "category": "tourism",
+      "record_count": 130,
+      "columns": [
+        "year",
+        "theme",
+        "editor"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Svenska_Turistf%C3%B6reningens_%C3%A5rsskrift",
+      "updated": "2026-12",
+      "size": 14733,
+      "files": {
+        "csv": {
+          "name": "sv-svenska-turistforeningens-arsskrift_SV.csv",
+          "size": 5332
+        },
+        "xlsx": {
+          "name": "sv-svenska-turistforeningens-arsskrift_SV.xlsx",
+          "size": 10002
         }
       }
     },
