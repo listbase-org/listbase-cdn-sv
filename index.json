@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-25T02:48:59.746Z",
-  "total_datasets": 650,
-  "total_records": 2292267,
+  "generated": "2026-12-25T02:49:08.502Z",
+  "total_datasets": 651,
+  "total_records": 2292297,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "law",
@@ -6436,6 +6436,29 @@
         "xlsx": {
           "name": "sv-sveriges-regenter_SV.xlsx",
           "size": 15248
+        }
+      }
+    },
+    {
+      "id": "sv-bohuslanska-ordlista",
+      "name": "Bohuslänska ord med standardsvensk betydelse",
+      "category": "language",
+      "record_count": 30,
+      "columns": [
+        "bohuslan_word",
+        "standard_swedish"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Bohusl%C3%A4nska",
+      "updated": "2026-12",
+      "size": 3867,
+      "files": {
+        "csv": {
+          "name": "sv-bohuslanska-ordlista_SV.csv",
+          "size": 651
+        },
+        "xlsx": {
+          "name": "sv-bohuslanska-ordlista_SV.xlsx",
+          "size": 7425
         }
       }
     },
