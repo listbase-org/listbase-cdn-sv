@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-26T02:42:20.721Z",
-  "total_datasets": 653,
-  "total_records": 2292380,
+  "generated": "2026-12-26T02:42:37.693Z",
+  "total_datasets": 654,
+  "total_records": 2292489,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "economy",
@@ -796,6 +796,31 @@
         "xlsx": {
           "name": "sv-religiosa-byggnader_SV.xlsx",
           "size": 143857
+        }
+      }
+    },
+    {
+      "id": "sv-sveriges-kulturkanon",
+      "name": "Sveriges kulturkanon – verk och upphovspersoner",
+      "category": "culture",
+      "record_count": 109,
+      "columns": [
+        "omrade",
+        "verk",
+        "upphovsperson",
+        "datering"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Sveriges_kulturkanon",
+      "updated": "2026-12",
+      "size": 18913,
+      "files": {
+        "csv": {
+          "name": "sv-sveriges-kulturkanon_SV.csv",
+          "size": 7893
+        },
+        "xlsx": {
+          "name": "sv-sveriges-kulturkanon_SV.xlsx",
+          "size": 12070
         }
       }
     },
