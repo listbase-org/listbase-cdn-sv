@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-26T02:42:11.062Z",
-  "total_datasets": 652,
-  "total_records": 2292364,
+  "generated": "2026-12-26T02:42:20.721Z",
+  "total_datasets": 653,
+  "total_records": 2292380,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "politics",
@@ -7447,6 +7447,29 @@
         "xlsx": {
           "name": "sv-singelettor-sverigetopplistan_SV.xlsx",
           "size": 39244
+        }
+      }
+    },
+    {
+      "id": "sv-svenska-artister-efter-forsaljning",
+      "name": "Svenska artister och band efter skivförsäljning",
+      "category": "music",
+      "record_count": 16,
+      "columns": [
+        "artist_band",
+        "salda_skivor"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Lista_över_svenska_artister_efter_försäljning",
+      "updated": "2026-12",
+      "size": 2813,
+      "files": {
+        "csv": {
+          "name": "sv-svenska-artister-efter-forsaljning_SV.csv",
+          "size": 452
+        },
+        "xlsx": {
+          "name": "sv-svenska-artister-efter-forsaljning_SV.xlsx",
+          "size": 7066
         }
       }
     },
