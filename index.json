@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-25T02:49:08.502Z",
-  "total_datasets": 651,
-  "total_records": 2292297,
+  "generated": "2026-12-26T02:42:11.062Z",
+  "total_datasets": 652,
+  "total_records": 2292364,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "tourism",
@@ -15761,6 +15761,35 @@
         "xlsx": {
           "name": "sv-svenska-hogtider-och-traditioner_SV.xlsx",
           "size": 8136
+        }
+      }
+    },
+    {
+      "id": "sv-svt-julkalendern-arsvis",
+      "name": "Julkalendern i Sveriges Television – år för år (1960–2026)",
+      "category": "time",
+      "record_count": 67,
+      "columns": [
+        "ar",
+        "titel",
+        "manus",
+        "regi",
+        "dvd_utgava",
+        "tecknare_papperskalendern",
+        "luckoppnare",
+        "anmarkningar"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Julkalendern_i_Sveriges_Television",
+      "updated": "2026-12",
+      "size": 28948,
+      "files": {
+        "csv": {
+          "name": "sv-svt-julkalendern-arsvis_SV.csv",
+          "size": 15382
+        },
+        "xlsx": {
+          "name": "sv-svt-julkalendern-arsvis_SV.xlsx",
+          "size": 15048
         }
       }
     },
