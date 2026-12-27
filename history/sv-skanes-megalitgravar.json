@@ -1,0 +1,682 @@
+{
+  "id": "sv-skanes-megalitgravar",
+  "name": "Skånes megalitgravar",
+  "title": "Skånes megalitgravar",
+  "description": "Megalitgravar i Skåne, såsom dösar, gånggrifter och hällkistor, med kommun, beskrivning och RAÄ-nummer.",
+  "category": "history",
+  "source": "https://sv.wikipedia.org/wiki/Lista_över_Skånes_megalitgravar",
+  "source_url": "https://sv.wikipedia.org/wiki/Lista_över_Skånes_megalitgravar",
+  "updated": "2026-12",
+  "record_count": 106,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "municipality",
+      "label": "Municipality",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    },
+    {
+      "key": "heritage_id",
+      "label": "Heritage Id",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Manhögarna",
+      "municipality": "Kävlinge",
+      "description": "Gånggrift i hög",
+      "heritage_id": "Barsebäck 3:1"
+    },
+    {
+      "name": "Gillhög",
+      "municipality": "Kävlinge",
+      "description": "Gånggrift i hög",
+      "heritage_id": "Barsebäck 12:1"
+    },
+    {
+      "name": "Bodarp 2:1",
+      "municipality": "Trelleborg",
+      "description": "Dös i hög",
+      "heritage_id": "Bodarp 2:1"
+    },
+    {
+      "name": "Bodarp 3:1",
+      "municipality": "Trelleborg",
+      "description": "Gånggrift i hög",
+      "heritage_id": "Bodarp 3:1"
+    },
+    {
+      "name": "Bode hög",
+      "municipality": "Trelleborg",
+      "description": "Dös i hög",
+      "heritage_id": "Bodarp 4:1"
+    },
+    {
+      "name": "Bodarp 9:1",
+      "municipality": "Trelleborg",
+      "description": "Dös i hög",
+      "heritage_id": "Bodarp 9:1"
+    },
+    {
+      "name": "Bodarp 9:4",
+      "municipality": "Trelleborg",
+      "description": "Dös i hög",
+      "heritage_id": "Bodarp 9:4"
+    },
+    {
+      "name": "Hillhög",
+      "municipality": "Simrishamn",
+      "description": "Gånggrift i hög",
+      "heritage_id": "Borrby 4:1"
+    },
+    {
+      "name": "Trollakistan",
+      "municipality": "Höör",
+      "description": "Dös i hög",
+      "heritage_id": "Bosjökloster 12:1"
+    },
+    {
+      "name": "Stenhög",
+      "municipality": "Malmö",
+      "description": "Långdös, bortodlad",
+      "heritage_id": "Bunkeflo 46:1"
+    },
+    {
+      "name": "Burlöv 22:1",
+      "municipality": "Burlöv",
+      "description": "Gånggrift, borttagen, beskriven av Linné",
+      "heritage_id": "Burlöv 22:1"
+    },
+    {
+      "name": "Stenlösorna",
+      "municipality": "Helsingborg",
+      "description": "Dös i hög",
+      "heritage_id": "Bårslöv 1:1"
+    },
+    {
+      "name": "Harald Hildetands grav",
+      "municipality": "Kävlinge",
+      "description": "Gånggrift i hög",
+      "heritage_id": "Dagstorp 2:1"
+    },
+    {
+      "name": "Dagstorp 23:1",
+      "municipality": "Kävlinge",
+      "description": "Långdös",
+      "heritage_id": "Dagstorp 23:1"
+    },
+    {
+      "name": "Eskilstorp 1:1",
+      "municipality": "Vellinge",
+      "description": "Dös",
+      "heritage_id": "Eskilstorp 1:1"
+    },
+    {
+      "name": "Fjelie 1:1",
+      "municipality": "Lomma",
+      "description": "Gånggrift i hög",
+      "heritage_id": "Fjelie 1:1"
+    },
+    {
+      "name": "Fjälkestad 7:1",
+      "municipality": "Kristianstad",
+      "description": "Dös i hög",
+      "heritage_id": "Fjälkestad 7:1"
+    },
+    {
+      "name": "Fjälkinge 7:1",
+      "municipality": "Kristianstad",
+      "description": "Gånggrift i hög",
+      "heritage_id": "Fjälkinge 7:1"
+    },
+    {
+      "name": "Fjälkinge 12:1",
+      "municipality": "Kristianstad",
+      "description": "Gånggrift i hög",
+      "heritage_id": "Fjälkinge 12:1"
+    },
+    {
+      "name": "Fastmårupsdösen",
+      "municipality": "Helsingborg",
+      "description": "Dös i hög",
+      "heritage_id": "Fjärestad 2:1"
+    },
+    {
+      "name": "Fjärestad 5:1",
+      "municipality": "Helsingborg",
+      "description": "Gånggrift i hög",
+      "heritage_id": "Fjärestad 5:1"
+    },
+    {
+      "name": "Fosie 17:1",
+      "municipality": "Malmö",
+      "description": "Långdös, undersökt och borttagen",
+      "heritage_id": "Fosie 17:1"
+    },
+    {
+      "name": "Gladsax 8:1",
+      "municipality": "Simrishamn",
+      "description": "Gånggrift i hög",
+      "heritage_id": "Gladsax 8:1"
+    },
+    {
+      "name": "Gladsax 9:1",
+      "municipality": "Simrishamn",
+      "description": "Gånggrift i hög",
+      "heritage_id": "Gladsax 9:1"
+    },
+    {
+      "name": "Stenstuan",
+      "municipality": "Simrishamn",
+      "description": "Gånggrift i hög",
+      "heritage_id": "Gladsax 42:1"
+    },
+    {
+      "name": "Dyssestenen",
+      "municipality": "Ystad",
+      "description": "Dös(?) (rest av)",
+      "heritage_id": "Glemminge 8:1"
+    },
+    {
+      "name": "Glumslöv 3:1",
+      "municipality": "Landskrona",
+      "description": "Dös(?) i hög (rest av)",
+      "heritage_id": "Glumslöv 3:1"
+    },
+    {
+      "name": "Örenäsgånggriften",
+      "municipality": "Landskrona",
+      "description": "Gånggrift i hög",
+      "heritage_id": "Glumslöv 4:1"
+    },
+    {
+      "name": "Glumslöv 12:2",
+      "municipality": "Landskrona",
+      "description": "Gånggrift i hög (rest av)",
+      "heritage_id": "Glumslöv 12:2"
+    },
+    {
+      "name": "Glumslöv 12:3",
+      "municipality": "Landskrona",
+      "description": "Gånggrift i hög (rest av)",
+      "heritage_id": "Glumslöv 12:3"
+    },
+    {
+      "name": "Stenadansen",
+      "municipality": "Kristianstad",
+      "description": "Långdös",
+      "heritage_id": "Gustav Adolf 4:1"
+    },
+    {
+      "name": "Dösabacken",
+      "municipality": "Kristianstad",
+      "description": "Dös i hög",
+      "heritage_id": "Gustav Adolf 5:1"
+    },
+    {
+      "name": "Snarringe stenkammargrav",
+      "municipality": "Trelleborg",
+      "description": "Dubbelgånggrift i hög",
+      "heritage_id": "Hammarlöv 2:1"
+    },
+    {
+      "name": "Hammenhög 2:1",
+      "municipality": "Simrishamn",
+      "description": "Gånggrift i hög",
+      "heritage_id": "Hammenhög 2:1"
+    },
+    {
+      "name": "Näsdösen",
+      "municipality": "Trelleborg",
+      "description": "Dös i hög (rest av)",
+      "heritage_id": "Hemmesdynge 13:1"
+    },
+    {
+      "name": "Hofterupsdösen",
+      "municipality": "Kävlinge",
+      "description": "Dös i stensättning",
+      "heritage_id": "Hofterup 1:1"
+    },
+    {
+      "name": "Jättegraven",
+      "municipality": "Svedala",
+      "description": "Gånggrift i hög",
+      "heritage_id": "Hyby 3:1"
+    },
+    {
+      "name": "Gränsdösen",
+      "municipality": "Vellinge",
+      "description": "Gånggrift i hög",
+      "heritage_id": "Håslöv 3:1"
+    },
+    {
+      "name": "Håslöv 4:1",
+      "municipality": "Vellinge",
+      "description": "Dös i hög",
+      "heritage_id": "Håslöv 4:1"
+    },
+    {
+      "name": "Bältedös",
+      "municipality": "Vellinge",
+      "description": "Dös i hög (rest av)",
+      "heritage_id": "Håslöv 9:1"
+    },
+    {
+      "name": "Håslöv 51",
+      "municipality": "Vellinge",
+      "description": "Runddös",
+      "heritage_id": "Håslöv 5:1"
+    },
+    {
+      "name": "Ljunghög",
+      "municipality": "Kävlinge",
+      "description": "Gånggrift i hög",
+      "heritage_id": "Hög 2:1"
+    },
+    {
+      "name": "Ingelstorp 10:1",
+      "municipality": "Ystad",
+      "description": "Gånggrift i hög (rest av)",
+      "heritage_id": "Ingelstorp 10:1"
+    },
+    {
+      "name": "Jarlsdösen, Kycklinghönan",
+      "municipality": "Simrishamn",
+      "description": "Dös",
+      "heritage_id": "Järrestad 7:1"
+    },
+    {
+      "name": "Jarlafruns dös",
+      "municipality": "Simrishamn",
+      "description": "Gånggrift i hög",
+      "heritage_id": "Järrestad 12:1"
+    },
+    {
+      "name": "Klippan 6:1",
+      "municipality": "Klippan",
+      "description": "Gånggrift (starkt raserad)",
+      "heritage_id": "Klippan 6:1"
+    },
+    {
+      "name": "Klippan 102:1",
+      "municipality": "Klippan",
+      "description": "Långdös",
+      "heritage_id": "Klippan 102:1"
+    },
+    {
+      "name": "Kvistofta 3:1(1)",
+      "municipality": "Helsingborg",
+      "description": "Gånggrift i hög (rest av)",
+      "heritage_id": "Kvistofta 3:1(1)"
+    },
+    {
+      "name": "Stenhög",
+      "municipality": "Helsingborg",
+      "description": "Gånggrift i hög",
+      "heritage_id": "Kvistofta 5:1(1)"
+    },
+    {
+      "name": "Kvistofta 12:1",
+      "municipality": "Helsingborg",
+      "description": "Gånggrift, borttagen och återuppförd på Helsingborgs museum",
+      "heritage_id": "Kvistofta 12:1"
+    },
+    {
+      "name": "Kvistofta 13:1",
+      "municipality": "Helsingborg",
+      "description": "Gånggrift",
+      "heritage_id": "Kvistofta 13:1"
+    },
+    {
+      "name": "Jättestugan, Gantoftadösen",
+      "municipality": "Helsingborg",
+      "description": "Dös",
+      "heritage_id": "Kvistofta 14:1"
+    },
+    {
+      "name": "Karlingedösen",
+      "municipality": "Trelleborg",
+      "description": "Runddös i hög (rest av)",
+      "heritage_id": "Kyrkoköpinge 1:1"
+    },
+    {
+      "name": "Jättegraven",
+      "municipality": "Trelleborg",
+      "description": "Dös i stensättning",
+      "heritage_id": "Kyrkoköpinge 2:1"
+    },
+    {
+      "name": "Jättegraven",
+      "municipality": "Trelleborg",
+      "description": "Runddös i hög",
+      "heritage_id": "Kyrkoköpinge 2:2"
+    },
+    {
+      "name": "Stenhögen",
+      "municipality": "Kävlinge",
+      "description": "Dubbelgånggrift i hög",
+      "heritage_id": "Kävlinge 1:1"
+    },
+    {
+      "name": "Stenhög",
+      "municipality": "Kävlinge",
+      "description": "Gånggrift i hög",
+      "heritage_id": "Lackalänga 14:1"
+    },
+    {
+      "name": "Erkes dös",
+      "municipality": "Trelleborg",
+      "description": "Gånggrift i hög",
+      "heritage_id": "Lilla Isie 1:1"
+    },
+    {
+      "name": "Ramshög",
+      "municipality": "Ystad",
+      "description": "Gånggrift i hög",
+      "heritage_id": "Löderup 18:1"
+    },
+    {
+      "name": "Carlshögen",
+      "municipality": "Ystad",
+      "description": "Gånggrift i hög",
+      "heritage_id": "Löderup 29:1"
+    },
+    {
+      "name": "Albertshög",
+      "municipality": "Ystad",
+      "description": "Gånggrift i hög",
+      "heritage_id": "Löderup 31:1"
+    },
+    {
+      "name": "Stendösa",
+      "municipality": "Ystad",
+      "description": "Gånggrift (rest av)",
+      "heritage_id": "Löderup 46:1"
+    },
+    {
+      "name": "Kycklingahönan",
+      "municipality": "Staffanstorp",
+      "description": "Dös i stensättning(?)",
+      "heritage_id": "Mölleberga 4:1"
+    },
+    {
+      "name": "Odarslöv 15:1",
+      "municipality": "Lund",
+      "description": "Gånggrift",
+      "heritage_id": "Odarslöv 15:1"
+    },
+    {
+      "name": "Ravlunda 25:1",
+      "municipality": "Simrishamn",
+      "description": "Dös i stensättning",
+      "heritage_id": "Ravlunda 25:1"
+    },
+    {
+      "name": "Knäbäcksdösen",
+      "municipality": "Simrishamn",
+      "description": "Rest av dös i hög",
+      "heritage_id": "Ravlunda 26:1"
+    },
+    {
+      "name": "Havängsdösen",
+      "municipality": "Simrishamn",
+      "description": "Dös i stensättning",
+      "heritage_id": "Ravlunda 40:1"
+    },
+    {
+      "name": "Risekatslösa 1:1",
+      "municipality": "Bjuv",
+      "description": "Långdös i hög",
+      "heritage_id": "Risekatslösa 1:1"
+    },
+    {
+      "name": "Rörum 5:1",
+      "municipality": "Simrishamn",
+      "description": "Dös i hög",
+      "heritage_id": "Rörum 5:1"
+    },
+    {
+      "name": "Rörum 8:1",
+      "municipality": "Simrishamn",
+      "description": "Gånggrift i hög",
+      "heritage_id": "Rörum 8:1"
+    },
+    {
+      "name": "Simris 27:1(3)",
+      "municipality": "Simrishamn",
+      "description": "Gånggrift",
+      "heritage_id": "Simris 27:1(3)"
+    },
+    {
+      "name": "Björnhög",
+      "municipality": "Simrishamn",
+      "description": "Gånggrift (rest av)",
+      "heritage_id": "Simris 61:1"
+    },
+    {
+      "name": "Dyssesten",
+      "municipality": "Svedala",
+      "description": "Långdös i stensättning",
+      "heritage_id": "Skabersjö 3:1"
+    },
+    {
+      "name": "Skegrie 1:1",
+      "municipality": "Trelleborg",
+      "description": "Dös i hög",
+      "heritage_id": "Skegrie 1:1"
+    },
+    {
+      "name": "Skegriedösen",
+      "municipality": "Trelleborg",
+      "description": "Dös i hög",
+      "heritage_id": "Skegrie 2:1"
+    },
+    {
+      "name": "Skegrie 39:1(9)",
+      "municipality": "Trelleborg",
+      "description": "Dös (rest av)",
+      "heritage_id": "Skegrie 39:1(9)"
+    },
+    {
+      "name": "Skepparslöv 8:1",
+      "municipality": "Kristianstad",
+      "description": "Långdös i stensättning",
+      "heritage_id": "Skepparslöv 8:1"
+    },
+    {
+      "name": "Skepparslöv 10:1",
+      "municipality": "Kristianstad",
+      "description": "Gånggrift",
+      "heritage_id": "Skepparslöv 10:1"
+    },
+    {
+      "name": "Stora Harrie 1:1",
+      "municipality": "Kävlinge",
+      "description": "Långdös i stensättning (rest av)",
+      "heritage_id": "Stora Harrie 1:1"
+    },
+    {
+      "name": "Stora Harrie 7:1",
+      "municipality": "Kävlinge",
+      "description": "Dös i hög",
+      "heritage_id": "Stora Harrie 7:1"
+    },
+    {
+      "name": "Välaholm",
+      "municipality": "Kävlinge",
+      "description": "Långdös i hög",
+      "heritage_id": "Stora Harrie 8:1"
+    },
+    {
+      "name": "Galgbacken",
+      "municipality": "Kävlinge",
+      "description": "Långdös i hög",
+      "heritage_id": "Stora Harrie 9:1"
+    },
+    {
+      "name": "Trollasten",
+      "municipality": "Ystad",
+      "description": "Dös",
+      "heritage_id": "Stora Köpinge 20:1(1)"
+    },
+    {
+      "name": "Skogsdaladösen",
+      "municipality": "Ystad",
+      "description": "Långdös i stensättning, undersökt och borttagen 1974-76",
+      "heritage_id": "Stora Köpinge 45:3"
+    },
+    {
+      "name": "Södervidinge 3:1(2)",
+      "municipality": "Kävlinge",
+      "description": "Gånggrift i hög",
+      "heritage_id": "Södervidinge 3:1(2)"
+    },
+    {
+      "name": "Södervidinge 11:1(2)",
+      "municipality": "Kävlinge",
+      "description": "Gånggrift i hög",
+      "heritage_id": "Södervidinge 11:1(2)"
+    },
+    {
+      "name": "Klockaredösen",
+      "municipality": "Vellinge",
+      "description": "Dös i hög",
+      "heritage_id": "Södra Åkarp 2:1"
+    },
+    {
+      "name": "Södra Åkarp 6:1",
+      "municipality": "Vellinge",
+      "description": "Långdös i hög",
+      "heritage_id": "Södra Åkarp 6:1"
+    },
+    {
+      "name": "Tofta 25:1",
+      "municipality": "Landskrona",
+      "description": "Långdös",
+      "heritage_id": "Tofta 25:1"
+    },
+    {
+      "name": "Midshög",
+      "municipality": "Malmö",
+      "description": "Långdös",
+      "heritage_id": "Tygelsjö 4:1"
+    },
+    {
+      "name": "Valleberga 47:1(1)",
+      "municipality": "Ystad",
+      "description": "Dös el. gånggrift (borttagen)",
+      "heritage_id": "Valleberga 47:1(1)"
+    },
+    {
+      "name": "Vinslöv 28:1",
+      "municipality": "Hässleholm",
+      "description": "Långdös",
+      "heritage_id": "Vinslöv 28:1"
+    },
+    {
+      "name": "Bröt-Anunds grav",
+      "municipality": "Hässleholm",
+      "description": "Långdös i flack stensättning",
+      "heritage_id": "Vinslöv 29:1"
+    },
+    {
+      "name": "Vitaby 23:1(1)",
+      "municipality": "Simrishamn",
+      "description": "Dös i hög",
+      "heritage_id": "Vitaby 23:1(1)"
+    },
+    {
+      "name": "Vitaby 25:1",
+      "municipality": "Simrishamn",
+      "description": "Dös i hög",
+      "heritage_id": "Vitaby 25:1"
+    },
+    {
+      "name": "Danshögarna",
+      "municipality": "Lund",
+      "description": "Långdös i hög",
+      "heritage_id": "Västra Hoby 4:1"
+    },
+    {
+      "name": "Stendyssen",
+      "municipality": "Malmö",
+      "description": "Långdös (rest av)",
+      "heritage_id": "Västra Klagstorp 2:1"
+    },
+    {
+      "name": "Västra Vemmerlöv 7:1",
+      "municipality": "Trelleborg",
+      "description": "Långdös(?) i hög",
+      "heritage_id": "Västra Vemmerlöv 7:1"
+    },
+    {
+      "name": "Örja 19:1",
+      "municipality": "Landskrona",
+      "description": "Dös (rest av)",
+      "heritage_id": "Örja 19:1"
+    },
+    {
+      "name": "Pittingsbacken",
+      "municipality": "Kristianstad",
+      "description": "Dös i hög",
+      "heritage_id": "Österslöv 63:1"
+    },
+    {
+      "name": "Östra Hoby 2:1",
+      "municipality": "Simrishamn",
+      "description": "Gånggrift i hög",
+      "heritage_id": "Östra Hoby 2:1"
+    },
+    {
+      "name": "Tågarpsdösen",
+      "municipality": "Simrishamn",
+      "description": "Gånggrift i hög",
+      "heritage_id": "Östra Tommarp 4:1(1)"
+    },
+    {
+      "name": "Lilla kungsdösen",
+      "municipality": "Trelleborg",
+      "description": "Gånggrift i hög",
+      "heritage_id": "Östra Torp 21:1"
+    },
+    {
+      "name": "Stora kungsdösen",
+      "municipality": "Trelleborg",
+      "description": "Gånggrift i samma hög som Östra Torp 22:2",
+      "heritage_id": "Östra Torp 22:1"
+    },
+    {
+      "name": "Stora kungsdösen",
+      "municipality": "Trelleborg",
+      "description": "Gånggrift i samma hög som Östra Torp 22:1",
+      "heritage_id": "Östra Torp 22:2"
+    },
+    {
+      "name": "Östra Vram 8:1",
+      "municipality": "Kristianstad",
+      "description": "Gånggrift",
+      "heritage_id": "Östra Vram 8:1"
+    }
+  ],
+  "meta": {
+    "title": "Skånes megalitgravar - Free Download",
+    "description": "Megalitgravar i Skåne, såsom dösar, gånggrifter och hällkistor, med kommun, beskrivning och RAÄ-nummer. Contains 106 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Skånes megalitgravar | ListBase",
+    "seo_description": "Download Skånes megalitgravar — 106 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 106 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sv.wikipedia.org/wiki/Lista_över_Skånes_megalitgravar"
+    ]
+  }
+}

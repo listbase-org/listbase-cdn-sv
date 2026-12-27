@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-27T02:27:38.835Z",
-  "total_datasets": 656,
-  "total_records": 2292919,
+  "generated": "2026-12-27T02:27:47.430Z",
+  "total_datasets": 657,
+  "total_records": 2293025,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "language",
@@ -6336,6 +6336,31 @@
         "xlsx": {
           "name": "sv-regentgemaler_SV.xlsx",
           "size": 11648
+        }
+      }
+    },
+    {
+      "id": "sv-skanes-megalitgravar",
+      "name": "Skånes megalitgravar",
+      "category": "history",
+      "record_count": 106,
+      "columns": [
+        "name",
+        "municipality",
+        "description",
+        "heritage_id"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Lista_över_Skånes_megalitgravar",
+      "updated": "2026-12",
+      "size": 18511,
+      "files": {
+        "csv": {
+          "name": "sv-skanes-megalitgravar_SV.csv",
+          "size": 7072
+        },
+        "xlsx": {
+          "name": "sv-skanes-megalitgravar_SV.xlsx",
+          "size": 10277
         }
       }
     },
