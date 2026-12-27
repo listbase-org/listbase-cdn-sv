@@ -1,0 +1,736 @@
+{
+  "id": "sv-tv-master",
+  "name": "TV-master i Sverige",
+  "title": "TV-master i Sverige",
+  "description": "TV- och radiomaster i Sverige med höjd, byggår, typ av antennbärare, kommun och koordinater.",
+  "category": "tech",
+  "source": "https://sv.wikipedia.org/wiki/TV-master_i_Sverige",
+  "source_url": "https://sv.wikipedia.org/wiki/TV-master_i_Sverige",
+  "updated": "2026-12",
+  "record_count": 75,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "height_m",
+      "label": "Height M",
+      "type": "number"
+    },
+    {
+      "key": "built_year",
+      "label": "Built Year",
+      "type": "number"
+    },
+    {
+      "key": "structure_type",
+      "label": "Structure Type",
+      "type": "string"
+    },
+    {
+      "key": "municipality",
+      "label": "Municipality",
+      "type": "string"
+    },
+    {
+      "key": "coordinates",
+      "label": "Coordinates",
+      "type": "string"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Gungvalamasten",
+      "height_m": 336,
+      "built_year": "1960",
+      "structure_type": "Mast",
+      "municipality": "Karlshamns kommun",
+      "coordinates": "56°13′37″N 14°46′31″Ö",
+      "notes": "Källa finns på artikeln"
+    },
+    {
+      "name": "Storbergsmasten",
+      "height_m": 335,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Hudiksvalls kommun",
+      "coordinates": "61°42′25″N 16°51′22″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Jupukkamasten",
+      "height_m": 335,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Pajala kommun",
+      "coordinates": "67°16′46″N 23°13′53″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Fårhultsmasten",
+      "height_m": 335,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Västerviks kommun",
+      "coordinates": "57°43′15″N 16°25′34″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Arbråmasten",
+      "height_m": 334,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Ovanåkers kommun",
+      "coordinates": "61°29′0.5″N 16°12′46″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Brudaremossenmasten",
+      "height_m": 333,
+      "built_year": "1980",
+      "structure_type": "Mast",
+      "municipality": "Göteborgs kommun",
+      "coordinates": "57°41′39.5″N 12°3′32″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Herrestadmasten",
+      "height_m": 332,
+      "built_year": "1960",
+      "structure_type": "Mast",
+      "municipality": "Uddevalla kommun",
+      "coordinates": "58°22′26.5″N 11°49′17″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Ervastebymasten",
+      "height_m": 332,
+      "built_year": "1978",
+      "structure_type": "Mast",
+      "municipality": "Motala kommun",
+      "coordinates": "58°35′18″N 15°5′45″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Kisamasten",
+      "height_m": 332,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Kinda kommun",
+      "coordinates": "57°57′27″N 15°35′22″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Valömasten",
+      "height_m": 331,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Östhammars kommun",
+      "coordinates": "60°15′47″N 18°4′21″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Snöbergsmasten",
+      "height_m": 331,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Ånge kommun",
+      "coordinates": "62°30′11″N 15°22′40″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Brattåsmasten",
+      "height_m": 330,
+      "built_year": "1977",
+      "structure_type": "Mast",
+      "municipality": "Östersunds kommun",
+      "coordinates": "63°6′42.5″N 14°36′00″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Klockarhöjdenmasten",
+      "height_m": 330,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Filipstads kommun",
+      "coordinates": "59°40′57″N 14°7′26″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Överkalixmasten",
+      "height_m": 330,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Överkalix kommun",
+      "coordinates": "66°18′5″N 22°51′13″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Bäckeforsmasten",
+      "height_m": 327,
+      "built_year": "1960",
+      "structure_type": "Mast",
+      "municipality": "Bengtsfors kommun",
+      "coordinates": "58°49′20″N 12°12′01″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Spånsanmasten",
+      "height_m": 327,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Borlänge kommun",
+      "coordinates": "60°22′56″N 15°8′18″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Prästfäbobergetmasten",
+      "height_m": 327,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Skellefteå kommun",
+      "coordinates": "64°46′27″N 20°57′8″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Billingenmasten",
+      "height_m": 326,
+      "built_year": "1956",
+      "structure_type": "Mast",
+      "municipality": "Skövde kommun",
+      "coordinates": "58°24′35″N 13°48′48.5″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Gävlemasten",
+      "height_m": 326,
+      "built_year": "1961",
+      "structure_type": "Mast",
+      "municipality": "Gävle kommun",
+      "coordinates": "60°37′51″N 17°7′45″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Knaftenmasten",
+      "height_m": 326,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Lycksele kommun",
+      "coordinates": "64°28′49″N 18°35′5″Ö",
+      "notes": "Toppen av masten förstördes i en brand vintern 2006, men en ny mast byggdes upp under sommaren och hösten samma år"
+    },
+    {
+      "name": "Storumanmasten",
+      "height_m": 326,
+      "built_year": "1962",
+      "structure_type": "Mast",
+      "municipality": "Storumans kommun",
+      "coordinates": "65°3′54″N 16°56′26″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Älvsbymasten",
+      "height_m": 325,
+      "built_year": "1961",
+      "structure_type": "Mast",
+      "municipality": "Älvsbyns kommun",
+      "coordinates": "65°41′17″N 21°15′57″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Bälshultmasten",
+      "height_m": 325,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Emmaboda kommun",
+      "coordinates": "56°46′23″N 15°34′50″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Lillhäradsmasten",
+      "height_m": 325,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Västerås kommun",
+      "coordinates": "59°38′37″N 16°24′2″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Oskarströmsmasten",
+      "height_m": 325,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Halmstads kommun",
+      "coordinates": "56°47′24″N 12°56′17″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Eldrismasten (Hemulbergetsmasten)",
+      "height_m": 324,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Mora kommun",
+      "coordinates": "61°1′1.5″N 14°17′44″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Långträskmasten",
+      "height_m": 324,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Haparanda kommun",
+      "coordinates": "65°56′16″N 23°30′58″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Nässjömasten",
+      "height_m": 324,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Nässjö kommun",
+      "coordinates": "57°38′37″N 14°40′8.5″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Orrbergenmasten",
+      "height_m": 324,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Norrköpings kommun",
+      "coordinates": "58°40′35″N 16°28′4″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Brickanmasten",
+      "height_m": 323,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Härjedalens kommun",
+      "coordinates": "61°55′25″N 14°18′44″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Hörbymasten",
+      "height_m": 323,
+      "built_year": "1959",
+      "structure_type": "Mast",
+      "municipality": "Hörby kommun",
+      "coordinates": "55°48′22″N 13°43′16″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Julträskmasten",
+      "height_m": 323,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Arvidsjaurs kommun",
+      "coordinates": "65°32′00″N 18°59′21.5″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Lockhyttemasten",
+      "height_m": 323,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Örebro kommun",
+      "coordinates": "59°25′46″N 15°2′56″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Vännäsmasten",
+      "height_m": 323,
+      "built_year": "1961",
+      "structure_type": "Mast/Torn",
+      "municipality": "Vännäs kommun",
+      "coordinates": "63°50′25″N 19°49′21.5″Ö",
+      "notes": "Var mycket nära att rasa vintern 1987/88 på grund av extrem nedisning men räddades i sista stund med hjälp av helikoptrar som sprutade glykol och rödsprit"
+    },
+    {
+      "name": "Häglaredsmasten",
+      "height_m": "303 (332)",
+      "built_year": "1959",
+      "structure_type": "Mast",
+      "municipality": "Borås kommun",
+      "coordinates": "57°43′26″N 13°3′21.5″Ö",
+      "notes": "ca 200 meter av masten (332m) rasade kvällen den 15 maj 2016. Den nya masten är något lägre med sina 303 meter."
+    },
+    {
+      "name": "Nackasändaren",
+      "height_m": 299,
+      "built_year": "1965 + 1984",
+      "structure_type": "Mast",
+      "municipality": "Nacka kommun",
+      "coordinates": "59°17′51″N 18°10′23″Ö",
+      "notes": "Två master, i nuläget (2016) de enda som sänder DVB-T med 150 kW ERP"
+    },
+    {
+      "name": "Tåsjömasten",
+      "height_m": 293,
+      "built_year": "1963",
+      "structure_type": "Mast",
+      "municipality": "Strömsunds kommun",
+      "coordinates": "64°13′57″N 15°56′8.5″Ö",
+      "notes": "Var ursprungligen 325m innan den nya masten byggdes."
+    },
+    {
+      "name": "Multråmasten",
+      "height_m": 288,
+      "built_year": "1960/1988",
+      "structure_type": "Mast",
+      "municipality": "Sollefteå kommun",
+      "coordinates": "63°15′11″N 17°27′4″Ö",
+      "notes": "Var ursprungligen 330 meter innan den rasade vintern 1988 efter att ha varit utsatt för hård nedisning under 2 månader. Uppbyggdes och renoverades på nytt under sommaren och hösten samma år."
+    },
+    {
+      "name": "Blåbärskullenmasten",
+      "height_m": 262,
+      "built_year": "1960",
+      "structure_type": "Mast",
+      "municipality": "Sunne kommun",
+      "coordinates": "59°50′11″N 12°52′00″Ö",
+      "notes": "Var innan toppen föll ner den 27 december 1979 323 meter hög"
+    },
+    {
+      "name": "Grimetonmasten",
+      "height_m": 260,
+      "built_year": "1966",
+      "structure_type": "Mast",
+      "municipality": "Varbergs kommun",
+      "coordinates": "57°6′32″N 12°23′26″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Finnvedenmasten",
+      "height_m": 260,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Värnamo kommun",
+      "coordinates": "57°14′9″N 13°43′3″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Follingbomasten",
+      "height_m": 260,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Gotlands kommun",
+      "coordinates": "57°35′34″N 18°22′23″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Åsmasten (nya)",
+      "height_m": 259,
+      "built_year": "1991",
+      "structure_type": "Mast",
+      "municipality": "Örnsköldsviks kommun",
+      "coordinates": "63°18′9″N 18°39′39″Ö",
+      "notes": "Sänder med reducerad effekt i ostlig riktning för att inte orsaka störningar i Finland"
+    },
+    {
+      "name": "Orlunda , central mast i mastpark",
+      "height_m": 250,
+      "built_year": "1960",
+      "structure_type": "Mast",
+      "municipality": "Vadstena kommun",
+      "coordinates": "58°25′37.8″N 14°58′36.1″Ö",
+      "notes": "Förstörd juli 1970 genom blixtnedslag som slog av ett stag och krossade isolatorn"
+    },
+    {
+      "name": "Flogstatornet",
+      "height_m": 301,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Uppsala kommun",
+      "coordinates": "59°51′8″N 17°36′5″Ö",
+      "notes": "Idag 80 m hög mobilmast, fram till 1985 radio/TV-mast"
+    },
+    {
+      "name": "Vedyxamasten",
+      "height_m": 225,
+      "built_year": "1986",
+      "structure_type": "Mast",
+      "municipality": "Uppsala kommun",
+      "coordinates": "59°51′23″N 17°46′36″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Hollstorpmasten",
+      "height_m": 224,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Växjö kommun",
+      "coordinates": "56°51′59″N 14°52′57″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Vislandamasten",
+      "height_m": 217.9,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Alvesta kommun",
+      "coordinates": "56°48′32″N 14°23′17″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Kiirunavaaramasten",
+      "height_m": 216.1,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Kiruna kommun",
+      "coordinates": "67°50′00″N 20°11′9″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Stadsbergetmasten",
+      "height_m": 216.1,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Sundsvalls kommun",
+      "coordinates": "62°22′3″N 17°19′4″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Sundsvalls rundradiostation",
+      "height_m": 215,
+      "built_year": "1951",
+      "structure_type": "Mast",
+      "municipality": "Sundsvalls kommun",
+      "coordinates": "62°26′28.73″N 17°20′53.08″Ö",
+      "notes": "Två master, isolerade mot jord, rivna i december 1996"
+    },
+    {
+      "name": "Gudingemasten",
+      "height_m": 212,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Tierps kommun",
+      "coordinates": "60°31′27″N 18°0′44″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Tvingmasten",
+      "height_m": 212,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Karlskrona kommun",
+      "coordinates": "56°16′30″N 15°29′16″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Rudamasten",
+      "height_m": 212,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Mönsterås kommun",
+      "coordinates": "57°7′13″N 16°9′11″Ö",
+      "notes": "Fotisolator. Användes för långvågssändningar till flottans fartyg, Revs 2020"
+    },
+    {
+      "name": "Karlsborgs radiostation",
+      "height_m": 210,
+      "built_year": "1916",
+      "structure_type": "Mast",
+      "municipality": "Karlsborgs kommun",
+      "coordinates": "58°29′13.3″N 14°28′09.2″Ö",
+      "notes": "Två master, revs 2001"
+    },
+    {
+      "name": "Holmuddenmasten",
+      "height_m": 203,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Gotlands kommun",
+      "coordinates": "57°57′30″N 19°20′39″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Orlunda , Mastpark",
+      "height_m": 200,
+      "built_year": "1960",
+      "structure_type": "Mast",
+      "municipality": "Vadstena kommun",
+      "coordinates": "58°25′41.5″N 14°57′58.0″Ö",
+      "notes": "Rivna 1987, 1994, 1995"
+    },
+    {
+      "name": "Strömsundsmasten",
+      "height_m": 199,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Strömsunds kommun",
+      "coordinates": "63°51′52″N 15°36′34″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Faluddenmasten",
+      "height_m": 199,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Gotlands kommun",
+      "coordinates": "56°59′44″N 18°23′17″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Nacka Rundradiostation",
+      "height_m": 193,
+      "built_year": "1956",
+      "structure_type": "Mast",
+      "municipality": "Nacka kommun",
+      "coordinates": "59°17′43″N 18°10′37″Ö",
+      "notes": "Två master, isolerade mot jord, rivna 7 och 9 december 1983"
+    },
+    {
+      "name": "Sörmomasten",
+      "height_m": 184,
+      "built_year": "",
+      "structure_type": "Mast/Torn",
+      "municipality": "Karlstad kommun",
+      "coordinates": "59°23′31″N 13°22′59″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Östersunds Radiostation",
+      "height_m": 177,
+      "built_year": "1957",
+      "structure_type": "Mast",
+      "municipality": "Östersunds kommun",
+      "coordinates": "63°06′56″N 14°35′52″Ö",
+      "notes": "Två master isolerade mot jord, rivna 26 oktober 1982 som övningsobjekt av en pluton jägarsoldater."
+    },
+    {
+      "name": "Fårhultsmasten B",
+      "height_m": 175.9,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Västerviks kommun",
+      "coordinates": "57°43′15″N 16°25′37″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Brudaremossen Torn",
+      "height_m": 171.9,
+      "built_year": "",
+      "structure_type": "Mast/Torn",
+      "municipality": "Göteborgs kommun",
+      "coordinates": "57°41′38″N 12°03′31″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Åsmasten (gamla)",
+      "height_m": 170.07,
+      "built_year": "1960",
+      "structure_type": "Mast",
+      "municipality": "Örnsköldsviks kommun",
+      "coordinates": "63°18′09″N 18°39′39″Ö",
+      "notes": "Var ursprungligen 216 meter, men höjden reducerades när nya masten byggts 1991, sändare för Sveriges radio är kvar"
+    },
+    {
+      "name": "Norsholmmasten",
+      "height_m": 161.8,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Söderköpings kommun",
+      "coordinates": "58°31′04″N 16°06′19″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Degerforsmasten",
+      "height_m": 160,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Degerfors kommun",
+      "coordinates": "59°12′26″N 14°23′00″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Dundretmasten",
+      "height_m": 158,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Gällivare kommun",
+      "coordinates": "67°05′57″N 20°36′41″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Väddömasten",
+      "height_m": 154,
+      "built_year": "",
+      "structure_type": "Mast",
+      "municipality": "Norrtälje kommun",
+      "coordinates": "59°58′06″N 18°50′24″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Spånga Rundradiostation",
+      "height_m": 150,
+      "built_year": "1930",
+      "structure_type": "Mast",
+      "municipality": "Stockholms kommun",
+      "coordinates": "59°23′29″N 17°54′53″Ö",
+      "notes": "Självbärande torn av fackverkstyp. Norra tornet. Nedmonterat 1954. Återuppsatt som radiolänktorn i Follingbo"
+    },
+    {
+      "name": "Spånga Rundradiostation",
+      "height_m": 146,
+      "built_year": "1930",
+      "structure_type": "Mast",
+      "municipality": "Stockholms kommun",
+      "coordinates": "59°23′27″N 17°54′39″Ö",
+      "notes": "Självbärande torn av fackverkstyp. Södra tornet. Nedmonterat 1954. Återuppsatt som radiolänktorn i Västervik"
+    },
+    {
+      "name": "Bondbergsmasten",
+      "height_m": 136,
+      "built_year": "1995",
+      "structure_type": "Mast",
+      "municipality": "Jönköpings kommun",
+      "coordinates": "57°46′10″N 14°14′52.6″Ö",
+      "notes": "Ny mast 1995"
+    },
+    {
+      "name": "Strömslundsmasten",
+      "height_m": 135,
+      "built_year": "1966",
+      "structure_type": "Mast",
+      "municipality": "Trollhättans kommun",
+      "coordinates": "58°17′24″N 12°16′38″Ö",
+      "notes": ""
+    },
+    {
+      "name": "Sölvesborg mellanvågsstation",
+      "height_m": 135,
+      "built_year": "1984",
+      "structure_type": "Mast",
+      "municipality": "Sölvesborgs kommun",
+      "coordinates": "55°59′43″N 14°40′02″Ö",
+      "notes": "Två självbärande fackverkstorn"
+    },
+    {
+      "name": "Järnbrott",
+      "height_m": 130,
+      "built_year": "1952",
+      "structure_type": "Mast",
+      "municipality": "Göteborgs kommun",
+      "coordinates": "57°38′50″N 11°55′35″Ö",
+      "notes": "Två master, isolerade mot jord, rivna 1989 resp. 1992."
+    }
+  ],
+  "meta": {
+    "title": "TV-master i Sverige - Free Download",
+    "description": "TV- och radiomaster i Sverige med höjd, byggår, typ av antennbärare, kommun och koordinater. Contains 75 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "TV-master i Sverige | ListBase",
+    "seo_description": "Download TV-master i Sverige — 75 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 75 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sv.wikipedia.org/wiki/TV-master_i_Sverige"
+    ]
+  }
+}

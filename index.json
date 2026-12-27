@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-27T02:27:29.961Z",
-  "total_datasets": 655,
-  "total_records": 2292844,
+  "generated": "2026-12-27T02:27:38.835Z",
+  "total_datasets": 656,
+  "total_records": 2292919,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "time",
@@ -15588,6 +15588,34 @@
         "xlsx": {
           "name": "sv-tidszoner-pacific_SV.xlsx",
           "size": 7236
+        }
+      }
+    },
+    {
+      "id": "sv-tv-master",
+      "name": "TV-master i Sverige",
+      "category": "tech",
+      "record_count": 75,
+      "columns": [
+        "name",
+        "height_m",
+        "built_year",
+        "structure_type",
+        "municipality",
+        "coordinates",
+        "notes"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/TV-master_i_Sverige",
+      "updated": "2026-12",
+      "size": 21939,
+      "files": {
+        "csv": {
+          "name": "sv-tv-master_SV.csv",
+          "size": 9002
+        },
+        "xlsx": {
+          "name": "sv-tv-master_SV.xlsx",
+          "size": 12136
         }
       }
     },
