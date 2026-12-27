@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-26T02:42:37.693Z",
-  "total_datasets": 654,
-  "total_records": 2292489,
+  "generated": "2026-12-27T02:27:29.961Z",
+  "total_datasets": 655,
+  "total_records": 2292844,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "entertainment",
@@ -1459,6 +1459,36 @@
         "xlsx": {
           "name": "sv-kostnader-utbildningsvasendet_SV.xlsx",
           "size": 9389
+        }
+      }
+    },
+    {
+      "id": "sv-laroverk-och-realskolor",
+      "name": "Läroverk och realskolor i Sverige",
+      "category": "education",
+      "record_count": 355,
+      "columns": [
+        "school",
+        "place",
+        "municipality_2016",
+        "county_1964",
+        "studentexamen_from",
+        "studentexamen_to",
+        "realexamen_from",
+        "realexamen_to",
+        "notes"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Lista_över_läroverk_och_realskolor_i_Sverige",
+      "updated": "2026-12",
+      "size": 127880,
+      "files": {
+        "csv": {
+          "name": "sv-laroverk-och-realskolor_SV.csv",
+          "size": 48812
+        },
+        "xlsx": {
+          "name": "sv-laroverk-och-realskolor_SV.xlsx",
+          "size": 27360
         }
       }
     },
