@@ -1,0 +1,712 @@
+{
+  "id": "sv-fideikommiss",
+  "name": "Fideikommiss i Sverige",
+  "title": "Fideikommiss i Sverige",
+  "description": "Fideikommiss i Sverige med år för stiftande, stiftare och år för avveckling.",
+  "category": "law",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 111,
+  "columns": [
+    {
+      "key": "namn",
+      "label": "Namn",
+      "type": "string"
+    },
+    {
+      "key": "stiftad",
+      "label": "Stiftad",
+      "type": "number"
+    },
+    {
+      "key": "stiftare",
+      "label": "Stiftare",
+      "type": "string"
+    },
+    {
+      "key": "avvecklad",
+      "label": "Avvecklad",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "namn": "Adelsnäs fideikommiss",
+      "stiftad": "1781",
+      "stiftare": "Johan Adelswärd",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Arbottna fideikommiss",
+      "stiftad": "1798",
+      "stiftare": "Adolf Ludvig Levin",
+      "avvecklad": "1915"
+    },
+    {
+      "namn": "Areskougska fideikommiss",
+      "stiftad": "",
+      "stiftare": "Magnus Holgersson Areskoug",
+      "avvecklad": "1963"
+    },
+    {
+      "namn": "Arnö fideikommiss",
+      "stiftad": "1769",
+      "stiftare": "Ulrika Juliana von Berchner",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Askeryds fideikommiss",
+      "stiftad": "1805",
+      "stiftare": "Gustaf Trolle-Bonde",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Asstorp fideikommiss",
+      "stiftad": "1774",
+      "stiftare": "Christian Albrekt Hårleman",
+      "avvecklad": "1927"
+    },
+    {
+      "namn": "Axmar fideikommiss",
+      "stiftad": "1805",
+      "stiftare": "David Schinckel",
+      "avvecklad": "1898"
+    },
+    {
+      "namn": "Baldringe fideikommiss",
+      "stiftad": "1747",
+      "stiftare": "Christina Piper",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Barsebäcks slott",
+      "stiftad": "1767",
+      "stiftare": "Gustaf David Hamilton",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Biby",
+      "stiftad": "1788",
+      "stiftare": "Gustaf Celsing",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Bjersgård",
+      "stiftad": "1740",
+      "stiftare": "Margrete Sofie Gyldenstierne",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Björnstorp",
+      "stiftad": "1779",
+      "stiftare": "Eva Charlotta Bielke",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Bona gård",
+      "stiftad": "1740",
+      "stiftare": "Johan Giertta",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Boo slott",
+      "stiftad": "1700-talet",
+      "stiftare": "Hugo Johan Hamilton af Hageby",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Bordsjö",
+      "stiftad": "1712",
+      "stiftare": "Christer Bonde",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Borkhults herrgård",
+      "stiftad": "1726",
+      "stiftare": "Jacob Burensköld",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Boserup",
+      "stiftad": "1770",
+      "stiftare": "Catharina Beata von Schoting",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Bratteborgs gård",
+      "stiftad": "1773",
+      "stiftare": "Gabriel von Seth",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Brokinds slott",
+      "stiftad": "1732",
+      "stiftare": "Anna Maria Falkenberg af Bålby",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Broxvik",
+      "stiftad": "1795",
+      "stiftare": "Carl Jakob von Block",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Bystad herrgård",
+      "stiftad": "1778",
+      "stiftare": "David Henrik Hildebrand",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Börringeklosters slott",
+      "stiftad": "1791",
+      "stiftare": "Joachim Beck-Friis",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Claestorp",
+      "stiftad": "1776",
+      "stiftare": "Claës Stromberg",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Engaholm",
+      "stiftad": "1746",
+      "stiftare": "Anders Koskull",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Engelholm",
+      "stiftad": "1728",
+      "stiftare": "Beata Bonde",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Ericsbergs slott",
+      "stiftad": "1778",
+      "stiftare": "David Henrik Hildebrand",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Erstavik",
+      "stiftad": "1765",
+      "stiftare": "Herman Petersen",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Fiholm",
+      "stiftad": "1779",
+      "stiftare": "Carl Johan Ridderstolpe",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Fjällskäfte",
+      "stiftad": "1789",
+      "stiftare": "Gustaf Celsing",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Frötuna gård",
+      "stiftad": "1779",
+      "stiftare": "Catharina Charlotta Ribbing af Zernava",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Fullerö slott",
+      "stiftad": "1739",
+      "stiftare": "Jakob Cronstedt",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Gäddeholm",
+      "stiftad": "1746",
+      "stiftare": "Carl Cronstedt",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Gripenbergs slott",
+      "stiftad": "1798",
+      "stiftare": "Samuel af Söderling",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Grönlund",
+      "stiftad": "1793",
+      "stiftare": "Gustaf Adolf Klingspor",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Gåsevadholms slott",
+      "stiftad": "1761",
+      "stiftare": "Niclas Sahlgren",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Gälared",
+      "stiftad": "1756 ( 1762 )",
+      "stiftare": "Daniel von Schedvin",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Gärdesta",
+      "stiftad": "1782",
+      "stiftare": "Axel Vilhelm Löwen",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Hagbyholm",
+      "stiftad": "1695",
+      "stiftare": "Anders Sparfelt",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Harg",
+      "stiftad": "1756",
+      "stiftare": "Erik Oxenstierna af Eka och Lindö",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Heby",
+      "stiftad": "1796",
+      "stiftare": "Sven Liljencrantz",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Hedensbergs herrgård",
+      "stiftad": "1779",
+      "stiftare": "Catharina Charlotta Ribbing af Zernava",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Herrestad",
+      "stiftad": "1826",
+      "stiftare": "Gustaf Trolle-Bonde",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Hovdala slott",
+      "stiftad": "1731 ( 1751 )",
+      "stiftare": "Casper Ehrenborg",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Hyby",
+      "stiftad": "1754",
+      "stiftare": "Johan von Brehmer",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Hylinge",
+      "stiftad": "1782",
+      "stiftare": "Fredrik Georg Strömfelt",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Högestads gods",
+      "stiftad": "1747",
+      "stiftare": "Christina Piper",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Hörningsholms slott",
+      "stiftad": "1750",
+      "stiftare": "Nils Bonde af Björnö",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Höverö",
+      "stiftad": "1752",
+      "stiftare": "Hans Henrik Fock",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Jakobsbergs gård",
+      "stiftad": "1788",
+      "stiftare": "Jakob Wattrang",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Johannishus slott - Tromtö herrgård",
+      "stiftad": "1712",
+      "stiftare": "Hans Wachtmeister af Johannishus",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Katrineholm",
+      "stiftad": "1712",
+      "stiftare": "Christer Bonde",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Kiplingeberg -Närlinge",
+      "stiftad": "1790",
+      "stiftare": "Mathias Benzelstierna",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Kobergs slott",
+      "stiftad": "1761",
+      "stiftare": "Niclas Sahlgren",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Krapperups slott",
+      "stiftad": "1734 – 1764",
+      "stiftare": "Peter Gotthard von Kochen",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Christinehofs slott",
+      "stiftad": "1747",
+      "stiftare": "Christina Piper",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Lagmansö",
+      "stiftad": "1699",
+      "stiftare": "Gabriel Falkenberg af Sandemar",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Landsjö",
+      "stiftad": "1794",
+      "stiftare": "Johan Anders Kuylenstierna",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Lindholms herrgård",
+      "stiftad": "1835",
+      "stiftare": "Lars Gustaf von Celsing",
+      "avvecklad": "1970"
+    },
+    {
+      "namn": "Lundby",
+      "stiftad": "1767",
+      "stiftare": "Johan Wijnbladh",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Lövstabruk",
+      "stiftad": "1730",
+      "stiftare": "Charles De Geer",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Myrö",
+      "stiftad": "1754",
+      "stiftare": "Per Kalling",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Måstena (Åhult)",
+      "stiftad": "1753",
+      "stiftare": "Tomas Plomgren",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Nor",
+      "stiftad": "1773",
+      "stiftare": "Georg Peter Sundel",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Näsbyholms slott",
+      "stiftad": "1756",
+      "stiftare": "Christian Henrik von Finecke",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Näsbyholm",
+      "stiftad": "1758",
+      "stiftare": "Carl Gustaf Bilberg",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Odensgöl",
+      "stiftad": "1826",
+      "stiftare": "Philip von Schwerin",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Onsjö",
+      "stiftad": "1786",
+      "stiftare": "Vollrat Vilhelm Haij",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Petersborg",
+      "stiftad": "1751",
+      "stiftare": "Magdalena Märta Lorich",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Revelsta",
+      "stiftad": "1780",
+      "stiftare": "Mathias Benzelstierna",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Riddersholm",
+      "stiftad": "1729",
+      "stiftare": "Peter Soldan Ridderstad",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Riksten-Ektorp",
+      "stiftad": "1791",
+      "stiftare": "Anders Cederström",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Runsa",
+      "stiftad": "1753",
+      "stiftare": "Catharina Beata von Schoting",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Råbelövs slott",
+      "stiftad": "1763",
+      "stiftare": "Anna Catharina Ridderschantz",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Salnecke",
+      "stiftad": "1794",
+      "stiftare": "Jonas Albom och hustru",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Sandemar",
+      "stiftad": "1734",
+      "stiftare": "Carl Wattrang",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Schedingsnäs",
+      "stiftad": "1770",
+      "stiftare": "David Lillienberg",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Segersjö",
+      "stiftad": "1792",
+      "stiftare": "Josias Carl Cederhielm",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Sjösa",
+      "stiftad": "1770",
+      "stiftare": "Fabian Löwen",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Sjöö",
+      "stiftad": "1731",
+      "stiftare": "Johan Banér",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Skabersjö",
+      "stiftad": "1799",
+      "stiftare": "Tage Thott",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Solberga",
+      "stiftad": "1731",
+      "stiftare": "Simon Jakob Wennerstedt",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Stora Apelnäs",
+      "stiftad": "",
+      "stiftare": "Joakim Fredrik von Wachenfeldt",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Stora Ek",
+      "stiftad": "1774",
+      "stiftare": "Anders Gerhard Lilliestierna",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Stora Markie",
+      "stiftad": "1743",
+      "stiftare": "Maria Hegardt",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Stora Väsby",
+      "stiftad": "1730",
+      "stiftare": "Charles De Geer",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Sturefors",
+      "stiftad": "1747",
+      "stiftare": "Christina Piper",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Sundby",
+      "stiftad": "1765",
+      "stiftare": "Johan Rosir",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Svenstorp",
+      "stiftad": "1743",
+      "stiftare": "Maria Hegardt",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Säby",
+      "stiftad": "1712",
+      "stiftare": "Anna Catharina Wrangel af Lindeberg",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Säbylund",
+      "stiftad": "1786",
+      "stiftare": "Hedvig Margareta de Frietzky",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Södra Lindveds och Kärrstorp",
+      "stiftad": "1800",
+      "stiftare": "Peter Flinck",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Tisslinge",
+      "stiftad": "1770",
+      "stiftare": "Christina Lilliemarck",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Torup",
+      "stiftad": "1747",
+      "stiftare": "Christina Piper",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Trolleholm",
+      "stiftad": "1755",
+      "stiftare": "Fredrik Trolle",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Trolle-Ljungby",
+      "stiftad": "",
+      "stiftare": "Fredrik Trolle",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Trollenäs",
+      "stiftad": "1755 ( 1768 )",
+      "stiftare": "Fredrik Trolle",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Trollesund",
+      "stiftad": "1809",
+      "stiftare": "",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Ulvsnäs",
+      "stiftad": "1779",
+      "stiftare": "Carl Christoffer Ribbing",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Vallby",
+      "stiftad": "1778 ( 1779 , 1781 )",
+      "stiftare": "Johan Nyman",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Vanås",
+      "stiftad": "1800",
+      "stiftare": "Elisabet Jennings",
+      "avvecklad": "1978"
+    },
+    {
+      "namn": "Vapnö",
+      "stiftad": "1754",
+      "stiftare": "Georg Bogislaus Staël von Holstein",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Vibyholm",
+      "stiftad": "1783",
+      "stiftare": "Carl Bonde af Björnö",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Vängsjöberg",
+      "stiftad": "1769",
+      "stiftare": "Johan Anders af Darelli",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Värnberg",
+      "stiftad": "1797",
+      "stiftare": "Vendela Helena Oxenstierna af Croneborg",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Västanå",
+      "stiftad": "1785",
+      "stiftare": "Fredrik Gyllensvaan",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Ågården",
+      "stiftad": "1786",
+      "stiftare": "Axel Magnus Stiernsparre",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Årup",
+      "stiftad": "1794",
+      "stiftare": "Magdalena Sofia Coyet",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Ängsö",
+      "stiftad": "1747",
+      "stiftare": "Christina Piper",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Öjared",
+      "stiftad": "1786",
+      "stiftare": "Elsa Signe Adlerstierna",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Östanå slott",
+      "stiftad": "1800",
+      "stiftare": "Simon Bernhard Hebbe",
+      "avvecklad": ""
+    },
+    {
+      "namn": "Övedskloster",
+      "stiftad": "1766",
+      "stiftare": "Hans Ramel",
+      "avvecklad": ""
+    }
+  ],
+  "meta": {
+    "title": "Fideikommiss i Sverige - Free Download",
+    "description": "Fideikommiss i Sverige med år för stiftande, stiftare och år för avveckling. Contains 111 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Fideikommiss i Sverige | ListBase",
+    "seo_description": "Download Fideikommiss i Sverige — 111 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 111 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

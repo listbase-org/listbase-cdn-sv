@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-28T02:28:26.293Z",
-  "total_datasets": 658,
-  "total_records": 2293044,
+  "generated": "2026-12-28T02:28:35.383Z",
+  "total_datasets": 659,
+  "total_records": 2293155,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "music",
@@ -6928,6 +6928,31 @@
         "xlsx": {
           "name": "sv-brott-enligt-brottsbalken_SV.xlsx",
           "size": 15360
+        }
+      }
+    },
+    {
+      "id": "sv-fideikommiss",
+      "name": "Fideikommiss i Sverige",
+      "category": "law",
+      "record_count": 111,
+      "columns": [
+        "namn",
+        "stiftad",
+        "stiftare",
+        "avvecklad"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 15927,
+      "files": {
+        "csv": {
+          "name": "sv-fideikommiss_SV.csv",
+          "size": 5383
+        },
+        "xlsx": {
+          "name": "sv-fideikommiss_SV.xlsx",
+          "size": 11066
         }
       }
     },
