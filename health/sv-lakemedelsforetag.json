@@ -1,0 +1,136 @@
+{
+  "id": "sv-lakemedelsforetag",
+  "name": "Läkemedelsföretag i Sverige",
+  "title": "Läkemedelsföretag i Sverige",
+  "description": "Historiska och nuvarande läkemedelsföretag i Sverige med grundningsår och nuvarande status.",
+  "category": "health",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 19,
+  "columns": [
+    {
+      "key": "foretag",
+      "label": "Foretag",
+      "type": "string"
+    },
+    {
+      "key": "grundat",
+      "label": "Grundat",
+      "type": "number"
+    },
+    {
+      "key": "status_idag",
+      "label": "Status Idag",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "foretag": "Vitrum",
+      "grundat": "1877",
+      "status_idag": "Fusionerades 1967 med Kabi"
+    },
+    {
+      "foretag": "Hässle",
+      "grundat": "1904",
+      "status_idag": "Förvärvades 1942 av Astra"
+    },
+    {
+      "foretag": "Pharmacia",
+      "grundat": "1911",
+      "status_idag": "Förvärvades 2002 av Pfizer ( USA ). Ingen verksamhet idag"
+    },
+    {
+      "foretag": "Astra",
+      "grundat": "1913",
+      "status_idag": "Fusionerades 1999 med Zeneca ( Storbritannien ) till Astra Zeneca . Forskningen i Södertälje upphör 2012"
+    },
+    {
+      "foretag": "Svensk färgämnesindustri ASF",
+      "grundat": "1917",
+      "status_idag": "I likvidation 1920"
+    },
+    {
+      "foretag": "Leo Läkemedel",
+      "grundat": "1914",
+      "status_idag": "Förvärvades 1986 av Pharmacia. Idag McNeil"
+    },
+    {
+      "foretag": "Ferrosan",
+      "grundat": "1919",
+      "status_idag": "Förvärvades 1984 av Leo"
+    },
+    {
+      "foretag": "Bofors Nobelkrut",
+      "grundat": "1920-talet",
+      "status_idag": "Produkter och forskning övertogs under 1970-talet av Astra"
+    },
+    {
+      "foretag": "Kabi",
+      "grundat": "1931",
+      "status_idag": "Fusionerades 1990 med Pharmacia till Kabi Pharmacia . Ingen verksamhet idag"
+    },
+    {
+      "foretag": "Tika",
+      "grundat": "1920-talet",
+      "status_idag": "Förvärvades 1939 av Astra"
+    },
+    {
+      "foretag": "Recip",
+      "grundat": "1942",
+      "status_idag": "Förvärvades 1965 av Kabi"
+    },
+    {
+      "foretag": "Ferring",
+      "grundat": "1955",
+      "status_idag": "Idag baserat i Schweiz"
+    },
+    {
+      "foretag": "Draco",
+      "grundat": "1955",
+      "status_idag": "Alltsedan grundandet del av Astra-/ AstraZenecakoncernen. Nedlagt 2009"
+    },
+    {
+      "foretag": "Fermenta",
+      "grundat": "1975",
+      "status_idag": "Bolaget (senaste firmanamn \"Welkins\") avregistrerades 2005"
+    },
+    {
+      "foretag": "Gacell Laboratories",
+      "grundat": "1986",
+      "status_idag": "Fusionerades 1993 med Ethical Holdings plc, som 1998 förvärvades av Elan plc . Ingen verksamhet idag"
+    },
+    {
+      "foretag": "Medivir",
+      "grundat": "1986",
+      "status_idag": "Verksamt i Huddinge kommun"
+    },
+    {
+      "foretag": "Diamyd Medical",
+      "grundat": "1996",
+      "status_idag": "Verksamt i Stockholm"
+    },
+    {
+      "foretag": "Biovitrum",
+      "grundat": "2001",
+      "status_idag": "Fusionerades 2010 med Swedish Orphan till Swedish Orphan Biovitrum (SOBI)"
+    },
+    {
+      "foretag": "Rechon Life Science",
+      "grundat": "2007",
+      "status_idag": "Rechon tog över Ferrings anläggning i Limhamn i Malmö"
+    }
+  ],
+  "meta": {
+    "title": "Läkemedelsföretag i Sverige - Free Download",
+    "description": "Historiska och nuvarande läkemedelsföretag i Sverige med grundningsår och nuvarande status. Contains 19 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Läkemedelsföretag i Sverige | ListBase",
+    "seo_description": "Download Läkemedelsföretag i Sverige — 19 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 19 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

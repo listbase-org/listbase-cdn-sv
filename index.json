@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-27T02:27:47.430Z",
-  "total_datasets": 657,
-  "total_records": 2293025,
+  "generated": "2026-12-28T02:28:26.293Z",
+  "total_datasets": 658,
+  "total_records": 2293044,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "history",
@@ -5920,6 +5920,30 @@
         "xlsx": {
           "name": "sv-halsotillstand-och-besvar-16-ar-och-aldre_SV.xlsx",
           "size": 8649
+        }
+      }
+    },
+    {
+      "id": "sv-lakemedelsforetag",
+      "name": "Läkemedelsföretag i Sverige",
+      "category": "health",
+      "record_count": 19,
+      "columns": [
+        "foretag",
+        "grundat",
+        "status_idag"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 3958,
+      "files": {
+        "csv": {
+          "name": "sv-lakemedelsforetag_SV.csv",
+          "size": 1413
+        },
+        "xlsx": {
+          "name": "sv-lakemedelsforetag_SV.xlsx",
+          "size": 7732
         }
       }
     },
