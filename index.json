@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-28T02:28:35.383Z",
-  "total_datasets": 659,
-  "total_records": 2293155,
+  "generated": "2026-12-28T02:28:43.775Z",
+  "total_datasets": 660,
+  "total_records": 2293346,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "sports",
@@ -14563,6 +14563,32 @@
         "xlsx": {
           "name": "sv-temperaturrekord-per-manad-och-landsdel_SV.xlsx",
           "size": 12027
+        }
+      }
+    },
+    {
+      "id": "sv-arbetskonflikter",
+      "name": "Arbetskonflikter i Sverige (1869–2020-talet)",
+      "category": "society",
+      "record_count": 191,
+      "columns": [
+        "benamning",
+        "datum",
+        "deltagare",
+        "parter",
+        "kommentar"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 36527,
+      "files": {
+        "csv": {
+          "name": "sv-arbetskonflikter_SV.csv",
+          "size": 14929
+        },
+        "xlsx": {
+          "name": "sv-arbetskonflikter_SV.xlsx",
+          "size": 15308
         }
       }
     },
