@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-29T02:36:30.192Z",
-  "total_datasets": 661,
-  "total_records": 2293394,
+  "generated": "2026-12-29T02:36:43.081Z",
+  "total_datasets": 662,
+  "total_records": 2293437,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "transport",
@@ -16242,6 +16242,30 @@
         "xlsx": {
           "name": "sv-kungsleden-etapper_SV.xlsx",
           "size": 7381
+        }
+      }
+    },
+    {
+      "id": "sv-naturhamnar-stockholms-skargard",
+      "name": "Naturhamnar i Stockholms skärgård",
+      "category": "tourism",
+      "record_count": 43,
+      "columns": [
+        "name",
+        "island_or_mainland",
+        "protected_area"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_naturhamnar_i_Stockholms_sk%C3%A4rg%C3%A5rd",
+      "updated": "2026-12",
+      "size": 7473,
+      "files": {
+        "csv": {
+          "name": "sv-naturhamnar-stockholms-skargard_SV.csv",
+          "size": 2403
+        },
+        "xlsx": {
+          "name": "sv-naturhamnar-stockholms-skargard_SV.xlsx",
+          "size": 8100
         }
       }
     },

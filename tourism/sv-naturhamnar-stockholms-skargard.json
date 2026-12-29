@@ -1,0 +1,256 @@
+{
+  "id": "sv-naturhamnar-stockholms-skargard",
+  "name": "Naturhamnar i Stockholms skärgård",
+  "title": "Naturhamnar i Stockholms skärgård",
+  "description": "Naturhamnar för fritidsbåtar i Stockholms skärgård, med ö eller land samt eventuellt naturreservat eller nationalpark.",
+  "category": "tourism",
+  "source": "https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_naturhamnar_i_Stockholms_sk%C3%A4rg%C3%A5rd",
+  "source_url": "https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_naturhamnar_i_Stockholms_sk%C3%A4rg%C3%A5rd",
+  "updated": "2026-12",
+  "record_count": 43,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "island_or_mainland",
+      "label": "Island Or Mainland",
+      "type": "string"
+    },
+    {
+      "key": "protected_area",
+      "label": "Protected Area",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Biskopsön Koxviken",
+      "island_or_mainland": "Biskopsön",
+      "protected_area": "Biskopsö naturreservat"
+    },
+    {
+      "name": "Björkskär",
+      "island_or_mainland": "Björkskär",
+      "protected_area": ""
+    },
+    {
+      "name": "Björnö Norrviken",
+      "island_or_mainland": "Björnö",
+      "protected_area": "Björnö naturreservat"
+    },
+    {
+      "name": "Bullerö",
+      "island_or_mainland": "Bullerö",
+      "protected_area": "Bullerö naturreservat"
+    },
+    {
+      "name": "Djupfladen ”Paradiset”",
+      "island_or_mainland": "Finnhamn",
+      "protected_area": "Delvis Finnhamns naturreservat"
+    },
+    {
+      "name": "Finnskär Byttafladen",
+      "island_or_mainland": "Finnskär",
+      "protected_area": "Biskopsö naturreservat"
+    },
+    {
+      "name": "Fjärdlång Mörkviken",
+      "island_or_mainland": "Fjärdlång",
+      "protected_area": "Fjärdlångs naturreservat"
+    },
+    {
+      "name": "Fjärdlång Vedviken",
+      "island_or_mainland": "Fjärdlång",
+      "protected_area": "Fjärdlångs naturreservat"
+    },
+    {
+      "name": "Fredlarna Lilla Vånskär",
+      "island_or_mainland": "Fredlarna",
+      "protected_area": ""
+    },
+    {
+      "name": "Granhamn",
+      "island_or_mainland": "Granhamn",
+      "protected_area": ""
+    },
+    {
+      "name": "Granholmen Munkhamnan",
+      "island_or_mainland": "Granholmen",
+      "protected_area": "Delvis Granholmens naturreservat"
+    },
+    {
+      "name": "Grinda Hästholmssundet",
+      "island_or_mainland": "Grinda",
+      "protected_area": "Grinda naturreservat"
+    },
+    {
+      "name": "Grönskärsfladen",
+      "island_or_mainland": "Grönskär-Jungfruskär",
+      "protected_area": "Jungfruskärs naturreservat"
+    },
+    {
+      "name": "Gällnö Hemfladen",
+      "island_or_mainland": "Gällnö",
+      "protected_area": ""
+    },
+    {
+      "name": "Hallskär",
+      "island_or_mainland": "Hallskär",
+      "protected_area": "Långviksskärs naturreservat"
+    },
+    {
+      "name": "Huvudskär",
+      "island_or_mainland": "Huvudskär",
+      "protected_area": "Huvudskärs naturreservat"
+    },
+    {
+      "name": "Hälsingholmarna",
+      "island_or_mainland": "Hälsingholmarna",
+      "protected_area": "Hälsingholmarnas naturreservat"
+    },
+    {
+      "name": "Kallskär Södervånsviken",
+      "island_or_mainland": "Kallskär",
+      "protected_area": ""
+    },
+    {
+      "name": "Kalvholmarna",
+      "island_or_mainland": "Kalvholmarna",
+      "protected_area": "Björnö naturreservat"
+    },
+    {
+      "name": "Kymmendö",
+      "island_or_mainland": "Kymmendö",
+      "protected_area": ""
+    },
+    {
+      "name": "Kåksna Lökaholmarna",
+      "island_or_mainland": "Lökaön",
+      "protected_area": "Storö-Bockö-Lökaö naturreservat"
+    },
+    {
+      "name": "Lidö Österhamn",
+      "island_or_mainland": "Lidö",
+      "protected_area": "Lidö naturreservat"
+    },
+    {
+      "name": "Lilla Husarn",
+      "island_or_mainland": "Lilla Husarn",
+      "protected_area": "Lilla Husarns naturreservat"
+    },
+    {
+      "name": "Lilla Nassa Sprickopp",
+      "island_or_mainland": "Lilla Nassa",
+      "protected_area": ""
+    },
+    {
+      "name": "Lådnafladen",
+      "island_or_mainland": "Lådna",
+      "protected_area": "Delvis Hjälmö-Lådna naturreservat"
+    },
+    {
+      "name": "Napoleonviken",
+      "island_or_mainland": "Ägnö",
+      "protected_area": ""
+    },
+    {
+      "name": "Norrpada Högbulen",
+      "island_or_mainland": "Norrpada",
+      "protected_area": ""
+    },
+    {
+      "name": "Nåttarö Östermarsfladen",
+      "island_or_mainland": "Nåttarö",
+      "protected_area": "Nåttarö"
+    },
+    {
+      "name": "Ostholmen",
+      "island_or_mainland": "Ostholmen",
+      "protected_area": "Hemholmens naturreservat, Storö-Bockö-Lökaö naturreservat"
+    },
+    {
+      "name": "Runmarö Norrviken",
+      "island_or_mainland": "Runmarö",
+      "protected_area": ""
+    },
+    {
+      "name": "Rödlöga",
+      "island_or_mainland": "Rödlöga",
+      "protected_area": ""
+    },
+    {
+      "name": "Själbottna Norrviken",
+      "island_or_mainland": "Själbottna",
+      "protected_area": "Själbottna-Östra Lagnö naturreservat"
+    },
+    {
+      "name": "Skvallerhamn",
+      "island_or_mainland": "Järflotta",
+      "protected_area": "Järflotta"
+    },
+    {
+      "name": "Stora Nassa Gubben",
+      "island_or_mainland": "Stora Nassa",
+      "protected_area": "Stora Nassa naturreservat"
+    },
+    {
+      "name": "Storön Kalvholmen",
+      "island_or_mainland": "Storön, Kalvholmen",
+      "protected_area": ""
+    },
+    {
+      "name": "Svenska Högarna",
+      "island_or_mainland": "Svenska Högarna",
+      "protected_area": "Svenska Högarnas naturreservat"
+    },
+    {
+      "name": "Säck",
+      "island_or_mainland": "Säck",
+      "protected_area": "Delvis Stavsudda-Krokholmens naturreservat"
+    },
+    {
+      "name": "Söderö",
+      "island_or_mainland": "Söderö",
+      "protected_area": "Långviksskärs naturreservat"
+    },
+    {
+      "name": "Tistronskären",
+      "island_or_mainland": "Tistronskären",
+      "protected_area": "Storö-Bockö-Lökaö naturreservat"
+    },
+    {
+      "name": "Träskö Storö",
+      "island_or_mainland": "Träskö-Storö",
+      "protected_area": "Hjälmö-Lådna naturreservat"
+    },
+    {
+      "name": "Villösan",
+      "island_or_mainland": "Villösan",
+      "protected_area": "Delvis Arholma-Idö naturreservat"
+    },
+    {
+      "name": "Ålöfladen",
+      "island_or_mainland": "Ålö",
+      "protected_area": "Ålö-Rånö naturreservat"
+    },
+    {
+      "name": "Ängsö Svartviken",
+      "island_or_mainland": "Ängsö",
+      "protected_area": "Ängsö nationalpark"
+    }
+  ],
+  "meta": {
+    "title": "Naturhamnar i Stockholms skärgård - Free Download",
+    "description": "Naturhamnar för fritidsbåtar i Stockholms skärgård, med ö eller land samt eventuellt naturreservat eller nationalpark. Contains 43 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Naturhamnar i Stockholms skärgård | ListBase",
+    "seo_description": "Download Naturhamnar i Stockholms skärgård — 43 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 43 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_naturhamnar_i_Stockholms_sk%C3%A4rg%C3%A5rd"
+    ]
+  }
+}
