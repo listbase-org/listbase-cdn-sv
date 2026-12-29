@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-29T02:36:43.081Z",
-  "total_datasets": 662,
-  "total_records": 2293437,
+  "generated": "2026-12-29T02:36:54.770Z",
+  "total_datasets": 663,
+  "total_records": 2293475,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "geography",
@@ -3326,6 +3326,29 @@
         "xlsx": {
           "name": "sv-nobelbanketten-menyer_SV.xlsx",
           "size": 20084
+        }
+      }
+    },
+    {
+      "id": "sv-olsorter-enligt-bergius-1780",
+      "name": "Ölsorter i Sverige enligt Bengt Bergius 1780",
+      "category": "food",
+      "record_count": 38,
+      "columns": [
+        "beer_type",
+        "remarks"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Svenskt_%C3%B6l",
+      "updated": "2026-12",
+      "size": 5476,
+      "files": {
+        "csv": {
+          "name": "sv-olsorter-enligt-bergius-1780_SV.csv",
+          "size": 2144
+        },
+        "xlsx": {
+          "name": "sv-olsorter-enligt-bergius-1780_SV.xlsx",
+          "size": 8244
         }
       }
     },
