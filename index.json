@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-28T02:28:43.775Z",
-  "total_datasets": 660,
-  "total_records": 2293346,
+  "generated": "2026-12-29T02:36:30.192Z",
+  "total_datasets": 661,
+  "total_records": 2293394,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "tech",
@@ -15179,6 +15179,31 @@
         "xlsx": {
           "name": "sv-svenska-dagbladets-guldmedalj-bragdguldet_SV.xlsx",
           "size": 10173
+        }
+      }
+    },
+    {
+      "id": "sv-svenska-mastare-beachvolley",
+      "name": "Svenska mästare i beachvolley 1978–2025",
+      "category": "sports",
+      "record_count": 48,
+      "columns": [
+        "year",
+        "venue",
+        "women_champions",
+        "men_champions"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapen_i_beachvolley",
+      "updated": "2026-12",
+      "size": 10424,
+      "files": {
+        "csv": {
+          "name": "sv-svenska-mastare-beachvolley_SV.csv",
+          "size": 4339
+        },
+        "xlsx": {
+          "name": "sv-svenska-mastare-beachvolley_SV.xlsx",
+          "size": 9199
         }
       }
     },

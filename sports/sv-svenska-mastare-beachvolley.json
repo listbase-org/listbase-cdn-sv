@@ -1,0 +1,334 @@
+{
+  "id": "sv-svenska-mastare-beachvolley",
+  "name": "Svenska mästare i beachvolley 1978–2025",
+  "title": "Svenska mästare i beachvolley 1978–2025",
+  "description": "Vinnare i damernas och herrarnas seniorklasser vid de svenska mästerskapen i beachvolley, med spelplats för varje år.",
+  "category": "sports",
+  "source": "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapen_i_beachvolley",
+  "source_url": "https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapen_i_beachvolley",
+  "updated": "2026-12",
+  "record_count": 48,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "venue",
+      "label": "Venue",
+      "type": "string"
+    },
+    {
+      "key": "women_champions",
+      "label": "Women Champions",
+      "type": "string"
+    },
+    {
+      "key": "men_champions",
+      "label": "Men Champions",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": "1978",
+      "venue": "Falkenberg",
+      "women_champions": "Lise-Lott Andersson / Mona Fritzon",
+      "men_champions": "Ingmar Larsson / Sven Nilsson"
+    },
+    {
+      "year": "1979",
+      "venue": "Halland",
+      "women_champions": "Christine Elgstrand / Suzanne Larsson",
+      "men_champions": "Göran Karlsson / Lars Erik Andersson"
+    },
+    {
+      "year": "1980",
+      "venue": "Skåne",
+      "women_champions": "Anita Andersson / Helena Cederberg",
+      "men_champions": "Lars Strandbäck / Rolf Månsson"
+    },
+    {
+      "year": "1981",
+      "venue": "Härnösand",
+      "women_champions": "Ann-Kristin Hejde / Annika Hejde",
+      "men_champions": "Lars Strandbäck / Rolf Månsson"
+    },
+    {
+      "year": "1982",
+      "venue": "Öland",
+      "women_champions": "Ann-Kristin Hejde / Annika Hejde",
+      "men_champions": "Olle Åström / Ralph Bågenholm"
+    },
+    {
+      "year": "1983",
+      "venue": "Piteå",
+      "women_champions": "Anette Lorentzon / Sussanne Boström",
+      "men_champions": "Eddy Kairis / Jan Nylander"
+    },
+    {
+      "year": "1984",
+      "venue": "Mellbystrand",
+      "women_champions": "Monica Karlsson / Carina Åberg",
+      "men_champions": "Per Hörnfeldt / Torbjörn Sjödin"
+    },
+    {
+      "year": "1985",
+      "venue": "Härnösand",
+      "women_champions": "Eva Hansen / Birgitta Axelsson",
+      "men_champions": "Stefan Malmberg / Tomas Starczewski"
+    },
+    {
+      "year": "1986",
+      "venue": "Mälarhusen",
+      "women_champions": "Eva Hansen / Birgitta Axelsson",
+      "men_champions": "Eddy Kairis / Jan Nylander"
+    },
+    {
+      "year": "1987",
+      "venue": "Örnsköldsvik",
+      "women_champions": "Caroline Stenbom / Laura Wessberg",
+      "men_champions": "Anders Kvist / Anders Karlsson"
+    },
+    {
+      "year": "1988",
+      "venue": "Falkenberg",
+      "women_champions": "Anchi Björkqvist / Marianne Kjellen",
+      "men_champions": "Eddy Kairis / Gert Ove Levinsson"
+    },
+    {
+      "year": "1989",
+      "venue": "Rullsand",
+      "women_champions": "Eva Hansen-Hoszek / Birgitta Axelsson",
+      "men_champions": "Tom Englén / Fredrik Peterson"
+    },
+    {
+      "year": "1990",
+      "venue": "Ängelholm",
+      "women_champions": "Anchi Björkqvist / Marianne Kjellen",
+      "men_champions": "Tom Englén / Fredrik Peterson"
+    },
+    {
+      "year": "1991",
+      "venue": "Umeå",
+      "women_champions": "Eva Hansen-Hoszek / Birgitta Axelsson",
+      "men_champions": "Ulf Johansson / Abbas Rahimi"
+    },
+    {
+      "year": "1992",
+      "venue": "Karlskoga",
+      "women_champions": "Marie Edin / Marlene Rönnmark",
+      "men_champions": "Tom Englén / Fredrik Peterson"
+    },
+    {
+      "year": "1993",
+      "venue": "Båstad",
+      "women_champions": "Charlotte Wiig / Marie Edin",
+      "men_champions": "Ulf Johansson / Abbas Rahimi"
+    },
+    {
+      "year": "1994",
+      "venue": "Gotland",
+      "women_champions": "Charlotte Wiig / Marie Edin",
+      "men_champions": "Bo Strand / Per Hörnfeldt"
+    },
+    {
+      "year": "1995",
+      "venue": "Helsingborg",
+      "women_champions": "Malin Ekberg / Maria Svensson",
+      "men_champions": "Tom Englén / Fredrik Petersson"
+    },
+    {
+      "year": "1996",
+      "venue": "Härnösand",
+      "women_champions": "Jessica Enberg / Katrin Vink",
+      "men_champions": "Bengt Nilsson / Roger Jönsson"
+    },
+    {
+      "year": "1997",
+      "venue": "Ljungby",
+      "women_champions": "Jessica Enberg / Katrin Vink",
+      "men_champions": "Björn Berg / Simon Dahl"
+    },
+    {
+      "year": "1998",
+      "venue": "Helsingborg",
+      "women_champions": "Mia Tvede / Jennifer Pavley",
+      "men_champions": "Jörgen Eriksson / Ola Olofsson"
+    },
+    {
+      "year": "1999",
+      "venue": "Ljungby",
+      "women_champions": "Charlotte Johansson / Samanta Sylva",
+      "men_champions": "Jörgen Eriksson / Ola Olofsson"
+    },
+    {
+      "year": "2000",
+      "venue": "Halmstad",
+      "women_champions": "Lena Malm / Maria Tvede",
+      "men_champions": "Mattias Magnusson / Robert Svensson"
+    },
+    {
+      "year": "2001",
+      "venue": "Falkenberg",
+      "women_champions": "Sara Uddståhl / Elin Warner",
+      "men_champions": "Andreas Gilbertsson / Robert Svensson"
+    },
+    {
+      "year": "2002",
+      "venue": "Falkenberg",
+      "women_champions": "Angelica Ljungqvist / Annika Granström",
+      "men_champions": "Viktor Norberg / Per Hugoson"
+    },
+    {
+      "year": "2003",
+      "venue": "Falkenberg",
+      "women_champions": "Angelica Ljungqvist / Annika Granström",
+      "men_champions": "Mattias Magnusson / Hannes Brinkborg"
+    },
+    {
+      "year": "2004",
+      "venue": "Falkenberg",
+      "women_champions": "Karin Lundqvist / Sara Uddståhl",
+      "men_champions": "Andreas Gilbertsson / Robert Svensson"
+    },
+    {
+      "year": "2005",
+      "venue": "Falkenberg",
+      "women_champions": "Jessica Karlsson / Diana Ristic",
+      "men_champions": "Simon Dahl / Stefan Gunnarsson"
+    },
+    {
+      "year": "2006",
+      "venue": "Falkenberg",
+      "women_champions": "Anne-Lie Andersson / Camilla Nilsson",
+      "men_champions": "Marcus Nilsson / Mikael Östberg"
+    },
+    {
+      "year": "2007",
+      "venue": "Falkenberg",
+      "women_champions": "Karin Lundqvist / Jessica Sandberg",
+      "men_champions": "Mårten Christiansson / Stefan Gunnarsson"
+    },
+    {
+      "year": "2008",
+      "venue": "Falkenberg",
+      "women_champions": "Camilla Nilsson / Jessica Karlsson",
+      "men_champions": "Marcus Nilsson / Petter Jonsson"
+    },
+    {
+      "year": "2009",
+      "venue": "Falkenberg",
+      "women_champions": "Nora Tawhid Söderholm / Rivia Oliveira",
+      "men_champions": "Kjell Jonsson / Lawrence Montas"
+    },
+    {
+      "year": "2010",
+      "venue": "Malmö",
+      "women_champions": "Karin Lundqvist / Naiana Rodrigues de Araujo",
+      "men_champions": "Stefan Gunnarsson / Hannes Brinkborg"
+    },
+    {
+      "year": "2011",
+      "venue": "Malmö",
+      "women_champions": "Karin Lundqvist / Raquel Ferreira",
+      "men_champions": "Björn Berg / Nejc Zemljak"
+    },
+    {
+      "year": "2012",
+      "venue": "Falkenberg",
+      "women_champions": "Karin Lundqvist / Tora Hansson",
+      "men_champions": "Roland Bergdahl / Esdras Oliveira"
+    },
+    {
+      "year": "2013",
+      "venue": "Falkenberg, Malmö",
+      "women_champions": "Tadva Yoken / Camilla Nilsson",
+      "men_champions": "Daniel Andersson / Martin Barrefalk"
+    },
+    {
+      "year": "2014",
+      "venue": "Falkenberg",
+      "women_champions": "Karin Lundqvist / Nina Grawender",
+      "men_champions": "Björn Huitfeldt / Petter Jonsson"
+    },
+    {
+      "year": "2015",
+      "venue": "Falkenberg",
+      "women_champions": "Karin Lundqvist / Anne-Lie Rininsland",
+      "men_champions": "Simon Bohman / Christofer Lewin"
+    },
+    {
+      "year": "2016",
+      "venue": "Falkenberg",
+      "women_champions": "Sigrid Simonsson / Anne-Lie Rininsland",
+      "men_champions": "Björn Berg / Martin Barrefalk"
+    },
+    {
+      "year": "2017",
+      "venue": "Falkenberg",
+      "women_champions": "Susanna Thurin / Kristina Thurin",
+      "men_champions": "Jakob Wijk Tegenrot / Peter Lundgren"
+    },
+    {
+      "year": "2018",
+      "venue": "Halmstad",
+      "women_champions": "Susanna Thurin / Kristina Thurin",
+      "men_champions": "Jakob Wijk Tegenrot / Peter Lundgren"
+    },
+    {
+      "year": "2019",
+      "venue": "Halmstad",
+      "women_champions": "Tadva Yoken / Sofia Wahlén",
+      "men_champions": "Linus Tholse / Viktor Jonsson"
+    },
+    {
+      "year": "2020",
+      "venue": "Halmstad",
+      "women_champions": "Susanna Thurin / Kristina Thurin",
+      "men_champions": "David Åhman / Jonatan Hellvig"
+    },
+    {
+      "year": "2021",
+      "venue": "Halmstad",
+      "women_champions": "Anna Rydenberg / Sara Malmström",
+      "men_champions": "David Åhman / Jonatan Hellvig"
+    },
+    {
+      "year": "2022",
+      "venue": "Halmstad",
+      "women_champions": "Susanna Thurin / Kristina Thurin",
+      "men_champions": "David Åhman / Jonatan Hellvig"
+    },
+    {
+      "year": "2023",
+      "venue": "Halmstad",
+      "women_champions": "Susanna Thurin / Kristina Thurin",
+      "men_champions": "Linus Tholse / Jakob Wijk Tegenrot"
+    },
+    {
+      "year": "2024",
+      "venue": "Halmstad",
+      "women_champions": "Sanna Thurin / Tina Thurin",
+      "men_champions": "Jacob Hölting Nilsson / Elmer Andersson"
+    },
+    {
+      "year": "2025",
+      "venue": "Åhus",
+      "women_champions": "Emilia Saxne / Sanna Madestam",
+      "men_champions": "Stefan Andreasson / Anton Andersson"
+    }
+  ],
+  "meta": {
+    "title": "Svenska mästare i beachvolley 1978–2025 - Free Download",
+    "description": "Vinnare i damernas och herrarnas seniorklasser vid de svenska mästerskapen i beachvolley, med spelplats för varje år. Contains 48 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Svenska mästare i beachvolley 1978–2025 | ListBase",
+    "seo_description": "Download Svenska mästare i beachvolley 1978–2025 — 48 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 48 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sv.wikipedia.org/wiki/Svenska_m%C3%A4sterskapen_i_beachvolley"
+    ]
+  }
+}
