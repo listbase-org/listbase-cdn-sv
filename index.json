@@ -1,12 +1,12 @@
 {
   "lang": "sv",
-  "generated": "2026-12-30T02:16:53.845Z",
-  "total_datasets": 665,
-  "total_records": 2293512,
+  "generated": "2026-12-30T02:17:05.852Z",
+  "total_datasets": 666,
+  "total_records": 2293528,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "culture",
@@ -161,6 +161,35 @@
         "xlsx": {
           "name": "sv-fritidsfiske-fangster_SV.xlsx",
           "size": 10460
+        }
+      }
+    },
+    {
+      "id": "sv-honungsbins-pollinering-2011",
+      "name": "Värdet av honungsbins pollinering i Sverige 2011",
+      "category": "agriculture",
+      "record_count": 16,
+      "columns": [
+        "crop",
+        "area_ha",
+        "yield_kg_per_ha",
+        "total_harvest_tonnes",
+        "price_sek_per_kg",
+        "sales_value_million_sek",
+        "bee_share",
+        "bee_share_value_million_sek"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Biodling",
+      "updated": "2026-12",
+      "size": 6686,
+      "files": {
+        "csv": {
+          "name": "sv-honungsbins-pollinering-2011_SV.csv",
+          "size": 1197
+        },
+        "xlsx": {
+          "name": "sv-honungsbins-pollinering-2011_SV.xlsx",
+          "size": 7954
         }
       }
     },

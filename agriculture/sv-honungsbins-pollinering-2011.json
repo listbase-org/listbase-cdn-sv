@@ -1,0 +1,226 @@
+{
+  "id": "sv-honungsbins-pollinering-2011",
+  "name": "Värdet av honungsbins pollinering i Sverige 2011",
+  "title": "Värdet av honungsbins pollinering i Sverige 2011",
+  "description": "Areal, skörd och försäljningsvärde för kommersiellt odlade grödor i Sverige samt honungsbinas andel av pollineringen år 2011.",
+  "category": "agriculture",
+  "source": "https://sv.wikipedia.org/wiki/Biodling",
+  "source_url": "https://sv.wikipedia.org/wiki/Biodling",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "crop",
+      "label": "Crop",
+      "type": "string"
+    },
+    {
+      "key": "area_ha",
+      "label": "Area Ha",
+      "type": "string"
+    },
+    {
+      "key": "yield_kg_per_ha",
+      "label": "Yield Kg Per Ha",
+      "type": "string"
+    },
+    {
+      "key": "total_harvest_tonnes",
+      "label": "Total Harvest Tonnes",
+      "type": "string"
+    },
+    {
+      "key": "price_sek_per_kg",
+      "label": "Price Sek Per Kg",
+      "type": "string"
+    },
+    {
+      "key": "sales_value_million_sek",
+      "label": "Sales Value Million Sek",
+      "type": "number"
+    },
+    {
+      "key": "bee_share",
+      "label": "Bee Share",
+      "type": "string"
+    },
+    {
+      "key": "bee_share_value_million_sek",
+      "label": "Bee Share Value Million Sek",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "crop": "Höstraps",
+      "area_ha": "56 600",
+      "yield_kg_per_ha": "3 127",
+      "total_harvest_tonnes": "176 988",
+      "price_sek_per_kg": "3,9",
+      "sales_value_million_sek": "697",
+      "bee_share": "5–10 %",
+      "bee_share_value_million_sek": "35–70"
+    },
+    {
+      "crop": "Vårraps",
+      "area_ha": "36 112",
+      "yield_kg_per_ha": "2 089",
+      "total_harvest_tonnes": "75 438",
+      "price_sek_per_kg": "3,9",
+      "sales_value_million_sek": "297",
+      "bee_share": "8–15 %",
+      "bee_share_value_million_sek": "24–45"
+    },
+    {
+      "crop": "Höstrybs",
+      "area_ha": "395",
+      "yield_kg_per_ha": "2 165",
+      "total_harvest_tonnes": "855",
+      "price_sek_per_kg": "3,9",
+      "sales_value_million_sek": "3",
+      "bee_share": "10–15 %",
+      "bee_share_value_million_sek": "0–1"
+    },
+    {
+      "crop": "Vårrybs",
+      "area_ha": "1 781",
+      "yield_kg_per_ha": "1 631",
+      "total_harvest_tonnes": "2 905",
+      "price_sek_per_kg": "3,9",
+      "sales_value_million_sek": "11",
+      "bee_share": "15–20 %",
+      "bee_share_value_million_sek": "2"
+    },
+    {
+      "crop": "Åkerböna",
+      "area_ha": "21 453",
+      "yield_kg_per_ha": "3 334",
+      "total_harvest_tonnes": "71 524",
+      "price_sek_per_kg": "2,2",
+      "sales_value_million_sek": "154",
+      "bee_share": "8–15 %",
+      "bee_share_value_million_sek": "12–23"
+    },
+    {
+      "crop": "Rödklöver",
+      "area_ha": "2 683",
+      "yield_kg_per_ha": "185",
+      "total_harvest_tonnes": "496",
+      "price_sek_per_kg": "44,3",
+      "sales_value_million_sek": "22",
+      "bee_share": "20–30 %",
+      "bee_share_value_million_sek": "4–7"
+    },
+    {
+      "crop": "Vitklöver",
+      "area_ha": "684",
+      "yield_kg_per_ha": "152",
+      "total_harvest_tonnes": "104",
+      "price_sek_per_kg": "47,6",
+      "sales_value_million_sek": "5",
+      "bee_share": "80–90 %",
+      "bee_share_value_million_sek": "4"
+    },
+    {
+      "crop": "Alsikeklöver",
+      "area_ha": "168",
+      "yield_kg_per_ha": "204",
+      "total_harvest_tonnes": "34",
+      "price_sek_per_kg": "30,1",
+      "sales_value_million_sek": "1",
+      "bee_share": "80–90 %",
+      "bee_share_value_million_sek": "1"
+    },
+    {
+      "crop": "Äpplen",
+      "area_ha": "1 371",
+      "yield_kg_per_ha": "15 087",
+      "total_harvest_tonnes": "20 684",
+      "price_sek_per_kg": "8,7",
+      "sales_value_million_sek": "180",
+      "bee_share": "60–80 %",
+      "bee_share_value_million_sek": "108–144"
+    },
+    {
+      "crop": "Päron",
+      "area_ha": "156",
+      "yield_kg_per_ha": "15 718",
+      "total_harvest_tonnes": "2 452",
+      "price_sek_per_kg": "7,7",
+      "sales_value_million_sek": "19",
+      "bee_share": "50–70 %",
+      "bee_share_value_million_sek": "9–13"
+    },
+    {
+      "crop": "Körsbär",
+      "area_ha": "95",
+      "yield_kg_per_ha": "1 821",
+      "total_harvest_tonnes": "173",
+      "price_sek_per_kg": "45,9",
+      "sales_value_million_sek": "8",
+      "bee_share": "30–50 %",
+      "bee_share_value_million_sek": "2–4"
+    },
+    {
+      "crop": "Plommon",
+      "area_ha": "69",
+      "yield_kg_per_ha": "7 826",
+      "total_harvest_tonnes": "540",
+      "price_sek_per_kg": "11,6",
+      "sales_value_million_sek": "6",
+      "bee_share": "40–60 %",
+      "bee_share_value_million_sek": "3–4"
+    },
+    {
+      "crop": "Jordgubbar",
+      "area_ha": "2 130",
+      "yield_kg_per_ha": "5 940",
+      "total_harvest_tonnes": "12 652",
+      "price_sek_per_kg": "34,3",
+      "sales_value_million_sek": "434",
+      "bee_share": "10–30 %",
+      "bee_share_value_million_sek": "43–130"
+    },
+    {
+      "crop": "Hallon",
+      "area_ha": "136",
+      "yield_kg_per_ha": "3 176",
+      "total_harvest_tonnes": "432",
+      "price_sek_per_kg": "81,0",
+      "sales_value_million_sek": "35",
+      "bee_share": "25–40 %",
+      "bee_share_value_million_sek": "9–14"
+    },
+    {
+      "crop": "Svarta vinbär",
+      "area_ha": "294",
+      "yield_kg_per_ha": "952",
+      "total_harvest_tonnes": "280",
+      "price_sek_per_kg": "9,8",
+      "sales_value_million_sek": "3",
+      "bee_share": "50–70 %",
+      "bee_share_value_million_sek": "1–2"
+    },
+    {
+      "crop": "Frilandsgurka",
+      "area_ha": "160",
+      "yield_kg_per_ha": "54 238",
+      "total_harvest_tonnes": "8 678",
+      "price_sek_per_kg": "3,3",
+      "sales_value_million_sek": "31",
+      "bee_share": "5–10 %",
+      "bee_share_value_million_sek": "2–3"
+    }
+  ],
+  "meta": {
+    "title": "Värdet av honungsbins pollinering i Sverige 2011 - Free Download",
+    "description": "Areal, skörd och försäljningsvärde för kommersiellt odlade grödor i Sverige samt honungsbinas andel av pollineringen år 2011. Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Värdet av honungsbins pollinering i Sverige 2011 | ListBase",
+    "seo_description": "Download Värdet av honungsbins pollinering i Sverige 2011 — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sv.wikipedia.org/wiki/Biodling"
+    ]
+  }
+}
