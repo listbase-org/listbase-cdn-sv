@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-29T02:36:54.770Z",
-  "total_datasets": 663,
-  "total_records": 2293475,
+  "generated": "2026-12-30T02:16:42.404Z",
+  "total_datasets": 664,
+  "total_records": 2293506,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "tourism",
@@ -15789,6 +15789,29 @@
         "xlsx": {
           "name": "sv-allmanna-flaggdagar_SV.xlsx",
           "size": 7871
+        }
+      }
+    },
+    {
+      "id": "sv-brollopsdagar-material",
+      "name": "Bröllopsdagar i Sverige och deras material",
+      "category": "time",
+      "record_count": 31,
+      "columns": [
+        "years_married",
+        "anniversary_material"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_namn_p%C3%A5_br%C3%B6llopsdagar",
+      "updated": "2026-12",
+      "size": 4005,
+      "files": {
+        "csv": {
+          "name": "sv-brollopsdagar-material_SV.csv",
+          "size": 495
+        },
+        "xlsx": {
+          "name": "sv-brollopsdagar-material_SV.xlsx",
+          "size": 7357
         }
       }
     },
