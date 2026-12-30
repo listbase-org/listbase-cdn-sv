@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-30T02:16:42.404Z",
-  "total_datasets": 664,
-  "total_records": 2293506,
+  "generated": "2026-12-30T02:16:53.845Z",
+  "total_datasets": 665,
+  "total_records": 2293512,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "food",
@@ -2866,6 +2866,32 @@
         "xlsx": {
           "name": "sv-bankomater_SV.xlsx",
           "size": 11092
+        }
+      }
+    },
+    {
+      "id": "sv-gallande-svenska-sedlar",
+      "name": "Gällande svenska sedlar",
+      "category": "finance",
+      "record_count": 6,
+      "columns": [
+        "denomination_sek",
+        "color",
+        "dimensions_mm",
+        "front_motif",
+        "back_motif"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Svensk_krona",
+      "updated": "2026-12",
+      "size": 2993,
+      "files": {
+        "csv": {
+          "name": "sv-gallande-svenska-sedlar_SV.csv",
+          "size": 829
+        },
+        "xlsx": {
+          "name": "sv-gallande-svenska-sedlar_SV.xlsx",
+          "size": 7267
         }
       }
     },

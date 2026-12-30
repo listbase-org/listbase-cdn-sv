@@ -1,0 +1,93 @@
+{
+  "id": "sv-gallande-svenska-sedlar",
+  "name": "Gällande svenska sedlar",
+  "title": "Gällande svenska sedlar",
+  "description": "Denomineringar, färger, mått och motiv på Sveriges nuvarande sedlar.",
+  "category": "finance",
+  "source": "https://sv.wikipedia.org/wiki/Svensk_krona",
+  "source_url": "https://sv.wikipedia.org/wiki/Svensk_krona",
+  "updated": "2026-12",
+  "record_count": 6,
+  "columns": [
+    {
+      "key": "denomination_sek",
+      "label": "Denomination Sek",
+      "type": "number"
+    },
+    {
+      "key": "color",
+      "label": "Color",
+      "type": "string"
+    },
+    {
+      "key": "dimensions_mm",
+      "label": "Dimensions Mm",
+      "type": "string"
+    },
+    {
+      "key": "front_motif",
+      "label": "Front Motif",
+      "type": "string"
+    },
+    {
+      "key": "back_motif",
+      "label": "Back Motif",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "denomination_sek": "20",
+      "color": "Violett",
+      "dimensions_mm": "120×66",
+      "front_motif": "Astrid Lindgren (Småland)",
+      "back_motif": "Landskap i Småland samt dess landskapsblomma Linnea"
+    },
+    {
+      "denomination_sek": "50",
+      "color": "Gul/orange",
+      "dimensions_mm": "126×66",
+      "front_motif": "Evert Taube (Bohuslän)",
+      "back_motif": "Hällristningar i Bohuslän samt dess landskapsblomma kaprifol"
+    },
+    {
+      "denomination_sek": "100",
+      "color": "Blå",
+      "dimensions_mm": "133×66",
+      "front_motif": "Greta Garbo (Stockholm)",
+      "back_motif": "Stockholms slott, Stadshuset och Västerbron samt Upplands landskapsblomma kungsängslilja och Södermanlands landskapsblomma vit näckros"
+    },
+    {
+      "denomination_sek": "200",
+      "color": "Grön",
+      "dimensions_mm": "140×66",
+      "front_motif": "Ingmar Bergman (Gotland)",
+      "back_motif": "Raukar i landskapet Gotland samt dess landskapsblomma murgröna"
+    },
+    {
+      "denomination_sek": "500",
+      "color": "Röd",
+      "dimensions_mm": "147×66",
+      "front_motif": "Birgit Nilsson (Skåne)",
+      "back_motif": "Öresundsbron och Skånes landskapsblomma prästkrage"
+    },
+    {
+      "denomination_sek": "1000",
+      "color": "Gråbrun",
+      "dimensions_mm": "154×66",
+      "front_motif": "Dag Hammarskjöld (Lappland)",
+      "back_motif": "Fjäll i Lappland samt dess landskapsblomma fjällsippa"
+    }
+  ],
+  "meta": {
+    "title": "Gällande svenska sedlar - Free Download",
+    "description": "Denomineringar, färger, mått och motiv på Sveriges nuvarande sedlar. Contains 6 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Gällande svenska sedlar | ListBase",
+    "seo_description": "Download Gällande svenska sedlar — 6 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 6 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sv.wikipedia.org/wiki/Svensk_krona"
+    ]
+  }
+}
