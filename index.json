@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-30T02:17:05.852Z",
-  "total_datasets": 666,
-  "total_records": 2293528,
+  "generated": "2026-12-31T02:23:56.733Z",
+  "total_datasets": 667,
+  "total_records": 2293687,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "law",
@@ -6689,6 +6689,30 @@
         "xlsx": {
           "name": "sv-falska-vanner-nordiska-sprak_SV.xlsx",
           "size": 21834
+        }
+      }
+    },
+    {
+      "id": "sv-finlandssvenska-uttryck",
+      "name": "Finlandssvenska ord och uttryck",
+      "category": "language",
+      "record_count": 159,
+      "columns": [
+        "finland_swedish",
+        "sweden_swedish",
+        "comment"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Finlandssvenska",
+      "updated": "2026-12",
+      "size": 30187,
+      "files": {
+        "csv": {
+          "name": "sv-finlandssvenska-uttryck_SV.csv",
+          "size": 15958
+        },
+        "xlsx": {
+          "name": "sv-finlandssvenska-uttryck_SV.xlsx",
+          "size": 16760
         }
       }
     },

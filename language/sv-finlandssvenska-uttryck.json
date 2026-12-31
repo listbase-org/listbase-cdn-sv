@@ -1,0 +1,836 @@
+{
+  "id": "sv-finlandssvenska-uttryck",
+  "name": "Finlandssvenska ord och uttryck",
+  "title": "Finlandssvenska ord och uttryck",
+  "description": "Finlandismer med motsvarande uttryck på rikssvenska och förklarande kommentarer.",
+  "category": "language",
+  "source": "https://sv.wikipedia.org/wiki/Finlandssvenska",
+  "source_url": "https://sv.wikipedia.org/wiki/Finlandssvenska",
+  "updated": "2026-12",
+  "record_count": 159,
+  "columns": [
+    {
+      "key": "finland_swedish",
+      "label": "Finland Swedish",
+      "type": "string"
+    },
+    {
+      "key": "sweden_swedish",
+      "label": "Sweden Swedish",
+      "type": "string"
+    },
+    {
+      "key": "comment",
+      "label": "Comment",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "finland_swedish": "\"stäng dörren\" \"sätt dörren fast\"",
+      "sweden_swedish": "\"lås dörren\"",
+      "comment": "Om orsaken är att låsen är olika i Finland och Sverige är en öppen fråga. Det finns uteslutande s.k. glidlås med ena sidan av glidstycket snedslipat i det finska Abloy-systemet, och stängs en dörr låses den med detsamma. \"Låsa\" förekommer också, när man vill vara uttrycklig."
+    },
+    {
+      "finland_swedish": "\"fastna fast\" / \"slå fast boken\" / \"sätt fast fönstret\" / \"ögona fast\"",
+      "sweden_swedish": "\"fastna\" / \"slå igen boken\" / \"stäng fönstret\" / \"blunda\"",
+      "comment": "kalkerade på finska fraser med kiinni"
+    },
+    {
+      "finland_swedish": "\"jag slipper OCH simma!\"",
+      "sweden_swedish": "\"jag kan/får bada!\"",
+      "comment": "Men \"jag slipper ATT göra läxan i kväll\" betyder detsamma i bägge språkvarianter. Verbet slippa kan ha påverkats av finskans päästä, som betyder \"ha tillgång till något, ha möjlighet att göra något (som är kul)\" men också \"undslippa\" (beroende på hur objektet kasusböjs). Jämför dock även (äldre) allmänsvenska uttryck som slippa in/ut/till/ifrån. Förbryllande i en mening som \"Några medlemmar kom till mötet, andra ringde och sa att de inte slipper\". / Notera att i rikssvenska dialekter uttalas ofta både obetonat \"att\" och \"och\" närmast identiskt som [ɔ]/[o]."
+    },
+    {
+      "finland_swedish": "\"tuta\" eller \"tutta\"",
+      "sweden_swedish": "\"sova\"",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "\"tutt\"",
+      "sweden_swedish": "\"napp\"",
+      "comment": "som i meningen \"Om barnen skriker får mammorna ta fram tuttarna\"."
+    },
+    {
+      "finland_swedish": "\"jag kommer nog\"",
+      "sweden_swedish": "\"jag kommer (helt säkert)\"",
+      "comment": "nog motsvarar här finskans kyllä: kyllä minä tulen"
+    },
+    {
+      "finland_swedish": "\"jag söker barnen på dagis\" / \"Jag söker barnen från dagis\"",
+      "sweden_swedish": "\"jag hämtar barnen på dagis\"",
+      "comment": "främst i södra Finland, och en känd s.k. \"icke godkänd\" finlandism. Jfr isländskans sækja med betydelsen \"hämta\", liksom finskans \"hakea\", som kan betyda både söka och hämta."
+    },
+    {
+      "finland_swedish": "\"jag hämtar blommor\"",
+      "sweden_swedish": "\"jag har med mig blommor\"",
+      "comment": "Hämta i Sverige: \"gå någonstans och ha något med sig tillbaka\", i Finland (regionalt): \"gå någonstans och ha något med sig dit\""
+    },
+    {
+      "finland_swedish": "\"gummi\"",
+      "sweden_swedish": "\"sudd\"",
+      "comment": "vardagsord för suddgummi, inte preventivmedel"
+    },
+    {
+      "finland_swedish": "\"inkompetent sökande\"",
+      "sweden_swedish": "\"obehörig sökande\"",
+      "comment": "om jobbsökande utan de rätta formella kvalifikationerna – eftersom finskans pätevä betyder både 'formellt behörig' och 'duglig, kapabel' (utan den subjektiva värdering som ligger i kompetent)"
+    },
+    {
+      "finland_swedish": "\"nästa lördag\"",
+      "sweden_swedish": "\"(nu) på lördag\"",
+      "comment": "jfr finskans ensi lauantaina"
+    },
+    {
+      "finland_swedish": "\"senaste lördag\" / \"förra lördagen\"",
+      "sweden_swedish": "\"i lördags\"",
+      "comment": "jfr finskans viime lauantaina"
+    },
+    {
+      "finland_swedish": "\"riktigt\"",
+      "sweden_swedish": "även \"egentligen\"",
+      "comment": "Ex. \"Hur är det nu riktigt?\" (logisk motsats till inte riktigt)"
+    },
+    {
+      "finland_swedish": "\"ännu\"",
+      "sweden_swedish": "även \"mer\", \"(en sak) till\"",
+      "comment": "Ex. \"Det var ännu någo jag sku säga...\" (analogt med även rikssvenska uttryck som ännu en, ännu fler)"
+    },
+    {
+      "finland_swedish": "\"nå\"",
+      "sweden_swedish": "uttrycker inte otålighet eller irritation, utan är bara ett insticksord (såsom finns i många dialekter och språk) för att ta sats inför en replik. Liksom i äldre rikssvenska kan man inleda en fråga med det – men lika gärna en påståendesats.",
+      "comment": "Ex. \"-Nå, hur många barn har du?\" \"-Nå, jag har fyra.\" / Finskan har samma bruk (av no), men det förekommer också på liknande sätt i danska (jfr även engelskans well eller spanskans bueno)."
+    },
+    {
+      "finland_swedish": "aj jo!",
+      "sweden_swedish": "javisst ja!",
+      "comment": "Antagligen från finskans ai niin! för att uttrycka plötslig hågkomst eller medgivande av glömska"
+    },
+    {
+      "finland_swedish": "akku",
+      "sweden_swedish": "batteri",
+      "comment": "Används när man pratar om elektroniska apparater. \"Hur mycket akku har din telefon?\""
+    },
+    {
+      "finland_swedish": "aktersparkare",
+      "sweden_swedish": "aktersnurra",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "allt ännu",
+      "sweden_swedish": "fortfarande, alltjämt",
+      "comment": "på vårdad finlandssvenska används exakt samma ord som i Sverige."
+    },
+    {
+      "finland_swedish": "andelshandel",
+      "sweden_swedish": "kooperation",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "arbus",
+      "sweden_swedish": "vattenmelon",
+      "comment": "från ryskans arbuz"
+    },
+    {
+      "finland_swedish": "brakel",
+      "sweden_swedish": "sly, snårskog",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "batong",
+      "sweden_swedish": "baguette",
+      "comment": "kan också syfta på vapnet"
+    },
+    {
+      "finland_swedish": "batteri",
+      "sweden_swedish": "värmeelement",
+      "comment": "På vårdad finlandssvenska radiator. För övrigt exakt samma betydelse som i Sverige. Ett bilbatteri däremot kallas på finlandssvenska fortfarande för ackumulator."
+    },
+    {
+      "finland_swedish": "batting",
+      "sweden_swedish": "—",
+      "comment": "sågat virke större än bräda, t.ex. 50 x 100 mm. Antingen från engelskans batten eller nederländskans batting."
+    },
+    {
+      "finland_swedish": "bobba",
+      "sweden_swedish": "bakterie, virus",
+      "comment": "Från äldre svenska med betydelsen insekt, småkryp"
+    },
+    {
+      "finland_swedish": "brandmur",
+      "sweden_swedish": "brandvägg",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "brännboll",
+      "sweden_swedish": "—",
+      "comment": "Eftersom det rikssvenska bollspelet brännboll liknar boboll (pesäpallo, finländsk nationalsport) brukar ordet i stället användas för andra slags bollekar för barn (på finska polttopallo). I de nordligare delarna av Österbotten spelas under skolgymnastiken dock både boboll och brännboll. Då spelas brännboll med samma regler som i Sverige."
+    },
+    {
+      "finland_swedish": "bygel",
+      "sweden_swedish": "klädhängare",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "byk",
+      "sweden_swedish": "tvätt (kläder)",
+      "comment": "Från lågtyska. Ålderdomligt i rikssvenska, utanför fasta uttryck."
+    },
+    {
+      "finland_swedish": "byka",
+      "sweden_swedish": "tvätta kläder",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "bykpinne/bykpojke",
+      "sweden_swedish": "klädnypa",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "cellträ",
+      "sweden_swedish": "slagträ",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "dabbig",
+      "sweden_swedish": "fånig, dum",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "dagvård",
+      "sweden_swedish": "förskola",
+      "comment": "i Sverige förekommer \"dagvård\" understundom som en inofficiell synonym till daglig verksamhet."
+    },
+    {
+      "finland_swedish": "doka (korta vokaler)",
+      "sweden_swedish": "supa",
+      "comment": "Slanguttryck"
+    },
+    {
+      "finland_swedish": "doku (korta vokaler)",
+      "sweden_swedish": "suput, lodis",
+      "comment": "Böjning av ovanstående"
+    },
+    {
+      "finland_swedish": "don",
+      "sweden_swedish": "arbete, arbetsplats",
+      "comment": "Se kommentaren för 'dona' nedan."
+    },
+    {
+      "finland_swedish": "dona (långt o)",
+      "sweden_swedish": "göra, arbeta",
+      "comment": "Från don = arbetsredskap. Ordet är slang, närmare bestämt helsingforsslang. (Orden finns även i vardaglig och dialektal rikssvenska, men avser då normalt inte förvärvsverksamhet.)"
+    },
+    {
+      "finland_swedish": "donare",
+      "sweden_swedish": "arbetare",
+      "comment": "Se kommentaren för 'dona' ovan."
+    },
+    {
+      "finland_swedish": "dynvar",
+      "sweden_swedish": "örngott",
+      "comment": "Jmfr. rikssvenska \"kuddvar\", ändelsen släkt med engelskans \"wear\"."
+    },
+    {
+      "finland_swedish": "eftis",
+      "sweden_swedish": "fritids",
+      "comment": "Barnomsorg i skolan efter skoldagens slut."
+    },
+    {
+      "finland_swedish": "egnahemshus",
+      "sweden_swedish": "villa",
+      "comment": "Termen egnahem är i bruk i Sverige för ett enbostadshus som bebos av ägaren. Tysk term: Eigenheim och finsk term: omakotitalo. Som i rikssvenska används en svag adjektivform (pluralform) även då man syftar på bara ett hus, i stället för det synbarligen mer korrekta \"egethemshus\"."
+    },
+    {
+      "finland_swedish": "farmare",
+      "sweden_swedish": "jeans; även kombi, herrgårdsvagn",
+      "comment": "När jeansen först lanserades i Sverige användes även uttrycket \"farmarkalsonger\"; detta ord försvann dock tämligen omgående"
+    },
+    {
+      "finland_swedish": "fastlagsbulle",
+      "sweden_swedish": "semla",
+      "comment": "Används sällan i rikssvenska. Jmfr. \"semla\" nedan."
+    },
+    {
+      "finland_swedish": "fiffikus",
+      "sweden_swedish": "lustigkurre",
+      "comment": "antagligen från det tyska ordet Pfiffikus"
+    },
+    {
+      "finland_swedish": "fillare",
+      "sweden_swedish": "cykel",
+      "comment": "Slanguttryck använt i södra Finland. Kommer från fikonspråkets filociped-vekon (velociped), över kortuttrycket \"filusare\". Fillari förekommer också i slangbetonat finskt talspråk."
+    },
+    {
+      "finland_swedish": "frontman",
+      "sweden_swedish": "krigsveteran",
+      "comment": "det officiella ordet i Finland för en person som deltagit i fronttjänst (finska rintamamies) under 1940-talets krig. I Sverige har samma ord börjat användas för ung. 'centralfigur': medial talesman, huvudsångare i popband o dyl."
+    },
+    {
+      "finland_swedish": "fyllkaka",
+      "sweden_swedish": "tårta (med fyllning)",
+      "comment": "finska täytekakku"
+    },
+    {
+      "finland_swedish": "få muntur (taltur)",
+      "sweden_swedish": "få en syl i vädret, få ordet",
+      "comment": "finska saada suunvuoro (puheenvuoro). Svenska avdelningen vid Institutet för de inhemska språken i Finland avråder bestämt från att använda orden muntur och taltur."
+    },
+    {
+      "finland_swedish": "glansbild",
+      "sweden_swedish": "bokmärke",
+      "comment": "finska kiiltokuva"
+    },
+    {
+      "finland_swedish": "gravgård",
+      "sweden_swedish": "begravningsgård, kyrkogård",
+      "comment": "Ordet gravgård används också i Sverige men är vanligare i Finland"
+    },
+    {
+      "finland_swedish": "grodpingla",
+      "sweden_swedish": "grodyngel",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "grynost",
+      "sweden_swedish": "keso",
+      "comment": "Grynost har tidigare förekommit i rikssvenska men har senare ersatts av varumärkesordet keso."
+    },
+    {
+      "finland_swedish": "halare",
+      "sweden_swedish": "overall",
+      "comment": "Även \"överhalare\", antagligen folketymologisk förvrängning av overall. På finska haalarit."
+    },
+    {
+      "finland_swedish": "handeln",
+      "sweden_swedish": "butiken",
+      "comment": "Mer ålderdomligt i rikssvenska. Jfr finskans slangbegrepp handeli d.v.s. alltså Alko-butik (finländska motsvarigheten till Systembolaget)"
+    },
+    {
+      "finland_swedish": "hassa",
+      "sweden_swedish": "slösa",
+      "comment": "finska: haaskata"
+    },
+    {
+      "finland_swedish": "hopa",
+      "sweden_swedish": "ro baklänges (i akterns riktning)",
+      "comment": "Från fornsvenska \"hopa\", få hästen att backa (rygga). Jfr finskans huovata \"ro baklänges\" (konsonanten -v- blir -p- i många böjningsformer, t.ex. imperativformen huopaa! \"ro baklänges!\")"
+    },
+    {
+      "finland_swedish": "hoppeligen",
+      "sweden_swedish": "förhoppningsvis",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "hot dog",
+      "sweden_swedish": "korv med bröd",
+      "comment": "kommer från engelskans hot dog"
+    },
+    {
+      "finland_swedish": "huppare",
+      "sweden_swedish": "munkjacka",
+      "comment": "från finska ordet huppari"
+    },
+    {
+      "finland_swedish": "huskors",
+      "sweden_swedish": "sorg eller lidande i hemmet; person i hemmet som plågar sin omgivning",
+      "comment": "\"Nå, hur går'e med huskorse' då?\" Ålderdomligt i rikssvenska."
+    },
+    {
+      "finland_swedish": "hårdskiva",
+      "sweden_swedish": "hårddisk",
+      "comment": "finska kiintolevy"
+    },
+    {
+      "finland_swedish": "håsa (kort å)",
+      "sweden_swedish": "skynda, jäkta",
+      "comment": "finska hosua"
+    },
+    {
+      "finland_swedish": "i's",
+      "sweden_swedish": "ids, orkar, kan, vill",
+      "comment": "(Från fornsvenska idha/idhas)\"i's du?\" orkar/kan du?; \"i's int\" låt bli. Jfr finskans viitsiä = idas, orka, och älä viitsi = låt bli."
+    },
+    {
+      "finland_swedish": "julgubben",
+      "sweden_swedish": "jultomten",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "kaka",
+      "sweden_swedish": "tårta",
+      "comment": "I Sverige syftar ordet kaka på kex"
+    },
+    {
+      "finland_swedish": "kakao",
+      "sweden_swedish": "varm choklad, chokladdryck",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "kamurka",
+      "sweden_swedish": "skåp, förråd",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "karkki",
+      "sweden_swedish": "godis",
+      "comment": "finska karkki"
+    },
+    {
+      "finland_swedish": "(vapen)kassett",
+      "sweden_swedish": "(vapen)magasin",
+      "comment": "finska lipas (\"skrin\")"
+    },
+    {
+      "finland_swedish": "kaveri",
+      "sweden_swedish": "polare",
+      "comment": "finska kaveri"
+    },
+    {
+      "finland_swedish": "kiva – kivogare",
+      "sweden_swedish": "kul – mer kul",
+      "comment": "finska: kiva – kivempi. På vårdad rikssvenska och finlandssvenska: trevlig – trevligare."
+    },
+    {
+      "finland_swedish": "klädknagg",
+      "sweden_swedish": "klädkrok",
+      "comment": "bygdemålsfärgat: ”knagg” – utskjutande knöl, pigg, tapp och dylikt"
+    },
+    {
+      "finland_swedish": "krapula eller krabbis",
+      "sweden_swedish": "baksmälla",
+      "comment": "från latinets crapula: även finskan har krapula."
+    },
+    {
+      "finland_swedish": "kulu / kulumulu",
+      "sweden_swedish": "gulle",
+      "comment": "från finskans kullanmuru."
+    },
+    {
+      "finland_swedish": "kännspak",
+      "sweden_swedish": "karaktäristisk",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "lavabränd",
+      "sweden_swedish": "nedlåtande om originellt personlighetsdrag",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "lavoar",
+      "sweden_swedish": "tvättställ",
+      "comment": "franska lavoir (även i äldre rikssvenska)"
+    },
+    {
+      "finland_swedish": "limu",
+      "sweden_swedish": "läsk",
+      "comment": "från det finska slangordet limu"
+    },
+    {
+      "finland_swedish": "lippis",
+      "sweden_swedish": "keps",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "lunta",
+      "sweden_swedish": "fuska",
+      "comment": "Från substantivet \"lunta\", bok, se efter i boken"
+    },
+    {
+      "finland_swedish": "lämna",
+      "sweden_swedish": "bli (kvar)",
+      "comment": "Ren österbottnisk dialekt, som inte används i bildat språk."
+    },
+    {
+      "finland_swedish": "länk",
+      "sweden_swedish": "joggingrunda",
+      "comment": "finska lenkki"
+    },
+    {
+      "finland_swedish": "lättrafikled",
+      "sweden_swedish": "gång- och cykelbana",
+      "comment": "finska kevyen liikenteen väylä"
+    },
+    {
+      "finland_swedish": "maila",
+      "sweden_swedish": "racket, (hockey)klubba, slagträ, bollträ",
+      "comment": "Finskans maila är en generisk term för slagträn, spelklubbor, racketar och liknande. Finlandssvenskan har lånat in ordet, eftersom svenskan saknar en allmänt tillämpbar benämning på alla spelredskap man håller i handen."
+    },
+    {
+      "finland_swedish": "markera",
+      "sweden_swedish": "räcka upp handen",
+      "comment": "Även på danska får skolbarnen lära sig att markere."
+    },
+    {
+      "finland_swedish": "maskingevär",
+      "sweden_swedish": "kulspruta",
+      "comment": "finska konekivääri."
+    },
+    {
+      "finland_swedish": "maskinkanon",
+      "sweden_swedish": "automatkanon",
+      "comment": "finska konetykki (\"maskinstycke\")."
+    },
+    {
+      "finland_swedish": "maskinpistol",
+      "sweden_swedish": "kulsprutepistol",
+      "comment": "finska konepistooli."
+    },
+    {
+      "finland_swedish": "minnespinne / minnessticka",
+      "sweden_swedish": "USB-minne",
+      "comment": "Ordet minnepinne används även i norskan."
+    },
+    {
+      "finland_swedish": "mockarutor",
+      "sweden_swedish": "kärleksmums",
+      "comment": "finska mockapalat"
+    },
+    {
+      "finland_swedish": "morjens",
+      "sweden_swedish": "god dag, hej",
+      "comment": "från det tyska (guten) morgen"
+    },
+    {
+      "finland_swedish": "mjölktölk",
+      "sweden_swedish": "mjölktetra",
+      "comment": "Från finskans tölkki."
+    },
+    {
+      "finland_swedish": "(hur) mångte",
+      "sweden_swedish": "vilken i ordningen",
+      "comment": "\"Hur mångte snapsen är det?\". Vilken snaps i ordningen är det/Hur många snapsar har du tagit? Jfr finskans kuinka mones?, monesko?"
+    },
+    {
+      "finland_swedish": "mössöron",
+      "sweden_swedish": "nyutsprungna björklöv",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "nakupelle",
+      "sweden_swedish": "naken, näck",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "nypotatis",
+      "sweden_swedish": "färskpotatis",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "paff",
+      "sweden_swedish": "papp",
+      "comment": "finska pahvi"
+    },
+    {
+      "finland_swedish": "paja",
+      "sweden_swedish": "smeka",
+      "comment": "\"Paja katten\". Finska paijata"
+    },
+    {
+      "finland_swedish": "pansarvagn",
+      "sweden_swedish": "stridsvagn",
+      "comment": "finska panssarivaunu"
+    },
+    {
+      "finland_swedish": "parktant",
+      "sweden_swedish": "kvinnlig lekledare i parker",
+      "comment": "finska puistotäti"
+    },
+    {
+      "finland_swedish": "ped; peda",
+      "sweden_swedish": "cykel; cykla",
+      "comment": "I dialekter. Från velociped"
+    },
+    {
+      "finland_swedish": "pikuliten",
+      "sweden_swedish": "väldigt liten",
+      "comment": "från finska pikku = liten"
+    },
+    {
+      "finland_swedish": "pipo",
+      "sweden_swedish": "mössa",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "poro (korta å), kaffeporo",
+      "sweden_swedish": "kaffesump",
+      "comment": "från det gamla svenska dialektordet parer (bottensats vid bl.a. ystning). På finska: poro ."
+    },
+    {
+      "finland_swedish": "poligubbe (kort o)",
+      "sweden_swedish": "suput, lodis",
+      "comment": "från finska puliukko, av att alkoholister avskilde spriten ur polityr"
+    },
+    {
+      "finland_swedish": "påta (kort å), pota (kort o)",
+      "sweden_swedish": "peta",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "rar",
+      "sweden_swedish": "försiktig",
+      "comment": "även en rikssvensk tolkning av ordet, men ses enbart i korsord och liknande"
+    },
+    {
+      "finland_swedish": "remont",
+      "sweden_swedish": "renovering, sanering",
+      "comment": "av ryska remont"
+    },
+    {
+      "finland_swedish": "reppu",
+      "sweden_swedish": "ryggsäck",
+      "comment": "Från finskans reppu, slangord"
+    },
+    {
+      "finland_swedish": "rojsig",
+      "sweden_swedish": "vild, bråkig",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "rosk",
+      "sweden_swedish": "skräp",
+      "comment": "finska roska (från fornsvenskans rosk)"
+    },
+    {
+      "finland_swedish": "roskis",
+      "sweden_swedish": "soptunna, skräpkorg, papperskorg",
+      "comment": "ordet används för alla kärl avsedda för avfall, vid sortering kan man precisera, t.ex. pappersroskis. Från finska roskis."
+    },
+    {
+      "finland_swedish": "rådda",
+      "sweden_swedish": "ställa till det, skräpa ned",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "råddigt",
+      "sweden_swedish": "rörigt",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "semla",
+      "sweden_swedish": "ljus vetebulle, småfranska, fralla",
+      "comment": "Sydtyska (österrikiska) Semmel; finskans sämpylä verkar taget från den äldre svenska formen sembla. Det man i större delen av Sverige menar med \"semla\" heter på finlandssvenska \"fastlagsbulle\". En \"grahamsemla\" är gjord av fullkornsmjöl."
+    },
+    {
+      "finland_swedish": "simma",
+      "sweden_swedish": "bada",
+      "comment": "Simma används både i idrottssammanhang och för lek. Bada görs endast i badkar och bastu. Jfr finskan uida = simma eller bada i naturen, kylpeä = bada i badkar eller i badinrättningar"
+    },
+    {
+      "finland_swedish": "simstrand",
+      "sweden_swedish": "badstrand",
+      "comment": "finska uimaranta"
+    },
+    {
+      "finland_swedish": "skumvin",
+      "sweden_swedish": "mousserande vin, skumpa",
+      "comment": "finska kuohuviini (jfr tyskans Schaumwein)"
+    },
+    {
+      "finland_swedish": "skrapabulla",
+      "sweden_swedish": "sladdbarn",
+      "comment": "den sista bullen, det sista hopskrapet av degen. Skrapa- uttalas kortstavigt."
+    },
+    {
+      "finland_swedish": "skrinna",
+      "sweden_swedish": "åka skridskor",
+      "comment": "sägs sällan i Sverige numera; äldre slang"
+    },
+    {
+      "finland_swedish": "skyddsväg",
+      "sweden_swedish": "övergångsställe",
+      "comment": "Vedertagen benämning i trafiksammanhang, av finskans suojatie. Används i officiell lagtext."
+    },
+    {
+      "finland_swedish": "skyma",
+      "sweden_swedish": "",
+      "comment": "En anklagelse: \"Sluta skyma!\" till någon som till exempel äter mannagrynsgröt och därvid endast skrapar av det tunna, goda lagret av sylt eller kanel och socker i syfte att genast ta mer."
+    },
+    {
+      "finland_swedish": "skönskrinning",
+      "sweden_swedish": "konståkning",
+      "comment": "fi kaunoluistelu; dock anses även i Finland konståkning vara en mer korrekt term"
+    },
+    {
+      "finland_swedish": "slattrig",
+      "sweden_swedish": "slapp",
+      "comment": "(Jfr sladdrig)"
+    },
+    {
+      "finland_swedish": "småbyxor",
+      "sweden_swedish": "underbyxor, trosor",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "småkusin",
+      "sweden_swedish": "tremänning, syssling",
+      "comment": "möjligen finska pikkuserkku"
+    },
+    {
+      "finland_swedish": "sprakasticka/sprakelsticka (korta vokaler)",
+      "sweden_swedish": "tomtebloss",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "sprutkanna",
+      "sweden_swedish": "vattenkanna",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "stegring",
+      "sweden_swedish": "erektion, eller i samband med att någonting stiger",
+      "comment": "betyder att man har lätt eller lite feber / I rikssvenska ovanligt i allmänt språkbruk"
+    },
+    {
+      "finland_swedish": "stobakoff",
+      "sweden_swedish": "bufflig person",
+      "comment": "Från dialektala ståbak, \"drummel\", med skämtsam pseudorysk -off-ändelse. Första ledet möjligen från äldre ståbak, \"betjänt\" (någon som står bakom)."
+    },
+    {
+      "finland_swedish": "stritta",
+      "sweden_swedish": "stänka",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "stöpsel",
+      "sweden_swedish": "stickpropp, -kontakt",
+      "comment": "över ryska Штепсель, (sjtepsel') troligen från tyskans Stöpsel"
+    },
+    {
+      "finland_swedish": "svirvla",
+      "sweden_swedish": "fiska med kastspö (d.v.s. svirvelspö)",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "söndra",
+      "sweden_swedish": "ha sönder",
+      "comment": "Ålderdomligt i rikssvenska, jfr. \"söndra och härska\""
+    },
+    {
+      "finland_swedish": "tarra",
+      "sweden_swedish": "klistermärke (eller kardborreband)",
+      "comment": "Från finskans tarra"
+    },
+    {
+      "finland_swedish": "ta ont",
+      "sweden_swedish": "göra ont",
+      "comment": "Även \"ta sjukt\"."
+    },
+    {
+      "finland_swedish": "tambur",
+      "sweden_swedish": "hall (i bostad)",
+      "comment": "har nästan fallit ur bruk i Sverige"
+    },
+    {
+      "finland_swedish": "talko (-å)",
+      "sweden_swedish": "taklag (som i taklagsfest)",
+      "comment": "finska talkoot,',se:talko"
+    },
+    {
+      "finland_swedish": "tassig",
+      "sweden_swedish": "tokig, fånig",
+      "comment": "Eventuell koppling till snarlika sydsvenska tossig, ursprungligen \"klumpig\""
+    },
+    {
+      "finland_swedish": "tidennan",
+      "sweden_swedish": "där (borta)",
+      "comment": "Ordet är österbottnisk dialekt, som inte accepteras i skriftspråket."
+    },
+    {
+      "finland_swedish": "tossor",
+      "sweden_swedish": "tofflor, inneskor",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "trotta (kort å)",
+      "sweden_swedish": "pilla in, tränga samman",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "(på) tumis",
+      "sweden_swedish": "(på) tumanhand",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "tupp",
+      "sweden_swedish": "(ute)dass, toa",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "täckas",
+      "sweden_swedish": "töras (= tordas), ha mage att",
+      "comment": "\"Jag täcks inte göra så\". Jmfr svenskans \"täcka könet\" och \"otäck\""
+    },
+    {
+      "finland_swedish": "tränopickor",
+      "sweden_swedish": "små utslag på fötter eller händer",
+      "comment": "finska pikku = liten."
+    },
+    {
+      "finland_swedish": "underslev",
+      "sweden_swedish": "fusk (vid prov i skolan)",
+      "comment": "från tyska: Unterschleif. Ordet är i rikssvenskan en föråldrad juridisk benämning på förskingring och trolöshet mot huvudman"
+    },
+    {
+      "finland_swedish": "verrare/verkkare",
+      "sweden_swedish": "träningsoverall",
+      "comment": "från finska verryttelypuku (verrarit/verkkarit)"
+    },
+    {
+      "finland_swedish": "vessa",
+      "sweden_swedish": "toalett",
+      "comment": "finska vessa. Om man är nödig säger man att man har \"vessabrått\"."
+    },
+    {
+      "finland_swedish": "vilsoped",
+      "sweden_swedish": "cykel",
+      "comment": "Skämtsam förvrängning av velociped, ett ord som knappast används i rikssvenskan längre"
+    },
+    {
+      "finland_swedish": "villa",
+      "sweden_swedish": "sommarstuga",
+      "comment": "I Österbotten; i södra Finland är ordet villa mer sällsynt och syftar oftast på ett stort och pompöst friliggande enfamiljshus. Ordet kommer från latinet via en betydelseglidning i mexikansk spanska."
+    },
+    {
+      "finland_swedish": "vinden",
+      "sweden_swedish": "övervåningen",
+      "comment": "I rikssvenska syftar vinden generellt på förrådsutrymmen i vindskontor, eller på särskilda ombyggda vindsvåningar"
+    },
+    {
+      "finland_swedish": "voj, voj!",
+      "sweden_swedish": "ack! o! - oj, oj!",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "åsnebrygga",
+      "sweden_swedish": "något omständlig övergång från ett tema till ett annat",
+      "comment": "finska aasinsilta = åsnebrygga, ursprungligen lat. pons asinorum"
+    },
+    {
+      "finland_swedish": "ämbar",
+      "sweden_swedish": "hink",
+      "comment": "från lågtyska (liksom \"hink\", f ö); anses i Sverige ålderdomligt eller dialektalt"
+    },
+    {
+      "finland_swedish": "ölkorg",
+      "sweden_swedish": "ölback",
+      "comment": ""
+    },
+    {
+      "finland_swedish": "örfil",
+      "sweden_swedish": "kanelbulle",
+      "comment": "från finska 'korvapuusti', ordet syftar på både slaget på örat samt kanelbullen."
+    }
+  ],
+  "meta": {
+    "title": "Finlandssvenska ord och uttryck - Free Download",
+    "description": "Finlandismer med motsvarande uttryck på rikssvenska och förklarande kommentarer. Contains 159 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Finlandssvenska ord och uttryck | ListBase",
+    "seo_description": "Download Finlandssvenska ord och uttryck — 159 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 159 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sv.wikipedia.org/wiki/Finlandssvenska"
+    ]
+  }
+}
