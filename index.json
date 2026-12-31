@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-31T02:23:56.733Z",
-  "total_datasets": 667,
-  "total_records": 2293687,
+  "generated": "2026-12-31T02:24:08.511Z",
+  "total_datasets": 668,
+  "total_records": 2293703,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "society",
@@ -14514,6 +14514,36 @@
         "xlsx": {
           "name": "sv-regso_SV.xlsx",
           "size": 118423
+        }
+      }
+    },
+    {
+      "id": "sv-rodlistade-arter-2010",
+      "name": "Rödlistade arter i Sverige 2010",
+      "category": "science",
+      "record_count": 16,
+      "columns": [
+        "species_group",
+        "data_deficient",
+        "regionally_extinct",
+        "critically_endangered",
+        "endangered",
+        "vulnerable",
+        "near_threatened",
+        "threatened_species",
+        "total_red_listed"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/R%C3%B6dlistning",
+      "updated": "2026-12",
+      "size": 6793,
+      "files": {
+        "csv": {
+          "name": "sv-rodlistade-arter-2010_SV.csv",
+          "size": 973
+        },
+        "xlsx": {
+          "name": "sv-rodlistade-arter-2010_SV.xlsx",
+          "size": 7811
         }
       }
     },

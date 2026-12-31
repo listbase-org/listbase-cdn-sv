@@ -1,0 +1,247 @@
+{
+  "id": "sv-rodlistade-arter-2010",
+  "name": "Rödlistade arter i Sverige 2010",
+  "title": "Rödlistade arter i Sverige 2010",
+  "description": "Antal rödlistade arter i Sverige år 2010 fördelat på artgrupper och rödlistekategorier.",
+  "category": "science",
+  "source": "https://sv.wikipedia.org/wiki/R%C3%B6dlistning",
+  "source_url": "https://sv.wikipedia.org/wiki/R%C3%B6dlistning",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "species_group",
+      "label": "Species Group",
+      "type": "string"
+    },
+    {
+      "key": "data_deficient",
+      "label": "Data Deficient",
+      "type": "number"
+    },
+    {
+      "key": "regionally_extinct",
+      "label": "Regionally Extinct",
+      "type": "number"
+    },
+    {
+      "key": "critically_endangered",
+      "label": "Critically Endangered",
+      "type": "number"
+    },
+    {
+      "key": "endangered",
+      "label": "Endangered",
+      "type": "number"
+    },
+    {
+      "key": "vulnerable",
+      "label": "Vulnerable",
+      "type": "number"
+    },
+    {
+      "key": "near_threatened",
+      "label": "Near Threatened",
+      "type": "number"
+    },
+    {
+      "key": "threatened_species",
+      "label": "Threatened Species",
+      "type": "number"
+    },
+    {
+      "key": "total_red_listed",
+      "label": "Total Red Listed",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "species_group": "Kärlväxter",
+      "data_deficient": "0",
+      "regionally_extinct": "24",
+      "critically_endangered": "44",
+      "endangered": "123",
+      "vulnerable": "99",
+      "near_threatened": "112",
+      "threatened_species": "266",
+      "total_red_listed": "402"
+    },
+    {
+      "species_group": "Alger",
+      "data_deficient": "31",
+      "regionally_extinct": "3",
+      "critically_endangered": "1",
+      "endangered": "6",
+      "vulnerable": "8",
+      "near_threatened": "11",
+      "threatened_species": "15",
+      "total_red_listed": "60"
+    },
+    {
+      "species_group": "Mossor",
+      "data_deficient": "44",
+      "regionally_extinct": "17",
+      "critically_endangered": "7",
+      "endangered": "40",
+      "vulnerable": "60",
+      "near_threatened": "67",
+      "threatened_species": "107",
+      "total_red_listed": "233"
+    },
+    {
+      "species_group": "Storsvampar",
+      "data_deficient": "109",
+      "regionally_extinct": "5",
+      "critically_endangered": "20",
+      "endangered": "118",
+      "vulnerable": "249",
+      "near_threatened": "245",
+      "threatened_species": "387",
+      "total_red_listed": "746"
+    },
+    {
+      "species_group": "Lavar",
+      "data_deficient": "14",
+      "regionally_extinct": "21",
+      "critically_endangered": "46",
+      "endangered": "52",
+      "vulnerable": "85",
+      "near_threatened": "63",
+      "threatened_species": "183",
+      "total_red_listed": "281"
+    },
+    {
+      "species_group": "Däggdjur",
+      "data_deficient": "0",
+      "regionally_extinct": "2",
+      "critically_endangered": "3",
+      "endangered": "5",
+      "vulnerable": "4",
+      "near_threatened": "3",
+      "threatened_species": "12",
+      "total_red_listed": "17"
+    },
+    {
+      "species_group": "Fåglar",
+      "data_deficient": "0",
+      "regionally_extinct": "9",
+      "critically_endangered": "5",
+      "endangered": "9",
+      "vulnerable": "24",
+      "near_threatened": "44",
+      "threatened_species": "38",
+      "total_red_listed": "91"
+    },
+    {
+      "species_group": "Kräl- och groddjur",
+      "data_deficient": "0",
+      "regionally_extinct": "0",
+      "critically_endangered": "1",
+      "endangered": "0",
+      "vulnerable": "5",
+      "near_threatened": "1",
+      "threatened_species": "6",
+      "total_red_listed": "7"
+    },
+    {
+      "species_group": "Fiskar",
+      "data_deficient": "5",
+      "regionally_extinct": "2",
+      "critically_endangered": "6",
+      "endangered": "9",
+      "vulnerable": "4",
+      "near_threatened": "8",
+      "threatened_species": "19",
+      "total_red_listed": "34"
+    },
+    {
+      "species_group": "Manteldjur",
+      "data_deficient": "17",
+      "regionally_extinct": "0",
+      "critically_endangered": "0",
+      "endangered": "2",
+      "vulnerable": "4",
+      "near_threatened": "0",
+      "threatened_species": "6",
+      "total_red_listed": "23"
+    },
+    {
+      "species_group": "Tagghudingar",
+      "data_deficient": "11",
+      "regionally_extinct": "2",
+      "critically_endangered": "0",
+      "endangered": "3",
+      "vulnerable": "8",
+      "near_threatened": "8",
+      "threatened_species": "11",
+      "total_red_listed": "32"
+    },
+    {
+      "species_group": "Leddjur",
+      "data_deficient": "206",
+      "regionally_extinct": "136",
+      "critically_endangered": "72",
+      "endangered": "262",
+      "vulnerable": "519",
+      "near_threatened": "850",
+      "threatened_species": "853",
+      "total_red_listed": "2045"
+    },
+    {
+      "species_group": "Blötdjur",
+      "data_deficient": "68",
+      "regionally_extinct": "2",
+      "critically_endangered": "1",
+      "endangered": "9",
+      "vulnerable": "22",
+      "near_threatened": "21",
+      "threatened_species": "32",
+      "total_red_listed": "116"
+    },
+    {
+      "species_group": "Armfotingar",
+      "data_deficient": "1",
+      "regionally_extinct": "0",
+      "critically_endangered": "1",
+      "endangered": "0",
+      "vulnerable": "0",
+      "near_threatened": "0",
+      "threatened_species": "1",
+      "total_red_listed": "2"
+    },
+    {
+      "species_group": "Ringmaskar och planarier",
+      "data_deficient": "16",
+      "regionally_extinct": "0",
+      "critically_endangered": "0",
+      "endangered": "1",
+      "vulnerable": "0",
+      "near_threatened": "1",
+      "threatened_species": "1",
+      "total_red_listed": "18"
+    },
+    {
+      "species_group": "Koralldjur",
+      "data_deficient": "6",
+      "regionally_extinct": "1",
+      "critically_endangered": "5",
+      "endangered": "4",
+      "vulnerable": "5",
+      "near_threatened": "1",
+      "threatened_species": "14",
+      "total_red_listed": "22"
+    }
+  ],
+  "meta": {
+    "title": "Rödlistade arter i Sverige 2010 - Free Download",
+    "description": "Antal rödlistade arter i Sverige år 2010 fördelat på artgrupper och rödlistekategorier. Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Rödlistade arter i Sverige 2010 | ListBase",
+    "seo_description": "Download Rödlistade arter i Sverige 2010 — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sv.wikipedia.org/wiki/R%C3%B6dlistning"
+    ]
+  }
+}
