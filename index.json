@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-31T02:24:08.511Z",
-  "total_datasets": 668,
-  "total_records": 2293703,
+  "generated": "2026-12-31T02:24:21.716Z",
+  "total_datasets": 669,
+  "total_records": 2293743,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "education",
@@ -1249,6 +1249,33 @@
         "xlsx": {
           "name": "sv-malmgruvor-i-drift_SV.xlsx",
           "size": 7646
+        }
+      }
+    },
+    {
+      "id": "sv-mineraltakter-i-drift",
+      "name": "Mineraltäkter i drift i Sverige",
+      "category": "economy",
+      "record_count": 40,
+      "columns": [
+        "name",
+        "municipality",
+        "county",
+        "mineral_or_rock",
+        "production_history",
+        "owner"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/P%C3%A5g%C3%A5ende_gruvdrift_i_Sverige",
+      "updated": "2026-12",
+      "size": 10534,
+      "files": {
+        "csv": {
+          "name": "sv-mineraltakter-i-drift_SV.csv",
+          "size": 3372
+        },
+        "xlsx": {
+          "name": "sv-mineraltakter-i-drift_SV.xlsx",
+          "size": 8989
         }
       }
     },

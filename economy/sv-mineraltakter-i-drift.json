@@ -1,0 +1,376 @@
+{
+  "id": "sv-mineraltakter-i-drift",
+  "name": "Mineraltäkter i drift i Sverige",
+  "title": "Mineraltäkter i drift i Sverige",
+  "description": "Svenska täkter för industrimineral och bergarter med kommun, län och ägare.",
+  "category": "economy",
+  "source": "https://sv.wikipedia.org/wiki/P%C3%A5g%C3%A5ende_gruvdrift_i_Sverige",
+  "source_url": "https://sv.wikipedia.org/wiki/P%C3%A5g%C3%A5ende_gruvdrift_i_Sverige",
+  "updated": "2026-12",
+  "record_count": 40,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "municipality",
+      "label": "Municipality",
+      "type": "string"
+    },
+    {
+      "key": "county",
+      "label": "County",
+      "type": "string"
+    },
+    {
+      "key": "mineral_or_rock",
+      "label": "Mineral Or Rock",
+      "type": "string"
+    },
+    {
+      "key": "production_history",
+      "label": "Production History",
+      "type": "string"
+    },
+    {
+      "key": "owner",
+      "label": "Owner",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Masugnsbyn",
+      "municipality": "Kiruna",
+      "county": "Norrbottens län",
+      "mineral_or_rock": "Dolomit",
+      "production_history": "",
+      "owner": "LKAB"
+    },
+    {
+      "name": "Kallholn",
+      "municipality": "Orsa",
+      "county": "Dalarnas län",
+      "mineral_or_rock": "Kalksten",
+      "production_history": "",
+      "owner": "Nordkalk AB"
+    },
+    {
+      "name": "Jutjärns kalkbrott",
+      "municipality": "Rättvik",
+      "county": "Dalarnas län",
+      "mineral_or_rock": "Kalksten",
+      "production_history": "",
+      "owner": "SMA Mineral AB"
+    },
+    {
+      "name": "Falu koppargruva",
+      "municipality": "Falun",
+      "county": "Dalarnas län",
+      "mineral_or_rock": "Järnockra",
+      "production_history": "Gruvan lades ner 1992, mineralutvinning sker ur varphögarna",
+      "owner": "Stora Kopparbergs Bergslags AB"
+    },
+    {
+      "name": "Styggberget",
+      "municipality": "Smedjebacken",
+      "county": "Dalarnas län",
+      "mineral_or_rock": "Övrigt industrimineral",
+      "production_history": "",
+      "owner": "Ludvika Bergwerk AB"
+    },
+    {
+      "name": "Tistbrottet",
+      "municipality": "Sala",
+      "county": "Västmanlands län",
+      "mineral_or_rock": "Dolomit",
+      "production_history": "",
+      "owner": "Björka Mineral AB"
+    },
+    {
+      "name": "Vittinge",
+      "municipality": "Heby",
+      "county": "Uppsala län",
+      "mineral_or_rock": "Lera",
+      "production_history": "",
+      "owner": "Monier Roofing AB"
+    },
+    {
+      "name": "Wappa",
+      "municipality": "Enköping",
+      "county": "Uppsala län",
+      "mineral_or_rock": "Lera",
+      "production_history": "",
+      "owner": "Wienerberger AB"
+    },
+    {
+      "name": "Broby",
+      "municipality": "Flen",
+      "county": "Södermanlands län",
+      "mineral_or_rock": "Kvartssand",
+      "production_history": "",
+      "owner": "Broby Sand AB"
+    },
+    {
+      "name": "Norra Allmänningbo (Forshammar)",
+      "municipality": "Lindesberg",
+      "county": "Örebro län",
+      "mineral_or_rock": "Fältspat",
+      "production_history": "",
+      "owner": "North Cape Minerals AB"
+    },
+    {
+      "name": "Fanthyttan",
+      "municipality": "Lindesberg",
+      "county": "Örebro län",
+      "mineral_or_rock": "Dolomit",
+      "production_history": "",
+      "owner": "Larsbo Kalk AB"
+    },
+    {
+      "name": "Grythyttan",
+      "municipality": "Hällefors",
+      "county": "Örebro län",
+      "mineral_or_rock": "Skiffer (krossad)",
+      "production_history": "",
+      "owner": "Icopal AB"
+    },
+    {
+      "name": "Gåsgruvan",
+      "municipality": "Filipstad",
+      "county": "Värmlands län",
+      "mineral_or_rock": "Kalksten",
+      "production_history": "",
+      "owner": "SMA Mineral AB"
+    },
+    {
+      "name": "Björka",
+      "municipality": "Örebro",
+      "county": "Örebro län",
+      "mineral_or_rock": "Dolomit",
+      "production_history": "",
+      "owner": "Björka Mineral AB"
+    },
+    {
+      "name": "Forsby",
+      "municipality": "Vingåker",
+      "county": "Södermanlands län",
+      "mineral_or_rock": "Kalksten",
+      "production_history": "",
+      "owner": "Nordkalk AB"
+    },
+    {
+      "name": "Kallerstad",
+      "municipality": "Linköping",
+      "county": "Östergötlands län",
+      "mineral_or_rock": "Lera",
+      "production_history": "",
+      "owner": "Svenska Lec AB"
+    },
+    {
+      "name": "Kilane (Valön)",
+      "municipality": "Åmål",
+      "county": "Västra Götalands län",
+      "mineral_or_rock": "Kvartsit",
+      "production_history": "",
+      "owner": "Calderys Nordic AB"
+    },
+    {
+      "name": "Ulerud",
+      "municipality": "Åmål",
+      "county": "Västra Götalands län",
+      "mineral_or_rock": "Kvartsit",
+      "production_history": "",
+      "owner": "Dalbo Kvartsit AB"
+    },
+    {
+      "name": "Flåtungebyn",
+      "municipality": "Åmål",
+      "county": "Västra Götalands län",
+      "mineral_or_rock": "Kvartsit",
+      "production_history": "",
+      "owner": "Vargön Alloys AB"
+    },
+    {
+      "name": "Råda",
+      "municipality": "Lidköping",
+      "county": "Västra Götalands län",
+      "mineral_or_rock": "Kvartssand",
+      "production_history": "",
+      "owner": "Rådasand AB"
+    },
+    {
+      "name": "Österplana",
+      "municipality": "Götene",
+      "county": "Västra Götalands län",
+      "mineral_or_rock": "Kalksten",
+      "production_history": "",
+      "owner": "Thorsbergs Stenhuggeri AB"
+    },
+    {
+      "name": "Arnemossen",
+      "municipality": "Götene",
+      "county": "Västra Götalands län",
+      "mineral_or_rock": "Övrigt industrimineral",
+      "production_history": "",
+      "owner": "Brattex Mineral AB"
+    },
+    {
+      "name": "Horn",
+      "municipality": "Skövde",
+      "county": "Västra Götalands län",
+      "mineral_or_rock": "Lera",
+      "production_history": "",
+      "owner": "Horns Tegelbruk"
+    },
+    {
+      "name": "Våmb",
+      "municipality": "Skövde",
+      "county": "Västra Götalands län",
+      "mineral_or_rock": "Kalksten",
+      "production_history": "",
+      "owner": "Cementa AB/Heidelberg Cement"
+    },
+    {
+      "name": "Skövde 4:16 Ryd",
+      "municipality": "Skövde",
+      "county": "Västra Götalands län",
+      "mineral_or_rock": "Diabas",
+      "production_history": "",
+      "owner": "Skanska Sverige AB"
+    },
+    {
+      "name": "Berga",
+      "municipality": "Falköping",
+      "county": "Västra Götalands län",
+      "mineral_or_rock": "Kalksten",
+      "production_history": "",
+      "owner": "SMA Mineral AB"
+    },
+    {
+      "name": "Uddagården (Karleby)",
+      "municipality": "Falköping",
+      "county": "Jönköpings län",
+      "mineral_or_rock": "Kalksten",
+      "production_history": "",
+      "owner": "Nordkalk AB"
+    },
+    {
+      "name": "Baskarp",
+      "municipality": "Habo",
+      "county": "Jönköpings län",
+      "mineral_or_rock": "Kvartssand",
+      "production_history": "",
+      "owner": "Askania AB"
+    },
+    {
+      "name": "Stucks",
+      "municipality": "Gotland",
+      "county": "Gotlands län",
+      "mineral_or_rock": "Kalksten",
+      "production_history": "",
+      "owner": "SMA Mineral AB"
+    },
+    {
+      "name": "Stora Vikers",
+      "municipality": "Gotland",
+      "county": "Gotlands län",
+      "mineral_or_rock": "Kalksten",
+      "production_history": "",
+      "owner": "Nordkalk AB"
+    },
+    {
+      "name": "Västra brottet, Filehajdar",
+      "municipality": "Gotland",
+      "county": "Gotlands län",
+      "mineral_or_rock": "Kalksten",
+      "production_history": "",
+      "owner": "Cementa AB/Heidelberg Cement"
+    },
+    {
+      "name": "Rings 3:1 i Hejnum",
+      "municipality": "Gotland",
+      "county": "Gotlands län",
+      "mineral_or_rock": "Kalksten",
+      "production_history": "",
+      "owner": "Byggnadshyttan på Gotland"
+    },
+    {
+      "name": "Albrunna",
+      "municipality": "Mörbylånga",
+      "county": "Kalmar län",
+      "mineral_or_rock": "Kalksten",
+      "production_history": "",
+      "owner": "Cementa AB/Heidelberg Cement"
+    },
+    {
+      "name": "Ventlinge",
+      "municipality": "Mörbylånga",
+      "county": "Kalmar län",
+      "mineral_or_rock": "Kalksten",
+      "production_history": "",
+      "owner": "Grönhögens Kalk AB"
+    },
+    {
+      "name": "Sternö",
+      "municipality": "Karlshamn",
+      "county": "Blekinge län",
+      "mineral_or_rock": "Diabas",
+      "production_history": "",
+      "owner": "NCC Roads AB/Sverige Sydväst"
+    },
+    {
+      "name": "Ullstorp",
+      "municipality": "Kristianstad",
+      "county": "Skåne län",
+      "mineral_or_rock": "Kalksten",
+      "production_history": "",
+      "owner": "Önnestads Kalkindustri AB"
+    },
+    {
+      "name": "Ignaberga",
+      "municipality": "Hässleholm",
+      "county": "Skåne län",
+      "mineral_or_rock": "Kalksten",
+      "production_history": "",
+      "owner": "Nordkalk AB"
+    },
+    {
+      "name": "Fuglunda",
+      "municipality": "Sjöbo",
+      "county": "Skåne län",
+      "mineral_or_rock": "Kvartssand",
+      "production_history": "",
+      "owner": "Fyleverken IMB AB"
+    },
+    {
+      "name": "Vram",
+      "municipality": "Bjuv",
+      "county": "Skåne län",
+      "mineral_or_rock": "Eldfast lera",
+      "production_history": "I drift sedan 1797",
+      "owner": "Höganäs Bjuf AB/Borgestad Industries A/S, Norge"
+    },
+    {
+      "name": "Lunnom",
+      "municipality": "Bjuv",
+      "county": "Skåne län",
+      "mineral_or_rock": "Klinkrande lera",
+      "production_history": "I drift sedan 1748",
+      "owner": "CC Höganäs Byggkeramik AB/Ricchetti-gruppen, Italien"
+    }
+  ],
+  "meta": {
+    "title": "Mineraltäkter i drift i Sverige - Free Download",
+    "description": "Svenska täkter för industrimineral och bergarter med kommun, län och ägare. Contains 40 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mineraltäkter i drift i Sverige | ListBase",
+    "seo_description": "Download Mineraltäkter i drift i Sverige — 40 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 40 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sv.wikipedia.org/wiki/P%C3%A5g%C3%A5ende_gruvdrift_i_Sverige"
+    ]
+  }
+}
