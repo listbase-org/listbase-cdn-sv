@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2027-01-01T02:15:50.618Z",
-  "total_datasets": 671,
-  "total_records": 2293959,
+  "generated": "2027-01-01T02:16:01.727Z",
+  "total_datasets": 672,
+  "total_records": 2293972,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "time",
@@ -15603,6 +15603,32 @@
         "xlsx": {
           "name": "sv-emoji-namn_SV.xlsx",
           "size": 90314
+        }
+      }
+    },
+    {
+      "id": "sv-ericsson-radio-systems-nyckeltal",
+      "name": "Ericsson Radio Systems – anställda och ekonomi 1982–1995",
+      "category": "tech",
+      "record_count": 13,
+      "columns": [
+        "year",
+        "employees",
+        "revenue_million_sek",
+        "orders_million_sek",
+        "profit_million_sek"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Ericsson_Radio_Systems",
+      "updated": "2027-01",
+      "size": 4028,
+      "files": {
+        "csv": {
+          "name": "sv-ericsson-radio-systems-nyckeltal_SV.csv",
+          "size": 571
+        },
+        "xlsx": {
+          "name": "sv-ericsson-radio-systems-nyckeltal_SV.xlsx",
+          "size": 7290
         }
       }
     },
