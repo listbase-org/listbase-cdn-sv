@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2027-01-01T02:15:38.291Z",
-  "total_datasets": 670,
-  "total_records": 2293946,
+  "generated": "2027-01-01T02:15:50.618Z",
+  "total_datasets": 671,
+  "total_records": 2293959,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "economy",
@@ -685,6 +685,32 @@
         "xlsx": {
           "name": "sv-kungshogar_SV.xlsx",
           "size": 21859
+        }
+      }
+    },
+    {
+      "id": "sv-kyrkans-stift",
+      "name": "Svenska kyrkans stift",
+      "category": "culture",
+      "record_count": 13,
+      "columns": [
+        "diocese",
+        "founded",
+        "area",
+        "cathedral",
+        "bishop"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Svenska_kyrkans_stift",
+      "updated": "2027-01",
+      "size": 4433,
+      "files": {
+        "csv": {
+          "name": "sv-kyrkans-stift_SV.csv",
+          "size": 1669
+        },
+        "xlsx": {
+          "name": "sv-kyrkans-stift_SV.xlsx",
+          "size": 7750
         }
       }
     },
