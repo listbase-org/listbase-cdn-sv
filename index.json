@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2026-12-31T02:24:21.716Z",
-  "total_datasets": 669,
-  "total_records": 2293743,
+  "generated": "2027-01-01T02:15:38.291Z",
+  "total_datasets": 670,
+  "total_records": 2293946,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "politics",
@@ -7603,6 +7603,32 @@
         "xlsx": {
           "name": "sv-musikaliska-akademiens-svenska-ledamoter_SV.xlsx",
           "size": 34085
+        }
+      }
+    },
+    {
+      "id": "sv-p3-guld-pristagare",
+      "name": "P3 Guld – pristagare 2003–2026",
+      "category": "music",
+      "record_count": 203,
+      "columns": [
+        "year",
+        "award_category",
+        "winner",
+        "album",
+        "comment"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/P3_Guld",
+      "updated": "2027-01",
+      "size": 34740,
+      "files": {
+        "csv": {
+          "name": "sv-p3-guld-pristagare_SV.csv",
+          "size": 12352
+        },
+        "xlsx": {
+          "name": "sv-p3-guld-pristagare_SV.xlsx",
+          "size": 14292
         }
       }
     },
