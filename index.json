@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2027-01-02T02:18:51.580Z",
-  "total_datasets": 673,
-  "total_records": 2294262,
+  "generated": "2027-01-02T02:19:01.610Z",
+  "total_datasets": 674,
+  "total_records": 2294282,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "entertainment",
@@ -1476,6 +1476,29 @@
         "xlsx": {
           "name": "sv-gymnasieelever-per-program-2025-26_SV.xlsx",
           "size": 8308
+        }
+      }
+    },
+    {
+      "id": "sv-hogskoleprovet-medelvarde",
+      "name": "Högskoleprovet – medelvärde per högskoleenhet",
+      "category": "education",
+      "record_count": 20,
+      "columns": [
+        "institution",
+        "average_score"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/H%C3%B6gskoleprovet",
+      "updated": "2027-01",
+      "size": 2973,
+      "files": {
+        "csv": {
+          "name": "sv-hogskoleprovet-medelvarde_SV.csv",
+          "size": 406
+        },
+        "xlsx": {
+          "name": "sv-hogskoleprovet-medelvarde_SV.xlsx",
+          "size": 7147
         }
       }
     },

@@ -1,0 +1,116 @@
+{
+  "id": "sv-hogskoleprovet-medelvarde",
+  "name": "Högskoleprovet – medelvärde per högskoleenhet",
+  "title": "Högskoleprovet – medelvärde per högskoleenhet",
+  "description": "Medelvärden på högskoleprovet fördelade efter de svenska högskoleenheter som anges i källan.",
+  "category": "education",
+  "source": "https://sv.wikipedia.org/wiki/H%C3%B6gskoleprovet",
+  "source_url": "https://sv.wikipedia.org/wiki/H%C3%B6gskoleprovet",
+  "updated": "2027-01",
+  "record_count": 20,
+  "columns": [
+    {
+      "key": "institution",
+      "label": "Institution",
+      "type": "string"
+    },
+    {
+      "key": "average_score",
+      "label": "Average Score",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "institution": "Uppsala",
+      "average_score": "0,96"
+    },
+    {
+      "institution": "Umeå",
+      "average_score": "0,93"
+    },
+    {
+      "institution": "Stockholm",
+      "average_score": "0,91"
+    },
+    {
+      "institution": "Göteborg",
+      "average_score": "0,90"
+    },
+    {
+      "institution": "Luleå",
+      "average_score": "0,89"
+    },
+    {
+      "institution": "Linköping",
+      "average_score": "0,88"
+    },
+    {
+      "institution": "Lund",
+      "average_score": "0,88"
+    },
+    {
+      "institution": "Dalarna",
+      "average_score": "0,87"
+    },
+    {
+      "institution": "Borås",
+      "average_score": "0,86"
+    },
+    {
+      "institution": "Mittuniversitetet",
+      "average_score": "0,86"
+    },
+    {
+      "institution": "Halmstad",
+      "average_score": "0,85"
+    },
+    {
+      "institution": "Högskolan Väst",
+      "average_score": "0,84"
+    },
+    {
+      "institution": "Jönköping",
+      "average_score": "0,83"
+    },
+    {
+      "institution": "Blekinge",
+      "average_score": "0,82"
+    },
+    {
+      "institution": "Karlstad",
+      "average_score": "0,82"
+    },
+    {
+      "institution": "Kristianstad",
+      "average_score": "0,82"
+    },
+    {
+      "institution": "Skövde",
+      "average_score": "0,81"
+    },
+    {
+      "institution": "Örebro",
+      "average_score": "0,77"
+    },
+    {
+      "institution": "Mälardalen",
+      "average_score": "0,76"
+    },
+    {
+      "institution": "Gävle",
+      "average_score": "0,75"
+    }
+  ],
+  "meta": {
+    "title": "Högskoleprovet – medelvärde per högskoleenhet - Free Download",
+    "description": "Medelvärden på högskoleprovet fördelade efter de svenska högskoleenheter som anges i källan. Contains 20 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Högskoleprovet – medelvärde per högskoleenhet | ListBase",
+    "seo_description": "Download Högskoleprovet – medelvärde per högskoleenhet — 20 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 20 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sv.wikipedia.org/wiki/H%C3%B6gskoleprovet"
+    ]
+  }
+}
