@@ -1,0 +1,128 @@
+{
+  "id": "sv-stockholms-historiska-bryggerier",
+  "name": "Historiska bryggerier i Stockholms Bryggerier",
+  "title": "Historiska bryggerier i Stockholms Bryggerier",
+  "description": "Översikt över de bryggerier som ingick i Stockholms Bryggerier, med ursprungliga ägare och år för etablering, uppköp och nedläggning.",
+  "category": "food",
+  "source": "https://sv.wikipedia.org/wiki/Stockholms_Bryggerier",
+  "source_url": "https://sv.wikipedia.org/wiki/Stockholms_Bryggerier",
+  "updated": "2027-01",
+  "record_count": 11,
+  "columns": [
+    {
+      "key": "brewery",
+      "label": "Brewery",
+      "type": "string"
+    },
+    {
+      "key": "original_owner",
+      "label": "Original Owner",
+      "type": "string"
+    },
+    {
+      "key": "established",
+      "label": "Established",
+      "type": "number"
+    },
+    {
+      "key": "acquired",
+      "label": "Acquired",
+      "type": "number"
+    },
+    {
+      "key": "closed",
+      "label": "Closed",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "brewery": "Bjurholms Bryggeri",
+      "original_owner": "Anders Bjurholm",
+      "established": "1852",
+      "acquired": "1889",
+      "closed": "1910"
+    },
+    {
+      "brewery": "S:t Eriks Bryggeri",
+      "original_owner": "Johan Brusell, Carl Brusell",
+      "established": "1859",
+      "acquired": "1889",
+      "closed": "1929"
+    },
+    {
+      "brewery": "Grönwalls Bryggeri",
+      "original_owner": "Carl Axel Grönwall",
+      "established": "1867",
+      "acquired": "1889",
+      "closed": "1912"
+    },
+    {
+      "brewery": "Wienerbryggeriet",
+      "original_owner": "Peter Magnus Simonsson",
+      "established": "1868",
+      "acquired": "1893",
+      "closed": "1893"
+    },
+    {
+      "brewery": "Hamburgerbryggeriet",
+      "original_owner": "Fritz Dölling, Georg Sellmann, Frans Heiss",
+      "established": "1869",
+      "acquired": "1889",
+      "closed": "1970"
+    },
+    {
+      "brewery": "Münchenbryggeriet",
+      "original_owner": "C.C. Brusell & Co",
+      "established": "1857",
+      "acquired": "1910",
+      "closed": "1971"
+    },
+    {
+      "brewery": "Neumüllers Bryggeri",
+      "original_owner": "Friedrich Neumüller",
+      "established": "1853",
+      "acquired": "1889",
+      "closed": "1959"
+    },
+    {
+      "brewery": "Nürnbergs Bryggeri",
+      "original_owner": "Fritz Dölling",
+      "established": "1862",
+      "acquired": "1889",
+      "closed": "1916"
+    },
+    {
+      "brewery": "C G Piehls Bryggeri",
+      "original_owner": "Carl Gustaf Piehl",
+      "established": "1880",
+      "acquired": "1889",
+      "closed": "1941"
+    },
+    {
+      "brewery": "Pilsenerbryggeriet",
+      "original_owner": "Fritz Dölling",
+      "established": "1896",
+      "acquired": "1909",
+      "closed": "1909"
+    },
+    {
+      "brewery": "Stora Bryggeriet",
+      "original_owner": "Stockholms Enskilda Bank",
+      "established": "1890",
+      "acquired": "1910",
+      "closed": "1975"
+    }
+  ],
+  "meta": {
+    "title": "Historiska bryggerier i Stockholms Bryggerier - Free Download",
+    "description": "Översikt över de bryggerier som ingick i Stockholms Bryggerier, med ursprungliga ägare och år för etablering, uppköp och nedläggning. Contains 11 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Historiska bryggerier i Stockholms Bryggerier | ListBase",
+    "seo_description": "Download Historiska bryggerier i Stockholms Bryggerier — 11 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 11 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sv.wikipedia.org/wiki/Stockholms_Bryggerier"
+    ]
+  }
+}

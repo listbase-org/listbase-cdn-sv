@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2027-01-02T02:19:01.610Z",
-  "total_datasets": 674,
-  "total_records": 2294282,
+  "generated": "2027-01-02T02:19:10.703Z",
+  "total_datasets": 675,
+  "total_records": 2294293,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "geography",
@@ -3604,6 +3604,32 @@
         "xlsx": {
           "name": "sv-snabbmatsrestauranger_SV.xlsx",
           "size": 116700
+        }
+      }
+    },
+    {
+      "id": "sv-stockholms-historiska-bryggerier",
+      "name": "Historiska bryggerier i Stockholms Bryggerier",
+      "category": "food",
+      "record_count": 11,
+      "columns": [
+        "brewery",
+        "original_owner",
+        "established",
+        "acquired",
+        "closed"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Stockholms_Bryggerier",
+      "updated": "2027-01",
+      "size": 3738,
+      "files": {
+        "csv": {
+          "name": "sv-stockholms-historiska-bryggerier_SV.csv",
+          "size": 792
+        },
+        "xlsx": {
+          "name": "sv-stockholms-historiska-bryggerier_SV.xlsx",
+          "size": 7349
         }
       }
     },
