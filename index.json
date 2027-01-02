@@ -1,8 +1,8 @@
 {
   "lang": "sv",
-  "generated": "2027-01-01T02:16:01.727Z",
-  "total_datasets": 672,
-  "total_records": 2293972,
+  "generated": "2027-01-02T02:18:51.580Z",
+  "total_datasets": 673,
+  "total_records": 2294262,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "food",
@@ -3050,6 +3050,30 @@
         "xlsx": {
           "name": "sv-kafeer_SV.xlsx",
           "size": 119222
+        }
+      }
+    },
+    {
+      "id": "sv-kommunalskatt-per-kommun",
+      "name": "Kommunalskatt per kommun i Sverige",
+      "category": "finance",
+      "record_count": 290,
+      "columns": [
+        "municipality",
+        "county",
+        "tax_rate"
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Kommunalskatt",
+      "updated": "2027-01",
+      "size": 35232,
+      "files": {
+        "csv": {
+          "name": "sv-kommunalskatt-per-kommun_SV.csv",
+          "size": 13303
+        },
+        "xlsx": {
+          "name": "sv-kommunalskatt-per-kommun_SV.xlsx",
+          "size": 13903
         }
       }
     },

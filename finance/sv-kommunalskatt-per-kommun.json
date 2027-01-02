@@ -1,0 +1,1491 @@
+{
+  "id": "sv-kommunalskatt-per-kommun",
+  "name": "Kommunalskatt per kommun i Sverige",
+  "title": "Kommunalskatt per kommun i Sverige",
+  "description": "Kommunala skattesatser i procent för Sveriges kommuner, med uppgift om län.",
+  "category": "finance",
+  "source": "https://sv.wikipedia.org/wiki/Kommunalskatt",
+  "source_url": "https://sv.wikipedia.org/wiki/Kommunalskatt",
+  "updated": "2027-01",
+  "record_count": 290,
+  "columns": [
+    {
+      "key": "municipality",
+      "label": "Municipality",
+      "type": "string"
+    },
+    {
+      "key": "county",
+      "label": "County",
+      "type": "string"
+    },
+    {
+      "key": "tax_rate",
+      "label": "Tax Rate",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "municipality": "Upplands Väsby kommun",
+      "county": "Stockholms län",
+      "tax_rate": "31,28"
+    },
+    {
+      "municipality": "Vallentuna kommun",
+      "county": "Stockholms län",
+      "tax_rate": "31,08"
+    },
+    {
+      "municipality": "Österåkers kommun",
+      "county": "Stockholms län",
+      "tax_rate": "31,00"
+    },
+    {
+      "municipality": "Värmdö kommun",
+      "county": "Stockholms län",
+      "tax_rate": "32,23"
+    },
+    {
+      "municipality": "Järfälla kommun",
+      "county": "Stockholms län",
+      "tax_rate": "30,73"
+    },
+    {
+      "municipality": "Ekerö kommun",
+      "county": "Stockholms län",
+      "tax_rate": "31,33"
+    },
+    {
+      "municipality": "Huddinge kommun",
+      "county": "Stockholms län",
+      "tax_rate": "32,05"
+    },
+    {
+      "municipality": "Botkyrka kommun",
+      "county": "Stockholms län",
+      "tax_rate": "32,23"
+    },
+    {
+      "municipality": "Salem kommun",
+      "county": "Stockholms län",
+      "tax_rate": "32,00"
+    },
+    {
+      "municipality": "Haninge kommun",
+      "county": "Stockholms län",
+      "tax_rate": "31,88"
+    },
+    {
+      "municipality": "Tyresö kommun",
+      "county": "Stockholms län",
+      "tax_rate": "31,58"
+    },
+    {
+      "municipality": "Upplands-Bro kommun",
+      "county": "Stockholms län",
+      "tax_rate": "31,68"
+    },
+    {
+      "municipality": "Nykvarns kommun",
+      "county": "Stockholms län",
+      "tax_rate": "32,05"
+    },
+    {
+      "municipality": "Täby kommun",
+      "county": "Stockholms län",
+      "tax_rate": "29,73"
+    },
+    {
+      "municipality": "Danderyds kommun",
+      "county": "Stockholms län",
+      "tax_rate": "29,45"
+    },
+    {
+      "municipality": "Sollentuna kommun",
+      "county": "Stockholms län",
+      "tax_rate": "30,30"
+    },
+    {
+      "municipality": "Stockholms kommun",
+      "county": "Stockholms län",
+      "tax_rate": "29,58"
+    },
+    {
+      "municipality": "Södertälje kommun",
+      "county": "Stockholms län",
+      "tax_rate": "32,23"
+    },
+    {
+      "municipality": "Nacka kommun",
+      "county": "Stockholms län",
+      "tax_rate": "30,71"
+    },
+    {
+      "municipality": "Sundbybergs kommun",
+      "county": "Stockholms län",
+      "tax_rate": "31,13"
+    },
+    {
+      "municipality": "Solna kommun",
+      "county": "Stockholms län",
+      "tax_rate": "29,22"
+    },
+    {
+      "municipality": "Lidingö kommun",
+      "county": "Stockholms län",
+      "tax_rate": "30,72"
+    },
+    {
+      "municipality": "Vaxholms kommun",
+      "county": "Stockholms län",
+      "tax_rate": "31,88"
+    },
+    {
+      "municipality": "Norrtälje kommun",
+      "county": "Stockholms län",
+      "tax_rate": "32,22"
+    },
+    {
+      "municipality": "Sigtuna kommun",
+      "county": "Stockholms län",
+      "tax_rate": "32,08"
+    },
+    {
+      "municipality": "Nynäshamns kommun",
+      "county": "Stockholms län",
+      "tax_rate": "31,93"
+    },
+    {
+      "municipality": "Håbo kommun",
+      "county": "Uppsala län",
+      "tax_rate": "32,20"
+    },
+    {
+      "municipality": "Älvkarleby kommun",
+      "county": "Uppsala län",
+      "tax_rate": "33,05"
+    },
+    {
+      "municipality": "Knivsta kommun",
+      "county": "Uppsala län",
+      "tax_rate": "31,77"
+    },
+    {
+      "municipality": "Heby kommun",
+      "county": "Uppsala län",
+      "tax_rate": "33,36"
+    },
+    {
+      "municipality": "Tierps kommun",
+      "county": "Uppsala län",
+      "tax_rate": "31,85"
+    },
+    {
+      "municipality": "Uppsala kommun",
+      "county": "Uppsala län",
+      "tax_rate": "31,70"
+    },
+    {
+      "municipality": "Enköpings kommun",
+      "county": "Uppsala län",
+      "tax_rate": "31,70"
+    },
+    {
+      "municipality": "Östhammars kommun",
+      "county": "Uppsala län",
+      "tax_rate": "32,55"
+    },
+    {
+      "municipality": "Vingåkers kommun",
+      "county": "Södermanlands län",
+      "tax_rate": "32,90"
+    },
+    {
+      "municipality": "Gnesta kommun",
+      "county": "Södermanlands län",
+      "tax_rate": "32,35"
+    },
+    {
+      "municipality": "Nyköpings kommun",
+      "county": "Södermanlands län",
+      "tax_rate": "31,65"
+    },
+    {
+      "municipality": "Oxelösunds kommun",
+      "county": "Södermanlands län",
+      "tax_rate": "32,45"
+    },
+    {
+      "municipality": "Flens kommun",
+      "county": "Södermanlands län",
+      "tax_rate": "32,50"
+    },
+    {
+      "municipality": "Katrineholms kommun",
+      "county": "Södermanlands län",
+      "tax_rate": "32,35"
+    },
+    {
+      "municipality": "Eskilstuna kommun",
+      "county": "Södermanlands län",
+      "tax_rate": "32,35"
+    },
+    {
+      "municipality": "Strängnäs kommun",
+      "county": "Södermanlands län",
+      "tax_rate": "31,90"
+    },
+    {
+      "municipality": "Trosa kommun",
+      "county": "Södermanlands län",
+      "tax_rate": "31,43"
+    },
+    {
+      "municipality": "Ödeshögs kommun",
+      "county": "Östergötlands län",
+      "tax_rate": "31,65"
+    },
+    {
+      "municipality": "Ydre kommun",
+      "county": "Östergötlands län",
+      "tax_rate": "31,75"
+    },
+    {
+      "municipality": "Kinda kommun",
+      "county": "Östergötlands län",
+      "tax_rate": "31,00"
+    },
+    {
+      "municipality": "Boxholms kommun",
+      "county": "Östergötlands län",
+      "tax_rate": "31,84"
+    },
+    {
+      "municipality": "Åtvidabergs kommun",
+      "county": "Östergötlands län",
+      "tax_rate": "32,00"
+    },
+    {
+      "municipality": "Finspångs kommun",
+      "county": "Östergötlands län",
+      "tax_rate": "32,20"
+    },
+    {
+      "municipality": "Valdemarsviks kommun",
+      "county": "Östergötlands län",
+      "tax_rate": "32,00"
+    },
+    {
+      "municipality": "Linköpings kommun",
+      "county": "Östergötlands län",
+      "tax_rate": "30,25"
+    },
+    {
+      "municipality": "Norrköpings kommun",
+      "county": "Östergötlands län",
+      "tax_rate": "31,30"
+    },
+    {
+      "municipality": "Söderköpings kommun",
+      "county": "Östergötlands län",
+      "tax_rate": "31,20"
+    },
+    {
+      "municipality": "Motala kommun",
+      "county": "Östergötlands län",
+      "tax_rate": "31,25"
+    },
+    {
+      "municipality": "Vadstena kommun",
+      "county": "Östergötlands län",
+      "tax_rate": "31,10"
+    },
+    {
+      "municipality": "Mjölby kommun",
+      "county": "Östergötlands län",
+      "tax_rate": "31,00"
+    },
+    {
+      "municipality": "Aneby kommun",
+      "county": "Jönköpings län",
+      "tax_rate": "32,90"
+    },
+    {
+      "municipality": "Gnosjö kommun",
+      "county": "Jönköpings län",
+      "tax_rate": "32,80"
+    },
+    {
+      "municipality": "Mullsjö kommun",
+      "county": "Jönköpings län",
+      "tax_rate": "32,65"
+    },
+    {
+      "municipality": "Habo kommun",
+      "county": "Jönköpings län",
+      "tax_rate": "32,33"
+    },
+    {
+      "municipality": "Gislaveds kommun",
+      "county": "Jönköpings län",
+      "tax_rate": "32,65"
+    },
+    {
+      "municipality": "Vaggeryds kommun",
+      "county": "Jönköpings län",
+      "tax_rate": "32,00"
+    },
+    {
+      "municipality": "Jönköpings kommun",
+      "county": "Jönköpings län",
+      "tax_rate": "32,15"
+    },
+    {
+      "municipality": "Nässjö kommun",
+      "county": "Jönköpings län",
+      "tax_rate": "32,45"
+    },
+    {
+      "municipality": "Värnamo kommun",
+      "county": "Jönköpings län",
+      "tax_rate": "31,75"
+    },
+    {
+      "municipality": "Sävsjö kommun",
+      "county": "Jönköpings län",
+      "tax_rate": "32,58"
+    },
+    {
+      "municipality": "Vetlanda kommun",
+      "county": "Jönköpings län",
+      "tax_rate": "32,17"
+    },
+    {
+      "municipality": "Eksjö kommun",
+      "county": "Jönköpings län",
+      "tax_rate": "32,57"
+    },
+    {
+      "municipality": "Tranås kommun",
+      "county": "Jönköpings län",
+      "tax_rate": "32,22"
+    },
+    {
+      "municipality": "Uppvidinge kommun",
+      "county": "Kronobergs län",
+      "tax_rate": "32,65"
+    },
+    {
+      "municipality": "Lessebo kommun",
+      "county": "Kronobergs län",
+      "tax_rate": "32,85"
+    },
+    {
+      "municipality": "Tingsryds kommun",
+      "county": "Kronobergs län",
+      "tax_rate": "32,11"
+    },
+    {
+      "municipality": "Alvesta kommun",
+      "county": "Kronobergs län",
+      "tax_rate": "32,46"
+    },
+    {
+      "municipality": "Älmhults kommun",
+      "county": "Kronobergs län",
+      "tax_rate": "31,25"
+    },
+    {
+      "municipality": "Markaryds kommun",
+      "county": "Kronobergs län",
+      "tax_rate": "31,65"
+    },
+    {
+      "municipality": "Växjö kommun",
+      "county": "Kronobergs län",
+      "tax_rate": "31,31"
+    },
+    {
+      "municipality": "Ljungby kommun",
+      "county": "Kronobergs län",
+      "tax_rate": "31,61"
+    },
+    {
+      "municipality": "Högsby kommun",
+      "county": "Kalmar län",
+      "tax_rate": "32,58"
+    },
+    {
+      "municipality": "Torsås kommun",
+      "county": "Kalmar län",
+      "tax_rate": "32,30"
+    },
+    {
+      "municipality": "Mörbylånga kommun",
+      "county": "Kalmar län",
+      "tax_rate": "32,28"
+    },
+    {
+      "municipality": "Hultsfreds kommun",
+      "county": "Kalmar län",
+      "tax_rate": "32,78"
+    },
+    {
+      "municipality": "Mönsterås kommun",
+      "county": "Kalmar län",
+      "tax_rate": "32,28"
+    },
+    {
+      "municipality": "Emmaboda kommun",
+      "county": "Kalmar län",
+      "tax_rate": "32,08"
+    },
+    {
+      "municipality": "Kalmar kommun",
+      "county": "Kalmar län",
+      "tax_rate": "32,68"
+    },
+    {
+      "municipality": "Nybro kommun",
+      "county": "Kalmar län",
+      "tax_rate": "32,70"
+    },
+    {
+      "municipality": "Oskarshamns kommun",
+      "county": "Kalmar län",
+      "tax_rate": "32,38"
+    },
+    {
+      "municipality": "Västerviks kommun",
+      "county": "Kalmar län",
+      "tax_rate": "32,03"
+    },
+    {
+      "municipality": "Vimmerby kommun",
+      "county": "Kalmar län",
+      "tax_rate": "32,73"
+    },
+    {
+      "municipality": "Borgholms kommun",
+      "county": "Kalmar län",
+      "tax_rate": "32,45"
+    },
+    {
+      "municipality": "Gotlands kommun",
+      "county": "Gotlands län",
+      "tax_rate": "33,10"
+    },
+    {
+      "municipality": "Olofströms kommun",
+      "county": "Blekinge län",
+      "tax_rate": "33,35"
+    },
+    {
+      "municipality": "Karlskrona kommun",
+      "county": "Blekinge län",
+      "tax_rate": "32,70"
+    },
+    {
+      "municipality": "Ronneby kommun",
+      "county": "Blekinge län",
+      "tax_rate": "33,55"
+    },
+    {
+      "municipality": "Karlshamns kommun",
+      "county": "Blekinge län",
+      "tax_rate": "33,40"
+    },
+    {
+      "municipality": "Sölvesborgs kommun",
+      "county": "Blekinge län",
+      "tax_rate": "33,46"
+    },
+    {
+      "municipality": "Svalövs kommun",
+      "county": "Skåne län",
+      "tax_rate": "30,88"
+    },
+    {
+      "municipality": "Staffanstorps kommun",
+      "county": "Skåne län",
+      "tax_rate": "29,18"
+    },
+    {
+      "municipality": "Burlövs kommun",
+      "county": "Skåne län",
+      "tax_rate": "30,48"
+    },
+    {
+      "municipality": "Vellinge kommun",
+      "county": "Skåne län",
+      "tax_rate": "28,89"
+    },
+    {
+      "municipality": "Östra Göinge kommun",
+      "county": "Skåne län",
+      "tax_rate": "31,50"
+    },
+    {
+      "municipality": "Örkelljunga kommun",
+      "county": "Skåne län",
+      "tax_rate": "29,15"
+    },
+    {
+      "municipality": "Bjuvs kommun",
+      "county": "Skåne län",
+      "tax_rate": "31,28"
+    },
+    {
+      "municipality": "Kävlinge kommun",
+      "county": "Skåne län",
+      "tax_rate": "28,90"
+    },
+    {
+      "municipality": "Lomma kommun",
+      "county": "Skåne län",
+      "tax_rate": "29,63"
+    },
+    {
+      "municipality": "Svedala kommun",
+      "county": "Skåne län",
+      "tax_rate": "30,63"
+    },
+    {
+      "municipality": "Skurups kommun",
+      "county": "Skåne län",
+      "tax_rate": "30,41"
+    },
+    {
+      "municipality": "Sjöbo kommun",
+      "county": "Skåne län",
+      "tax_rate": "30,81"
+    },
+    {
+      "municipality": "Hörby kommun",
+      "county": "Skåne län",
+      "tax_rate": "30,87"
+    },
+    {
+      "municipality": "Höörs kommun",
+      "county": "Skåne län",
+      "tax_rate": "31,32"
+    },
+    {
+      "municipality": "Tomelilla kommun",
+      "county": "Skåne län",
+      "tax_rate": "31,00"
+    },
+    {
+      "municipality": "Bromölla kommun",
+      "county": "Skåne län",
+      "tax_rate": "32,15"
+    },
+    {
+      "municipality": "Osby kommun",
+      "county": "Skåne län",
+      "tax_rate": "32,15"
+    },
+    {
+      "municipality": "Perstorps kommun",
+      "county": "Skåne län",
+      "tax_rate": "30,95"
+    },
+    {
+      "municipality": "Klippans kommun",
+      "county": "Skåne län",
+      "tax_rate": "30,40"
+    },
+    {
+      "municipality": "Åstorps kommun",
+      "county": "Skåne län",
+      "tax_rate": "30,68"
+    },
+    {
+      "municipality": "Båstads kommun",
+      "county": "Skåne län",
+      "tax_rate": "30,62"
+    },
+    {
+      "municipality": "Malmö kommun",
+      "county": "Skåne län",
+      "tax_rate": "31,23"
+    },
+    {
+      "municipality": "Lunds kommun",
+      "county": "Skåne län",
+      "tax_rate": "31,23"
+    },
+    {
+      "municipality": "Landskrona kommun",
+      "county": "Skåne län",
+      "tax_rate": "30,63"
+    },
+    {
+      "municipality": "Helsingborgs kommun",
+      "county": "Skåne län",
+      "tax_rate": "30,60"
+    },
+    {
+      "municipality": "Höganäs kommun",
+      "county": "Skåne län",
+      "tax_rate": "30,12"
+    },
+    {
+      "municipality": "Eslövs kommun",
+      "county": "Skåne län",
+      "tax_rate": "30,13"
+    },
+    {
+      "municipality": "Ystads kommun",
+      "county": "Skåne län",
+      "tax_rate": "30,50"
+    },
+    {
+      "municipality": "Trelleborgs kommun",
+      "county": "Skåne län",
+      "tax_rate": "30,75"
+    },
+    {
+      "municipality": "Kristianstad kommun",
+      "county": "Skåne län",
+      "tax_rate": "31,25"
+    },
+    {
+      "municipality": "Simrishamns kommun",
+      "county": "Skåne län",
+      "tax_rate": "30,90"
+    },
+    {
+      "municipality": "Ängelholms kommun",
+      "county": "Skåne län",
+      "tax_rate": "29,43"
+    },
+    {
+      "municipality": "Hässleholms kommun",
+      "county": "Skåne län",
+      "tax_rate": "31,00"
+    },
+    {
+      "municipality": "Hylte kommun",
+      "county": "Hallands län",
+      "tax_rate": "31,87"
+    },
+    {
+      "municipality": "Halmstads kommun",
+      "county": "Hallands län",
+      "tax_rate": "30,85"
+    },
+    {
+      "municipality": "Laholms kommun",
+      "county": "Hallands län",
+      "tax_rate": "31,00"
+    },
+    {
+      "municipality": "Falkenbergs kommun",
+      "county": "Hallands län",
+      "tax_rate": "31,52"
+    },
+    {
+      "municipality": "Varbergs kommun",
+      "county": "Hallands län",
+      "tax_rate": "30,75"
+    },
+    {
+      "municipality": "Kungsbacka kommun",
+      "county": "Hallands län",
+      "tax_rate": "31,75"
+    },
+    {
+      "municipality": "Härryda kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "31,50"
+    },
+    {
+      "municipality": "Partille kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "30,84"
+    },
+    {
+      "municipality": "Öckerö kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "31,64"
+    },
+    {
+      "municipality": "Stenungsunds kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "32,52"
+    },
+    {
+      "municipality": "Tjörns kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "32,09"
+    },
+    {
+      "municipality": "Orusts kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "32,84"
+    },
+    {
+      "municipality": "Sotenäs kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "32,19"
+    },
+    {
+      "municipality": "Munkedals kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "33,21"
+    },
+    {
+      "municipality": "Tanums kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "32,44"
+    },
+    {
+      "municipality": "Dals-Eds kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "34,09"
+    },
+    {
+      "municipality": "Färgelanda kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "33,64"
+    },
+    {
+      "municipality": "Ale kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "32,75"
+    },
+    {
+      "municipality": "Lerums kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "31,53"
+    },
+    {
+      "municipality": "Vårgårda kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "32,09"
+    },
+    {
+      "municipality": "Bollebygds kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "32,47"
+    },
+    {
+      "municipality": "Grästorps kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "32,45"
+    },
+    {
+      "municipality": "Essunga kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "32,45"
+    },
+    {
+      "municipality": "Karlsborgs kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "31,95"
+    },
+    {
+      "municipality": "Gullspångs kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "33,37"
+    },
+    {
+      "municipality": "Tranemo kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "31,45"
+    },
+    {
+      "municipality": "Bengtsfors kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "33,30"
+    },
+    {
+      "municipality": "Melleruds kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "33,48"
+    },
+    {
+      "municipality": "Lilla Edets kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "33,25"
+    },
+    {
+      "municipality": "Marks kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "32,09"
+    },
+    {
+      "municipality": "Svenljunga kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "32,15"
+    },
+    {
+      "municipality": "Herrljunga kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "33,04"
+    },
+    {
+      "municipality": "Vara kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "32,15"
+    },
+    {
+      "municipality": "Götene kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "32,65"
+    },
+    {
+      "municipality": "Tibro kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "31,59"
+    },
+    {
+      "municipality": "Töreboda kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "31,85"
+    },
+    {
+      "municipality": "Göteborgs kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "32,00"
+    },
+    {
+      "municipality": "Mölndals kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "31,14"
+    },
+    {
+      "municipality": "Kungälvs kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "32,32"
+    },
+    {
+      "municipality": "Lysekils kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "32,94"
+    },
+    {
+      "municipality": "Uddevalla kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "32,54"
+    },
+    {
+      "municipality": "Strömstads kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "32,79"
+    },
+    {
+      "municipality": "Vänersborgs kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "33,09"
+    },
+    {
+      "municipality": "Trollhättans kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "31,84"
+    },
+    {
+      "municipality": "Alingsås kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "32,24"
+    },
+    {
+      "municipality": "Borås kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "31,94"
+    },
+    {
+      "municipality": "Ulricehamns kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "31,93"
+    },
+    {
+      "municipality": "Åmåls kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "33,34"
+    },
+    {
+      "municipality": "Mariestads kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "32,14"
+    },
+    {
+      "municipality": "Lidköpings kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "31,74"
+    },
+    {
+      "municipality": "Skara kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "31,45"
+    },
+    {
+      "municipality": "Skövde kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "31,44"
+    },
+    {
+      "municipality": "Hjo kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "32,45"
+    },
+    {
+      "municipality": "Tidaholms kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "32,20"
+    },
+    {
+      "municipality": "Falköpings kommun",
+      "county": "Västra Götalands län",
+      "tax_rate": "32,48"
+    },
+    {
+      "municipality": "Kils kommun",
+      "county": "Värmlands län",
+      "tax_rate": "33,60"
+    },
+    {
+      "municipality": "Eda kommun",
+      "county": "Värmlands län",
+      "tax_rate": "33,45"
+    },
+    {
+      "municipality": "Torsby kommun",
+      "county": "Värmlands län",
+      "tax_rate": "33,70"
+    },
+    {
+      "municipality": "Storfors kommun",
+      "county": "Värmlands län",
+      "tax_rate": "33,70"
+    },
+    {
+      "municipality": "Hammarö kommun",
+      "county": "Värmlands län",
+      "tax_rate": "33,30"
+    },
+    {
+      "municipality": "Munkfors kommun",
+      "county": "Värmlands län",
+      "tax_rate": "33,70"
+    },
+    {
+      "municipality": "Forshaga kommun",
+      "county": "Värmlands län",
+      "tax_rate": "33,55"
+    },
+    {
+      "municipality": "Grums kommun",
+      "county": "Värmlands län",
+      "tax_rate": "33,60"
+    },
+    {
+      "municipality": "Årjängs kommun",
+      "county": "Värmlands län",
+      "tax_rate": "33,15"
+    },
+    {
+      "municipality": "Sunne kommun",
+      "county": "Värmlands län",
+      "tax_rate": "33,00"
+    },
+    {
+      "municipality": "Karlstads kommun",
+      "county": "Värmlands län",
+      "tax_rate": "32,95"
+    },
+    {
+      "municipality": "Kristinehamns kommun",
+      "county": "Värmlands län",
+      "tax_rate": "33,65"
+    },
+    {
+      "municipality": "Filipstads kommun",
+      "county": "Värmlands län",
+      "tax_rate": "33,20"
+    },
+    {
+      "municipality": "Hagfors kommun",
+      "county": "Värmlands län",
+      "tax_rate": "33,70"
+    },
+    {
+      "municipality": "Arvika kommun",
+      "county": "Värmlands län",
+      "tax_rate": "32,10"
+    },
+    {
+      "municipality": "Säffle kommun",
+      "county": "Värmlands län",
+      "tax_rate": "33,20"
+    },
+    {
+      "municipality": "Lekebergs kommun",
+      "county": "Örebro län",
+      "tax_rate": "32,48"
+    },
+    {
+      "municipality": "Laxå kommun",
+      "county": "Örebro län",
+      "tax_rate": "33,23"
+    },
+    {
+      "municipality": "Hallsbergs kommun",
+      "county": "Örebro län",
+      "tax_rate": "32,10"
+    },
+    {
+      "municipality": "Degerfors kommun",
+      "county": "Örebro län",
+      "tax_rate": "33,35"
+    },
+    {
+      "municipality": "Hällefors kommun",
+      "county": "Örebro län",
+      "tax_rate": "33,10"
+    },
+    {
+      "municipality": "Ljusnarsbergs kommun",
+      "county": "Örebro län",
+      "tax_rate": "32,10"
+    },
+    {
+      "municipality": "Örebro kommun",
+      "county": "Örebro län",
+      "tax_rate": "31,90"
+    },
+    {
+      "municipality": "Kumla kommun",
+      "county": "Örebro län",
+      "tax_rate": "31,10"
+    },
+    {
+      "municipality": "Askersunds kommun",
+      "county": "Örebro län",
+      "tax_rate": "32,40"
+    },
+    {
+      "municipality": "Karlskoga kommun",
+      "county": "Örebro län",
+      "tax_rate": "33,05"
+    },
+    {
+      "municipality": "Nora kommun",
+      "county": "Örebro län",
+      "tax_rate": "32,80"
+    },
+    {
+      "municipality": "Lindesbergs kommun",
+      "county": "Örebro län",
+      "tax_rate": "32,35"
+    },
+    {
+      "municipality": "Skinnskattebergs kommun",
+      "county": "Västmanlands län",
+      "tax_rate": "32,89"
+    },
+    {
+      "municipality": "Surahammars kommun",
+      "county": "Västmanlands län",
+      "tax_rate": "32,69"
+    },
+    {
+      "municipality": "Kungsörs kommun",
+      "county": "Västmanlands län",
+      "tax_rate": "32,41"
+    },
+    {
+      "municipality": "Hallstahammars kommun",
+      "county": "Västmanlands län",
+      "tax_rate": "32,19"
+    },
+    {
+      "municipality": "Norbergs kommun",
+      "county": "Västmanlands län",
+      "tax_rate": "33,04"
+    },
+    {
+      "municipality": "Västerås kommun",
+      "county": "Västmanlands län",
+      "tax_rate": "30,74"
+    },
+    {
+      "municipality": "Sala kommun",
+      "county": "Västmanlands län",
+      "tax_rate": "32,69"
+    },
+    {
+      "municipality": "Fagersta kommun",
+      "county": "Västmanlands län",
+      "tax_rate": "32,49"
+    },
+    {
+      "municipality": "Köpings kommun",
+      "county": "Västmanlands län",
+      "tax_rate": "32,54"
+    },
+    {
+      "municipality": "Arboga kommun",
+      "county": "Västmanlands län",
+      "tax_rate": "32,24"
+    },
+    {
+      "municipality": "Vansbro kommun",
+      "county": "Dalarnas län",
+      "tax_rate": "33,43"
+    },
+    {
+      "municipality": "Malung-Sälens kommun",
+      "county": "Dalarnas län",
+      "tax_rate": "33,20"
+    },
+    {
+      "municipality": "Gagnefs kommun",
+      "county": "Dalarnas län",
+      "tax_rate": "33,38"
+    },
+    {
+      "municipality": "Leksands kommun",
+      "county": "Dalarnas län",
+      "tax_rate": "32,95"
+    },
+    {
+      "municipality": "Rättviks kommun",
+      "county": "Dalarnas län",
+      "tax_rate": "32,95"
+    },
+    {
+      "municipality": "Orsa kommun",
+      "county": "Dalarnas län",
+      "tax_rate": "33,55"
+    },
+    {
+      "municipality": "Älvdalens kommun",
+      "county": "Dalarnas län",
+      "tax_rate": "33,45"
+    },
+    {
+      "municipality": "Smedjebackens kommun",
+      "county": "Dalarnas län",
+      "tax_rate": "33,59"
+    },
+    {
+      "municipality": "Mora kommun",
+      "county": "Dalarnas län",
+      "tax_rate": "33,47"
+    },
+    {
+      "municipality": "Falu kommun",
+      "county": "Dalarnas län",
+      "tax_rate": "33,20"
+    },
+    {
+      "municipality": "Borlänge kommun",
+      "county": "Dalarnas län",
+      "tax_rate": "33,55"
+    },
+    {
+      "municipality": "Säters kommun",
+      "county": "Dalarnas län",
+      "tax_rate": "33,45"
+    },
+    {
+      "municipality": "Hedemora kommun",
+      "county": "Dalarnas län",
+      "tax_rate": "33,30"
+    },
+    {
+      "municipality": "Avesta kommun",
+      "county": "Dalarnas län",
+      "tax_rate": "33,10"
+    },
+    {
+      "municipality": "Ludvika kommun",
+      "county": "Dalarnas län",
+      "tax_rate": "33,20"
+    },
+    {
+      "municipality": "Ockelbo kommun",
+      "county": "Gävleborgs län",
+      "tax_rate": "33,97"
+    },
+    {
+      "municipality": "Hofors kommun",
+      "county": "Gävleborgs län",
+      "tax_rate": "34,32"
+    },
+    {
+      "municipality": "Ovanåkers kommun",
+      "county": "Gävleborgs län",
+      "tax_rate": "33,07"
+    },
+    {
+      "municipality": "Nordanstigs kommun",
+      "county": "Gävleborgs län",
+      "tax_rate": "33,57"
+    },
+    {
+      "municipality": "Ljusdals kommun",
+      "county": "Gävleborgs län",
+      "tax_rate": "33,57"
+    },
+    {
+      "municipality": "Gävle kommun",
+      "county": "Gävleborgs län",
+      "tax_rate": "32,72"
+    },
+    {
+      "municipality": "Sandvikens kommun",
+      "county": "Gävleborgs län",
+      "tax_rate": "32,82"
+    },
+    {
+      "municipality": "Söderhamns kommun",
+      "county": "Gävleborgs län",
+      "tax_rate": "32,87"
+    },
+    {
+      "municipality": "Bollnäs kommun",
+      "county": "Gävleborgs län",
+      "tax_rate": "32,07"
+    },
+    {
+      "municipality": "Hudiksvalls kommun",
+      "county": "Gävleborgs län",
+      "tax_rate": "32,82"
+    },
+    {
+      "municipality": "Ånge kommun",
+      "county": "Västernorrlands län",
+      "tax_rate": "34,02"
+    },
+    {
+      "municipality": "Timrå kommun",
+      "county": "Västernorrlands län",
+      "tax_rate": "33,33"
+    },
+    {
+      "municipality": "Härnösands kommun",
+      "county": "Västernorrlands län",
+      "tax_rate": "34,03"
+    },
+    {
+      "municipality": "Sundsvalls kommun",
+      "county": "Västernorrlands län",
+      "tax_rate": "33,28"
+    },
+    {
+      "municipality": "Kramfors kommun",
+      "county": "Västernorrlands län",
+      "tax_rate": "33,83"
+    },
+    {
+      "municipality": "Sollefteå kommun",
+      "county": "Västernorrlands län",
+      "tax_rate": "34,08"
+    },
+    {
+      "municipality": "Örnsköldsviks kommun",
+      "county": "Västernorrlands län",
+      "tax_rate": "32,78"
+    },
+    {
+      "municipality": "Ragunda kommun",
+      "county": "Jämtlands län",
+      "tax_rate": "34,17"
+    },
+    {
+      "municipality": "Bräcke kommun",
+      "county": "Jämtlands län",
+      "tax_rate": "33,92"
+    },
+    {
+      "municipality": "Krokoms kommun",
+      "county": "Jämtlands län",
+      "tax_rate": "33,12"
+    },
+    {
+      "municipality": "Strömsunds kommun",
+      "county": "Jämtlands län",
+      "tax_rate": "33,67"
+    },
+    {
+      "municipality": "Åre kommun",
+      "county": "Jämtlands län",
+      "tax_rate": "33,17"
+    },
+    {
+      "municipality": "Bergs kommun",
+      "county": "Jämtlands län",
+      "tax_rate": "33,47"
+    },
+    {
+      "municipality": "Härjedalens kommun",
+      "county": "Jämtlands län",
+      "tax_rate": "33,42"
+    },
+    {
+      "municipality": "Östersunds kommun",
+      "county": "Jämtlands län",
+      "tax_rate": "32,97"
+    },
+    {
+      "municipality": "Nordmalings kommun",
+      "county": "Västerbottens län",
+      "tax_rate": "33,55"
+    },
+    {
+      "municipality": "Bjurholms kommun",
+      "county": "Västerbottens län",
+      "tax_rate": "33,40"
+    },
+    {
+      "municipality": "Vindelns kommun",
+      "county": "Västerbottens län",
+      "tax_rate": "33,40"
+    },
+    {
+      "municipality": "Robertsfors kommun",
+      "county": "Västerbottens län",
+      "tax_rate": "33,40"
+    },
+    {
+      "municipality": "Norsjö kommun",
+      "county": "Västerbottens län",
+      "tax_rate": "33,65"
+    },
+    {
+      "municipality": "Malå kommun",
+      "county": "Västerbottens län",
+      "tax_rate": "33,65"
+    },
+    {
+      "municipality": "Storumans kommun",
+      "county": "Västerbottens län",
+      "tax_rate": "33,40"
+    },
+    {
+      "municipality": "Sorsele kommun",
+      "county": "Västerbottens län",
+      "tax_rate": "33,40"
+    },
+    {
+      "municipality": "Dorotea kommun",
+      "county": "Västerbottens län",
+      "tax_rate": "33,40"
+    },
+    {
+      "municipality": "Vännäs kommun",
+      "county": "Västerbottens län",
+      "tax_rate": "33,40"
+    },
+    {
+      "municipality": "Vilhelmina kommun",
+      "county": "Västerbottens län",
+      "tax_rate": "33,70"
+    },
+    {
+      "municipality": "Åsele kommun",
+      "county": "Västerbottens län",
+      "tax_rate": "33,40"
+    },
+    {
+      "municipality": "Umeå kommun",
+      "county": "Västerbottens län",
+      "tax_rate": "33,10"
+    },
+    {
+      "municipality": "Lycksele kommun",
+      "county": "Västerbottens län",
+      "tax_rate": "33,35"
+    },
+    {
+      "municipality": "Skellefteå kommun",
+      "county": "Västerbottens län",
+      "tax_rate": "32,90"
+    },
+    {
+      "municipality": "Arvidsjaurs kommun",
+      "county": "Norrbottens län",
+      "tax_rate": "32,48"
+    },
+    {
+      "municipality": "Arjeplogs kommun",
+      "county": "Norrbottens län",
+      "tax_rate": "33,68"
+    },
+    {
+      "municipality": "Jokkmokks kommun",
+      "county": "Norrbottens län",
+      "tax_rate": "32,63"
+    },
+    {
+      "municipality": "Överkalix kommun",
+      "county": "Norrbottens län",
+      "tax_rate": "32,98"
+    },
+    {
+      "municipality": "Kalix kommun",
+      "county": "Norrbottens län",
+      "tax_rate": "32,73"
+    },
+    {
+      "municipality": "Övertorneå kommun",
+      "county": "Norrbottens län",
+      "tax_rate": "31,93"
+    },
+    {
+      "municipality": "Pajala kommun",
+      "county": "Norrbottens län",
+      "tax_rate": "32,88"
+    },
+    {
+      "municipality": "Gällivare kommun",
+      "county": "Norrbottens län",
+      "tax_rate": "32,73"
+    },
+    {
+      "municipality": "Älvsbyns kommun",
+      "county": "Norrbottens län",
+      "tax_rate": "32,63"
+    },
+    {
+      "municipality": "Luleå kommun",
+      "county": "Norrbottens län",
+      "tax_rate": "32,68"
+    },
+    {
+      "municipality": "Piteå kommun",
+      "county": "Norrbottens län",
+      "tax_rate": "32,43"
+    },
+    {
+      "municipality": "Bodens kommun",
+      "county": "Norrbottens län",
+      "tax_rate": "32,53"
+    },
+    {
+      "municipality": "Haparanda kommun",
+      "county": "Norrbottens län",
+      "tax_rate": "32,68"
+    },
+    {
+      "municipality": "Kiruna kommun",
+      "county": "Norrbottens län",
+      "tax_rate": "33,23"
+    }
+  ],
+  "meta": {
+    "title": "Kommunalskatt per kommun i Sverige - Free Download",
+    "description": "Kommunala skattesatser i procent för Sveriges kommuner, med uppgift om län. Contains 290 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Kommunalskatt per kommun i Sverige | ListBase",
+    "seo_description": "Download Kommunalskatt per kommun i Sverige — 290 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 290 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://sv.wikipedia.org/wiki/Kommunalskatt"
+    ]
+  }
+}
